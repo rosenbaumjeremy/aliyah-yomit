@@ -1,0 +1,941 @@
+{
+ "date": "2026-11-29",
+ "reading": {
+  "en": "Vayeshev",
+  "he": "וישב",
+  "ref": "Genesis 37:1-40:23",
+  "slugs": [
+   "vayeshev"
+  ]
+ },
+ "aliyah": 2,
+ "aliyah_name": {
+  "en": "Sheni",
+  "he": "שני"
+ },
+ "range": "Genesis 37:12-37:22",
+ "hebrew_date": {
+  "hebrew": "י״ט בְּכִסְלֵו תשפ״ז",
+  "english": "19 Kislev 5787"
+ },
+ "english": {
+  "summary": "Jacob sends Joseph from the valley of Hebron to check on his brothers, who are grazing the flock at Shechem. A man finds Joseph wandering in the field and tells him the brothers have gone to Dothan, where Joseph finds them. They see him from afar and conspire to kill him, mocking him as the dreamer and planning to say a wild beast ate him. Reuven hears and, saying not to take his life, urges them to throw him into a pit in the wilderness without touching him, intending to save him and return him to his father.",
+  "questions": [
+   {
+    "title": "Why is the word et dotted in \"to graze their father's flock\", and why is the word written at all if they grazed no one else?",
+    "pasuk": {
+     "text": "לרעות את צאן אביהם",
+     "ref": "Genesis 37:12",
+     "label": "Genesis 37:12"
+    },
+    "question": "The word et normally points to a second party being grazed. The verse dots it, and the question is what the dots remove and why the word was written at all.",
+    "asked_by": [
+     {
+      "name": "Rashi",
+      "ref": "Rashi on Genesis 37:12:1",
+      "era": "rishon",
+      "quote": "נקוד על את שלא הלכו אלא לרעות את עצמן"
+     },
+     {
+      "name": "Gur Aryeh",
+      "ref": "Gur Aryeh on Bereishit 37:12:1",
+      "era": "acharon",
+      "quote": "אם לא היו רועים אחרים לא לכתוב כלל מלת את"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The word et is dotted to show that the brothers went only to graze themselves, not their father's flock.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 37:12:1",
+        "quote": "שלא הלכו אלא לרעות את עצמן"
+       }
+      ]
+     },
+     {
+      "text": "Yaakov had many servants who were shepherds, so the brothers had no need to go and graze the flock; they went to feed on the kids and lambs themselves.",
+      "sources": [
+       {
+        "name": "Midrash Sekhel Tov",
+        "ref": "Midrash Sekhel Tov, Bereshit 37:12:1",
+        "quote": "שהרי כמה עבדים רועים היו ליעקב ולא היה להם ללכת לרעות"
+       }
+      ]
+     },
+     {
+      "text": "The dotted word teaches that one sin drags another: they fed themselves from their father's flock without permission, and this led them to a worse sin.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Genesis 37:12:1",
+        "quote": "דעבירה גוררת עבירה שרעו א\"ע בצאן אביהם ולא היה להם רשות ע\"ז והגיעו לגדולה מזו"
+       }
+      ]
+     },
+     {
+      "text": "The verse tells that they would certainly say to their father that they were going to graze his flock, but the truth was that they were grazing themselves.",
+      "sources": [
+       {
+        "name": "Gur Aryeh",
+        "ref": "Gur Aryeh on Bereishit 37:12:1",
+        "quote": "אבל האמת הוא שהיו רועים את עצמן"
+       }
+      ]
+     }
+    ],
+    "why": "Why the verse hints that the brothers' trip was not what it seemed."
+   },
+   {
+    "title": "Why did Yaakov send Joseph to brothers he knew hated him?",
+    "pasuk": {
+     "text": "הלוא אחיך רעים בשכם לכה ואשלחך אליהם",
+     "ref": "Genesis 37:13",
+     "label": "Genesis 37:13"
+    },
+    "question": "Yaakov knew the brothers hated Joseph and that Shechem was a dangerous place. Why send him there?",
+    "asked_by": [
+     {
+      "name": "Hadar Zekenim",
+      "ref": "Hadar Zekenim on Torah, Genesis 37:13:1",
+      "era": "rishon",
+      "quote": "מה ראה יעקב לשלחו לאחיו הלא יודע ששונאים אותו"
+     },
+     {
+      "name": "Midrash Aggadah",
+      "ref": "Midrash Aggadah, Genesis 37:13:1",
+      "era": "chazal",
+      "quote": "יוסף אתה יודע כי אחיך שונאים אותך ואתה אומר הנני"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Citing Ibn Ezra: the brothers were grazing in a dangerous place, since the men of Shechem might retaliate. Yaakov preferred the doubtful danger of sending Joseph to the certain danger of leaving them.",
+      "sources": [
+       {
+        "name": "Hadar Zekenim",
+        "ref": "Hadar Zekenim on Torah, Genesis 37:13:1",
+        "quote": "ומוטב ליקח הספק מן הודאי"
+       }
+      ]
+     },
+     {
+      "text": "Yaakov held that one sent on a mitzvah is protected from harm, and that his sons were not so dangerous as to make this a certain risk.",
+      "sources": [
+       {
+        "name": "Or HaChaim",
+        "ref": "Or HaChaim on Genesis 37:14:2",
+        "quote": "ושליחות מצוה מצלת מן הנזק"
+       }
+      ]
+     },
+     {
+      "text": "The Torah says Yisrael, not Yaakov, to show he reached this decision, sending his son to a place of danger, out of a lofty thought.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Genesis 37:13:1",
+        "quote": "ברעיון נשגב הגיע לידי כך לשלוח את בנו למקום סכנה"
+       }
+      ]
+     }
+    ],
+    "why": "The sending sets the whole sale of Joseph in motion."
+   },
+   {
+    "title": "Hebron sits on a mountain, so why does the verse say Joseph was sent from the valley of Hebron?",
+    "pasuk": {
+     "text": "וישלחהו מעמק חברון",
+     "ref": "Genesis 37:14",
+     "label": "Genesis 37:14"
+    },
+    "question": "Hebron is on a hill, so why is it called a valley?",
+    "asked_by": [
+     {
+      "name": "Rashi",
+      "ref": "Rashi on Genesis 37:14:1",
+      "era": "rishon",
+      "quote": "והלא חברון בהר"
+     },
+     {
+      "name": "Kli Yakar",
+      "ref": "Kli Yakar on Genesis 37:14:1",
+      "era": "acharon",
+      "quote": "לשון עצה ולשון עמוקה צריכין באור"
+     }
+    ],
+    "answers": [
+     {
+      "text": "It was the deep counsel of the tzaddik buried in Hebron, Avraham, to bring about what was said to him at the Covenant between the Parts.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 37:14:1",
+        "quote": "מעצה עמוקה של אותו צדיק הקבור בחברון לקיים מה שנאמר לאברהם בין הבתרים"
+       }
+      ]
+     },
+     {
+      "text": "Avraham chose exile over Gehinnom, which is called the deep Sheol; so Israel goes down from the high land to the deep.",
+      "sources": [
+       {
+        "name": "Kli Yakar",
+        "ref": "Kli Yakar on Genesis 37:14:1",
+        "quote": "אברהם ברר לו הגליות"
+       }
+      ]
+     },
+     {
+      "text": "The verse names the place he was sent from to show how great the distance was between them.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 37:14:1",
+        "quote": "יזכיר הכתוב המקום אשר שלחו משם לומר כי היה מרחק רב ביניהם"
+       }
+      ]
+     },
+     {
+      "text": "Gur Aryeh: Hebron is a rocky place, set aside for burial, and it sits on a mountain.",
+      "sources": [
+       {
+        "name": "Gur Aryeh",
+        "ref": "Gur Aryeh on Bereishit 37:14:1",
+        "quote": "חברון מקום טרשים דלכך הוקצה לקבורה"
+       }
+      ]
+     }
+    ],
+    "why": "Rashi's answer ties Joseph's journey to the exile foretold to Avraham."
+   },
+   {
+    "title": "Who was the man who found Joseph, and why does the Torah tell this whole encounter?",
+    "pasuk": {
+     "text": "וימצאהו איש והנה תעה בשדה",
+     "ref": "Genesis 37:15",
+     "label": "Genesis 37:15"
+    },
+    "question": "A stranger meets Joseph in the field, and the verse spends several lines on it. What does it add to the story?",
+    "asked_by": [
+     {
+      "name": "Gur Aryeh",
+      "ref": "Gur Aryeh on Bereishit 37:15:1",
+      "era": "acharon",
+      "quote": "למה צריך כל הסיפור שמצאו איש"
+     },
+     {
+      "name": "Haamek Davar",
+      "ref": "Haamek Davar on Genesis 37:15:1",
+      "era": "acharon",
+      "quote": "אם נחשוב שהיה איש מוזר ליוסף אינו מובן מה שאמר אליו את אחי"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The man was Gavriel, as it says elsewhere, \"the man Gavriel\".",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 37:15:1",
+        "quote": "זה גבריאל שנאמר והאיש גבריאל"
+       }
+      ]
+     },
+     {
+      "text": "Without a messenger Joseph would have gone home from Shechem, so God sent an angel to bring him to his brothers.",
+      "sources": [
+       {
+        "name": "Gur Aryeh",
+        "ref": "Gur Aryeh on Bereishit 37:15:1",
+        "quote": "שהשם יתברך שלח מלאך להגיעו אל אחיו"
+       }
+      ]
+     },
+     {
+      "text": "God arranged a guide, without Joseph knowing, to bring him into their hands, showing that God's plan stands.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 37:15:1",
+        "quote": "מורה דרך שלא מדעתו להביאו בידם"
+       }
+      ]
+     },
+     {
+      "text": "The man was a messenger from heaven sent to meet Joseph.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Genesis 37:15:1",
+        "quote": "שהיה שליח מן השמים לפגוע ביוסף"
+       }
+      ]
+     },
+     {
+      "text": "By the plain sense, he was one of the passers-by.",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Genesis 37:15:1",
+        "quote": "דרך הפשט אחד מעוברי דרך"
+       }
+      ]
+     }
+    ],
+    "why": "The meeting shows Joseph's path was guided from above."
+   },
+   {
+    "title": "Is \"let us go to Dothan\" only a place, or does it hint that the brothers sought legal pretexts, and if the latter why did Joseph go?",
+    "pasuk": {
+     "text": "נסעו מזה כי שמעתי אמרים נלכה דתינה",
+     "ref": "Genesis 37:17",
+     "label": "Genesis 37:17"
+    },
+    "question": "Rashi reads Dothayna as a hint to schemes against Joseph, yet it is also a place. If the man warned him, why did Joseph go?",
+    "asked_by": [
+     {
+      "name": "Ramban",
+      "ref": "Ramban on Genesis 37:17:1",
+      "era": "rishon",
+      "quote": "שאם כן היה נמנע ללכת ולא היה מסכן בעצמו"
+     },
+     {
+      "name": "Rashi",
+      "ref": "Rashi on Genesis 37:17:2",
+      "era": "rishon",
+      "quote": "ולפי פשוטו שם מקום הוא ואין מקרא יוצא מידי פשוטו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Dothayna means they went to look for legal schemes to put him to death, though by the plain sense it is the name of a place.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 37:17:2",
+        "quote": "נכלי דתות שימיתוך בהם"
+       }
+      ]
+     },
+     {
+      "text": "Dothayna with or without the yod is the same place.",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Genesis 37:17:1",
+        "quote": "בלא יוד והמקום אחד"
+       }
+      ]
+     },
+     {
+      "text": "By the plain sense it is the name of the city.",
+      "sources": [
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Genesis 37:17:1",
+        "quote": "לפי הפשט שם העיר"
+       }
+      ]
+     },
+     {
+      "text": "Ramban: Gavriel told the truth in words that carry two meanings, both true. Joseph did not grasp the hidden meaning and followed the plain one.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 37:17:1",
+        "quote": "הגיד אמת ואמר לשון משמש לשני פנים"
+       }
+      ]
+     },
+     {
+      "text": "They were seeking legal pretexts to kill him on false charges.",
+      "sources": [
+       {
+        "name": "Hadar Zekenim",
+        "ref": "Hadar Zekenim on Torah, Genesis 37:15:4",
+        "quote": "מבקשים דתות להרגו על עלילות"
+       }
+      ]
+     }
+    ],
+    "why": "The machlokes decides whether Joseph knowingly walked into danger."
+   },
+   {
+    "title": "Would the brothers really say \"we shall see what becomes of his dreams\" if they intended to kill him?",
+    "pasuk": {
+     "text": "ונראה מה יהיו חלמתיו",
+     "ref": "Genesis 37:20",
+     "label": "Genesis 37:20"
+    },
+    "question": "Killing Joseph would seem to end his dreams, so who says \"we shall see\"?",
+    "asked_by": [
+     {
+      "name": "Rashi",
+      "ref": "Rashi on Genesis 37:20:1",
+      "era": "rishon",
+      "quote": "שמכיון שיהרגוהו בטלו חלומותיו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The Holy Spirit is speaking: we shall see whose word stands, theirs or His. The brothers could not mean this, since killing him would cancel the dreams.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 37:20:1",
+        "quote": "רוח הקודש אומרת כן"
+       }
+      ]
+     },
+     {
+      "text": "Ramban: it is mockery, or, better, they say: if we let him live he will rule over us, so we shall see what becomes of the dreams.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 37:20:1",
+        "quote": "מליצה דרך לעג"
+       }
+      ]
+     },
+     {
+      "text": "Sforno: after the killing we shall see that the dreams were false, rising in vain and lost.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 37:20:3",
+        "quote": "אז נראה שיהיו חלומות שקר"
+       }
+      ]
+     }
+    ],
+    "why": "The verse reads as the brothers' words and also as heaven's."
+   },
+   {
+    "title": "If Reuven meant to rescue Joseph, why did he suggest throwing him into a pit, and why do the sources disagree about his intent?",
+    "pasuk": {
+     "text": "השליכו אתו אל הבור הזה אשר במדבר",
+     "ref": "Genesis 37:22",
+     "label": "Genesis 37:22"
+    },
+    "question": "A pit in the wilderness holds snakes and scorpions, so how is it an act of rescue?",
+    "asked_by": [
+     {
+      "name": "Chizkuni",
+      "ref": "Chizkuni, Genesis 37:22:2",
+      "era": "rishon",
+      "quote": "והלא היו נחשים ועקרבים בבור"
+     }
+    ],
+    "answers": [
+     {
+      "text": "In the first pit there were no snakes; the brothers threw him into another pit after Reuven left.",
+      "sources": [
+       {
+        "name": "Chizkuni",
+        "ref": "Chizkuni, Genesis 37:22:2",
+        "quote": "שבאותו בור שהושלך תחלה לא היו נחשים"
+       }
+      ]
+     },
+     {
+      "text": "The Holy Spirit testifies that Reuven spoke only to save him, thinking: I am the firstborn and the blame will fall on me.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 37:22:1",
+        "quote": "רוח הקודש מעידה על ראובן שלא אמר זאת אלא להציל אותו"
+       }
+      ]
+     },
+     {
+      "text": "Rashbam reads the pit as a place where no people pass, so he would die on his own.",
+      "sources": [
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Genesis 37:22:1",
+        "quote": "מקום שאין בני אדם מצויין שם וימות מאליו"
+       }
+      ]
+     }
+    ],
+    "why": "The answers show how the commentators read Reuven's purpose."
+   }
+  ],
+  "sources_consulted": [
+   "Rashi",
+   "Gur Aryeh",
+   "Midrash Sekhel Tov",
+   "Haamek Davar",
+   "Hadar Zekenim",
+   "Midrash Aggadah",
+   "Or HaChaim",
+   "Kli Yakar",
+   "Ramban",
+   "Ibn Ezra",
+   "Rashbam",
+   "Sforno",
+   "Chizkuni"
+  ]
+ },
+ "hebrew": {
+  "summary": "יעקב שולח את יוסף מעמק חברון לראות את שלום אחיו, הרועים את הצאן בשכם. אדם מוצא את יוסף תועה בשדה ומגיד לו שהאחים נסעו לדותן, ושם יוסף מוצא אותם. הם רואים אותו מרחוק ומתנכלים להמיתו, קוראים לו בעל החלומות ומתכננים לומר שחיה רעה אכלתהו. ראובן שומע ואומר שלא יכו נפש, ומציע להשליכו אל הבור במדבר ולא לשלוח בו יד, כדי להצילו ולהשיבו אל אביו.",
+  "questions": [
+   {
+    "title": "מדוע נקודה המילה \"את\" ב\"לרעות את צאן אביהם\", ולמה נכתבה כלל אם לא רעו אחרים?",
+    "pasuk": {
+     "text": "לרעות את צאן אביהם",
+     "ref": "Genesis 37:12",
+     "label": "בראשית לז, יב"
+    },
+    "question": "המילה \"את\" מורה בדרך כלל על אחר שנרעה. הכתוב נקד אותה, ויש לשאול מה באה הנקודה לבטל ולמה נכתבה המילה כלל.",
+    "asked_by": [
+     {
+      "name": "רש\"י",
+      "ref": "Rashi on Genesis 37:12:1",
+      "era": "rishon",
+      "quote": "נקוד על את שלא הלכו אלא לרעות את עצמן"
+     },
+     {
+      "name": "גור אריה",
+      "ref": "Gur Aryeh on Bereishit 37:12:1",
+      "era": "acharon",
+      "quote": "אם לא היו רועים אחרים לא לכתוב כלל מלת את"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הנקודה על המילה \"את\" באה ללמד שהאחים לא הלכו אלא לרעות את עצמם ולא את צאן אביהם.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 37:12:1",
+        "quote": "שלא הלכו אלא לרעות את עצמן"
+       }
+      ]
+     },
+     {
+      "text": "ליעקב היו עבדים רועים רבים ולא היה צורך שהאחים ילכו לרעות; הם הלכו לרעות את עצמם בגדיים ובטלאים.",
+      "sources": [
+       {
+        "name": "מדרש שכל טוב",
+        "ref": "Midrash Sekhel Tov, Bereshit 37:12:1",
+        "quote": "שהרי כמה עבדים רועים היו ליעקב ולא היה להם ללכת לרעות"
+       }
+      ]
+     },
+     {
+      "text": "הנקודה מלמדת שעבירה גוררת עבירה: הם רעו את עצמם בצאן אביהם בלא רשות, והגיעו לעבירה גדולה מזו.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Genesis 37:12:1",
+        "quote": "דעבירה גוררת עבירה שרעו א\"ע בצאן אביהם ולא היה להם רשות ע\"ז והגיעו לגדולה מזו"
+       }
+      ]
+     },
+     {
+      "text": "הכתוב מגלה שהם אמרו לאביהם שהם הולכים לרעות את צאנו, אבל האמת שהיו רועים את עצמם.",
+      "sources": [
+       {
+        "name": "גור אריה",
+        "ref": "Gur Aryeh on Bereishit 37:12:1",
+        "quote": "אבל האמת הוא שהיו רועים את עצמן"
+       }
+      ]
+     }
+    ],
+    "why": "הכתוב רומז שהמסע של האחים לא היה כפי שנראה."
+   },
+   {
+    "title": "מדוע שלח יעקב את יוסף אל אחים ששנאו אותו?",
+    "pasuk": {
+     "text": "הלוא אחיך רעים בשכם לכה ואשלחך אליהם",
+     "ref": "Genesis 37:13",
+     "label": "בראשית לז, יג"
+    },
+    "question": "יעקב ידע שהאחים שונאים את יוסף ושבשכם יש סכנה. מדוע שלח אותו?",
+    "asked_by": [
+     {
+      "name": "הדר זקנים",
+      "ref": "Hadar Zekenim on Torah, Genesis 37:13:1",
+      "era": "rishon",
+      "quote": "מה ראה יעקב לשלחו לאחיו הלא יודע ששונאים אותו"
+     },
+     {
+      "name": "מדרש אגדה",
+      "ref": "Midrash Aggadah, Genesis 37:13:1",
+      "era": "chazal",
+      "quote": "יוסף אתה יודע כי אחיך שונאים אותך ואתה אומר הנני"
+     }
+    ],
+    "answers": [
+     {
+      "text": "בשם אבן עזרא: האחים רעו במקום סכנה, שמא ינקמו בהם אנשי שכם. יעקב העדיף את הספק על הודאי ושלח את יוסף.",
+      "sources": [
+       {
+        "name": "הדר זקנים",
+        "ref": "Hadar Zekenim on Torah, Genesis 37:13:1",
+        "quote": "ומוטב ליקח הספק מן הודאי"
+       }
+      ]
+     },
+     {
+      "text": "יעקב סבר ששליחות מצוה מצלת מן הנזק, ושבניו אינם בגדר של סכנה ודאית.",
+      "sources": [
+       {
+        "name": "אור החיים",
+        "ref": "Or HaChaim on Genesis 37:14:2",
+        "quote": "ושליחות מצוה מצלת מן הנזק"
+       }
+      ]
+     },
+     {
+      "text": "הכתוב אומר \"ישראל\" ולא \"יעקב\" כדי ללמד שברעיון נשגב הגיע להחלטה לשלוח את בנו למקום סכנה.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Genesis 37:13:1",
+        "quote": "ברעיון נשגב הגיע לידי כך לשלוח את בנו למקום סכנה"
+       }
+      ]
+     }
+    ],
+    "why": "השליחות היא שהניעה את מכירת יוסף."
+   },
+   {
+    "title": "חברון יושבת בהר, ומדוע נאמר שיוסף נשלח מעמק חברון?",
+    "pasuk": {
+     "text": "וישלחהו מעמק חברון",
+     "ref": "Genesis 37:14",
+     "label": "בראשית לז, יד"
+    },
+    "question": "חברון בהר, ומדוע היא נקראת עמק?",
+    "asked_by": [
+     {
+      "name": "רש\"י",
+      "ref": "Rashi on Genesis 37:14:1",
+      "era": "rishon",
+      "quote": "והלא חברון בהר"
+     },
+     {
+      "name": "כלי יקר",
+      "ref": "Kli Yakar on Genesis 37:14:1",
+      "era": "acharon",
+      "quote": "לשון עצה ולשון עמוקה צריכין באור"
+     }
+    ],
+    "answers": [
+     {
+      "text": "זו העצה העמוקה של אברהם הקבור בחברון, כדי לקיים את מה שנאמר לו בברית בין הבתרים.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 37:14:1",
+        "quote": "מעצה עמוקה של אותו צדיק הקבור בחברון לקיים מה שנאמר לאברהם בין הבתרים"
+       }
+      ]
+     },
+     {
+      "text": "אברהם בחר בגלויות על פני הגיהנום, הנקרא שאול עמוקה, ולכן הדין להגלותם ממקום גבוה למקום עמוק.",
+      "sources": [
+       {
+        "name": "כלי יקר",
+        "ref": "Kli Yakar on Genesis 37:14:1",
+        "quote": "אברהם ברר לו הגליות"
+       }
+      ]
+     },
+     {
+      "text": "הכתוב מזכיר את המקום ששלחו משם כדי לומר שהיה מרחק רב ביניהם.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 37:14:1",
+        "quote": "יזכיר הכתוב המקום אשר שלחו משם לומר כי היה מרחק רב ביניהם"
+       }
+      ]
+     },
+     {
+      "text": "גור אריה: חברון מקום טרשים שהוקצה לקבורה, והיא יושבת בהר.",
+      "sources": [
+       {
+        "name": "גור אריה",
+        "ref": "Gur Aryeh on Bereishit 37:14:1",
+        "quote": "חברון מקום טרשים דלכך הוקצה לקבורה"
+       }
+      ]
+     }
+    ],
+    "why": "תשובת רש\"י קושרת את מסעו של יוסף לגלות שנאמרה לאברהם."
+   },
+   {
+    "title": "מי היה האיש שמצא את יוסף, ולמה מספרת התורה את כל המפגש?",
+    "pasuk": {
+     "text": "וימצאהו איש והנה תעה בשדה",
+     "ref": "Genesis 37:15",
+     "label": "בראשית לז, טו"
+    },
+    "question": "אדם זר פוגש את יוסף בשדה, והכתוב מאריך בכך. מה הוא מוסיף לסיפור?",
+    "asked_by": [
+     {
+      "name": "גור אריה",
+      "ref": "Gur Aryeh on Bereishit 37:15:1",
+      "era": "acharon",
+      "quote": "למה צריך כל הסיפור שמצאו איש"
+     },
+     {
+      "name": "העמק דבר",
+      "ref": "Haamek Davar on Genesis 37:15:1",
+      "era": "acharon",
+      "quote": "אם נחשוב שהיה איש מוזר ליוסף אינו מובן מה שאמר אליו את אחי"
+     }
+    ],
+    "answers": [
+     {
+      "text": "האיש הוא גבריאל, כמו שנאמר \"והאיש גבריאל\".",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 37:15:1",
+        "quote": "זה גבריאל שנאמר והאיש גבריאל"
+       }
+      ]
+     },
+     {
+      "text": "בלי שליח היה יוסף חוזר מכאן לביתו, ולכן שלח השם מלאך שיביאו אל אחיו.",
+      "sources": [
+       {
+        "name": "גור אריה",
+        "ref": "Gur Aryeh on Bereishit 37:15:1",
+        "quote": "שהשם יתברך שלח מלאך להגיעו אל אחיו"
+       }
+      ]
+     },
+     {
+      "text": "הקב\"ה זימן לו מורה דרך שלא מדעתו כדי להביאו בידם, ללמד שעצת ה' היא תקום.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 37:15:1",
+        "quote": "מורה דרך שלא מדעתו להביאו בידם"
+       }
+      ]
+     },
+     {
+      "text": "האיש היה שליח מן השמים לפגוש את יוסף.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Genesis 37:15:1",
+        "quote": "שהיה שליח מן השמים לפגוע ביוסף"
+       }
+      ]
+     },
+     {
+      "text": "לפי הפשט, היה אחד מעוברי הדרך.",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Genesis 37:15:1",
+        "quote": "דרך הפשט אחד מעוברי דרך"
+       }
+      ]
+     }
+    ],
+    "why": "המפגש מלמד שדרכו של יוסף הוכוונה מלמעלה."
+   },
+   {
+    "title": "האם \"נלכה דתינה\" הוא שם מקום בלבד או רמז לנכלי דתות, ואם כן מדוע הלך יוסף?",
+    "pasuk": {
+     "text": "נסעו מזה כי שמעתי אמרים נלכה דתינה",
+     "ref": "Genesis 37:17",
+     "label": "בראשית לז, יז"
+    },
+    "question": "רש\"י דורש \"דתינה\" כרמז לנכלים נגד יוסף, והיא גם שם מקום. אם האיש הזהיר אותו, מדוע הלך?",
+    "asked_by": [
+     {
+      "name": "רמב\"ן",
+      "ref": "Ramban on Genesis 37:17:1",
+      "era": "rishon",
+      "quote": "שאם כן היה נמנע ללכת ולא היה מסכן בעצמו"
+     },
+     {
+      "name": "רש\"י",
+      "ref": "Rashi on Genesis 37:17:2",
+      "era": "rishon",
+      "quote": "ולפי פשוטו שם מקום הוא ואין מקרא יוצא מידי פשוטו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "\"דתינה\" רמז שהלכו לבקש לו נכלי דתות להמיתו, אף שלפי הפשט זה שם מקום.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 37:17:2",
+        "quote": "נכלי דתות שימיתוך בהם"
+       }
+      ]
+     },
+     {
+      "text": "דתינה, בין ביו\"ד ובין בלי יו\"ד, הוא אותו מקום.",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Genesis 37:17:1",
+        "quote": "בלא יוד והמקום אחד"
+       }
+      ]
+     },
+     {
+      "text": "לפי הפשט זה שם העיר.",
+      "sources": [
+       {
+        "name": "רשב\"ם",
+        "ref": "Rashbam on Genesis 37:17:1",
+        "quote": "לפי הפשט שם העיר"
+       }
+      ]
+     },
+     {
+      "text": "רמב\"ן: גבריאל אמר אמת בלשון שיש לה שני פנים ושניהם אמת, ויוסף לא הבין את הנסתר והלך אחרי הנגלה.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 37:17:1",
+        "quote": "הגיד אמת ואמר לשון משמש לשני פנים"
+       }
+      ]
+     },
+     {
+      "text": "הם ביקשו דתות כדי להרגו בעלילות.",
+      "sources": [
+       {
+        "name": "הדר זקנים",
+        "ref": "Hadar Zekenim on Torah, Genesis 37:15:4",
+        "quote": "מבקשים דתות להרגו על עלילות"
+       }
+      ]
+     }
+    ],
+    "why": "המחלוקת קובעת אם יוסף הלך בידיעה אל הסכנה."
+   },
+   {
+    "title": "האם האחים אמרו \"ונראה מה יהיו חלומותיו\" כשהתכוונו להרגו?",
+    "pasuk": {
+     "text": "ונראה מה יהיו חלמתיו",
+     "ref": "Genesis 37:20",
+     "label": "בראשית לז, כ"
+    },
+    "question": "הריגת יוסף כאילו מבטלת את חלומותיו, ומי אומר \"ונראה\"?",
+    "asked_by": [
+     {
+      "name": "רש\"י",
+      "ref": "Rashi on Genesis 37:20:1",
+      "era": "rishon",
+      "quote": "שמכיון שיהרגוהו בטלו חלומותיו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רוח הקודש אומרת: נראה דבר מי יקום. האחים לא יכלו לומר זאת, שהרי הריגתו תבטל את חלומותיו.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 37:20:1",
+        "quote": "רוח הקודש אומרת כן"
+       }
+      ]
+     },
+     {
+      "text": "רמב\"ן: זו מליצה דרך לעג, והנכון בעיניו שאם יצילוהו מידם ימלוך עליהם.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 37:20:1",
+        "quote": "מליצה דרך לעג"
+       }
+      ]
+     },
+     {
+      "text": "ספורנו: לאחר ההריגה נראה שהחלומות היו חלומות שקר.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 37:20:3",
+        "quote": "אז נראה שיהיו חלומות שקר"
+       }
+      ]
+     }
+    ],
+    "why": "הפסוק נקרא כדברי האחים וגם כדברי הקב\"ה."
+   },
+   {
+    "title": "אם ראובן התכוון להציל את יוסף, מדוע הציע להשליכו לבור, ומדוע נחלקו המפרשים בכוונתו?",
+    "pasuk": {
+     "text": "השליכו אתו אל הבור הזה אשר במדבר",
+     "ref": "Genesis 37:22",
+     "label": "בראשית לז, כב"
+    },
+    "question": "בור במדבר מלא נחשים ועקרבים, ואיך זו הצלה?",
+    "asked_by": [
+     {
+      "name": "חזקוני",
+      "ref": "Chizkuni, Genesis 37:22:2",
+      "era": "rishon",
+      "quote": "והלא היו נחשים ועקרבים בבור"
+     }
+    ],
+    "answers": [
+     {
+      "text": "בבור הראשון לא היו נחשים; האחים השליכוהו לבור אחר לאחר שראובן הלך.",
+      "sources": [
+       {
+        "name": "חזקוני",
+        "ref": "Chizkuni, Genesis 37:22:2",
+        "quote": "שבאותו בור שהושלך תחלה לא היו נחשים"
+       }
+      ]
+     },
+     {
+      "text": "רוח הקודש מעידה על ראובן שלא אמר זאת אלא להצילו, שכן חשב: אני בכור ולא יתלה הסרחון אלא בי.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 37:22:1",
+        "quote": "רוח הקודש מעידה על ראובן שלא אמר זאת אלא להציל אותו"
+       }
+      ]
+     },
+     {
+      "text": "רשב\"ם מפרש שהבור הוא במקום שאין בני אדם, וימות מאליו.",
+      "sources": [
+       {
+        "name": "רשב\"ם",
+        "ref": "Rashbam on Genesis 37:22:1",
+        "quote": "מקום שאין בני אדם מצויין שם וימות מאליו"
+       }
+      ]
+     }
+    ],
+    "why": "התשובות מראות איך המפרשים קוראים את כוונת ראובן."
+   }
+  ],
+  "sources_consulted": [
+   "רש\"י",
+   "גור אריה",
+   "מדרש שכל טוב",
+   "העמק דבר",
+   "הדר זקנים",
+   "מדרש אגדה",
+   "אור החיים",
+   "כלי יקר",
+   "רמב\"ן",
+   "אבן עזרא",
+   "רשב\"ם",
+   "ספורנו",
+   "חזקוני"
+  ]
+ }
+}
