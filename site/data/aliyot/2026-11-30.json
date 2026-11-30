@@ -1,0 +1,1091 @@
+{
+ "date": "2026-11-30",
+ "reading": {
+  "en": "Vayeshev",
+  "he": "וישב",
+  "ref": "Genesis 37:1-40:23",
+  "slugs": [
+   "vayeshev"
+  ]
+ },
+ "aliyah": 3,
+ "aliyah_name": {
+  "en": "Shlishi",
+  "he": "שלישי"
+ },
+ "range": "Genesis 37:23-37:36",
+ "hebrew_date": {
+  "hebrew": "כ׳ בְּכִסְלֵו תשפ״ז",
+  "english": "20 Kislev 5787"
+ },
+ "english": {
+  "summary": "Joseph reaches his brothers, who strip him of his tunic and throw him into an empty pit. They sit down to eat, and Judah proposes selling him to a passing caravan rather than killing him. Joseph is drawn out and sold, ends up in Egypt, and Reuben returns to find the pit empty. The brothers dip the tunic in goat's blood, and Jacob mourns, refusing all comfort, while Joseph is sold to Potiphar.",
+  "questions": [
+   {
+    "title": "Why does the verse say the pit was empty and then also that it had no water?",
+    "pasuk": {
+     "text": "והבור רק אין בו מים",
+     "ref": "Genesis 37:24",
+     "label": "Genesis 37:24"
+    },
+    "question": "The verse says the pit was empty, and then adds that there was no water in it. Why the repetition?",
+    "asked_by": [
+     {
+      "name": "Rashi",
+      "ref": "Rashi on Genesis 37:24:1",
+      "era": "rishon",
+      "quote": "מה תלמוד לומר אין בו מים"
+     },
+     {
+      "name": "Rabbeinu Bahya",
+      "ref": "Rabbeinu Bahya, Bereshit 37:24:2-5",
+      "era": "rishon",
+      "quote": "שיש בכתוב שני מעוטין"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Water was absent, but snakes and scorpions were in it.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 37:24:1",
+        "quote": "מים אין בו אבל נחשים ועקרבים יש בו"
+       }
+      ]
+     },
+     {
+      "text": "They checked that there would be no water, so that he would not drown, which would be as if they had killed him with their own hands.",
+      "sources": [
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Genesis 37:24:1",
+        "quote": "אם היה בו מים לא היו משליכין אותו שם"
+       },
+       {
+        "name": "Radak",
+        "ref": "Radak on Genesis 37:24:2",
+        "quote": "אם היה בו מים היה טובע במים והרי כאלו הרגו בידם"
+       }
+      ]
+     },
+     {
+      "text": "They took the snakes as a fitting punishment, since they judged Joseph a slanderer, and slanderers are punished by snakes.",
+      "sources": [
+       {
+        "name": "Kli Yakar",
+        "ref": "Kli Yakar on Genesis 37:24:1",
+        "quote": "חשבו את מביא דבתם לבעל לשון הרע"
+       }
+      ]
+     },
+     {
+      "text": "There were two pits: one full of stones, the other full of snakes and scorpions.",
+      "sources": [
+       {
+        "name": "Midrash Sekhel Tov",
+        "ref": "Midrash Sekhel Tov, Bereshit 37:24:4",
+        "quote": "ששני בורות היו אחד מלא צרורות והשני מלא נחשים ועקרבים"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how far the brothers went, and how Chazal read every word of the account."
+   },
+   {
+    "title": "Why does the Torah list what the Ishmaelites' camels were carrying?",
+    "pasuk": {
+     "text": "וגמליהם נשאים נכאת וצרי ולט",
+     "ref": "Genesis 37:25",
+     "label": "Genesis 37:25"
+    },
+    "question": "The verse could have said only that a caravan was heading to Egypt. Why does it tell us the cargo?",
+    "asked_by": [
+     {
+      "name": "Rashi",
+      "ref": "Rashi on Genesis 37:25:2",
+      "era": "rishon",
+      "quote": "למה פרסם הכתוב את משאם"
+     }
+    ],
+    "answers": [
+     {
+      "text": "To show the reward of the righteous: Arabs usually carry foul-smelling naphtha and resin, but this caravan happened to carry spices, so Joseph would not suffer a bad smell.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 37:25:2",
+        "quote": "להודיע מתן שכרן של צדיקים"
+       }
+      ]
+     },
+     {
+      "text": "The cargo shows Divine providence: a large caravan going only down to Egypt, so that Joseph would reach Egypt.",
+      "sources": [
+       {
+        "name": "Malbim",
+        "ref": "Malbim on Genesis 37:25:1-2",
+        "quote": "בזה היה השגחה פרטית שיגיע יוסף למצרים"
+       }
+      ]
+     },
+     {
+      "text": "The loads were small, as with peddlers of medicines, so they could have put Joseph on a camel, which was a kindness to him.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Genesis 37:25:4",
+        "quote": "המשאות קטנות כדרך נושאי סמני רפואות"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how Joseph's descent to Egypt was not chance."
+   },
+   {
+    "title": "How could the brothers sit down to eat right after throwing Joseph into the pit?",
+    "pasuk": {
+     "text": "וישבו לאכל לחם",
+     "ref": "Genesis 37:25",
+     "label": "Genesis 37:25"
+    },
+    "question": "The brothers cast their brother into a pit and then sat down to a meal. Why does the verse tell us this?",
+    "asked_by": [
+     {
+      "name": "Sforno",
+      "ref": "Sforno on Genesis 37:25:1",
+      "era": "rishon",
+      "quote": "שלא היה כל זה בעיניהם תקלה או מכשול שימנעם מלקבוע סעודתם"
+     }
+    ],
+    "answers": [
+     {
+      "text": "They saw themselves as righteous in this, since they took Joseph for a destroyer of Jacob's house.",
+      "sources": [
+       {
+        "name": "Malbim",
+        "ref": "Malbim on Genesis 37:25:1-2",
+        "quote": "מספר זה לאות שהיו צדיקים בעיניהם בדבר הזה"
+       }
+      ]
+     },
+     {
+      "text": "It is told in their praise: even in their anger they could not sit calmly, because they were so moved by what happened to them.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Genesis 37:25:1",
+        "quote": "לא יכלו לישב במנוחה מרוב התפעלות"
+       }
+      ]
+     },
+     {
+      "text": "The sin of the tribes eating there became a blessing for the world, since they sat to feed the passers-by.",
+      "sources": [
+       {
+        "name": "Midrash Sekhel Tov",
+        "ref": "Midrash Sekhel Tov, Bereshit 37:25:1",
+        "quote": "אכילת עבירתן של שבטים רווחה היא לעולם"
+       }
+      ]
+     }
+    ],
+    "why": "It asks what the brothers themselves believed they were doing."
+   },
+   {
+    "title": "What does Judah mean by \"What gain is there\" in killing his brother?",
+    "pasuk": {
+     "text": "מה בצע כי נהרג את אחינו",
+     "ref": "Genesis 37:26",
+     "label": "Genesis 37:26"
+    },
+    "question": "The word betza usually means monetary profit. What profit was there in killing Joseph?",
+    "asked_by": [
+     {
+      "name": "Kli Yakar",
+      "ref": "Kli Yakar on Genesis 37:26:1",
+      "era": "acharon",
+      "quote": "מהיכא תיתי שיהיה להם הנאת ממון בדבר ההריגה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Betza here means money, as the Targum renders it.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 37:26:1",
+        "quote": "מה ממון כתרגומו"
+       }
+      ]
+     },
+     {
+      "text": "It means what benefit, as in \"what benefit is there in my blood\".",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Genesis 37:26:1",
+        "quote": "מה תועלת וקרוב מטעם חפץ"
+       }
+      ]
+     },
+     {
+      "text": "Vengeance aims at paying back the wrongdoers or at frightening others, and killing him would do neither: it would hurt their own hearts, and they would hide the death.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 37:26:1",
+        "quote": "הנקמה תכוון לאחד משתים"
+       }
+      ]
+     },
+     {
+      "text": "The jealousy was really about the birthright, since the double portion would go to Joseph, so the profit was in stopping him.",
+      "sources": [
+       {
+        "name": "Kli Yakar",
+        "ref": "Kli Yakar on Genesis 37:26:1",
+        "quote": "כל עקר הקנאה היתה על הבכורה"
+       }
+      ]
+     }
+    ],
+    "why": "It shows the brothers' real motive."
+   },
+   {
+    "title": "Who sold Joseph: the Ishmaelites, the Midianites, or the brothers?",
+    "pasuk": {
+     "text": "ויעברו אנשים מדינים סחרים וימשכו ויעלו את יוסף מן הבור וימכרו את יוסף לישמעאלים",
+     "ref": "Genesis 37:28",
+     "label": "Genesis 37:28"
+    },
+    "question": "The text first speaks of Ishmaelites, then of Midianites, then of a sale to the Ishmaelites, then \"the Midianites sold him\". Who did what?",
+    "asked_by": [
+     {
+      "name": "Malbim",
+      "ref": "Malbim on Genesis 37:25:1-2",
+      "era": "acharon",
+      "quote": "ותחלה אמר שעברו ישמעאלים ואח\"כ אמר שעברו מדינים"
+     }
+    ],
+    "answers": [
+     {
+      "text": "This was a different caravan, and the verse tells us he was sold many times.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 37:28:1",
+        "quote": "זו היא שיירה אחרת והודיעך הכתוב שנמכר פעמים הרבה"
+       }
+      ]
+     },
+     {
+      "text": "Midianites and Ishmaelites are the same people.",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Genesis 37:28:1",
+        "quote": "המדינים יקראו ישמעאלים"
+       },
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Genesis 37:36:1",
+        "quote": "מדן ומדין וישמעאלים אחים היו"
+       }
+      ]
+     },
+     {
+      "text": "Other Midianite merchants passed by chance, drew him out of the pit and sold him to the Ishmaelites, while the brothers sat at a distance.",
+      "sources": [
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Genesis 37:28:1",
+        "quote": "עברו אנשים מדינים אחרים דרך שם וראוהו בבור ומשכוהו ומכרוהו המדיינים לישמעאלים"
+       }
+      ]
+     },
+     {
+      "text": "The Ishmaelites took him out themselves, and the brothers did not sell him; they only caused the sale.",
+      "sources": [
+       {
+        "name": "Malbim",
+        "ref": "Malbim on Genesis 37:27:1",
+        "quote": "הישמעאלים הוציאוהו בעצמם מן הבור ולא אחיו מכרוהו"
+       }
+      ]
+     }
+    ],
+    "why": "It decides how responsible the brothers were for the sale."
+   },
+   {
+    "title": "Where was Reuben, and what was his complaint when he came back to the pit?",
+    "pasuk": {
+     "text": "הילד אינני ואני אנה אני בא",
+     "ref": "Genesis 37:30",
+     "label": "Genesis 37:30"
+    },
+    "question": "Reuben had wanted to save Joseph. Why does he complain to his brothers, \"and I, where shall I go\"?",
+    "asked_by": [
+     {
+      "name": "Or HaChaim",
+      "ref": "Or HaChaim on Genesis 37:29:1",
+      "era": "acharon",
+      "quote": "צריך לדעת מה טענת ראובן על אחיו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "He was not there for the sale: it was his day to serve his father, or he was busy with his sackcloth and fasting. His cry means: where can I flee from my father's grief?",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 37:29:1",
+        "quote": "עסוק היה בשקו ובתעניתו"
+       },
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 37:30:1",
+        "quote": "אנה אברח מצערו של אבא"
+       }
+      ]
+     },
+     {
+      "text": "He went to fetch a rope to pull him out.",
+      "sources": [
+       {
+        "name": "Midrash Lekach Tov",
+        "ref": "Midrash Lekach Tov, Genesis 37:29:1",
+        "quote": "הלך להביא חבל להעלותו"
+       }
+      ]
+     },
+     {
+      "text": "As the firstborn, his father would send him to search for Joseph across the world; had Joseph died in the pit, he could have brought him back dead.",
+      "sources": [
+       {
+        "name": "Or HaChaim",
+        "ref": "Or HaChaim on Genesis 37:29:2",
+        "quote": "אותו יטריח אביו ללכת לחפש אחריו מסוף העולם ועד סופו"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how Reuben's good intention turned into his own distress."
+   },
+   {
+    "title": "Why did the Holy One not reveal to Jacob that Joseph was alive?",
+    "pasuk": {
+     "text": "חיה רעה אכלתהו",
+     "ref": "Genesis 37:33",
+     "label": "Genesis 37:33"
+    },
+    "question": "Jacob had a flash of prophecy that something would befall Joseph, yet he said a beast had devoured him. Why was the truth not shown to him?",
+    "asked_by": [
+     {
+      "name": "Rashi",
+      "ref": "Rashi on Genesis 37:33:2",
+      "era": "rishon",
+      "quote": "ולמה לא גילה לו הקב\"ה"
+     },
+     {
+      "name": "Gur Aryeh",
+      "ref": "Gur Aryeh on Bereishit 37:33:2",
+      "era": "acharon",
+      "quote": "וכי בשביל שהיו משתפים להקב\"ה עמהם לא יגלה הקב\"ה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The brothers had put a ban on anyone who would reveal it, and had made the Holy One a partner in the ban.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 37:33:2",
+        "quote": "שהחרימו וקללו את כל מי שיגלה"
+       }
+      ]
+     },
+     {
+      "text": "Had the Holy One not been a partner, Jacob could have undone it by prayer; with Him a partner, Jacob could not cancel the decree.",
+      "sources": [
+       {
+        "name": "Gur Aryeh",
+        "ref": "Gur Aryeh on Bereishit 37:33:2",
+        "quote": "אם לא היו משתתפים הקב\"ה עמהם היה יעקב מבטל בתפילתו"
+       }
+      ]
+     },
+     {
+      "text": "The Shechinah does not rest on a person from sadness, so Jacob lacked the spirit.",
+      "sources": [
+       {
+        "name": "Midrash Lekach Tov",
+        "ref": "Midrash Lekach Tov, Genesis 37:33:1",
+        "quote": "אין השכינה שורה לא מתוך עצלות"
+       }
+      ]
+     }
+    ],
+    "why": "It asks why Jacob was left to mourn for twenty-two years."
+   },
+   {
+    "title": "Why did Jacob refuse comfort, and did he not realize it meant Joseph was alive?",
+    "pasuk": {
+     "text": "וימאן להתנחם ויאמר כי ארד אל בני",
+     "ref": "Genesis 37:35",
+     "label": "Genesis 37:35"
+    },
+    "question": "Rashi says a person cannot be comforted for one who is alive and thought dead. Should Jacob not have inferred that Joseph lived?",
+    "asked_by": [
+     {
+      "name": "Gur Aryeh",
+      "ref": "Gur Aryeh on Bereishit 37:35:1",
+      "era": "acharon",
+      "quote": "ואם תאמר ויעקב היה לו לחשוב מאחר שלא היה יכול לקבל תנחומין בודאי חי הוא"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Jacob gave another reason for not being comforted, \"for I will go down to my son\", so he did not learn that Joseph lived.",
+      "sources": [
+       {
+        "name": "Or HaChaim",
+        "ref": "Or HaChaim on Genesis 37:35:3",
+        "quote": "לא למד מזה שיוסף חי ואין מקבלין תנחומין על החי"
+       }
+      ]
+     },
+     {
+      "text": "He thought he was being punished for sending Joseph into a place where he knew they hated him.",
+      "sources": [
+       {
+        "name": "Chizkuni",
+        "ref": "Chizkuni, Genesis 37:35:1",
+        "quote": "כסבור שנטרד בפשיעתו ששלחו שם"
+       }
+      ]
+     },
+     {
+      "text": "He thought the Holy One was angry with him because the twelve tribes were now one short.",
+      "sources": [
+       {
+        "name": "Midrash Lekach Tov",
+        "ref": "Midrash Lekach Tov, Genesis 37:35:3",
+        "quote": "כסבור היה שקצף הקב\"ה עליו שחסר מי\"ב שבטים"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how Jacob explained his own grief."
+   },
+   {
+    "title": "Who is \"his father\" who wept, and why is it written after the mourning?",
+    "pasuk": {
+     "text": "ויבך אתו אביו",
+     "ref": "Genesis 37:35",
+     "label": "Genesis 37:35"
+    },
+    "question": "The verse already said Jacob mourned for many days. Why add that his father wept for him?",
+    "asked_by": [
+     {
+      "name": "Rashbam",
+      "ref": "Rashbam on Genesis 37:35:2",
+      "era": "rishon",
+      "quote": "ולפי שהוא מיותר דרשו חכמים"
+     },
+     {
+      "name": "Gur Aryeh",
+      "ref": "Gur Aryeh on Bereishit 37:35:3",
+      "era": "acharon",
+      "quote": "אין דרך להתאבל ואחר כך לבכות"
+     }
+    ],
+    "answers": [
+     {
+      "text": "It means Isaac, who wept over Jacob's sorrow but did not mourn, because he knew Joseph was alive.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 37:35:5",
+        "quote": "בוכה היה מפני צרתו של יעקב אבל לא היה מתאבל"
+       }
+      ]
+     },
+     {
+      "text": "Simply, it means Jacob wept after he had refused comfort.",
+      "sources": [
+       {
+        "name": "Bekhor Shor",
+        "ref": "Bekhor Shor, Genesis 37:35:4",
+        "quote": "אחר הנחמה שלא קבל תנחומין"
+       }
+      ]
+     },
+     {
+      "text": "Only the father wept, not the sons, since the sons knew Joseph was alive.",
+      "sources": [
+       {
+        "name": "Or HaChaim",
+        "ref": "Or HaChaim on Genesis 37:35:4",
+        "quote": "דקדק לומר אביו לשלול כל בניו"
+       }
+      ]
+     }
+    ],
+    "why": "It shows the family's grief in the verse itself."
+   }
+  ],
+  "sources_consulted": [
+   "Rashi",
+   "Rabbeinu Bahya",
+   "Rashbam",
+   "Radak",
+   "Kli Yakar",
+   "Midrash Sekhel Tov",
+   "Malbim",
+   "Haamek Davar",
+   "Sforno",
+   "Ibn Ezra",
+   "Or HaChaim",
+   "Midrash Lekach Tov",
+   "Gur Aryeh",
+   "Chizkuni",
+   "Bekhor Shor"
+  ]
+ },
+ "hebrew": {
+  "summary": "יוסף מגיע אל אחיו, והם מפשיטים אותו מכתנתו ומשליכים אותו אל בור ריק. הם יושבים לאכול, ויהודה מציע למכור אותו לשיירה עוברת ולא להרגו. יוסף נמשך מן הבור, נמכר ומובא למצרים, וראובן שב ומוצא את הבור ריק. האחים טובלים את הכתונת בדם שעיר עזים, ויעקב מתאבל ומסרב להתנחם, ויוסף נמכר לפוטיפר.",
+  "questions": [
+   {
+    "title": "למה כתוב שהבור רֵק, ושוב שאין בו מים?",
+    "pasuk": {
+     "text": "והבור רק אין בו מים",
+     "ref": "Genesis 37:24",
+     "label": "בראשית לז, כד"
+    },
+    "question": "הכתוב אומר שהבור היה ריק, ואחר כך מוסיף שאין בו מים. למה הכפל?",
+    "asked_by": [
+     {
+      "name": "רש\"י",
+      "ref": "Rashi on Genesis 37:24:1",
+      "era": "rishon",
+      "quote": "מה תלמוד לומר אין בו מים"
+     },
+     {
+      "name": "רבנו בחיי",
+      "ref": "Rabbeinu Bahya, Bereshit 37:24:2-5",
+      "era": "rishon",
+      "quote": "שיש בכתוב שני מעוטין"
+     }
+    ],
+    "answers": [
+     {
+      "text": "מים לא היו בו, אבל נחשים ועקרבים היו בו.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 37:24:1",
+        "quote": "מים אין בו אבל נחשים ועקרבים יש בו"
+       }
+      ]
+     },
+     {
+      "text": "הם דאגו שלא יהיו בבור מים, כדי שלא יטבע, שכן היה הדבר כאילו הרגוהו בידיהם.",
+      "sources": [
+       {
+        "name": "רשב\"ם",
+        "ref": "Rashbam on Genesis 37:24:1",
+        "quote": "אם היה בו מים לא היו משליכין אותו שם"
+       },
+       {
+        "name": "רד\"ק",
+        "ref": "Radak on Genesis 37:24:2",
+        "quote": "אם היה בו מים היה טובע במים והרי כאלו הרגו בידם"
+       }
+      ]
+     },
+     {
+      "text": "הם ראו בנחשים עונש הולם, כי חשבו את יוסף למוציא דיבה, ומוציאי דיבה נדונים בנחשים.",
+      "sources": [
+       {
+        "name": "כלי יקר",
+        "ref": "Kli Yakar on Genesis 37:24:1",
+        "quote": "חשבו את מביא דבתם לבעל לשון הרע"
+       }
+      ]
+     },
+     {
+      "text": "היו שני בורות: האחד מלא צרורות והשני מלא נחשים ועקרבים.",
+      "sources": [
+       {
+        "name": "מדרש שכל טוב",
+        "ref": "Midrash Sekhel Tov, Bereshit 37:24:4",
+        "quote": "ששני בורות היו אחד מלא צרורות והשני מלא נחשים ועקרבים"
+       }
+      ]
+     }
+    ],
+    "why": "זה מלמד עד כמה הרחיקו האחים לכת, ואיך קראו חז\"ל כל מילה בסיפור."
+   },
+   {
+    "title": "למה התורה מפרטת מה נשאו גמליהם של הישמעאלים?",
+    "pasuk": {
+     "text": "וגמליהם נשאים נכאת וצרי ולט",
+     "ref": "Genesis 37:25",
+     "label": "בראשית לז, כה"
+    },
+    "question": "הכתוב יכול היה לומר רק שאורחת הולכת למצרים. למה הוא מגלה את המטען?",
+    "asked_by": [
+     {
+      "name": "רש\"י",
+      "ref": "Rashi on Genesis 37:25:2",
+      "era": "rishon",
+      "quote": "למה פרסם הכתוב את משאם"
+     }
+    ],
+    "answers": [
+     {
+      "text": "להודיע את שכרם של צדיקים: דרכם של ערבים לשאת נפט ועטרן שריחם רע, ולזה נזדמנו בשמים כדי שלא יוזק מריח רע.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 37:25:2",
+        "quote": "להודיע מתן שכרן של צדיקים"
+       }
+      ]
+     },
+     {
+      "text": "המטען מלמד על השגחה פרטית: שיירה גדולה שהלכה רק להוריד מצרימה, כדי שיגיע יוסף למצרים.",
+      "sources": [
+       {
+        "name": "מלבי\"ם",
+        "ref": "Malbim on Genesis 37:25:1-2",
+        "quote": "בזה היה השגחה פרטית שיגיע יוסף למצרים"
+       }
+      ]
+     },
+     {
+      "text": "המשאות היו קטנות, כדרך נושאי סמני רפואות, ואפשר היה להרכיב את יוסף על הגמלים, וזה היה טובה לו.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Genesis 37:25:4",
+        "quote": "המשאות קטנות כדרך נושאי סמני רפואות"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה שירידת יוסף למצרים לא באה במקרה."
+   },
+   {
+    "title": "איך יכלו האחים לשבת לאכול מיד אחרי שהשליכו את יוסף לבור?",
+    "pasuk": {
+     "text": "וישבו לאכל לחם",
+     "ref": "Genesis 37:25",
+     "label": "בראשית לז, כה"
+    },
+    "question": "האחים השליכו את אחיהם לבור ואחר כך ישבו לסעודה. למה הכתוב מספר זאת?",
+    "asked_by": [
+     {
+      "name": "ספורנו",
+      "ref": "Sforno on Genesis 37:25:1",
+      "era": "rishon",
+      "quote": "שלא היה כל זה בעיניהם תקלה או מכשול שימנעם מלקבוע סעודתם"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הם ראו עצמם צדיקים בדבר, כי חשבו את יוסף למשחית בבית יעקב.",
+      "sources": [
+       {
+        "name": "מלבי\"ם",
+        "ref": "Malbim on Genesis 37:25:1-2",
+        "quote": "מספר זה לאות שהיו צדיקים בעיניהם בדבר הזה"
+       }
+      ]
+     },
+     {
+      "text": "הדבר מסופר לשבחם: גם בחמתם לא יכלו לישב במנוחה, מרוב התפעלות מהמקרה שבא לידם.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Genesis 37:25:1",
+        "quote": "לא יכלו לישב במנוחה מרוב התפעלות"
+       }
+      ]
+     },
+     {
+      "text": "אכילת העבירה של השבטים נעשתה לברכה לעולם, כי התיישבו להאכיל לחם לעוברים ושבים.",
+      "sources": [
+       {
+        "name": "מדרש שכל טוב",
+        "ref": "Midrash Sekhel Tov, Bereshit 37:25:1",
+        "quote": "אכילת עבירתן של שבטים רווחה היא לעולם"
+       }
+      ]
+     }
+    ],
+    "why": "זה שואל מה האחים עצמם חשבו שהם עושים."
+   },
+   {
+    "title": "מה כוונת יהודה באמרו \"מה בצע\" בהריגת אחיו?",
+    "pasuk": {
+     "text": "מה בצע כי נהרג את אחינו",
+     "ref": "Genesis 37:26",
+     "label": "בראשית לז, כו"
+    },
+    "question": "המילה בצע מורה בדרך כלל על הנאת ממון. איזה רווח היה בהריגת יוסף?",
+    "asked_by": [
+     {
+      "name": "כלי יקר",
+      "ref": "Kli Yakar on Genesis 37:26:1",
+      "era": "acharon",
+      "quote": "מהיכא תיתי שיהיה להם הנאת ממון בדבר ההריגה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "\"בצע\" כאן הוא ממון, כתרגום אונקלוס.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 37:26:1",
+        "quote": "מה ממון כתרגומו"
+       }
+      ]
+     },
+     {
+      "text": "\"בצע\" הוא תועלת, כמו \"מה בצע בדמי\".",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Genesis 37:26:1",
+        "quote": "מה תועלת וקרוב מטעם חפץ"
+       }
+      ]
+     },
+     {
+      "text": "הנקמה מכוונת להשיב רעה לעושי הרע או להפחיד אחרים, וההריגה לא תשיג אף אחד מהם: היא תכאיב ללבם, והם יעלימו את מיתתו.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 37:26:1",
+        "quote": "הנקמה תכוון לאחד משתים"
+       }
+      ]
+     },
+     {
+      "text": "הקנאה היתה בעיקרה על הבכורה, כי פי שנים היה עובר ליוסף, ולכן היה בהריגתו רווח.",
+      "sources": [
+       {
+        "name": "כלי יקר",
+        "ref": "Kli Yakar on Genesis 37:26:1",
+        "quote": "כל עקר הקנאה היתה על הבכורה"
+       }
+      ]
+     }
+    ],
+    "why": "זה מגלה את המניע האמיתי של האחים."
+   },
+   {
+    "title": "מי מכר את יוסף: הישמעאלים, המדינים או האחים?",
+    "pasuk": {
+     "text": "ויעברו אנשים מדינים סחרים וימשכו ויעלו את יוסף מן הבור וימכרו את יוסף לישמעאלים",
+     "ref": "Genesis 37:28",
+     "label": "בראשית לז, כח"
+    },
+    "question": "הכתוב מזכיר קודם ישמעאלים, אחר כך מדינים, אחר כך מכירה לישמעאלים, ואחר כך \"והמדנים מכרו\". מי עשה מה?",
+    "asked_by": [
+     {
+      "name": "מלבי\"ם",
+      "ref": "Malbim on Genesis 37:25:1-2",
+      "era": "acharon",
+      "quote": "ותחלה אמר שעברו ישמעאלים ואח\"כ אמר שעברו מדינים"
+     }
+    ],
+    "answers": [
+     {
+      "text": "זו שיירה אחרת, והכתוב מודיע שנמכר פעמים הרבה.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 37:28:1",
+        "quote": "זו היא שיירה אחרת והודיעך הכתוב שנמכר פעמים הרבה"
+       }
+      ]
+     },
+     {
+      "text": "מדינים וישמעאלים הם אותו עם.",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Genesis 37:28:1",
+        "quote": "המדינים יקראו ישמעאלים"
+       },
+       {
+        "name": "רשב\"ם",
+        "ref": "Rashbam on Genesis 37:36:1",
+        "quote": "מדן ומדין וישמעאלים אחים היו"
+       }
+      ]
+     },
+     {
+      "text": "אנשים מדינים אחרים עברו במקרה, משכו אותו מן הבור ומכרוהו לישמעאלים, והאחים ישבו רחוק.",
+      "sources": [
+       {
+        "name": "רשב\"ם",
+        "ref": "Rashbam on Genesis 37:28:1",
+        "quote": "עברו אנשים מדינים אחרים דרך שם וראוהו בבור ומשכוהו ומכרוהו המדיינים לישמעאלים"
+       }
+      ]
+     },
+     {
+      "text": "הישמעאלים הוציאוהו בעצמם מן הבור, והאחים לא מכרוהו אלא גרמו למכירה.",
+      "sources": [
+       {
+        "name": "מלבי\"ם",
+        "ref": "Malbim on Genesis 37:27:1",
+        "quote": "הישמעאלים הוציאוהו בעצמם מן הבור ולא אחיו מכרוהו"
+       }
+      ]
+     }
+    ],
+    "why": "זה קובע עד כמה האחים אחראים למכירה."
+   },
+   {
+    "title": "איפה היה ראובן, ומה היתה טענתו כשחזר אל הבור?",
+    "pasuk": {
+     "text": "הילד אינני ואני אנה אני בא",
+     "ref": "Genesis 37:30",
+     "label": "בראשית לז, ל"
+    },
+    "question": "ראובן רצה להציל את יוסף. למה הוא מתלונן בפני אחיו \"ואני אנה אני בא\"?",
+    "asked_by": [
+     {
+      "name": "אור החיים",
+      "ref": "Or HaChaim on Genesis 37:29:1",
+      "era": "acharon",
+      "quote": "צריך לדעת מה טענת ראובן על אחיו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "בעת המכירה לא היה שם: הגיע יומו לשמש את אביו, או שהיה עסוק בשקו ובתעניתו. וזעקתו: אנה אברח מצערו של אבא?",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 37:29:1",
+        "quote": "עסוק היה בשקו ובתעניתו"
+       },
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 37:30:1",
+        "quote": "אנה אברח מצערו של אבא"
+       }
+      ]
+     },
+     {
+      "text": "הוא הלך להביא חבל להעלותו.",
+      "sources": [
+       {
+        "name": "מדרש לקח טוב",
+        "ref": "Midrash Lekach Tov, Genesis 37:29:1",
+        "quote": "הלך להביא חבל להעלותו"
+       }
+      ]
+     },
+     {
+      "text": "כבכור, אביו היה מטריח אותו לחפש אחריו מסוף העולם ועד סופו; אילו היה יוסף בבור היה מביאו מת.",
+      "sources": [
+       {
+        "name": "אור החיים",
+        "ref": "Or HaChaim on Genesis 37:29:2",
+        "quote": "אותו יטריח אביו ללכת לחפש אחריו מסוף העולם ועד סופו"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה איך כוונתו הטובה של ראובן נהפכה לצער שלו."
+   },
+   {
+    "title": "למה לא גילה הקב\"ה ליעקב שיוסף חי?",
+    "pasuk": {
+     "text": "חיה רעה אכלתהו",
+     "ref": "Genesis 37:33",
+     "label": "בראשית לז, לג"
+    },
+    "question": "ליעקב נצנצה רוח הקודש על מה שעתיד לקרות ליוסף, ובכל זאת אמר חיה רעה אכלתהו. למה לא נגלתה לו האמת?",
+    "asked_by": [
+     {
+      "name": "רש\"י",
+      "ref": "Rashi on Genesis 37:33:2",
+      "era": "rishon",
+      "quote": "ולמה לא גילה לו הקב\"ה"
+     },
+     {
+      "name": "גור אריה",
+      "ref": "Gur Aryeh on Bereishit 37:33:2",
+      "era": "acharon",
+      "quote": "וכי בשביל שהיו משתפים להקב\"ה עמהם לא יגלה הקב\"ה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "האחים החרימו וקללו כל מי שיגלה, ושיתפו את הקב\"ה עמהם.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 37:33:2",
+        "quote": "שהחרימו וקללו את כל מי שיגלה"
+       }
+      ]
+     },
+     {
+      "text": "אילו לא היה הקב\"ה שותף, יעקב היה מבטל זאת בתפילתו; עכשיו שהוא שותף, אינו יכול לבטל את הגזירה.",
+      "sources": [
+       {
+        "name": "גור אריה",
+        "ref": "Gur Aryeh on Bereishit 37:33:2",
+        "quote": "אם לא היו משתתפים הקב\"ה עמהם היה יעקב מבטל בתפילתו"
+       }
+      ]
+     },
+     {
+      "text": "השכינה אינה שורה מתוך עצבות, ולכן חסרה רוח הקודש ליעקב.",
+      "sources": [
+       {
+        "name": "מדרש לקח טוב",
+        "ref": "Midrash Lekach Tov, Genesis 37:33:1",
+        "quote": "אין השכינה שורה לא מתוך עצלות"
+       }
+      ]
+     }
+    ],
+    "why": "זה שואל למה הושאר יעקב באבלו עשרים ושתים שנה."
+   },
+   {
+    "title": "למה סירב יעקב להתנחם, והאם לא הבין שהסירוב מלמד שיוסף חי?",
+    "pasuk": {
+     "text": "וימאן להתנחם ויאמר כי ארד אל בני",
+     "ref": "Genesis 37:35",
+     "label": "בראשית לז, לה"
+    },
+    "question": "רש\"י אומר שאין אדם מקבל תנחומין על החי שחושבים שמת. האם יעקב לא היה צריך להסיק שיוסף חי?",
+    "asked_by": [
+     {
+      "name": "גור אריה",
+      "ref": "Gur Aryeh on Bereishit 37:35:1",
+      "era": "acharon",
+      "quote": "ואם תאמר ויעקב היה לו לחשוב מאחר שלא היה יכול לקבל תנחומין בודאי חי הוא"
+     }
+    ],
+    "answers": [
+     {
+      "text": "יעקב נתן טעם אחר לאי הנחמה, \"כי ארד אל בני\", ולכן לא למד שיוסף חי.",
+      "sources": [
+       {
+        "name": "אור החיים",
+        "ref": "Or HaChaim on Genesis 37:35:3",
+        "quote": "לא למד מזה שיוסף חי ואין מקבלין תנחומין על החי"
+       }
+      ]
+     },
+     {
+      "text": "הוא סבר שנענש על ששלח את יוסף למקום שידע שהם שונאים אותו.",
+      "sources": [
+       {
+        "name": "חזקוני",
+        "ref": "Chizkuni, Genesis 37:35:1",
+        "quote": "כסבור שנטרד בפשיעתו ששלחו שם"
+       }
+      ]
+     },
+     {
+      "text": "הוא סבר שהקב\"ה קצף עליו שחסר מי\"ב שבטים.",
+      "sources": [
+       {
+        "name": "מדרש לקח טוב",
+        "ref": "Midrash Lekach Tov, Genesis 37:35:3",
+        "quote": "כסבור היה שקצף הקב\"ה עליו שחסר מי\"ב שבטים"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה איך יעקב הסביר לעצמו את אבלו."
+   },
+   {
+    "title": "מיהו \"אביו\" שבכה, ולמה זה כתוב אחרי האבל?",
+    "pasuk": {
+     "text": "ויבך אתו אביו",
+     "ref": "Genesis 37:35",
+     "label": "בראשית לז, לה"
+    },
+    "question": "הכתוב כבר אמר שיעקב התאבל ימים רבים. למה להוסיף שאביו בכה אותו?",
+    "asked_by": [
+     {
+      "name": "רשב\"ם",
+      "ref": "Rashbam on Genesis 37:35:2",
+      "era": "rishon",
+      "quote": "ולפי שהוא מיותר דרשו חכמים"
+     },
+     {
+      "name": "גור אריה",
+      "ref": "Gur Aryeh on Bereishit 37:35:3",
+      "era": "acharon",
+      "quote": "אין דרך להתאבל ואחר כך לבכות"
+     }
+    ],
+    "answers": [
+     {
+      "text": "זה יצחק, שבכה מפני צרתו של יעקב אבל לא התאבל, כי ידע שהוא חי.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 37:35:5",
+        "quote": "בוכה היה מפני צרתו של יעקב אבל לא היה מתאבל"
+       }
+      ]
+     },
+     {
+      "text": "לפי הפשט, יעקב בכה אחרי שלא קיבל תנחומין.",
+      "sources": [
+       {
+        "name": "בכור שור",
+        "ref": "Bekhor Shor, Genesis 37:35:4",
+        "quote": "אחר הנחמה שלא קבל תנחומין"
+       }
+      ]
+     },
+     {
+      "text": "רק האב בכה ולא הבנים, כי הבנים לא בכו כשהזכירו אותו.",
+      "sources": [
+       {
+        "name": "אור החיים",
+        "ref": "Or HaChaim on Genesis 37:35:4",
+        "quote": "דקדק לומר אביו לשלול כל בניו"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה את צער המשפחה בפסוק עצמו."
+   }
+  ],
+  "sources_consulted": [
+   "רש\"י",
+   "רבנו בחיי",
+   "רשב\"ם",
+   "רד\"ק",
+   "כלי יקר",
+   "מדרש שכל טוב",
+   "מלבי\"ם",
+   "העמק דבר",
+   "ספורנו",
+   "אבן עזרא",
+   "אור החיים",
+   "מדרש לקח טוב",
+   "גור אריה",
+   "חזקוני",
+   "בכור שור"
+  ]
+ }
+}
