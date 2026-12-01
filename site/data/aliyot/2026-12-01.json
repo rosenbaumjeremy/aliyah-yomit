@@ -1,0 +1,1035 @@
+{
+ "date": "2026-12-01",
+ "reading": {
+  "en": "Vayeshev",
+  "he": "וישב",
+  "ref": "Genesis 37:1-40:23",
+  "slugs": [
+   "vayeshev"
+  ]
+ },
+ "aliyah": 4,
+ "aliyah_name": {
+  "en": "Revi'i",
+  "he": "רביעי"
+ },
+ "range": "Genesis 38:1-38:30",
+ "hebrew_date": {
+  "hebrew": "כ״א בכסלו תשפ״ז",
+  "english": "21 Kislev 5787"
+ },
+ "english": {
+  "summary": "Judah leaves his brothers and settles near Hirah the Adullamite. He marries Shua's daughter and has three sons: Er, Onan and Shelah. Tamar marries Er, but Er is displeasing to God and dies; Onan, told to perform levirate marriage, wastes his seed and also dies. Judah sends Tamar to her father's house until Shelah grows up, but does not give her to him. After Judah's wife dies, Tamar covers her face, sits at the entrance of Enaim, and Judah, taking her for a harlot, gives her his seal, cord and staff as a pledge. When she is found pregnant and Judah orders her burned, she sends him the pledge; he recognizes it and says she is more righteous than he. She bears twin sons, Perez and Zerah.",
+  "questions": [
+   {
+    "title": "How can the story of Judah and Tamar sit 'at that time' after the sale of Joseph, when the years do not fit?",
+    "pasuk": {
+     "text": "ויהי בעת ההוא וירד יהודה מאת אחיו",
+     "ref": "Genesis 38:1",
+     "label": "Genesis 38:1"
+    },
+    "question": "The verse says 'at that time Judah went down from his brothers.' If this is after the sale of Joseph, only twenty-two years pass before the family goes down to Egypt, yet in that time Judah's sons grow up, marry and die, and Perez is born and has sons of his own. How do the years fit?",
+    "asked_by": [
+     {
+      "name": "Ibn Ezra",
+      "ref": "Ibn Ezra on Genesis 38:1:1",
+      "era": "rishon",
+      "quote": "אין מיום שנמכר יוסף עד יום רדת אבותינו במצרים רק כ\"ב שנה"
+     },
+     {
+      "name": "Chizkuni",
+      "ref": "Chizkuni, Genesis 38:1:1",
+      "era": "rishon",
+      "quote": "וא\"ת הרי אין מירידה זו עד שירדו אבותינו למצרים עשרים ושתיים שנה"
+     },
+     {
+      "name": "Da'at Zekenim",
+      "ref": "Da'at Zekenim on Genesis 38:1:1",
+      "era": "rishon",
+      "quote": "והקשה ר' אברהם בעז\"ל כי לא תמצא מן המכירה עד שירדו למצרים כי אם כ\"ב שנה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Ibn Ezra says the passage happened before the sale of Joseph; the Torah placed it here only to separate Joseph's story with Potiphar's wife from the brothers' act. Shadal agrees.",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Genesis 38:1:1",
+        "quote": "אין זה העת כאשר נמכר יוסף רק קודם המכרו"
+       },
+       {
+        "name": "Shadal",
+        "ref": "Shadal on Genesis 38:1:1",
+        "quote": "והנכון כדברי ראב\"ע ורלב\"ג וראז' שזה היה קודם מכירת יוסף"
+       }
+      ]
+     },
+     {
+      "text": "Chizkuni keeps it after the sale: the first generations had children at seven years old, and he lays out the years one by one so that it fits.",
+      "sources": [
+       {
+        "name": "Chizkuni",
+        "ref": "Chizkuni, Genesis 38:1:1",
+        "quote": "אין לתמוה על כך שהרי דורות הראשונים היו מולידים לשבע שנים"
+       },
+       {
+        "name": "Da'at Zekenim",
+        "ref": "Da'at Zekenim on Genesis 38:1:1",
+        "quote": "ואמרינן בסנהדרין שהיו הראשונים מולידים בני ז' שנים"
+       }
+      ]
+     },
+     {
+      "text": "Sforno ties the verse to the very time of the sale: because of Judah's advice to sell Joseph, he was struck with the loss of children.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 38:1:1",
+        "quote": "באותו הזמן שנמכר יוסף למצרים בסבת עצת יהודה"
+       }
+      ]
+     }
+    ],
+    "why": "It decides whether the Judah-Tamar story is a consequence of the sale of Joseph or a separate thread running alongside it."
+   },
+   {
+    "title": "Why does Judah marry a Canaanite woman, when the forefathers warned against it?",
+    "pasuk": {
+     "text": "וירא שם יהודה בת איש כנעני",
+     "ref": "Genesis 38:2",
+     "label": "Genesis 38:2"
+    },
+    "question": "The verse says Judah took the daughter of a 'Canaanite man.' Abraham warned Isaac and Isaac warned Jacob not to marry Canaanite women, so how did Judah do it?",
+    "asked_by": [
+     {
+      "name": "Torah Temimah",
+      "ref": "Torah Temimah on Torah, Genesis 38:2:1",
+      "era": "acharon",
+      "quote": "בא אברהם והזהיר על יצחק, בא יצחק והזהיר על יעקב, ויהודה אזיל ונסיב"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi, following Bereshit Rabbah: \"Canaanite\" means a merchant (tagra), not a daughter of Canaan. Rashbam brings the proof from Isaiah, where the Canaanites are the merchants.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 38:2:1",
+        "quote": "כנעני. תגרא (בראשית רבה)"
+       },
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Genesis 38:2:1",
+        "quote": "כנעני - כתרגומו תגרא. כמו: כנעניה נכבדי ארץ"
+       }
+      ]
+     },
+     {
+      "text": "Ramban brings Onkelos: a merchant who came to live in the land with his merchandise.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 38:2:1",
+        "quote": "כלומר איש סוחר שבא לגור בארץ בסחורתו"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how the brothers' marriages are read against the warnings of the forefathers."
+   },
+   {
+    "title": "Why did Onan destroy his seed, if the child would only be called by his brother's name?",
+    "pasuk": {
+     "text": "וידע אונן כי לא לו יהיה הזרע",
+     "ref": "Genesis 38:9",
+     "label": "Genesis 38:9"
+    },
+    "question": "Rashi says the first child of the levirate union is called by the name of the dead brother. Ramban asks: what harm would Onan suffer from that, that he would destroy his seed to avoid it? Why did he do it?",
+    "asked_by": [
+     {
+      "name": "Ramban",
+      "ref": "Ramban on Genesis 38:8:1",
+      "era": "rishon",
+      "quote": "ומה הרעה אשר תבא עליו עד כי השחית זרעו מפניה אם יקרא שם בנו כשם אחיו המת"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Ramban: it is a great secret of the Torah concerning the generation of man, and the ancient sages knew of the great benefit of levirate marriage.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 38:8:1",
+        "quote": "אבל הענין סוד גדול מסודות התורה בתולדת האדם"
+       }
+      ]
+     },
+     {
+      "text": "Sforno: Onan knew he would not be the only one to gain the whole mitzvah, since his brother would have a share in it.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 38:9:1",
+        "quote": "ידע שלא היה הוא לבדו הזוכה בכל אותה המצוה"
+       }
+      ]
+     },
+     {
+      "text": "Shadal defends Rashi: the child was counted as the son of the dead brother and inherited him, so the child would not be Onan's in law.",
+      "sources": [
+       {
+        "name": "Shadal",
+        "ref": "Shadal on Genesis 38:8:1",
+        "quote": "הבן הראשון הנולד מן היבמה היה נקרא על שם המת והיה יורשו"
+       }
+      ]
+     }
+    ],
+    "why": "It asks what Onan's sin really was and what yibbum meant before the Torah was given."
+   },
+   {
+    "title": "Why did Judah put Tamar off with a promise he did not mean to keep?",
+    "pasuk": {
+     "text": "שבי אלמנה בית אביך עד יגדל שלה בני כי אמר פן ימות גם הוא כאחיו",
+     "ref": "Genesis 38:11",
+     "label": "Genesis 38:11"
+    },
+    "question": "Judah told Tamar to wait until Shelah grew up, but Rashi says he never meant to give her to him. If he feared that she kills her husbands, why not say so plainly and send her away? Why mislead her?",
+    "asked_by": [
+     {
+      "name": "Ramban",
+      "ref": "Ramban on Genesis 38:11:2",
+      "era": "rishon",
+      "quote": "ולא ידעתי למה יתביש יהודה המושל בדורו מן האשה הזאת"
+     },
+     {
+      "name": "Rosh",
+      "ref": "Rosh on Torah, Genesis 38:11:1",
+      "era": "rishon",
+      "quote": "וקשה היאך היה משקר יהודה"
+     },
+     {
+      "name": "Haamek Davar",
+      "ref": "Haamek Davar on Genesis 38:11:1",
+      "era": "acharon",
+      "quote": "קשה קושית הרמב״ן מה זה בוש לומר לה שתלך לה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: Judah was putting her off with a pretext; he did not intend to marry her to Shelah, since her husbands die.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 38:11:1",
+        "quote": "דוחה היה אותה בקש, שלא היה בדעתו להשיאה לו"
+       }
+      ]
+     },
+     {
+      "text": "Ramban: Shelah was fit for levirate marriage, but his father did not want him to marry her while still a boy, lest he sin and die like his brothers.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 38:11:2",
+        "quote": "אבל לא רצה אביו שייבם אותה ועודנו נער פן יחטא בה כאחיו אשר מתו בנעוריהם"
+       }
+      ]
+     },
+     {
+      "text": "Rosh: it means until Shelah grows up and has children from another wife and no longer dies childless; only then would he marry her.",
+      "sources": [
+       {
+        "name": "Rosh",
+        "ref": "Rosh on Torah, Genesis 38:11:1",
+        "quote": "עד יגדל שלה וישא אחרת ויוליד בנים ולא ימות בלא בנים"
+       }
+      ]
+     },
+     {
+      "text": "Haamek Davar: Judah did not know why his sons died; he thought it was their nature to die at about eight, and so he sent her to her father's house.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Genesis 38:11:1",
+        "quote": "הוא לא ידע סיבת מיתתם"
+       }
+      ]
+     },
+     {
+      "text": "Gur Aryeh: Judah did not want her to marry another, since that was not honorable for his dead sons, so he delayed her with a pretext.",
+      "sources": [
+       {
+        "name": "Gur Aryeh",
+        "ref": "Gur Aryeh on Bereishit 38:11:1",
+        "quote": "שלא היה רוצה יהודה שתנשא לאחר מפני שאין זה כבודן של בניו המתים"
+       }
+      ]
+     }
+    ],
+    "why": "It sets Judah's wrong against Tamar and explains why she later takes matters into her own hands."
+   },
+   {
+    "title": "Why did Judah think she was a harlot just because her face was covered?",
+    "pasuk": {
+     "text": "ויראה יהודה ויחשבה לזונה כי כסתה פניה",
+     "ref": "Genesis 38:15",
+     "label": "Genesis 38:15"
+    },
+    "question": "The verse says Judah took her for a harlot 'because she covered her face.' But covering the face is a sign of modesty, and a harlot would not hide her face. And if she covered it, how could he not recognize his own daughter-in-law?",
+    "asked_by": [
+     {
+      "name": "Ramban",
+      "ref": "Ramban on Genesis 38:15:1",
+      "era": "rishon",
+      "quote": "לומר שהצניעה עצמה ממנו בביתו ולא ראה פניה מעולם, ואיך יכירנה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: he took her for a harlot because she sat at a crossroads.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 38:15:1",
+        "quote": "ויחשבה לזונה. לפי שיושבת בפרשת דרכים"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Tanchuma: she covered her face while she was in her father-in-law's house, so he did not know her face; from here the rabbis said that a man must know his daughter-in-law.",
+      "sources": [
+       {
+        "name": "Midrash Tanchuma Buber",
+        "ref": "Midrash Tanchuma Buber, Vayeshev 17:5",
+        "quote": "שכסתה פניה עד שהיא בבית חמיה, מכאן אמרו רבותינו, צריך אדם להיות מכיר כלתו"
+       }
+      ]
+     },
+     {
+      "text": "Ramban (peshat): a harlot sits at the entrance of Enaim wrapped in a veil, covering part of her face, and so Judah took her for one.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 38:15:1",
+        "quote": "כי דרך הזונה לשבת בפתח עינים מעלפת הצעיף מכסה קצת השער וקצת הפנים"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how Judah, who judged Tamar, could stumble through not knowing her."
+   },
+   {
+    "title": "Why did Judah sentence Tamar to burning, and not to the usual death?",
+    "pasuk": {
+     "text": "ויאמר יהודה הוציאוה ותשרף",
+     "ref": "Genesis 38:24",
+     "label": "Genesis 38:24"
+    },
+    "question": "A widow awaiting levirate marriage who commits adultery has no death penalty at all, and even a priest's daughter is burned only if she was betrothed or married. So why did Judah say 'let her be burned'?",
+    "asked_by": [
+     {
+      "name": "Ramban",
+      "ref": "Ramban on Genesis 38:24:1",
+      "era": "rishon",
+      "quote": "ואני לא ידעתי הדין הזה, שבת כהן אינה חיבת שרפה אלא בזנות עם זיקת הבעל"
+     },
+     {
+      "name": "Midrash Tanchuma Buber",
+      "ref": "Midrash Tanchuma Buber, Vayeshev 17:6",
+      "era": "chazal",
+      "quote": "למה אמר תשרף ולא אמר תהרג"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Midrash Tanchuma: she was the daughter of Shem, who was a priest, and so he said \"let her be burned\".",
+      "sources": [
+       {
+        "name": "Midrash Tanchuma Buber",
+        "ref": "Midrash Tanchuma Buber, Vayeshev 17:6",
+        "quote": "בתו של שם היתה, ושם כהן היה לפיכך אמר הוציאוה ותשרף"
+       }
+      ]
+     },
+     {
+      "text": "Ramban: Judah was a ruler in the land, and a daughter-in-law who commits adultery against him insults the kingship, so he judged her like one who dishonors her priestly father.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 38:24:1",
+        "quote": "ונראה לי שהיה יהודה קצין שוטר ומושל בארץ"
+       }
+      ]
+     },
+     {
+      "text": "Gur Aryeh: the court of Shem, after the flood, decreed death for an unmarried woman, and burning for a priest's daughter even if unmarried.",
+      "sources": [
+       {
+        "name": "Gur Aryeh",
+        "ref": "Gur Aryeh on Bereishit 38:24:5",
+        "quote": "בית דין של שם גזרו כך"
+       }
+      ]
+     },
+     {
+      "text": "Shadal: the head of the family ruled over his household, and an adulteress dishonored the family, so her punishment followed the honor of the family.",
+      "sources": [
+       {
+        "name": "Shadal",
+        "ref": "Shadal on Genesis 38:24:2",
+        "quote": "והנואפת היתה מחללת כבוד המשפחה והיה עונשה לפי כבוד המשפחה"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how the Rishonim read an early law of Bnei Noach and of Shem's court into the verse."
+   },
+   {
+    "title": "How did Judah know the child was his and that Tamar did not sin with others?",
+    "pasuk": {
+     "text": "ויכר יהודה ויאמר צדקה ממני",
+     "ref": "Genesis 38:26",
+     "label": "Genesis 38:26"
+    },
+    "question": "Judah recognized the seal, cord and staff and said 'she is more righteous than I.' But how did he know the child was his, and not that of another man, just as he himself went to her?",
+    "asked_by": [
+     {
+      "name": "Torah Temimah",
+      "ref": "Torah Temimah on Torah, Genesis 38:26:2",
+      "era": "acharon",
+      "quote": "מנא ידע, ודילמא כי היכי דאזיל איהו לגבה אזל נמי אחרינא"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Torah Temimah, quoting Rava: Judah counted the months and days and saw that they matched.",
+      "sources": [
+       {
+        "name": "Torah Temimah",
+        "ref": "Torah Temimah on Torah, Genesis 38:26:2",
+        "quote": "אמר רבא, דחשב ירחי ויומי ומתכווני"
+       }
+      ]
+     },
+     {
+      "text": "Rashi: our rabbis taught that a heavenly voice went out and said \"it is from me and from Me that these things came.\"",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 38:26:2",
+        "quote": "ורבותינו ז\"ל דרשו שיצאה בת קול ואמרה ממני ומאתי יצאו הדברים"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Tanchuma: at that moment a heavenly voice went out and said to him that the child was from him.",
+      "sources": [
+       {
+        "name": "Midrash Tanchuma Buber",
+        "ref": "Midrash Tanchuma Buber, Vayeshev 17:7",
+        "quote": "באותה שעה יצתה בת קול ואמרה לו"
+       }
+      ]
+     },
+     {
+      "text": "Hadar Zekenim: Judah remembered that he had once been with a virgin and had broken the hymen with his finger, so he knew.",
+      "sources": [
+       {
+        "name": "Hadar Zekenim",
+        "ref": "Hadar Zekenim on Torah, Genesis 38:26:2",
+        "quote": "זכור אני שבאתי פעם אחת על בתולה ומיעכה באצבעה בשעת תשמיש"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how Judah's admission, the first public confession in the Torah, rested on knowledge and not on a guess."
+   },
+   {
+    "title": "In what way is Tamar more righteous than Judah, when she deceived him?",
+    "pasuk": {
+     "text": "צדקה ממני כי על כן לא נתתיה לשלה בני",
+     "ref": "Genesis 38:26",
+     "label": "Genesis 38:26"
+    },
+    "question": "Judah says 'she is more righteous than I, because I did not give her to my son Shelah.' But she dressed as a harlot and deceived him. In what sense is she the righteous one, and how does Judah know that is the reason?",
+    "asked_by": [
+     {
+      "name": "Haamek Davar",
+      "ref": "Haamek Davar on Genesis 38:26:2",
+      "era": "acharon",
+      "quote": "שהרי באמת לפלא בעיני מדוע לא נתתיה לשלה בני"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashbam: she is more righteous than I; I told her to wait until Shelah grew up, and she kept the condition, while I did not keep mine.",
+      "sources": [
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Genesis 38:26:1",
+        "quote": "שאני צויתיה לשבת בית אביה עד יגדל שלה, היא השלימה תנאי שצויתיה"
+       }
+      ]
+     },
+     {
+      "text": "Ramban: she was more righteous in her deeds, for she is the righteous one and I am the one who sinned against her by not giving her to Shelah.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 38:26:1",
+        "quote": "צדקה במעשיה יותר ממני, כי היא הצדקת ואני החוטא אליה"
+       }
+      ]
+     },
+     {
+      "text": "Sforno: even though she came to him with deceit, her deceit was for a good purpose pleasing to God, the continuation of the seed, not for her own pleasure.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 38:26:1",
+        "quote": "היא צדקה במרמתה שהיתה לתכלית טוב ורצוי לאל יתברך"
+       }
+      ]
+     },
+     {
+      "text": "HaKtav VeHakabalah: what she did was with fear of Heaven and not for bodily desire, while what Judah did was out of unseemly desire.",
+      "sources": [
+       {
+        "name": "HaKtav VeHaKabalah",
+        "ref": "HaKtav VeHaKabalah, Genesis 38:26:1",
+        "quote": "כי מה שעשתה היא היה בדעת ויראת שמים, לא לתאוה גופנית"
+       }
+      ]
+     }
+    ],
+    "why": "It is the verdict of the chapter, and the reason the line of Judah leads to the kingdom of David."
+   }
+  ],
+  "sources_consulted": [
+   "Ibn Ezra",
+   "Chizkuni",
+   "Da'at Zekenim",
+   "Shadal",
+   "Sforno",
+   "Torah Temimah",
+   "Rashi",
+   "Rashbam",
+   "Ramban",
+   "Rosh",
+   "Haamek Davar",
+   "Gur Aryeh",
+   "Midrash Tanchuma Buber",
+   "Hadar Zekenim",
+   "HaKtav VeHaKabalah"
+  ]
+ },
+ "hebrew": {
+  "summary": "יהודה יורד מאחיו ונוטה אל חירה העדולמי. הוא נושא את בת שוע ונולדים לו שלושה בנים: ער, אונן ושלה. תמר נישאת לער, אך ער רע בעיני ה' וממית אותו ה'; אונן, שנצטווה לייבם, משחית את זרעו וגם הוא מת. יהודה שולח את תמר לבית אביה עד שיגדל שלה, אך אינו נותן אותה לו. אחרי מות אשת יהודה תמר מכסה פניה ויושבת בפתח עינים, ויהודה, שחושב אותה לזונה, נותן לה חותם, פתילים ומטה כערבון. כשנודע שהרתה והוא מצווה לשרפה, היא שולחת לו את הערבון; הוא מכיר ואומר צדקה ממני. היא יולדת תאומים, פרץ וזרח.",
+  "questions": [
+   {
+    "title": "איך אפשר שמעשה יהודה ותמר בא \"בעת ההיא\" אחרי מכירת יוסף, והרי השנים אינן מספיקות?",
+    "pasuk": {
+     "text": "ויהי בעת ההוא וירד יהודה מאת אחיו",
+     "ref": "Genesis 38:1",
+     "label": "בראשית לח, א"
+    },
+    "question": "הכתוב אומר \"ויהי בעת ההיא וירד יהודה מאת אחיו\". אם זה אחרי מכירת יוסף, עד ירידת יעקב למצרים עוברות רק עשרים ושתים שנה, ובהן בני יהודה גדלים, נושאים ומתים, ופרץ נולד ויש לו בנים. איך מסתדרות השנים?",
+    "asked_by": [
+     {
+      "name": "אבן עזרא",
+      "ref": "Ibn Ezra on Genesis 38:1:1",
+      "era": "rishon",
+      "quote": "אין מיום שנמכר יוסף עד יום רדת אבותינו במצרים רק כ\"ב שנה"
+     },
+     {
+      "name": "חזקוני",
+      "ref": "Chizkuni, Genesis 38:1:1",
+      "era": "rishon",
+      "quote": "וא\"ת הרי אין מירידה זו עד שירדו אבותינו למצרים עשרים ושתיים שנה"
+     },
+     {
+      "name": "דעת זקנים",
+      "ref": "Da'at Zekenim on Genesis 38:1:1",
+      "era": "rishon",
+      "quote": "והקשה ר' אברהם בעז\"ל כי לא תמצא מן המכירה עד שירדו למצרים כי אם כ\"ב שנה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "אבן עזרא: הפרשה הזו קדמה למכירת יוסף, והתורה הניחה אותה כאן כדי להפריד בין מעשה יוסף ואשת אדוניו לבין מעשה אחיו. גם שד\"ל מסכים לכך.",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Genesis 38:1:1",
+        "quote": "אין זה העת כאשר נמכר יוסף רק קודם המכרו"
+       },
+       {
+        "name": "שד\"ל",
+        "ref": "Shadal on Genesis 38:1:1",
+        "quote": "והנכון כדברי ראב\"ע ורלב\"ג וראז' שזה היה קודם מכירת יוסף"
+       }
+      ]
+     },
+     {
+      "text": "חזקוני: זה אחרי המכירה, כי הדורות הראשונים היו מולידים בני שבע שנים, והוא מפרט שנה אחר שנה איך זה מסתדר.",
+      "sources": [
+       {
+        "name": "חזקוני",
+        "ref": "Chizkuni, Genesis 38:1:1",
+        "quote": "אין לתמוה על כך שהרי דורות הראשונים היו מולידים לשבע שנים"
+       },
+       {
+        "name": "דעת זקנים",
+        "ref": "Da'at Zekenim on Genesis 38:1:1",
+        "quote": "ואמרינן בסנהדרין שהיו הראשונים מולידים בני ז' שנים"
+       }
+      ]
+     },
+     {
+      "text": "ספורנו: הכתוב קושר זאת לזמן המכירה עצמו: בגלל עצת יהודה למכור את יוסף, חל עליו פרי מעלליו והוא נשאר שכול.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 38:1:1",
+        "quote": "באותו הזמן שנמכר יוסף למצרים בסבת עצת יהודה"
+       }
+      ]
+     }
+    ],
+    "why": "מכאן תלוי אם מעשה יהודה ותמר הוא תוצאה של מכירת יוסף או חוט נפרד שרץ במקביל."
+   },
+   {
+    "title": "איך נושא יהודה בת כנעני, והרי האבות הזהירו על כך?",
+    "pasuk": {
+     "text": "וירא שם יהודה בת איש כנעני",
+     "ref": "Genesis 38:2",
+     "label": "בראשית לח, ב"
+    },
+    "question": "הכתוב אומר שיהודה לקח בת \"איש כנעני\". אברהם הזהיר את יצחק ויצחק הזהיר את יעקב שלא לשאת בנות כנען, ואיך עשה זאת יהודה?",
+    "asked_by": [
+     {
+      "name": "תורה תמימה",
+      "ref": "Torah Temimah on Torah, Genesis 38:2:1",
+      "era": "acharon",
+      "quote": "בא אברהם והזהיר על יצחק, בא יצחק והזהיר על יעקב, ויהודה אזיל ונסיב"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י, על פי בראשית רבה: \"כנעני\" פירושו תגר, לא בת כנען. הרשב\"ם מביא ראיה מישעיהו שבו הכנענים הם הסוחרים.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 38:2:1",
+        "quote": "כנעני. תגרא (בראשית רבה)"
+       },
+       {
+        "name": "רשב\"ם",
+        "ref": "Rashbam on Genesis 38:2:1",
+        "quote": "כנעני - כתרגומו תגרא. כמו: כנעניה נכבדי ארץ"
+       }
+      ]
+     },
+     {
+      "text": "רמב\"ן מביא את אונקלוס: סוחר שבא לגור בארץ עם סחורתו.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 38:2:1",
+        "quote": "כלומר איש סוחר שבא לגור בארץ בסחורתו"
+       }
+      ]
+     }
+    ],
+    "why": "כך נקראים נישואי האחים מול אזהרות האבות."
+   },
+   {
+    "title": "מדוע השחית אונן את זרעו, אם הבן רק ייקרא על שם אחיו?",
+    "pasuk": {
+     "text": "וידע אונן כי לא לו יהיה הזרע",
+     "ref": "Genesis 38:9",
+     "label": "בראשית לח, ט"
+    },
+    "question": "רש\"י אומר שהבן הראשון מן היבום נקרא על שם המת. הרמב\"ן שואל: איזו רעה תבוא על אונן מכך, עד שישחית את זרעו מפניה? מדוע עשה זאת?",
+    "asked_by": [
+     {
+      "name": "רמב\"ן",
+      "ref": "Ramban on Genesis 38:8:1",
+      "era": "rishon",
+      "quote": "ומה הרעה אשר תבא עליו עד כי השחית זרעו מפניה אם יקרא שם בנו כשם אחיו המת"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רמב\"ן: זה סוד גדול מסודות התורה בתולדת האדם, והחכמים הקדמונים ידעו שיש תועלת גדולה ביבום.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 38:8:1",
+        "quote": "אבל הענין סוד גדול מסודות התורה בתולדת האדם"
+       }
+      ]
+     },
+     {
+      "text": "ספורנו: אונן ידע שלא יזכה לבדו בכל המצווה, שהרי אחיו זוכה במקצתה.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 38:9:1",
+        "quote": "ידע שלא היה הוא לבדו הזוכה בכל אותה המצוה"
+       }
+      ]
+     },
+     {
+      "text": "שד\"ל מגן על רש\"י: הבן נחשב בנו של המת והיה יורשו, ולכן לא היה הבן של אונן לדין.",
+      "sources": [
+       {
+        "name": "שד\"ל",
+        "ref": "Shadal on Genesis 38:8:1",
+        "quote": "הבן הראשון הנולד מן היבמה היה נקרא על שם המת והיה יורשו"
+       }
+      ]
+     }
+    ],
+    "why": "כך עולה מה בדיוק היה חטאו של אונן ומה פירוש היבום לפני מתן תורה."
+   },
+   {
+    "title": "למה דחה יהודה את תמר בהבטחה שלא התכוון לקיים?",
+    "pasuk": {
+     "text": "שבי אלמנה בית אביך עד יגדל שלה בני כי אמר פן ימות גם הוא כאחיו",
+     "ref": "Genesis 38:11",
+     "label": "בראשית לח, יא"
+    },
+    "question": "יהודה אמר לתמר לשבת עד שיגדל שלה, ורש\"י אומר שלא היה בדעתו להשיאה לו. אם חשש שהיא קטלנית, למה לא אמר זאת בפשטות ושלח אותה? למה הטעה אותה?",
+    "asked_by": [
+     {
+      "name": "רמב\"ן",
+      "ref": "Ramban on Genesis 38:11:2",
+      "era": "rishon",
+      "quote": "ולא ידעתי למה יתביש יהודה המושל בדורו מן האשה הזאת"
+     },
+     {
+      "name": "רא\"ש",
+      "ref": "Rosh on Torah, Genesis 38:11:1",
+      "era": "rishon",
+      "quote": "וקשה היאך היה משקר יהודה"
+     },
+     {
+      "name": "העמק דבר",
+      "ref": "Haamek Davar on Genesis 38:11:1",
+      "era": "acharon",
+      "quote": "קשה קושית הרמב״ן מה זה בוש לומר לה שתלך לה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: יהודה דחה אותה בקש, ולא היה בדעתו להשיאה לשלה, כי היא מחזקת שימותו אנשיה.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 38:11:1",
+        "quote": "דוחה היה אותה בקש, שלא היה בדעתו להשיאה לו"
+       }
+      ]
+     },
+     {
+      "text": "רמב\"ן: שלה היה ראוי ליבם, אבל אביו לא רצה שייבם אותה בעודו נער, פן יחטא ויימות כאחיו.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 38:11:2",
+        "quote": "אבל לא רצה אביו שייבם אותה ועודנו נער פן יחטא בה כאחיו אשר מתו בנעוריהם"
+       }
+      ]
+     },
+     {
+      "text": "רא\"ש: הכוונה עד שיגדל שלה וישא אחרת ויוליד בנים, ואז לא ימות בלא בנים, ואחרי כן ישאנה.",
+      "sources": [
+       {
+        "name": "רא\"ש",
+        "ref": "Rosh on Torah, Genesis 38:11:1",
+        "quote": "עד יגדל שלה וישא אחרת ויוליד בנים ולא ימות בלא בנים"
+       }
+      ]
+     },
+     {
+      "text": "העמק דבר: יהודה לא ידע את סיבת מיתתם, וחשב שזה טבע גידולם למות בני שמונה, ולכן שלחה לבית אביה.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Genesis 38:11:1",
+        "quote": "הוא לא ידע סיבת מיתתם"
+       }
+      ]
+     },
+     {
+      "text": "גור אריה: יהודה לא רצה שתינשא לאחר, כי אין זה כבוד בניו המתים, ולכן דחה אותה בקש.",
+      "sources": [
+       {
+        "name": "גור אריה",
+        "ref": "Gur Aryeh on Bereishit 38:11:1",
+        "quote": "שלא היה רוצה יהודה שתנשא לאחר מפני שאין זה כבודן של בניו המתים"
+       }
+      ]
+     }
+    ],
+    "why": "כאן מתבררת עוולת יהודה כלפי תמר, ולמה היא נוקטת אחר כך יוזמה."
+   },
+   {
+    "title": "מדוע חשב יהודה שהיא זונה רק משום שכיסתה פניה?",
+    "pasuk": {
+     "text": "ויראה יהודה ויחשבה לזונה כי כסתה פניה",
+     "ref": "Genesis 38:15",
+     "label": "בראשית לח, טו"
+    },
+    "question": "הכתוב אומר שיהודה חשבה לזונה \"כי כסתה פניה\". אבל כיסוי הפנים סימן צניעות, ואם כיסתה אותם איך לא הכיר את כלתו?",
+    "asked_by": [
+     {
+      "name": "רמב\"ן",
+      "ref": "Ramban on Genesis 38:15:1",
+      "era": "rishon",
+      "quote": "לומר שהצניעה עצמה ממנו בביתו ולא ראה פניה מעולם, ואיך יכירנה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: חשב שהיא זונה, כי ישבה בפרשת דרכים.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 38:15:1",
+        "quote": "ויחשבה לזונה. לפי שיושבת בפרשת דרכים"
+       }
+      ]
+     },
+     {
+      "text": "מדרש תנחומא: היא כיסתה פניה כשהייתה בבית חמיה, ולכן לא הכיר אותה; מכאן אמרו שצריך אדם להכיר את כלתו.",
+      "sources": [
+       {
+        "name": "מדרש תנחומא בובר",
+        "ref": "Midrash Tanchuma Buber, Vayeshev 17:5",
+        "quote": "שכסתה פניה עד שהיא בבית חמיה, מכאן אמרו רבותינו, צריך אדם להיות מכיר כלתו"
+       }
+      ]
+     },
+     {
+      "text": "רמב\"ן (פשט): דרך הזונה לשבת בפתח עינים מעלפת הצעיף ומכסה קצת הפנים, ולכן חשבה יהודה לזונה.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 38:15:1",
+        "quote": "כי דרך הזונה לשבת בפתח עינים מעלפת הצעיף מכסה קצת השער וקצת הפנים"
+       }
+      ]
+     }
+    ],
+    "why": "כך רואים איך יהודה, שדן אחר כך את תמר, נכשל מפני שלא הכיר אותה."
+   },
+   {
+    "title": "מדוע גזר יהודה על תמר שריפה ולא את המיתה הרגילה?",
+    "pasuk": {
+     "text": "ויאמר יהודה הוציאוה ותשרף",
+     "ref": "Genesis 38:24",
+     "label": "בראשית לח, כד"
+    },
+    "question": "שומרת יבם שזינתה אינה במיתה כלל, ואפילו בת כהן נשרפת רק אם הייתה ארוסה או נשואה. אז מדוע אמר יהודה \"ותשרף\"?",
+    "asked_by": [
+     {
+      "name": "רמב\"ן",
+      "ref": "Ramban on Genesis 38:24:1",
+      "era": "rishon",
+      "quote": "ואני לא ידעתי הדין הזה, שבת כהן אינה חיבת שרפה אלא בזנות עם זיקת הבעל"
+     },
+     {
+      "name": "מדרש תנחומא בובר",
+      "ref": "Midrash Tanchuma Buber, Vayeshev 17:6",
+      "era": "chazal",
+      "quote": "למה אמר תשרף ולא אמר תהרג"
+     }
+    ],
+    "answers": [
+     {
+      "text": "מדרש תנחומא: היא הייתה בתו של שם, ושם כהן היה, ולכן אמר \"ותשרף\".",
+      "sources": [
+       {
+        "name": "מדרש תנחומא בובר",
+        "ref": "Midrash Tanchuma Buber, Vayeshev 17:6",
+        "quote": "בתו של שם היתה, ושם כהן היה לפיכך אמר הוציאוה ותשרף"
+       }
+      ]
+     },
+     {
+      "text": "רמב\"ן: יהודה היה קצין ושליט בארץ, וכלה שזינתה עליו מבזה את המלכות, ולכן דן אותה כמחללת את אביה הכהן.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 38:24:1",
+        "quote": "ונראה לי שהיה יהודה קצין שוטר ומושל בארץ"
+       }
+      ]
+     },
+     {
+      "text": "גור אריה: בית דינו של שם גזר אחרי המבול מיתה בפנויה, ושרפה בבת כהן אף בפנויה.",
+      "sources": [
+       {
+        "name": "גור אריה",
+        "ref": "Gur Aryeh on Bereishit 38:24:5",
+        "quote": "בית דין של שם גזרו כך"
+       }
+      ]
+     },
+     {
+      "text": "שד\"ל: ראש המשפחה שלט באנשי ביתו, והנואפת חללה את כבוד המשפחה, ועונשה היה לפי כבוד המשפחה.",
+      "sources": [
+       {
+        "name": "שד\"ל",
+        "ref": "Shadal on Genesis 38:24:2",
+        "quote": "והנואפת היתה מחללת כבוד המשפחה והיה עונשה לפי כבוד המשפחה"
+       }
+      ]
+     }
+    ],
+    "why": "כך רואים איך הראשונים קוראים לתוך הפסוק דין קדום של בני נח ובית דינו של שם."
+   },
+   {
+    "title": "איך ידע יהודה שהעובר שלו ושתמר לא זינתה עם אחרים?",
+    "pasuk": {
+     "text": "ויכר יהודה ויאמר צדקה ממני",
+     "ref": "Genesis 38:26",
+     "label": "בראשית לח, כו"
+    },
+    "question": "יהודה הכיר את החותם והפתילים והמטה ואמר \"צדקה ממני\". אבל איך ידע שהעובר שלו, ולא של אדם אחר, כשם שהוא עצמו בא אליה?",
+    "asked_by": [
+     {
+      "name": "תורה תמימה",
+      "ref": "Torah Temimah on Torah, Genesis 38:26:2",
+      "era": "acharon",
+      "quote": "מנא ידע, ודילמא כי היכי דאזיל איהו לגבה אזל נמי אחרינא"
+     }
+    ],
+    "answers": [
+     {
+      "text": "תורה תמימה, בשם רבא: יהודה חישב את החודשים והימים וראה שהם מתאימים.",
+      "sources": [
+       {
+        "name": "תורה תמימה",
+        "ref": "Torah Temimah on Torah, Genesis 38:26:2",
+        "quote": "אמר רבא, דחשב ירחי ויומי ומתכווני"
+       }
+      ]
+     },
+     {
+      "text": "רש\"י: רבותינו דרשו שיצאה בת קול ואמרה \"ממני ומאתי יצאו הדברים\".",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 38:26:2",
+        "quote": "ורבותינו ז\"ל דרשו שיצאה בת קול ואמרה ממני ומאתי יצאו הדברים"
+       }
+      ]
+     },
+     {
+      "text": "מדרש תנחומא: באותה שעה יצאה בת קול ואמרה לו שהעובר ממנו.",
+      "sources": [
+       {
+        "name": "מדרש תנחומא בובר",
+        "ref": "Midrash Tanchuma Buber, Vayeshev 17:7",
+        "quote": "באותה שעה יצתה בת קול ואמרה לו"
+       }
+      ]
+     },
+     {
+      "text": "הדר זקנים: יהודה נזכר שבא פעם על בתולה ומיעכה באצבעו, ולכן ידע.",
+      "sources": [
+       {
+        "name": "הדר זקנים",
+        "ref": "Hadar Zekenim on Torah, Genesis 38:26:2",
+        "quote": "זכור אני שבאתי פעם אחת על בתולה ומיעכה באצבעה בשעת תשמיש"
+       }
+      ]
+     }
+    ],
+    "why": "כך רואים שהודאת יהודה נשענה על ידיעה ולא על ניחוש."
+   },
+   {
+    "title": "במה צדקה תמר יותר מיהודה, והרי הטעתה אותו?",
+    "pasuk": {
+     "text": "צדקה ממני כי על כן לא נתתיה לשלה בני",
+     "ref": "Genesis 38:26",
+     "label": "בראשית לח, כו"
+    },
+    "question": "יהודה אומר \"צדקה ממני כי על כן לא נתתיה לשלה בני\". אך היא התחפשה לזונה והטעתה אותו. באיזה מובן היא צדיקה, ומנין לו שזו הסיבה?",
+    "asked_by": [
+     {
+      "name": "העמק דבר",
+      "ref": "Haamek Davar on Genesis 38:26:2",
+      "era": "acharon",
+      "quote": "שהרי באמת לפלא בעיני מדוע לא נתתיה לשלה בני"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רשב\"ם: היא צדקה יותר ממני; אני ציוויתיה לשבת עד שיגדל שלה, והיא קיימה את התנאי, ואני לא קיימתי.",
+      "sources": [
+       {
+        "name": "רשב\"ם",
+        "ref": "Rashbam on Genesis 38:26:1",
+        "quote": "שאני צויתיה לשבת בית אביה עד יגדל שלה, היא השלימה תנאי שצויתיה"
+       }
+      ]
+     },
+     {
+      "text": "רמב\"ן: היא צדיקה במעשיה יותר ממני, כי היא הצדקת ואני החוטא אליה בכך שלא נתתיה לשלה.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 38:26:1",
+        "quote": "צדקה במעשיה יותר ממני, כי היא הצדקת ואני החוטא אליה"
+       }
+      ]
+     },
+     {
+      "text": "ספורנו: אף שבאה אליו במרמה, מרמתה הייתה לתכלית טובה ורצויה לאל, קיום הזרע, ולא להנאת עצמה.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 38:26:1",
+        "quote": "היא צדקה במרמתה שהיתה לתכלית טוב ורצוי לאל יתברך"
+       }
+      ]
+     },
+     {
+      "text": "הכתב והקבלה: מה שעשתה היה ביראת שמים ולא לתאווה גופנית, ומה שעשה יהודה היה מדרך התאווה המגונה.",
+      "sources": [
+       {
+        "name": "הכתב והקבלה",
+        "ref": "HaKtav VeHaKabalah, Genesis 38:26:1",
+        "quote": "כי מה שעשתה היא היה בדעת ויראת שמים, לא לתאוה גופנית"
+       }
+      ]
+     }
+    ],
+    "why": "זהו פסק הדין של הפרק, והסיבה שבגללה שושלת יהודה מגיעה למלכות דוד."
+   }
+  ],
+  "sources_consulted": [
+   "אבן עזרא",
+   "חזקוני",
+   "דעת זקנים",
+   "שד\"ל",
+   "ספורנו",
+   "תורה תמימה",
+   "רש\"י",
+   "רשב\"ם",
+   "רמב\"ן",
+   "רא\"ש",
+   "העמק דבר",
+   "גור אריה",
+   "מדרש תנחומא בובר",
+   "הדר זקנים",
+   "הכתב והקבלה"
+  ]
+ }
+}
