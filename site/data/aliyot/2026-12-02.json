@@ -1,0 +1,947 @@
+{
+ "date": "2026-12-02",
+ "reading": {
+  "en": "Vayeshev",
+  "he": "וישב",
+  "ref": "Genesis 37:1-40:23",
+  "slugs": [
+   "vayeshev"
+  ]
+ },
+ "aliyah": 5,
+ "aliyah_name": {
+  "en": "Chamishi",
+  "he": "חמישי"
+ },
+ "range": "Genesis 39:1-39:6",
+ "hebrew_date": {
+  "hebrew": "כ״ב בְּכִסְלֵו תשפ״ז",
+  "english": "22 Kislev 5787"
+ },
+ "english": {
+  "summary": "Joseph is brought down to Egypt and bought by Potiphar, an officer of Pharaoh and chief of the guard. God is with Joseph and he succeeds in all he does. Potiphar sees this, takes a liking to Joseph, makes him his personal attendant and puts him in charge of his household. From then on God blesses Potiphar's house for Joseph's sake, in the house and in the field. Potiphar leaves everything in Joseph's hands and pays attention to nothing but the food he eats. The aliyah ends by noting that Joseph was well built and handsome. This week's reading is Vayeshev.",
+  "questions": [
+   {
+    "title": "Why does the Torah start again with Joseph's descent to Egypt, after the story of Judah?",
+    "pasuk": {
+     "text": "ויוסף הורד מצרימה",
+     "ref": "Genesis 39:1",
+     "label": "Genesis 39:1"
+    },
+    "question": "Joseph's sale to Egypt was already told at the end of chapter 37. Why does the Torah say it again here, and why was the story of Judah and Tamar placed in between?",
+    "asked_by": [
+     {
+      "name": "Haamek Davar",
+      "ref": "Haamek Davar on Genesis 39:1:1",
+      "era": "acharon",
+      "quote": "אינו אלא כפלות דברים"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi says the Torah returns to the earlier subject and interrupted it only to place Judah's descent next to Joseph's sale.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 39:1:1",
+        "quote": "חוזר לענין ראשון אלא שהפסיק בו כדי לסמוך ירידתו של יהודה למכירתו של יוסף"
+       }
+      ]
+     },
+     {
+      "text": "A midrash reads the two descents as connected: Judah's descent is joined to Joseph's.",
+      "sources": [
+       {
+        "name": "Midrash Tanchuma Buber",
+        "ref": "Midrash Tanchuma Buber, Vayeshev 11:3",
+        "quote": "נסמך ירידה לירידה, ירידת יוסף לירידת יהודה"
+       }
+      ]
+     },
+     {
+      "text": "Chizkuni says the interruption shows that the final redeemer was born before the first bondage began.",
+      "sources": [
+       {
+        "name": "Chizkuni",
+        "ref": "Chizkuni, Genesis 39:1:1",
+        "quote": "עד שלא נולד שעבוד ראשון נולד גואל אחרון"
+       }
+      ]
+     },
+     {
+      "text": "Haamek Davar says the verse tells how Joseph was sold in the city market, and that Potiphar bought him himself.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Genesis 39:1:1",
+        "quote": "קנהו פוטיפר לעצמו והיה בזה תועלת נפלא"
+       }
+      ]
+     }
+    ],
+    "why": "It shows that the story of Judah is not a break from Joseph's story but part of it."
+   },
+   {
+    "title": "Why does verse 2 say 'was' three times?",
+    "pasuk": {
+     "text": "ויהי איש מצליח",
+     "ref": "Genesis 39:2",
+     "label": "Genesis 39:2"
+    },
+    "question": "The verse says 'vayehi' three times: God was with Joseph, he was a successful man, he was in his master's house. Why not simply say that he succeeded in his master's house?",
+    "asked_by": [
+     {
+      "name": "Abarbanel",
+      "ref": "Abarbanel on Torah, Genesis 39:1",
+      "era": "rishon",
+      "quote": "והוא כפל מבואר והיה לו לומר"
+     },
+     {
+      "name": "Alshich",
+      "ref": "Alshekh on Torah, Genesis 39:2:1-5",
+      "era": "acharon",
+      "quote": "אל אומרו ויהי בפסוק זה שלש רגלים"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Kli Yakar says the three 'was' stand for three steps up: Joseph's own success, success that spread to his master, and success that spread to the household.",
+      "sources": [
+       {
+        "name": "Kli Yakar",
+        "ref": "Kli Yakar on Genesis 39:2:1",
+        "quote": "הזכיר שלש פעמים"
+       }
+      ]
+     },
+     {
+      "text": "Or HaChaim says the verse lists the levels Joseph was raised to, starting from outside work and moving into the house.",
+      "sources": [
+       {
+        "name": "Or HaChaim",
+        "ref": "Or HaChaim on Genesis 39:2:1",
+        "quote": "הדרגות המעלות אשר העלה"
+       }
+      ]
+     },
+     {
+      "text": "Abarbanel says the verse names three great kindnesses God did for Joseph there.",
+      "sources": [
+       {
+        "name": "Abarbanel",
+        "ref": "Abarbanel on Torah, Genesis 39:2:2",
+        "quote": "שלשה חסדים גדולים שעשה הקדוש ברוך הוא עם יוסף"
+       }
+      ]
+     },
+     {
+      "text": "Malbim says there were two kinds of success, one from Providence above nature and one natural.",
+      "sources": [
+       {
+        "name": "Malbim",
+        "ref": "Malbim on Genesis 39:2:1",
+        "quote": "שהיה איש מצליח גם הצלחה טבעיית"
+       }
+      ]
+     }
+    ],
+    "why": "The wording shows that Joseph's rise was gradual and had several layers."
+   },
+   {
+    "title": "What did Potiphar see that made him say that God was with Joseph?",
+    "pasuk": {
+     "text": "וכל אשר הוא עשה",
+     "ref": "Genesis 39:3",
+     "label": "Genesis 39:3"
+    },
+    "question": "Potiphar was an Egyptian idolater. How could he see that God was with Joseph?",
+    "asked_by": [
+     {
+      "name": "Midrash Tanchuma",
+      "ref": "Midrash Tanchuma, Vayeshev 8:1",
+      "era": "chazal",
+      "quote": "וכי פוטיפר רשע היה רואה שהקדוש ברוך הוא עמו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi says the name of Heaven was always in Joseph's mouth.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 39:3:1",
+        "quote": "שם שמים שגור בפיו"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Tanchuma says God's name never left Joseph's mouth, and he whispered a prayer; Potiphar asked if he was doing sorcery.",
+      "sources": [
+       {
+        "name": "Midrash Tanchuma",
+        "ref": "Midrash Tanchuma, Vayeshev 8:1",
+        "quote": "שלא היה שמו של הקדוש ברוך הוא זז מפיו"
+       }
+      ]
+     },
+     {
+      "text": "Bereshit Rabbah says Potiphar suspected sorcery until he saw the Shekhinah standing over Joseph.",
+      "sources": [
+       {
+        "name": "Bereshit Rabbah",
+        "ref": "Bereshit Rabbah 86:5",
+        "quote": "עד שראה שכינה עומדת על גביו"
+       }
+      ]
+     },
+     {
+      "text": "Ramban says Rashi's reading does not seem right; the verse means that Joseph's deeds succeeded more than anyone's, and Potiphar knew it came from God.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 39:3:1",
+        "quote": "כי יצליחו מעשיו בכל עת יותר מכל אדם"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how a non-believing master could recognize Providence."
+   },
+   {
+    "title": "Why does the Torah describe Joseph's promotion again and again?",
+    "pasuk": {
+     "text": "וימצא יוסף חן בעיניו",
+     "ref": "Genesis 39:4",
+     "label": "Genesis 39:4"
+    },
+    "question": "Verse 4 says he served him and was put in charge of the house, and verse 6 says he left everything in his hands. Is that not the same thing said twice, and how is serving different from being in charge?",
+    "asked_by": [
+     {
+      "name": "Abarbanel",
+      "ref": "Abarbanel on Torah, Genesis 39:1",
+      "era": "rishon",
+      "quote": "במה שזכר שהפקיד אדוניו כל אשר לו בידו"
+     },
+     {
+      "name": "Alshich",
+      "ref": "Alshekh on Torah, Genesis 39:2:1-5",
+      "era": "acharon",
+      "quote": "שהוא שגי הפכים"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Abarbanel says the later verse means something new: he left everything without any written account.",
+      "sources": [
+       {
+        "name": "Abarbanel",
+        "ref": "Abarbanel on Torah, Genesis 39:6:1",
+        "quote": "מבלי כתיבה ומבלי שום חשבון"
+       }
+      ]
+     },
+     {
+      "text": "Shadal counts the stages: serving was the second rise, and being put in charge was the third.",
+      "sources": [
+       {
+        "name": "Shadal",
+        "ref": "Shadal on Genesis 39:4:1",
+        "quote": "זו עלייה שניה שלקחו אדוניו להיות משרתו המיוחד לו"
+       }
+      ]
+     },
+     {
+      "text": "Malbim says that from then he was no longer a slave doing hard labor but a servant doing light service.",
+      "sources": [
+       {
+        "name": "Malbim",
+        "ref": "Malbim on Genesis 39:4:1",
+        "quote": "רק משרת שגדרו שעושה שירות קל"
+       }
+      ]
+     }
+    ],
+    "why": "It shows the steps by which an Egyptian master came to trust a foreign slave."
+   },
+   {
+    "title": "What is 'the bread he ate' that Potiphar kept for himself?",
+    "pasuk": {
+     "text": "כי אם הלחם אשר הוא אוכל",
+     "ref": "Genesis 39:6",
+     "label": "Genesis 39:6"
+    },
+    "question": "Potiphar left everything in Joseph's hands except 'the bread that he ate'. Is that real bread, or something else?",
+    "asked_by": [
+     {
+      "name": "Siftei Chakhamim",
+      "ref": "Siftei Chakhamim, Genesis 39:6:1",
+      "era": "acharon",
+      "quote": "דלמא לחם ממש הוא"
+     },
+     {
+      "name": "Ibn Ezra",
+      "ref": "Ibn Ezra on Genesis 39:6:1",
+      "era": "rishon",
+      "quote": "ועוד כי אדוני יוסף סריס היה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi says 'the bread' is his wife, and the Torah used clean language.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 39:6:2",
+        "quote": "היא אשתו אלא שדבר בלשון נקיה"
+       }
+      ]
+     },
+     {
+      "text": "Ibn Ezra says it is real bread, which Potiphar would not let a Hebrew touch.",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Genesis 39:6:1",
+        "quote": "חוץ מן הלחם שלא היה אפילו נוגע בו בעבור היותו עברי"
+       }
+      ]
+     },
+     {
+      "text": "Rashbam says Potiphar paid no attention to his household's needs, and noticed only the food on his table.",
+      "sources": [
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Genesis 39:6:2",
+        "quote": "לא היה מעיין ומביט כלל בכל צרכי ביתו"
+       }
+      ]
+     },
+     {
+      "text": "Kli Yakar says it was Joseph who ate only the bread he was given, a piece of bread with salt, as the Torah's way.",
+      "sources": [
+       {
+        "name": "Kli Yakar",
+        "ref": "Kli Yakar on Genesis 39:6:2",
+        "quote": "פת במלח לבד אכל כדרכה של תורה"
+       }
+      ]
+     },
+     {
+      "text": "Shadal disagrees with Ibn Ezra: the Egyptians avoided eating with Hebrews but not touching a Hebrew slave.",
+      "sources": [
+       {
+        "name": "Shadal",
+        "ref": "Shadal on Genesis 39:6:2",
+        "quote": "לא היו נזהרים ממגע עבד עברי"
+       }
+      ]
+     }
+    ],
+    "why": "The reading decides what the verse says about Potiphar and what it says about Joseph."
+   },
+   {
+    "title": "Why is Joseph's beauty mentioned here?",
+    "pasuk": {
+     "text": "ויהי יוסף יפה תאר ויפה מראה",
+     "ref": "Genesis 39:6",
+     "label": "Genesis 39:6"
+    },
+    "question": "Joseph was handsome from birth. Why does the Torah say it now, at the end of the account of his rise?",
+    "asked_by": [
+     {
+      "name": "Siftei Chakhamim",
+      "ref": "Siftei Chakhamim, Genesis 39:6:2",
+      "era": "acharon",
+      "quote": "מה ענין זה לכאן"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi says that once he saw himself in charge, he began to eat, drink and curl his hair, and God said he would stir up the bear against him.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 39:6:3",
+        "quote": "התחיל אוכל ושותה ומסלסל בשערו"
+       }
+      ]
+     },
+     {
+      "text": "Ramban says the Torah mentions it here to say that because of his beauty his master's wife lifted her eyes to him.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 39:6:2",
+        "quote": "כי בעבור יפיו נשאה אשת אדוניו אליו את עיניה"
+       }
+      ]
+     },
+     {
+      "text": "Bekhor Shor says once he became head of the house he forgot his sorrow and his looks returned.",
+      "sources": [
+       {
+        "name": "Bekhor Shor",
+        "ref": "Bekhor Shor, Genesis 39:6:2",
+        "quote": "מאחר שנעשה גדול הבית שכח צערו"
+       }
+      ]
+     },
+     {
+      "text": "Kli Yakar says the Torah stresses that his beauty did not change, because he did not want to defile himself with the king's food.",
+      "sources": [
+       {
+        "name": "Kli Yakar",
+        "ref": "Kli Yakar on Genesis 39:6:2",
+        "quote": "שלא נשתנה מחמת שלא רצה להתגאל בפת בג אדוניו"
+       }
+      ]
+     }
+    ],
+    "why": "It prepares the reader for the test that comes next."
+   },
+   {
+    "title": "Why did God need to be with Joseph more than with his brothers?",
+    "pasuk": {
+     "text": "ויהי בבית אדניו המצרי",
+     "ref": "Genesis 39:2",
+     "label": "Genesis 39:2"
+    },
+    "question": "The verse says God was with Joseph. Was God not with the other tribes?",
+    "asked_by": [
+     {
+      "name": "Bereshit Rabbah",
+      "ref": "Bereshit Rabbah 86:4",
+      "era": "chazal",
+      "quote": "הא עם שאר שבטים לאו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Bereshit Rabbah gives a parable of a driver with twelve wine-laden animals, one of which entered an idolater's shop; he left eleven and followed that one.",
+      "sources": [
+       {
+        "name": "Bereshit Rabbah",
+        "ref": "Bereshit Rabbah 86:4",
+        "quote": "נכנסה אחת מהם לחנותו של עובד כוכבים"
+       }
+      ]
+     },
+     {
+      "text": "Bekhor Shor says God was with him so that he would not become impure among the nations.",
+      "sources": [
+       {
+        "name": "Bekhor Shor",
+        "ref": "Bekhor Shor, Genesis 39:2:1",
+        "quote": "שלא יטמא בין הגוים"
+       }
+      ]
+     },
+     {
+      "text": "Chizkuni says he needed help and support so as not to be absorbed among the nations.",
+      "sources": [
+       {
+        "name": "Chizkuni",
+        "ref": "Chizkuni, Genesis 39:2:1",
+        "quote": "הוצרך סיוע וסעד כדי שלא יטמע לבין הגוים"
+       }
+      ]
+     },
+     {
+      "text": "Sforno says it was to save him from those who rose against him.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 39:2:1",
+        "quote": "להצילו מהמתקוממים עליו"
+       }
+      ]
+     }
+    ],
+    "why": "It shows why Joseph, alone in Egypt, needed special protection."
+   }
+  ],
+  "sources_consulted": [
+   "Haamek Davar",
+   "Rashi",
+   "Midrash Tanchuma Buber",
+   "Chizkuni",
+   "Abarbanel",
+   "Alshich",
+   "Kli Yakar",
+   "Or HaChaim",
+   "Malbim",
+   "Midrash Tanchuma",
+   "Bereshit Rabbah",
+   "Ramban",
+   "Shadal",
+   "Siftei Chakhamim",
+   "Ibn Ezra",
+   "Rashbam",
+   "Bekhor Shor",
+   "Sforno"
+  ]
+ },
+ "hebrew": {
+  "summary": "יוסף מורד מצרימה ופוטיפר, סריס פרעה ושר הטבחים, קונה אותו. ה׳ עם יוסף והוא מצליח בכל אשר הוא עושה. פוטיפר רואה זאת, יוסף מוצא חן בעיניו, והוא עושה אותו משרתו ומפקיד אותו על ביתו. מאז ה׳ מברך את בית המצרי בגלל יוסף, בבית ובשדה. פוטיפר עוזב הכל בידי יוסף ואינו שם לב לדבר מלבד הלחם שהוא אוכל. העלייה מסתיימת בכך שיוסף היה יפה תואר ויפה מראה. הקריאה היא פרשת וישב.",
+  "questions": [
+   {
+    "title": "מדוע חוזרת התורה ומתחילה בירידת יוסף למצרים, אחרי פרשת יהודה?",
+    "pasuk": {
+     "text": "ויוסף הורד מצרימה",
+     "ref": "Genesis 39:1",
+     "label": "בראשית לט, א"
+    },
+    "question": "מכירת יוסף למצרים כבר סופרה בסוף פרק ל״ז. מדוע חוזרת התורה ואומרת זאת כאן, ומדוע הוכנסה באמצע פרשת יהודה ותמר?",
+    "asked_by": [
+     {
+      "name": "העמק דבר",
+      "ref": "Haamek Davar on Genesis 39:1:1",
+      "era": "acharon",
+      "quote": "אינו אלא כפלות דברים"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש״י אומר שהתורה חוזרת לענין הראשון, ורק הפסיקה בו כדי לסמוך ירידתו של יהודה למכירתו של יוסף.",
+      "sources": [
+       {
+        "name": "רש״י",
+        "ref": "Rashi on Genesis 39:1:1",
+        "quote": "חוזר לענין ראשון אלא שהפסיק בו כדי לסמוך ירידתו של יהודה למכירתו של יוסף"
+       }
+      ]
+     },
+     {
+      "text": "מדרש תנחומא מבאר ששתי הירידות קשורות זו בזו: ירידת יהודה נסמכה לירידת יוסף.",
+      "sources": [
+       {
+        "name": "מדרש תנחומא בובר",
+        "ref": "Midrash Tanchuma Buber, Vayeshev 11:3",
+        "quote": "נסמך ירידה לירידה, ירידת יוסף לירידת יהודה"
+       }
+      ]
+     },
+     {
+      "text": "החזקוני אומר שההפסקה באה ללמד שהגואל האחרון נולד עוד לפני שהתחיל השעבוד הראשון.",
+      "sources": [
+       {
+        "name": "חזקוני",
+        "ref": "Chizkuni, Genesis 39:1:1",
+        "quote": "עד שלא נולד שעבוד ראשון נולד גואל אחרון"
+       }
+      ]
+     },
+     {
+      "text": "העמק דבר אומר שהפסוק מספר איך נמכר יוסף בשוק העיר, ושפוטיפר קנה אותו לעצמו.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Genesis 39:1:1",
+        "quote": "קנהו פוטיפר לעצמו והיה בזה תועלת נפלא"
+       }
+      ]
+     }
+    ],
+    "why": "מכאן רואים שפרשת יהודה אינה הפסקה בסיפור יוסף אלא חלק ממנו."
+   },
+   {
+    "title": "מדוע נאמר בפסוק ב׳ ״ויהי״ שלוש פעמים?",
+    "pasuk": {
+     "text": "ויהי איש מצליח",
+     "ref": "Genesis 39:2",
+     "label": "בראשית לט, ב"
+    },
+    "question": "הפסוק אומר ״ויהי״ שלוש פעמים: ה׳ היה עם יוסף, הוא היה איש מצליח, והוא היה בבית אדוניו. מדוע לא אמר פשוט שהצליח בבית אדוניו המצרי?",
+    "asked_by": [
+     {
+      "name": "אברבנאל",
+      "ref": "Abarbanel on Torah, Genesis 39:1",
+      "era": "rishon",
+      "quote": "והוא כפל מבואר והיה לו לומר"
+     },
+     {
+      "name": "האלשיך",
+      "ref": "Alshekh on Torah, Genesis 39:2:1-5",
+      "era": "acharon",
+      "quote": "אל אומרו ויהי בפסוק זה שלש רגלים"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הכלי יקר אומר ששלוש הפעמים רמז לשלוש מדרגות עליה: ההצלחה של יוסף עצמו, הצלחה שהתפשטה לאדוניו, והצלחה שהתפשטה לבני הבית.",
+      "sources": [
+       {
+        "name": "כלי יקר",
+        "ref": "Kli Yakar on Genesis 39:2:1",
+        "quote": "הזכיר שלש פעמים"
+       }
+      ]
+     },
+     {
+      "text": "האור החיים אומר שהכתוב מסדר את המדרגות שהעלה ה׳ את יוסף, מעבודת חוץ אל תוך הבית.",
+      "sources": [
+       {
+        "name": "אור החיים",
+        "ref": "Or HaChaim on Genesis 39:2:1",
+        "quote": "הדרגות המעלות אשר העלה"
+       }
+      ]
+     },
+     {
+      "text": "האברבנאל אומר שהכתוב מונה שלשה חסדים גדולים שעשה הקדוש ברוך הוא עם יוסף שם.",
+      "sources": [
+       {
+        "name": "אברבנאל",
+        "ref": "Abarbanel on Torah, Genesis 39:2:2",
+        "quote": "שלשה חסדים גדולים שעשה הקדוש ברוך הוא עם יוסף"
+       }
+      ]
+     },
+     {
+      "text": "המלבי״ם אומר שהיו שני מינים של הצלחה: השגחה שלמעלה מן הטבע, והצלחה טבעית.",
+      "sources": [
+       {
+        "name": "מלבי״ם",
+        "ref": "Malbim on Genesis 39:2:1",
+        "quote": "שהיה איש מצליח גם הצלחה טבעיית"
+       }
+      ]
+     }
+    ],
+    "why": "הלשון מלמדת שעליית יוסף הייתה הדרגתית ובעלת כמה שכבות."
+   },
+   {
+    "title": "מה ראה פוטיפר שאמר שה׳ עם יוסף?",
+    "pasuk": {
+     "text": "וכל אשר הוא עשה",
+     "ref": "Genesis 39:3",
+     "label": "בראשית לט, ג"
+    },
+    "question": "פוטיפר היה מצרי עובד עבודה זרה. איך יכול היה לראות שה׳ עם יוסף?",
+    "asked_by": [
+     {
+      "name": "מדרש תנחומא",
+      "ref": "Midrash Tanchuma, Vayeshev 8:1",
+      "era": "chazal",
+      "quote": "וכי פוטיפר רשע היה רואה שהקדוש ברוך הוא עמו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש״י אומר ששם שמים היה שגור בפי יוסף.",
+      "sources": [
+       {
+        "name": "רש״י",
+        "ref": "Rashi on Genesis 39:3:1",
+        "quote": "שם שמים שגור בפיו"
+       }
+      ]
+     },
+     {
+      "text": "מדרש תנחומא אומר ששמו של הקדוש ברוך הוא לא זז מפי יוסף, והוא היה מלחש תפילה; פוטיפר שאל אם הוא עושה כשפים.",
+      "sources": [
+       {
+        "name": "מדרש תנחומא",
+        "ref": "Midrash Tanchuma, Vayeshev 8:1",
+        "quote": "שלא היה שמו של הקדוש ברוך הוא זז מפיו"
+       }
+      ]
+     },
+     {
+      "text": "בראשית רבה אומר שפוטיפר חשד בכשפים עד שראה שכינה עומדת על גבי יוסף.",
+      "sources": [
+       {
+        "name": "בראשית רבה",
+        "ref": "Bereshit Rabbah 86:5",
+        "quote": "עד שראה שכינה עומדת על גביו"
+       }
+      ]
+     },
+     {
+      "text": "הרמב״ן אומר שפירוש רש״י אינו נראה; הכוונה שמעשי יוסף הצליחו בכל עת יותר מכל אדם, ופוטיפר ידע שזה מאת ה׳.",
+      "sources": [
+       {
+        "name": "רמב״ן",
+        "ref": "Ramban on Genesis 39:3:1",
+        "quote": "כי יצליחו מעשיו בכל עת יותר מכל אדם"
+       }
+      ]
+     }
+    ],
+    "why": "כך מתבאר איך אדון שאינו מאמין הכיר בהשגחה."
+   },
+   {
+    "title": "מדוע מתארת התורה שוב ושוב את העלאתו של יוסף?",
+    "pasuk": {
+     "text": "וימצא יוסף חן בעיניו",
+     "ref": "Genesis 39:4",
+     "label": "בראשית לט, ד"
+    },
+    "question": "בפסוק ד׳ נאמר שהוא שירת אותו והפקידו על ביתו, ובפסוק ו׳ שעזב כל אשר לו ביד יוסף. האם אין זה אותו דבר פעמיים, ומה ההבדל בין משרת לבין מפקיד?",
+    "asked_by": [
+     {
+      "name": "אברבנאל",
+      "ref": "Abarbanel on Torah, Genesis 39:1",
+      "era": "rishon",
+      "quote": "במה שזכר שהפקיד אדוניו כל אשר לו בידו"
+     },
+     {
+      "name": "האלשיך",
+      "ref": "Alshekh on Torah, Genesis 39:2:1-5",
+      "era": "acharon",
+      "quote": "שהוא שגי הפכים"
+     }
+    ],
+    "answers": [
+     {
+      "text": "האברבנאל אומר שהפסוק המאוחר מחדש דבר: שעזב הכל בלי כתיבה ובלי שום חשבון.",
+      "sources": [
+       {
+        "name": "אברבנאל",
+        "ref": "Abarbanel on Torah, Genesis 39:6:1",
+        "quote": "מבלי כתיבה ומבלי שום חשבון"
+       }
+      ]
+     },
+     {
+      "text": "שד״ל מונה שלבים: וישרת היא העלייה השנייה, והפקדה על הבית היא העלייה השלישית.",
+      "sources": [
+       {
+        "name": "שד״ל",
+        "ref": "Shadal on Genesis 39:4:1",
+        "quote": "זו עלייה שניה שלקחו אדוניו להיות משרתו המיוחד לו"
+       }
+      ]
+     },
+     {
+      "text": "המלבי״ם אומר שמאז לא היה עוד עבד העושה עבודות קשות אלא משרת העושה שירות קל.",
+      "sources": [
+       {
+        "name": "מלבי״ם",
+        "ref": "Malbim on Genesis 39:4:1",
+        "quote": "רק משרת שגדרו שעושה שירות קל"
+       }
+      ]
+     }
+    ],
+    "why": "כך רואים באילו שלבים בא אדון מצרי לתת אמון בעבד זר."
+   },
+   {
+    "title": "מהו ״הלחם אשר הוא אוכל״ שפוטיפר שמר לעצמו?",
+    "pasuk": {
+     "text": "כי אם הלחם אשר הוא אוכל",
+     "ref": "Genesis 39:6",
+     "label": "בראשית לט, ו"
+    },
+    "question": "פוטיפר עזב הכל בידי יוסף חוץ מ״הלחם אשר הוא אוכל״. האם זה לחם ממש, או דבר אחר?",
+    "asked_by": [
+     {
+      "name": "סיפתי חכמים",
+      "ref": "Siftei Chakhamim, Genesis 39:6:1",
+      "era": "acharon",
+      "quote": "דלמא לחם ממש הוא"
+     },
+     {
+      "name": "אבן עזרא",
+      "ref": "Ibn Ezra on Genesis 39:6:1",
+      "era": "rishon",
+      "quote": "ועוד כי אדוני יוסף סריס היה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש״י אומר שהלחם הוא אשתו, והתורה דיברה בלשון נקיה.",
+      "sources": [
+       {
+        "name": "רש״י",
+        "ref": "Rashi on Genesis 39:6:2",
+        "quote": "היא אשתו אלא שדבר בלשון נקיה"
+       }
+      ]
+     },
+     {
+      "text": "אבן עזרא אומר שזה לחם ממש, ופוטיפר לא נתן לעברי אפילו לגעת בו.",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Genesis 39:6:1",
+        "quote": "חוץ מן הלחם שלא היה אפילו נוגע בו בעבור היותו עברי"
+       }
+      ]
+     },
+     {
+      "text": "הרשב״ם אומר שפוטיפר לא שם לב כלל לצרכי ביתו, ורק בשעת האכילה ראה את מאכלו.",
+      "sources": [
+       {
+        "name": "רשב״ם",
+        "ref": "Rashbam on Genesis 39:6:2",
+        "quote": "לא היה מעיין ומביט כלל בכל צרכי ביתו"
+       }
+      ]
+     },
+     {
+      "text": "הכלי יקר אומר שיוסף הוא שאכל רק את הלחם שניתן לו, פת במלח, כדרכה של תורה.",
+      "sources": [
+       {
+        "name": "כלי יקר",
+        "ref": "Kli Yakar on Genesis 39:6:2",
+        "quote": "פת במלח לבד אכל כדרכה של תורה"
+       }
+      ]
+     },
+     {
+      "text": "שד״ל חולק על אבן עזרא: המצרים נזהרו מלאכול עם העברים, אך לא ממגע עבד עברי.",
+      "sources": [
+       {
+        "name": "שד״ל",
+        "ref": "Shadal on Genesis 39:6:2",
+        "quote": "לא היו נזהרים ממגע עבד עברי"
+       }
+      ]
+     }
+    ],
+    "why": "ההכרעה קובעת מה הפסוק אומר על פוטיפר ומה על יוסף."
+   },
+   {
+    "title": "מדוע מוזכר כאן יופיו של יוסף?",
+    "pasuk": {
+     "text": "ויהי יוסף יפה תאר ויפה מראה",
+     "ref": "Genesis 39:6",
+     "label": "בראשית לט, ו"
+    },
+    "question": "יוסף היה יפה מינקותו. מדוע אומרת התורה זאת דווקא עכשיו, בסוף תיאור עלייתו?",
+    "asked_by": [
+     {
+      "name": "סיפתי חכמים",
+      "ref": "Siftei Chakhamim, Genesis 39:6:2",
+      "era": "acharon",
+      "quote": "מה ענין זה לכאן"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש״י אומר שכיון שראה עצמו מושל התחיל אוכל ושותה ומסלסל בשערו, ואמר הקדוש ברוך הוא שיגרה בו את הדוב.",
+      "sources": [
+       {
+        "name": "רש״י",
+        "ref": "Rashi on Genesis 39:6:3",
+        "quote": "התחיל אוכל ושותה ומסלסל בשערו"
+       }
+      ]
+     },
+     {
+      "text": "הרמב״ן אומר שהתורה הזכירה זאת כאן כדי לומר שבעבור יופיו נשאה אשת אדוניו אליו את עיניה.",
+      "sources": [
+       {
+        "name": "רמב״ן",
+        "ref": "Ramban on Genesis 39:6:2",
+        "quote": "כי בעבור יפיו נשאה אשת אדוניו אליו את עיניה"
+       }
+      ]
+     },
+     {
+      "text": "בכור שור אומר שמשנעשה גדול הבית שכח את צערו וחזר תארו ומראהו.",
+      "sources": [
+       {
+        "name": "בכור שור",
+        "ref": "Bekhor Shor, Genesis 39:6:2",
+        "quote": "מאחר שנעשה גדול הבית שכח צערו"
+       }
+      ]
+     },
+     {
+      "text": "הכלי יקר אומר שהתורה מדגישה שיופיו לא השתנה, כי לא רצה להתגאל בפת בג אדוניו.",
+      "sources": [
+       {
+        "name": "כלי יקר",
+        "ref": "Kli Yakar on Genesis 39:6:2",
+        "quote": "שלא נשתנה מחמת שלא רצה להתגאל בפת בג אדוניו"
+       }
+      ]
+     }
+    ],
+    "why": "כך מוכנים לקראת הניסיון שבא אחר כך."
+   },
+   {
+    "title": "מדוע היה צריך ה׳ להיות עם יוסף יותר מאחיו?",
+    "pasuk": {
+     "text": "ויהי בבית אדניו המצרי",
+     "ref": "Genesis 39:2",
+     "label": "בראשית לט, ב"
+    },
+    "question": "הפסוק אומר שה׳ היה עם יוסף. האם לא היה ה׳ עם שאר השבטים?",
+    "asked_by": [
+     {
+      "name": "בראשית רבה",
+      "ref": "Bereshit Rabbah 86:4",
+      "era": "chazal",
+      "quote": "הא עם שאר שבטים לאו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "בראשית רבה מביא משל לבהמי שלפניו שתים עשרה בהמות טעונות יין, ואחת מהן נכנסה לחנותו של עובד כוכבים; הוא הניח אחת עשרה והלך אחריה.",
+      "sources": [
+       {
+        "name": "בראשית רבה",
+        "ref": "Bereshit Rabbah 86:4",
+        "quote": "נכנסה אחת מהם לחנותו של עובד כוכבים"
+       }
+      ]
+     },
+     {
+      "text": "בכור שור אומר שה׳ היה עמו כדי שלא יטמא בין הגוים.",
+      "sources": [
+       {
+        "name": "בכור שור",
+        "ref": "Bekhor Shor, Genesis 39:2:1",
+        "quote": "שלא יטמא בין הגוים"
+       }
+      ]
+     },
+     {
+      "text": "החזקוני אומר שהוצרך סיוע וסעד כדי שלא יטמע לבין הגוים.",
+      "sources": [
+       {
+        "name": "חזקוני",
+        "ref": "Chizkuni, Genesis 39:2:1",
+        "quote": "הוצרך סיוע וסעד כדי שלא יטמע לבין הגוים"
+       }
+      ]
+     },
+     {
+      "text": "הספורנו אומר שזה היה כדי להצילו מהמתקוממים עליו.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 39:2:1",
+        "quote": "להצילו מהמתקוממים עליו"
+       }
+      ]
+     }
+    ],
+    "why": "כך מבינים למה יוסף לבדו במצרים היה זקוק להגנה מיוחדת."
+   }
+  ],
+  "sources_consulted": [
+   "העמק דבר",
+   "רש״י",
+   "מדרש תנחומא בובר",
+   "חזקוני",
+   "אברבנאל",
+   "האלשיך",
+   "כלי יקר",
+   "אור החיים",
+   "מלבי״ם",
+   "מדרש תנחומא",
+   "בראשית רבה",
+   "רמב״ן",
+   "שד״ל",
+   "סיפתי חכמים",
+   "אבן עזרא",
+   "רשב״ם",
+   "בכור שור",
+   "ספורנו"
+  ]
+ }
+}
