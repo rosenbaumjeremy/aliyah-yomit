@@ -1,0 +1,1021 @@
+{
+ "date": "2026-12-03",
+ "reading": {
+  "en": "Vayeshev",
+  "he": "וישב",
+  "ref": "Genesis 37:1-40:23",
+  "slugs": [
+   "vayeshev"
+  ]
+ },
+ "aliyah": 6,
+ "aliyah_name": {
+  "en": "Shishi",
+  "he": "שישי"
+ },
+ "range": "Genesis 39:7-39:23",
+ "hebrew_date": {
+  "hebrew": "כ״ג בְּכִסְלֵו תשפ״ז",
+  "english": "23 Kislev 5787"
+ },
+ "english": {
+  "summary": "Joseph's master's wife looks at him and says 'Lie with me'. He refuses, saying his master has held back nothing from him but her, and that it would be a sin before God. Day after day he does not give in, until one day, with no one else in the house, she catches hold of his garment, and he leaves it in her hand and flees. She calls the household, accuses him to them and then to her husband, and Joseph's master puts him in the prison for the king's prisoners. There God is with Joseph and gives him favor with the chief jailer, who puts everything in his charge.",
+  "questions": [
+   {
+    "title": "Why does the verse say both 'to lie beside her' and 'to be with her'?",
+    "pasuk": {
+     "text": "ולא שמע אליה לשכב אצלה להיות עמה",
+     "ref": "Genesis 39:10",
+     "label": "Genesis 39:10"
+    },
+    "question": "She had already said 'Lie with me' in verse 7. Why does verse 10 describe what Joseph refused in two different phrases, 'to lie beside her' and 'to be with her'? What exactly did she ask, and what exactly did he turn down?",
+    "asked_by": [
+     {
+      "name": "Gur Aryeh",
+      "ref": "Gur Aryeh on Bereishit 39:10:2",
+      "era": "acharon",
+      "quote": "דאם לא כן להיות עמה למה לי"
+     },
+     {
+      "name": "Siftei Chakhamim",
+      "ref": "Siftei Chakhamim, Genesis 39:10:1",
+      "era": "acharon",
+      "quote": "מאי זה דקאמר להיות עמה לעה\"ב על מה יענש"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi reads 'to lie beside her' as even without intimacy.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 39:10:1",
+        "quote": "אפילו בלא תשמיש"
+       }
+      ]
+     },
+     {
+      "text": "Ramban, following Ibn Ezra, says it may mean lying beside her, each in their own clothing, or only being with her for conversation, since the verse never uses 'beside' for the act itself.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 39:10:1",
+        "quote": "אפילו שישכב אצלה בסמוך היא בבגדה והוא בבגדו"
+       }
+      ]
+     },
+     {
+      "text": "Bereshit Rabbah splits the phrases between worlds: he refused to lie beside her in this world, and so he would not be with her in Gehinnom in the world to come.",
+      "sources": [
+       {
+        "name": "Bereshit Rabbah",
+        "ref": "Bereshit Rabbah 87:6",
+        "quote": "לשכב אצלה בעולם הזה. להיות עמה שיהיה עמה בגיהנם לעתיד לבוא"
+       }
+      ]
+     },
+     {
+      "text": "Kli Yakar reads the verse as a sequence: she first asked for the act itself, then asked only that he lie beside her without intimacy, which he also refused.",
+      "sources": [
+       {
+        "name": "Kli Yakar",
+        "ref": "Kli Yakar on Genesis 39:10:1",
+        "quote": "ואחר כך בקשה לפחות לשכב אצלה בלא תשמיש"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how far Joseph kept away: he refused not only the sin but even closeness to it."
+   },
+   {
+    "title": "Why does Joseph add 'and I would sin before God' after the argument about betraying his master?",
+    "pasuk": {
+     "text": "ואיך אעשה הרעה הגדולה הזאת וחטאתי לאלהים",
+     "ref": "Genesis 39:9",
+     "label": "Genesis 39:9"
+    },
+    "question": "Joseph first argues from his master's trust and then says 'and I would sin before God'. Why the second step, and what is the sin against God that he means?",
+    "asked_by": [
+     {
+      "name": "Ramban",
+      "ref": "Ramban on Genesis 39:9:1",
+      "era": "rishon",
+      "quote": "רק בעבור חסרון דעת הנשים הקדים אליה כי הדבר בגידה באדוניו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi says the sin against God is the forbidden relations that the descendants of Noah were commanded.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 39:9:1",
+        "quote": "בני נח נצטוו על העריות"
+       }
+      ]
+     },
+     {
+      "text": "Ramban agrees, and adds that the betrayal itself is also a sin before God.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 39:9:1",
+        "quote": "ויתכן לפרש עוד וחטאתי לאלהים בבגידה הזאת"
+       }
+      ]
+     },
+     {
+      "text": "Chizkuni says that even if the matter were hidden from people it could not be hidden from before the Holy One.",
+      "sources": [
+       {
+        "name": "Chizkuni",
+        "ref": "Chizkuni, Genesis 39:9:1",
+        "quote": "אפילו יסתר הדבר מן הבריות אי אפשר שיסתר מלפני"
+       }
+      ]
+     },
+     {
+      "text": "Or HaChaim says the point is that nothing can be hidden from God, so she cannot argue that her master would never know.",
+      "sources": [
+       {
+        "name": "Or HaChaim",
+        "ref": "Or HaChaim on Genesis 39:9:4",
+        "quote": "והוא שעשאני במצב זה וממנו לא יסתר דבר"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Lekach Tov has Joseph answer her 'He does not see you' by saying that the Lord is great and exceedingly praised.",
+      "sources": [
+       {
+        "name": "Midrash Lekach Tov",
+        "ref": "Midrash Lekach Tov, Genesis 39:9:1",
+        "quote": "מתיירא אני מאדון העולם"
+       }
+      ]
+     }
+    ],
+    "why": "It shows that Joseph spoke first in terms she could accept, and only then in terms of his duty to God."
+   },
+   {
+    "title": "What was the 'work' Joseph came to do, and why was no one else in the house?",
+    "pasuk": {
+     "text": "ויהי כהיום הזה ויבא הביתה לעשות מלאכתו",
+     "ref": "Genesis 39:11",
+     "label": "Genesis 39:11"
+    },
+    "question": "After refusing her for a long time, why did Joseph enter the house when no one was there, and what is 'his work'? Was it real work, or something else?",
+    "asked_by": [
+     {
+      "name": "Rashi",
+      "ref": "Rashi on Genesis 39:11:2",
+      "era": "rishon",
+      "quote": "רב ושמואל חד אמר מלאכתו ממש וחד אמר לעשות צרכיו עמה"
+     },
+     {
+      "name": "Siftei Chakhamim",
+      "ref": "Siftei Chakhamim, Genesis 39:11:1",
+      "era": "acharon",
+      "quote": "מדכתיב ויבא הבית שהוא מלשון ביאה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi, following Tanchuma, says it was a festival day of theirs when everyone went to their idolatrous temple, and she said she was ill and could not go.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 39:11:1",
+        "quote": "יום איד שלהם שהלכו כלם לבית"
+       }
+      ]
+     },
+     {
+      "text": "Chizkuni quotes the view that it was the day of the Nile's flooding, when all went to see it. Lekach Tov says the same.",
+      "sources": [
+       {
+        "name": "Chizkuni",
+        "ref": "Chizkuni, Genesis 39:11:1",
+        "quote": "יום מבול נילוס היה והלכו כולם לראות"
+       },
+       {
+        "name": "Midrash Lekach Tov",
+        "ref": "Midrash Lekach Tov, Genesis 39:11:1",
+        "quote": "יום ניבול של נילוס היה והיו הכל הולכים לראות"
+       }
+      ]
+     },
+     {
+      "text": "Chizkuni also says it was real work, since people do not act in the daytime.",
+      "sources": [
+       {
+        "name": "Chizkuni",
+        "ref": "Chizkuni, Genesis 39:11:1",
+        "quote": "שלא נתכוין אלא לעשות מלאכתו ממש"
+       }
+      ]
+     },
+     {
+      "text": "Ibn Ezra says it was the work of the house or of the money, since he was in charge of everything.",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Genesis 39:11:2",
+        "quote": "מלאכת הבית או הממון כי פקיד היה על הכל"
+       }
+      ]
+     },
+     {
+      "text": "Rashbam says he stayed careful not to be alone with her until a day came when he was left alone against his will.",
+      "sources": [
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Genesis 39:10:1",
+        "quote": "עד שאירע מעשה שנשאר יחידי בעל כורחו"
+       }
+      ]
+     },
+     {
+      "text": "Sforno says he entered a room without knowing that she was there.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 39:11:2",
+        "quote": "נכנס לחדר שלא ידע שהיתה היא שם"
+       }
+      ]
+     }
+    ],
+    "why": "It decides whether Joseph went into danger or was caught by surprise."
+   },
+   {
+    "title": "Why does she say 'he brought us a Hebrew' without saying who brought him?",
+    "pasuk": {
+     "text": "ראו הביא לנו איש עברי לצחק בנו",
+     "ref": "Genesis 39:14",
+     "label": "Genesis 39:14"
+    },
+    "question": "The wife of Potiphar says 'he brought us' without naming the one who brought Joseph, and calls him 'a Hebrew man'. Why speak this way?",
+    "asked_by": [
+     {
+      "name": "Rashi",
+      "ref": "Rashi on Genesis 39:14:1",
+      "era": "rishon",
+      "quote": "הרי זה לשון קצרה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi says that she means her husband.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 39:14:1",
+        "quote": "ועל בעלה אומרת כן"
+       }
+      ]
+     },
+     {
+      "text": "Ramban says the Egyptians despised Hebrews, and that she did not name her husband either out of respect, as a rebuke typical of women, or because the one who brought him was known.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 39:14:1",
+        "quote": "לא הזכירתו לכבודו או בדרך מוסר לנשים"
+       }
+      ]
+     },
+     {
+      "text": "Bekhor Shor says she was complaining against her husband, who should have taken a slave known in this land.",
+      "sources": [
+       {
+        "name": "Bekhor Shor",
+        "ref": "Bekhor Shor, Genesis 39:14:1",
+        "quote": "על בעלי אני מתרעמת שהיה לו ליקח עבד ניכר מהארץ הזאת"
+       }
+      ]
+     },
+     {
+      "text": "Or HaChaim says she made the household partners in her trouble, since Joseph was raised over them too and he was a stranger.",
+      "sources": [
+       {
+        "name": "Or HaChaim",
+        "ref": "Or HaChaim on Genesis 39:14:1",
+        "quote": "שתפתם בצרתה כי גם עליהם גדלו והוא איש נכרי"
+       }
+      ]
+     }
+    ],
+    "why": "It shows her words were chosen to turn the household against Joseph and her husband."
+   },
+   {
+    "title": "Why did Joseph leave his garment in her hand and run, and why does the verse say he 'fled and went out'?",
+    "pasuk": {
+     "text": "ויעזב בגדו בידה וינס ויצא החוצה",
+     "ref": "Genesis 39:12",
+     "label": "Genesis 39:12"
+    },
+    "question": "Why did Joseph leave the garment behind and not pull it free, and why does the verse say 'fled and went out', instead of 'fled outside'?",
+    "asked_by": [
+     {
+      "name": "Kli Yakar",
+      "ref": "Kli Yakar on Genesis 39:12:1",
+      "era": "acharon",
+      "quote": "לא נאמר וינס החוצה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Ramban says he did not want to pull it out of her hand by his great strength, out of respect for his mistress.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 39:12:1",
+        "quote": "לכבוד גברתו לא רצה להוציאו מידה בכחו הגדול ממנה"
+       }
+      ]
+     },
+     {
+      "text": "Abarbanel says he did not wait to take it from her hand so that she would not hold him and kiss him.",
+      "sources": [
+       {
+        "name": "Abarbanel",
+        "ref": "Abarbanel on Torah, Genesis 39:12:1",
+        "quote": "ולא המתין לקחת בגדו מידה כדי שלא תחזיק בו ונשקה לו"
+       }
+      ]
+     },
+     {
+      "text": "Kli Yakar says he ran only inside the house, since a man who runs in the streets of a city draws attention, and so he left by the door in the usual way.",
+      "sources": [
+       {
+        "name": "Kli Yakar",
+        "ref": "Kli Yakar on Genesis 39:12:1",
+        "quote": "על כן לא הלך במנוסה כי אם בבית עצמו"
+       }
+      ]
+     },
+     {
+      "text": "Sforno says that outside the room he left slowly, without a running motion, so that none would ask him why he was running.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 39:12:2",
+        "quote": "בהיותו חוץ מן החדר יצא לאטו בלתי תנועת נסה שלא ישאלוהו"
+       }
+      ]
+     }
+    ],
+    "why": "It shows the care Joseph took even in the moment of flight, and what that care left in her hands."
+   },
+   {
+    "title": "What does 'these things your servant did to me' mean, and when did she say it?",
+    "pasuk": {
+     "text": "כדברים האלה עשה לי עבדך",
+     "ref": "Genesis 39:19",
+     "label": "Genesis 39:19"
+    },
+    "question": "The verse repeats 'these words', and then says his master was angry. When did she say this, and what did she claim Joseph had done?",
+    "asked_by": [
+     {
+      "name": "Ramban",
+      "ref": "Ramban on Genesis 39:19:1",
+      "era": "rishon",
+      "quote": "ואני תמה כי אדוני יוסף סריס היה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi says she said it at the time of intimacy with her husband, and 'these things' means matters of intimacy.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 39:19:1",
+        "quote": "בשעת תשמיש אמרה לו כן"
+       }
+      ]
+     },
+     {
+      "text": "Bereshit Rabbah has Rabbi Abahu say it was at the time of intimacy.",
+      "sources": [
+       {
+        "name": "Bereshit Rabbah",
+        "ref": "Bereshit Rabbah 87:9",
+        "quote": "רבי אבהו אמר בשעת תשמיש"
+       }
+      ]
+     },
+     {
+      "text": "Gur Aryeh says it was not actual intimacy, since she said that he came to lie with her, and not that he did.",
+      "sources": [
+       {
+        "name": "Gur Aryeh",
+        "ref": "Gur Aryeh on Bereishit 39:19:1",
+        "quote": "לא תשמיש ממש דהא אמרה בא אלי לשכב"
+       }
+      ]
+     },
+     {
+      "text": "Ramban says that by the plain meaning, no explanation is needed, since the 'kaf' is not a comparison to another matter, and the sense is 'these words'.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 39:19:1",
+        "quote": "ועל דרך הפשט אין צורך כי אין הכ\"ף לדמיון בדבר אחר ופתרונו הדברים האלה"
+       }
+      ]
+     }
+    ],
+    "why": "It decides whether she told her husband a story of attempted force or of something already done."
+   },
+   {
+    "title": "Why did Potiphar only imprison Joseph, instead of putting him to death?",
+    "pasuk": {
+     "text": "ויקח אדני יוסף אתו ויתנהו אל בית הסהר",
+     "ref": "Genesis 39:20",
+     "label": "Genesis 39:20"
+    },
+    "question": "A slave accused of coming to violate his master's wife would seem to deserve death. Why does the verse say only that his master 'took him and put him in the prison'?",
+    "asked_by": [
+     {
+      "name": "Alshich",
+      "ref": "Alshekh on Torah, Genesis 39:20:1-3",
+      "era": "acharon",
+      "quote": "היל\"ל ויתן אדוניו את יוסף אל בית הסוהר"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Ibn Ezra says he did not kill him, since the matter was in doubt for him.",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Genesis 39:19:1",
+        "quote": "ואעפ\"י כן לא הרגו כי בספק היה הדבר אצלו"
+       }
+      ]
+     },
+     {
+      "text": "Bekhor Shor says his case did not call for death, since she had no witnesses.",
+      "sources": [
+       {
+        "name": "Bekhor Shor",
+        "ref": "Bekhor Shor, Genesis 39:20:2",
+        "quote": "כי לא היה דינו ליהרג שהרי לא היה לה עדים"
+       }
+      ]
+     },
+     {
+      "text": "Alshich says that if his master had believed her he would have pursued him to death.",
+      "sources": [
+       {
+        "name": "Alshich",
+        "ref": "Alshekh on Torah, Genesis 39:20:1-3",
+        "quote": "אם היה אדוני יוסף מאמין לדברי אשתו לא היה נותנו בבית הסוהר רק רודפו עד המיתו"
+       }
+      ]
+     },
+     {
+      "text": "Sforno says he did not believe her, and put Joseph in prison only to show that he believed her, for her honor.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 39:19:1",
+        "quote": "אבל נתנו בבית הסוהר להראות שהאמין לה לכבודה"
+       }
+      ]
+     },
+     {
+      "text": "Radak says the opposite, that Joseph stayed there because his master believed the words of his wife.",
+      "sources": [
+       {
+        "name": "Radak",
+        "ref": "Radak on Genesis 39:20:1",
+        "quote": "כי האמין לדברי אשתו"
+       }
+      ]
+     }
+    ],
+    "why": "It shows whether Potiphar believed his wife, and so how Joseph's innocence stood in his eyes."
+   }
+  ],
+  "sources_consulted": [
+   "Gur Aryeh",
+   "Siftei Chakhamim",
+   "Rashi",
+   "Ramban",
+   "Bereshit Rabbah",
+   "Kli Yakar",
+   "Chizkuni",
+   "Or HaChaim",
+   "Midrash Lekach Tov",
+   "Ibn Ezra",
+   "Rashbam",
+   "Sforno",
+   "Bekhor Shor",
+   "Abarbanel",
+   "Alshich",
+   "Radak"
+  ]
+ },
+ "hebrew": {
+  "summary": "אשת אדוניו של יוסף נושאת אליו עיניה ואומרת 'שכבה עמי'. הוא מסרב, ואומר שאדוניו לא חשך ממנו דבר מלבדה, ושיהיה זה חטא לאלהים. יום יום היא מדברת אליו והוא אינו שומע, עד שביום אחד, כשאין איש בבית, היא תופשת בבגדו, והוא עוזב את בגדו בידה ונס. היא קוראת לאנשי ביתה, מאשימה אותו לפניהם ואחר כך לפני בעלה, ואדוני יוסף נותן אותו בבית הסהר של אסירי המלך. שם ה' אתו ונותן חנו בעיני שר בית הסהר, שמוסר בידו הכל.",
+  "questions": [
+   {
+    "title": "למה נאמר גם 'לשכב אצלה' וגם 'להיות עמה'?",
+    "pasuk": {
+     "text": "ולא שמע אליה לשכב אצלה להיות עמה",
+     "ref": "Genesis 39:10",
+     "label": "בראשית לט, י"
+    },
+    "question": "כבר בפסוק ז אמרה לו 'שכבה עמי'. למה בפסוק י מתואר מה שיוסף סירב בשני ניסוחים, 'לשכב אצלה' ו'להיות עמה'? מה בדיוק ביקשה ומה בדיוק דחה?",
+    "asked_by": [
+     {
+      "name": "גור אריה",
+      "ref": "Gur Aryeh on Bereishit 39:10:2",
+      "era": "acharon",
+      "quote": "דאם לא כן להיות עמה למה לי"
+     },
+     {
+      "name": "שפתי חכמים",
+      "ref": "Siftei Chakhamim, Genesis 39:10:1",
+      "era": "acharon",
+      "quote": "מאי זה דקאמר להיות עמה לעה\"ב על מה יענש"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י מפרש 'לשכב אצלה' אפילו בלא תשמיש.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 39:10:1",
+        "quote": "אפילו בלא תשמיש"
+       }
+      ]
+     },
+     {
+      "text": "הרמב\"ן, בעקבות אבן עזרא, מפרש שאפשר שהכוונה לשכב לידה, כל אחד בבגדו, או רק להיות עמה לשיחה, כי לא מצאנו 'אצלה' על המשגל עצמו.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 39:10:1",
+        "quote": "אפילו שישכב אצלה בסמוך היא בבגדה והוא בבגדו"
+       }
+      ]
+     },
+     {
+      "text": "בראשית רבה מחלק בין העולמות: לא שמע לשכב אצלה בעולם הזה, ולכן לא יהיה עמה בגיהנם לעולם הבא.",
+      "sources": [
+       {
+        "name": "בראשית רבה",
+        "ref": "Bereshit Rabbah 87:6",
+        "quote": "לשכב אצלה בעולם הזה. להיות עמה שיהיה עמה בגיהנם לעתיד לבוא"
+       }
+      ]
+     },
+     {
+      "text": "הכלי יקר מבין את הפסוק כרצף: קודם ביקשה את המעשה עצמו, ואחר כך ביקשה לפחות שישכב אצלה בלא תשמיש, וגם זאת סירב.",
+      "sources": [
+       {
+        "name": "כלי יקר",
+        "ref": "Kli Yakar on Genesis 39:10:1",
+        "quote": "ואחר כך בקשה לפחות לשכב אצלה בלא תשמיש"
+       }
+      ]
+     }
+    ],
+    "why": "רואים עד כמה התרחק יוסף: לא רק מן החטא, אלא גם מן הקִרבה אליו."
+   },
+   {
+    "title": "למה מוסיף יוסף 'וחטאתי לאלהים' אחרי הטענה על בגידה באדוניו?",
+    "pasuk": {
+     "text": "ואיך אעשה הרעה הגדולה הזאת וחטאתי לאלהים",
+     "ref": "Genesis 39:9",
+     "label": "בראשית לט, ט"
+    },
+    "question": "יוסף טוען קודם מצד אמון אדוניו, ואחר כך אומר 'וחטאתי לאלהים'. למה שני שלבים, ומהו החטא לאלהים שהוא מתכוון אליו?",
+    "asked_by": [
+     {
+      "name": "רמב\"ן",
+      "ref": "Ramban on Genesis 39:9:1",
+      "era": "rishon",
+      "quote": "רק בעבור חסרון דעת הנשים הקדים אליה כי הדבר בגידה באדוניו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י אומר שהחטא לאלהים הוא העריות, שבני נח נצטוו עליהן.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 39:9:1",
+        "quote": "בני נח נצטוו על העריות"
+       }
+      ]
+     },
+     {
+      "text": "הרמב\"ן מסכים, ומוסיף שגם הבגידה עצמה היא חטא לפני אלהים.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 39:9:1",
+        "quote": "ויתכן לפרש עוד וחטאתי לאלהים בבגידה הזאת"
+       }
+      ]
+     },
+     {
+      "text": "החזקוני אומר שאפילו יסתר הדבר מן הבריות, אי אפשר שיסתר מלפני הקב\"ה.",
+      "sources": [
+       {
+        "name": "חזקוני",
+        "ref": "Chizkuni, Genesis 39:9:1",
+        "quote": "אפילו יסתר הדבר מן הבריות אי אפשר שיסתר מלפני"
+       }
+      ]
+     },
+     {
+      "text": "אור החיים אומר שאין לה לטעון שיסתיר הדבר, כי ממנו יתברך לא יסתר דבר.",
+      "sources": [
+       {
+        "name": "אור החיים",
+        "ref": "Or HaChaim on Genesis 39:9:4",
+        "quote": "והוא שעשאני במצב זה וממנו לא יסתר דבר"
+       }
+      ]
+     },
+     {
+      "text": "מדרש לקח טוב מביא שאמרה לו 'אינו רואה אותך', והוא ענה לה 'גדול ה' ומהולל מאוד'.",
+      "sources": [
+       {
+        "name": "מדרש לקח טוב",
+        "ref": "Midrash Lekach Tov, Genesis 39:9:1",
+        "quote": "מתיירא אני מאדון העולם"
+       }
+      ]
+     }
+    ],
+    "why": "רואים שיוסף דיבר קודם בטעם שהיא יכולה לקבל, ואחר כך בחובתו לאלהים."
+   },
+   {
+    "title": "מהי 'מלאכתו' שבאה לעשות יוסף, ולמה לא היה איש בבית?",
+    "pasuk": {
+     "text": "ויהי כהיום הזה ויבא הביתה לעשות מלאכתו",
+     "ref": "Genesis 39:11",
+     "label": "בראשית לט, יא"
+    },
+    "question": "אחרי שסירב לה זמן רב, למה נכנס יוסף לבית כשאין שם איש, ומהי 'מלאכתו'? האם עבודה ממש, או דבר אחר?",
+    "asked_by": [
+     {
+      "name": "רש\"י",
+      "ref": "Rashi on Genesis 39:11:2",
+      "era": "rishon",
+      "quote": "רב ושמואל חד אמר מלאכתו ממש וחד אמר לעשות צרכיו עמה"
+     },
+     {
+      "name": "שפתי חכמים",
+      "ref": "Siftei Chakhamim, Genesis 39:11:1",
+      "era": "acharon",
+      "quote": "מדכתיב ויבא הבית שהוא מלשון ביאה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י, על פי התנחומא, אומר שהיה יום איד שלהם, שהלכו כולם לבית עבודה זרה, והיא אמרה שהיא חולה.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 39:11:1",
+        "quote": "יום איד שלהם שהלכו כלם לבית"
+       }
+      ]
+     },
+     {
+      "text": "החזקוני מביא שהיה יום גאות הנילוס, שהלכו כולם לראות, ולקח טוב אומר כך.",
+      "sources": [
+       {
+        "name": "חזקוני",
+        "ref": "Chizkuni, Genesis 39:11:1",
+        "quote": "יום מבול נילוס היה והלכו כולם לראות"
+       },
+       {
+        "name": "מדרש לקח טוב",
+        "ref": "Midrash Lekach Tov, Genesis 39:11:1",
+        "quote": "יום ניבול של נילוס היה והיו הכל הולכים לראות"
+       }
+      ]
+     },
+     {
+      "text": "החזקוני אומר גם שהיה עבודה ממש, כי אין דרך לשמש ביום.",
+      "sources": [
+       {
+        "name": "חזקוני",
+        "ref": "Chizkuni, Genesis 39:11:1",
+        "quote": "שלא נתכוין אלא לעשות מלאכתו ממש"
+       }
+      ]
+     },
+     {
+      "text": "אבן עזרא אומר שהיא מלאכת הבית או הממון, כי פקיד היה על הכל.",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Genesis 39:11:2",
+        "quote": "מלאכת הבית או הממון כי פקיד היה על הכל"
+       }
+      ]
+     },
+     {
+      "text": "הרשב\"ם אומר שנזהר מלהתייחד עמה עד שנשאר יחידי בעל כורחו.",
+      "sources": [
+       {
+        "name": "רשב\"ם",
+        "ref": "Rashbam on Genesis 39:10:1",
+        "quote": "עד שאירע מעשה שנשאר יחידי בעל כורחו"
+       }
+      ]
+     },
+     {
+      "text": "הספורנו אומר שנכנס לחדר בלי לדעת שהיא שם.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 39:11:2",
+        "quote": "נכנס לחדר שלא ידע שהיתה היא שם"
+       }
+      ]
+     }
+    ],
+    "why": "זה קובע אם יוסף נכנס לסכנה מדעת או שנקלע אליה במפתיע."
+   },
+   {
+    "title": "למה אומרת 'הביא לנו' בלי לומר מי הביאו?",
+    "pasuk": {
+     "text": "ראו הביא לנו איש עברי לצחק בנו",
+     "ref": "Genesis 39:14",
+     "label": "בראשית לט, יד"
+    },
+    "question": "אשת פוטיפר אומרת 'הביא לנו' ואינה מזכירה מי הביא את יוסף, וקוראת לו 'איש עברי'. למה מדברת כך?",
+    "asked_by": [
+     {
+      "name": "רש\"י",
+      "ref": "Rashi on Genesis 39:14:1",
+      "era": "rishon",
+      "quote": "הרי זה לשון קצרה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י אומר שהיא מתכוונת לבעלה.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 39:14:1",
+        "quote": "ועל בעלה אומרת כן"
+       }
+      ]
+     },
+     {
+      "text": "הרמב\"ן אומר שהמצרים שונאים את העברים, ושלא הזכירה את בעלה או מפני כבודו, או בדרך תוכחה של נשים, או מפני שהמביא ידוע.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 39:14:1",
+        "quote": "לא הזכירתו לכבודו או בדרך מוסר לנשים"
+       }
+      ]
+     },
+     {
+      "text": "בכור שור אומר שהתרעמה על בעלה, שהיה לו לקחת עבד ניכר מן הארץ הזאת.",
+      "sources": [
+       {
+        "name": "בכור שור",
+        "ref": "Bekhor Shor, Genesis 39:14:1",
+        "quote": "על בעלי אני מתרעמת שהיה לו ליקח עבד ניכר מהארץ הזאת"
+       }
+      ]
+     },
+     {
+      "text": "אור החיים אומר שהשתפה את אנשי הבית בצרתה, כי גם עליהם גדלו, והוא איש נכרי.",
+      "sources": [
+       {
+        "name": "אור החיים",
+        "ref": "Or HaChaim on Genesis 39:14:1",
+        "quote": "שתפתם בצרתה כי גם עליהם גדלו והוא איש נכרי"
+       }
+      ]
+     }
+    ],
+    "why": "רואים שדבריה נבחרו כדי להסית את אנשי הבית נגד יוסף ונגד בעלה."
+   },
+   {
+    "title": "למה עזב יוסף את בגדו בידה ונס, ולמה כתוב 'וינס ויצא החוצה'?",
+    "pasuk": {
+     "text": "ויעזב בגדו בידה וינס ויצא החוצה",
+     "ref": "Genesis 39:12",
+     "label": "בראשית לט, יב"
+    },
+    "question": "למה עזב יוסף את הבגד ולא משך אותו מידה, ולמה כתוב 'וינס ויצא החוצה' ולא 'וינס החוצה'?",
+    "asked_by": [
+     {
+      "name": "כלי יקר",
+      "ref": "Kli Yakar on Genesis 39:12:1",
+      "era": "acharon",
+      "quote": "לא נאמר וינס החוצה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הרמב\"ן אומר שלא רצה להוציאו מידה בכוחו הגדול, מפני כבוד גברתו.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 39:12:1",
+        "quote": "לכבוד גברתו לא רצה להוציאו מידה בכחו הגדול ממנה"
+       }
+      ]
+     },
+     {
+      "text": "האברבנאל אומר שלא המתין לקחת את הבגד מידה, כדי שלא תחזיק בו ותנשק אותו.",
+      "sources": [
+       {
+        "name": "אברבנאל",
+        "ref": "Abarbanel on Torah, Genesis 39:12:1",
+        "quote": "ולא המתין לקחת בגדו מידה כדי שלא תחזיק בו ונשקה לו"
+       }
+      ]
+     },
+     {
+      "text": "הכלי יקר אומר שנס רק בתוך הבית, כי ההולך במרוצה ברחובות העיר מושך תשומת לב, ולכן יצא בפתח כדרכו.",
+      "sources": [
+       {
+        "name": "כלי יקר",
+        "ref": "Kli Yakar on Genesis 39:12:1",
+        "quote": "על כן לא הלך במנוסה כי אם בבית עצמו"
+       }
+      ]
+     },
+     {
+      "text": "הספורנו אומר שמחוץ לחדר יצא לאט בלי תנועת בריחה, כדי שלא ישאלו אותו למה הוא רץ.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 39:12:2",
+        "quote": "בהיותו חוץ מן החדר יצא לאטו בלתי תנועת נסה שלא ישאלוהו"
+       }
+      ]
+     }
+    ],
+    "why": "רואים את הזהירות של יוסף גם ברגע הבריחה, ומה שהזהירות הזאת השאירה בידיה."
+   },
+   {
+    "title": "מה פירוש 'כדברים האלה עשה לי עבדך', ומתי אמרה זאת?",
+    "pasuk": {
+     "text": "כדברים האלה עשה לי עבדך",
+     "ref": "Genesis 39:19",
+     "label": "בראשית לט, יט"
+    },
+    "question": "הפסוק חוזר על 'הדברים האלה', ואחר כך כתוב שאדוניו חרה אפו. מתי אמרה זאת, ומה טענה שיוסף עשה?",
+    "asked_by": [
+     {
+      "name": "רמב\"ן",
+      "ref": "Ramban on Genesis 39:19:1",
+      "era": "rishon",
+      "quote": "ואני תמה כי אדוני יוסף סריס היה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י אומר שאמרה לו כן בשעת תשמיש, ו'כדברים האלה' הם עניני תשמיש.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 39:19:1",
+        "quote": "בשעת תשמיש אמרה לו כן"
+       }
+      ]
+     },
+     {
+      "text": "בראשית רבה מביא את רבי אבהו שאמר בשעת תשמיש.",
+      "sources": [
+       {
+        "name": "בראשית רבה",
+        "ref": "Bereshit Rabbah 87:9",
+        "quote": "רבי אבהו אמר בשעת תשמיש"
+       }
+      ]
+     },
+     {
+      "text": "הגור אריה אומר שלא תשמיש ממש, כי אמרה 'בא אלי לשכב' ולא שבא עליה.",
+      "sources": [
+       {
+        "name": "גור אריה",
+        "ref": "Gur Aryeh on Bereishit 39:19:1",
+        "quote": "לא תשמיש ממש דהא אמרה בא אלי לשכב"
+       }
+      ]
+     },
+     {
+      "text": "הרמב\"ן אומר שעל דרך הפשט אין צורך בכך, כי הכ\"ף אינה לדמיון בדבר אחר, ופירושו 'הדברים האלה'.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 39:19:1",
+        "quote": "ועל דרך הפשט אין צורך כי אין הכ\"ף לדמיון בדבר אחר ופתרונו הדברים האלה"
+       }
+      ]
+     }
+    ],
+    "why": "זה קובע אם סיפרה לבעלה על ניסיון אונס או על מעשה שכבר נעשה."
+   },
+   {
+    "title": "למה רק כלא פוטיפר את יוסף ולא הרג אותו?",
+    "pasuk": {
+     "text": "ויקח אדני יוסף אתו ויתנהו אל בית הסהר",
+     "ref": "Genesis 39:20",
+     "label": "בראשית לט, כ"
+    },
+    "question": "עבד שבא לאנוס את אשת אדוניו ראוי למיתה. למה הפסוק אומר רק שאדוניו 'לקח אותו ויתנהו אל בית הסהר'?",
+    "asked_by": [
+     {
+      "name": "אלשיך",
+      "ref": "Alshekh on Torah, Genesis 39:20:1-3",
+      "era": "acharon",
+      "quote": "היל\"ל ויתן אדוניו את יוסף אל בית הסוהר"
+     }
+    ],
+    "answers": [
+     {
+      "text": "אבן עזרא אומר שלא הרגו כי בספק היה הדבר אצלו.",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Genesis 39:19:1",
+        "quote": "ואעפ\"י כן לא הרגו כי בספק היה הדבר אצלו"
+       }
+      ]
+     },
+     {
+      "text": "בכור שור אומר שלא היה דינו ליהרג, שהרי לא היו לה עדים.",
+      "sources": [
+       {
+        "name": "בכור שור",
+        "ref": "Bekhor Shor, Genesis 39:20:2",
+        "quote": "כי לא היה דינו ליהרג שהרי לא היה לה עדים"
+       }
+      ]
+     },
+     {
+      "text": "האלשיך אומר שאילו האמין אדוניו לדברי אשתו לא היה נותנו בבית הסוהר אלא רודפו עד המיתה.",
+      "sources": [
+       {
+        "name": "אלשיך",
+        "ref": "Alshekh on Torah, Genesis 39:20:1-3",
+        "quote": "אם היה אדוני יוסף מאמין לדברי אשתו לא היה נותנו בבית הסוהר רק רודפו עד המיתו"
+       }
+      ]
+     },
+     {
+      "text": "הספורנו אומר שלא האמין לה, ונתנו בבית הסוהר רק כדי להראות שהאמין לה, לכבודה.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 39:19:1",
+        "quote": "אבל נתנו בבית הסוהר להראות שהאמין לה לכבודה"
+       }
+      ]
+     },
+     {
+      "text": "הרד\"ק אומר להפך, שיוסף נשאר שם כי אדוניו האמין לדברי אשתו.",
+      "sources": [
+       {
+        "name": "רד\"ק",
+        "ref": "Radak on Genesis 39:20:1",
+        "quote": "כי האמין לדברי אשתו"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה אם פוטיפר האמין לאשתו, ואיך נראתה חפותו של יוסף בעיניו."
+   }
+  ],
+  "sources_consulted": [
+   "גור אריה",
+   "שפתי חכמים",
+   "רש\"י",
+   "רמב\"ן",
+   "בראשית רבה",
+   "כלי יקר",
+   "חזקוני",
+   "אור החיים",
+   "מדרש לקח טוב",
+   "אבן עזרא",
+   "רשב\"ם",
+   "ספורנו",
+   "בכור שור",
+   "אברבנאל",
+   "אלשיך",
+   "רד\"ק"
+  ]
+ }
+}
