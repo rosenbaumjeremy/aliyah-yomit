@@ -1,0 +1,1030 @@
+{
+ "date": "2026-12-04",
+ "reading": {
+  "en": "Vayeshev",
+  "he": "וישב",
+  "ref": "Genesis 37:1-40:23",
+  "slugs": [
+   "vayeshev"
+  ]
+ },
+ "aliyah": 7,
+ "aliyah_name": {
+  "en": "Shevi'i",
+  "he": "שביעי"
+ },
+ "range": "Genesis 40:1-40:23",
+ "maftir": "Numbers 7:1-7:17",
+ "hebrew_date": {
+  "hebrew": "כ״ד בכסלו תשפ״ז",
+  "english": "24 Kislev 5787"
+ },
+ "english": {
+  "summary": "Pharaoh's chief cupbearer and chief baker offend him and are placed in the prison where Joseph is held; Joseph is put in charge of them. One night each has a dream. Joseph notices their gloom, says that interpretations belong to God, and hears them out. The cupbearer's three vine branches mean he will be restored in three days; the baker's three baskets mean he will be hanged in three days. Joseph asks the cupbearer to remember him to Pharaoh. Both predictions come true on Pharaoh's birthday, but the cupbearer forgets Joseph.",
+  "questions": [
+   {
+    "title": "Why does the verse call them 'cupbearer' and 'baker' in one place and 'chief cupbearer' and 'chief baker' in another?",
+    "pasuk": {
+     "text": "חטאו משקה מלך מצרים והאפה לאדוניהם",
+     "ref": "Genesis 40:1",
+     "label": "Genesis 40:1"
+    },
+    "question": "Verse 1 says the cupbearer and the baker sinned. Verse 2 says Pharaoh was angry at the chief cupbearer and the chief baker. Who actually sinned, the officers or the servants beneath them, and why does the Torah switch titles?",
+    "asked_by": [
+     {
+      "name": "Malbim",
+      "ref": "Malbim on Genesis 40:1:1-2",
+      "era": "acharon",
+      "quote": "למה פעמים אומר משקה ואופה ופעמים אומר שר המשקים ושר האופים"
+     },
+     {
+      "name": "Abarbanel",
+      "ref": "Abarbanel on Torah, Genesis 40:1",
+      "era": "acharon",
+      "quote": "ולא אמר כאן שר המשקים ולא שר האופים אלא משקה ואופה"
+     },
+     {
+      "name": "Shadal",
+      "ref": "Shadal on Genesis 40:1:1",
+      "era": "acharon",
+      "quote": "פעמים שהוא קורא אותם שר המשקים ושר האופים ופעמים המשקה והאופה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Abarbanel says the junior servants sinned, but Pharaoh's anger fell on the chief officers who had placed them there.",
+      "sources": [
+       {
+        "name": "Abarbanel",
+        "ref": "Abarbanel on Torah, Genesis 40:1",
+        "quote": "אבל קצף על השרים שהניחו אותם במקומם לעבוד"
+       }
+      ]
+     },
+     {
+      "text": "Kli Yakar brings the view that the sin was the servants', yet the main anger was on the officers who seated ordinary men in such posts; Sforno likewise calls them servants of the chiefs.",
+      "sources": [
+       {
+        "name": "Kli Yakar",
+        "ref": "Kli Yakar on Genesis 40:1:1",
+        "quote": "היה עקר הקצף על השרים שהושיבו הדיוטים"
+       },
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 40:1:1",
+        "quote": "עבדי שר המשקים ועבדי שר האופים"
+       }
+      ]
+     },
+     {
+      "text": "Shadal argues the opposite: the dreams show the two men were themselves the cupbearer and baker, so they sinned personally.",
+      "sources": [
+       {
+        "name": "Shadal",
+        "ref": "Shadal on Genesis 40:1:1",
+        "quote": "כי הם עצמם חטאו"
+       }
+      ]
+     }
+    ],
+    "why": "It decides whether the prisoners beside Joseph were guilty men or officers held answerable for others."
+   },
+   {
+    "title": "What does 'each man his dream, each according to its interpretation' mean?",
+    "pasuk": {
+     "text": "ויחלמו חלום שניהם איש חלומו",
+     "ref": "Genesis 40:5",
+     "label": "Genesis 40:5"
+    },
+    "question": "Each man had his own dream, yet the verse says 'they dreamed a dream, both of them'. And what does 'according to its interpretation' add?",
+    "asked_by": [
+     {
+      "name": "Malbim",
+      "ref": "Malbim on Genesis 40:1:1-2",
+      "era": "acharon",
+      "quote": "איש חלומו איש כפתרון חלומו המשקה והאופה הוא לשון מסורס ובלתי מדויק"
+     },
+     {
+      "name": "Ramban",
+      "ref": "Ramban on Genesis 40:5:1",
+      "era": "rishon",
+      "quote": "ומה טעם שיאמר שר המשקים לפרעה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi's midrash: each one dreamed his own dream and also the interpretation of his fellow's; Or HaChaim uses this to explain why both looked troubled.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 40:5:1",
+        "quote": "שחלם את חלומו ופתרון חברו"
+       },
+       {
+        "name": "Or HaChaim",
+        "ref": "Or HaChaim on Genesis 40:6:1",
+        "quote": "שכל אחד חלם גם פתרון חלום חברו"
+       }
+      ]
+     },
+     {
+      "text": "Ramban, citing Ibn Ezra, takes it simply: each saw in his dream exactly what would happen to him, which marked it as a true dream.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 40:5:1",
+        "quote": "שראה כל אחד בחלומו מה שהיה פתרון חלומו"
+       }
+      ]
+     }
+    ],
+    "why": "It tells us how much of the future the dreams already showed before Joseph spoke."
+   },
+   {
+    "title": "Why does the verse stress that they were 'with him in custody in his master's house'?",
+    "pasuk": {
+     "text": "וישאל את סריסי פרעה אשר אתו במשמר בית אדניו",
+     "ref": "Genesis 40:7",
+     "label": "Genesis 40:7"
+    },
+    "question": "It would have been enough to say 'he asked them'. What do the extra words teach, and how could a slave ask two great officers about their faces?",
+    "asked_by": [
+     {
+      "name": "Or HaChaim",
+      "ref": "Or HaChaim on Genesis 40:7:1",
+      "era": "acharon",
+      "quote": "צריך לדעת למה הצרך לומר אשר אתו במשמר"
+     },
+     {
+      "name": "Ramban",
+      "ref": "Ramban on Genesis 40:7:1",
+      "era": "rishon",
+      "quote": "היה ראוי שיאמר הכתוב וישאל אותם לאמר"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Ramban: the Torah lengthened the verse to praise Joseph, a young slave who dared question two great officers.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 40:7:1",
+        "quote": "כי רצה לספר בשבח יוסף"
+       }
+      ]
+     },
+     {
+      "text": "Sforno: Joseph could ask only because the master had assigned them to him.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 40:7:1",
+        "quote": "בשביל שהפקיד אותם אדוניו בידו"
+       }
+      ]
+     },
+     {
+      "text": "Or HaChaim: being in custody together, he sensed their gloom concerned him, and levelled the ranks among prisoners.",
+      "sources": [
+       {
+        "name": "Or HaChaim",
+        "ref": "Or HaChaim on Genesis 40:7:2",
+        "quote": "כי להיותם עמו במשמר חש כי זעפם עמו הוא"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Lekach Tov: it is the way of a wise man to ask the one beside him.",
+      "sources": [
+       {
+        "name": "Midrash Lekach Tov",
+        "ref": "Midrash Lekach Tov, Genesis 40:7:1",
+        "quote": "שכן דרך החכם לשאול לאשר עמו"
+       }
+      ]
+     }
+    ],
+    "why": "It teaches the character of Joseph even in prison."
+   },
+   {
+    "title": "How did Joseph know the three branches meant three days and not three years?",
+    "pasuk": {
+     "text": "שלשת השרגים שלשת ימים הם",
+     "ref": "Genesis 40:12",
+     "label": "Genesis 40:12"
+    },
+    "question": "A dream uses images. What told Joseph that the three branches stood for days, not weeks, months or years?",
+    "asked_by": [
+     {
+      "name": "Gur Aryeh",
+      "ref": "Gur Aryeh on Bereishit 40:12:1",
+      "era": "acharon",
+      "quote": "ואם תאמר ומנא ידע כי הם ג' ימים"
+     },
+     {
+      "name": "Malbim",
+      "ref": "Malbim on Genesis 40:1:1-2",
+      "era": "acharon",
+      "quote": "איך הכיר יוסף מן חלומותיהם ששר המשקים יושב על כנו ושר האופים יתלה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi says only that the branches are a sign for three days, and notes that the Aggadah says much more.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 40:12:1",
+        "quote": "סימן הם לך לשלשת ימים"
+       }
+      ]
+     },
+     {
+      "text": "Gur Aryeh reasons: three years would have been three vines, since a year has no link to another year; one vine with three branches matches one year with three days.",
+      "sources": [
+       {
+        "name": "Gur Aryeh",
+        "ref": "Gur Aryeh on Bereishit 40:12:1",
+        "quote": "כי אם היו ג' שנים היו ג' גפנים"
+       }
+      ]
+     }
+    ],
+    "why": "It shows interpretation as reasoning about the dream's own images, not guesswork."
+   },
+   {
+    "title": "Why does Joseph say 'if you remember me with you', and was it wrong to ask?",
+    "pasuk": {
+     "text": "כי אם זכרתני אתך כאשר ייטב לך ועשית נא עמדי חסד",
+     "ref": "Genesis 40:14",
+     "label": "Genesis 40:14"
+    },
+    "question": "The wording is odd: 'zekhartani' in the past tense, and the extra word 'itkha'. What does Joseph mean, and what was the fault in turning to the cupbearer?",
+    "asked_by": [
+     {
+      "name": "HaKtav VeHaKabalah",
+      "ref": "HaKtav VeHaKabalah, Genesis 40:14:1",
+      "era": "acharon",
+      "quote": "היה ראוי לומר תזכרני, לא זכרתני לשון עבר"
+     },
+     {
+      "name": "Alshich",
+      "ref": "Alshekh on Torah, Genesis 40:14:1",
+      "era": "acharon",
+      "quote": "עוד יתכן בשום לב אל ייתור אומרו אתך"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: since your fortune will be good as I interpreted, remember me.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 40:14:1",
+        "quote": "מאחר שייטב לך כפתרוני"
+       }
+      ]
+     },
+     {
+      "text": "Ramban: 'with you' means remember me in your heart as if I were with you.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 40:14:1",
+        "quote": "שתזכרני בלבך כאלו אני עמך"
+       }
+      ]
+     },
+     {
+      "text": "HaKtav VeHaKabalah: Joseph meant that he too had been 'remembered' within the dream, since the vine hints at him.",
+      "sources": [
+       {
+        "name": "HaKtav VeHaKabalah",
+        "ref": "HaKtav VeHaKabalah, Genesis 40:14:1",
+        "quote": "הוא כאלו אמר גם אנכי יוסף הוזכרתי אתך"
+       }
+      ]
+     },
+     {
+      "text": "Or HaChaim: Joseph's error was thinking his rise would come by the cupbearer's will, when God would bring it about against his will.",
+      "sources": [
+       {
+        "name": "Or HaChaim",
+        "ref": "Or HaChaim on Genesis 40:14:2",
+        "quote": "כי טעה בחשבו כי מרצונו של שר המשקים תהיה מעלת יוסף"
+       }
+      ]
+     }
+    ],
+    "why": "It touches how far a righteous person may rely on natural means."
+   },
+   {
+    "title": "Why does Joseph say 'I was stolen, stolen' and mention the land of the Hebrews?",
+    "pasuk": {
+     "text": "כי גנב גנבתי מארץ העברים",
+     "ref": "Genesis 40:15",
+     "label": "Genesis 40:15"
+    },
+    "question": "Why the doubled language 'ganov gunavti', and why tell the cupbearer this at all in the middle of an interpretation?",
+    "asked_by": [
+     {
+      "name": "Or HaChaim",
+      "ref": "Or HaChaim on Genesis 40:15:1",
+      "era": "acharon",
+      "quote": "טעם כפל גנב"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Or HaChaim: two thefts were done to him, of his body and of the buyers' understanding, who thought he was a slave.",
+      "sources": [
+       {
+        "name": "Or HaChaim",
+        "ref": "Or HaChaim on Genesis 40:15:1",
+        "quote": "שני גנבות נעשו בו"
+       }
+      ]
+     },
+     {
+      "text": "Haamek Davar: he explained that his being owned was unjust, so the cupbearer would not think the request too much.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Genesis 40:15:1",
+        "quote": "הסביר לו שלא יהיה בעיניו בקשה זו לעולה בשנים"
+       }
+      ]
+     },
+     {
+      "text": "Ramban explains 'the land of the Hebrews' as Hebron, where the Avot lived, and why Joseph said he was a Hebrew.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 40:15:1",
+        "quote": "מארץ חברון אשר גרו שם אברהם יצחק ויעקב"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how Joseph presents his innocence and his identity in two lines."
+   },
+   {
+    "title": "What did each of them do, and why was the baker hanged while the cupbearer was restored?",
+    "pasuk": {
+     "text": "ואת שר האפים תלה כאשר פתר להם יוסף",
+     "ref": "Genesis 40:22",
+     "label": "Genesis 40:22"
+    },
+    "question": "Rashi, following Chazal, says one found a fly in his cup and the other a stone in his bread. If both erred, why was one hanged and the other pardoned?",
+    "asked_by": [
+     {
+      "name": "Gur Aryeh",
+      "ref": "Gur Aryeh on Bereishit 40:1:2",
+      "era": "acharon",
+      "quote": "למה תלה שר האופים"
+     },
+     {
+      "name": "Malbim",
+      "ref": "Malbim on Genesis 40:2:1",
+      "era": "acharon",
+      "quote": "לפי עומק הדין היה ראוי ששר האופים יצא חפשי ושר המשקים יתלה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi, with Bereshit Rabbah: one found a fly in his cup, the other a stone in his bread.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 40:1:2",
+        "quote": "וזה נמצא צרור בגלוסקין שלו"
+       },
+       {
+        "name": "Bereshit Rabbah",
+        "ref": "Bereshit Rabbah 88:2",
+        "quote": "זבוב נמצא בתוך פילי פוטירין שלו"
+       }
+      ]
+     },
+     {
+      "text": "Gur Aryeh: a fly can fall in by accident, but a stone in the flour must have been there from the start, so the baker was negligent.",
+      "sources": [
+       {
+        "name": "Gur Aryeh",
+        "ref": "Gur Aryeh on Bereishit 40:1:2",
+        "quote": "אבל הצרור בודאי היה שם בקמח או בכלי מתחלה"
+       }
+      ]
+     },
+     {
+      "text": "Malbim: as the officers answerable to Pharaoh, the cupbearer personally erred, since he could have checked the cup, while the baker's officer was only a guarantor; so by strict law the outcome should have been reversed, which is what made Joseph's reading remarkable.",
+      "sources": [
+       {
+        "name": "Malbim",
+        "ref": "Malbim on Genesis 40:2:1",
+        "quote": "אבל שר המשקים חטא בעצמו שהלא היה יכול לראות את היין בכוס"
+       }
+      ]
+     }
+    ],
+    "why": "It shows the outcome did not follow ordinary justice, which is what marked Joseph's interpretation as true."
+   },
+   {
+    "title": "Why does the verse say 'did not remember' and also 'forgot him', and why two more years?",
+    "pasuk": {
+     "text": "ולא זכר שר המשקים את יוסף וישכחהו",
+     "ref": "Genesis 40:23",
+     "label": "Genesis 40:23"
+    },
+    "question": "Both phrases say the same thing. Why repeat it, and why was Joseph kept two years longer?",
+    "asked_by": [
+     {
+      "name": "Gur Aryeh",
+      "ref": "Gur Aryeh on Bereishit 40:23:1",
+      "era": "acharon",
+      "quote": "מאי נפקא מיניה דכתב"
+     },
+     {
+      "name": "Midrash Lekach Tov",
+      "ref": "Midrash Lekach Tov, Genesis 40:23:1",
+      "era": "chazal",
+      "quote": "שמא תאמר מרצונו לא זכר"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: because Joseph relied on him to remember, he had to stay imprisoned two years.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 40:23:2",
+        "quote": "מפני שתלה בו יוסף לזכרו"
+       }
+      ]
+     },
+     {
+      "text": "Bereshit Rabbah: because he said 'remember me' and 'mention me', two years were added.",
+      "sources": [
+       {
+        "name": "Bereshit Rabbah",
+        "ref": "Bereshit Rabbah 89:3",
+        "quote": "נתוסף לו שתי שנים"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Lekach Tov: 'forgot' means he forgot against his will; each day he made resolutions to remember and an angel undid them.",
+      "sources": [
+       {
+        "name": "Midrash Lekach Tov",
+        "ref": "Midrash Lekach Tov, Genesis 40:23:1",
+        "quote": "מלמד שבכל יום ויום היה מתנה תנאים לזוכרו"
+       }
+      ]
+     },
+     {
+      "text": "Gur Aryeh: a year of hoping and a year as punishment matching it.",
+      "sources": [
+       {
+        "name": "Gur Aryeh",
+        "ref": "Gur Aryeh on Bereishit 40:23:1",
+        "quote": "שנה שהיה מצפה לו, ושנה שנענש כנגדו"
+       }
+      ]
+     },
+     {
+      "text": "Or HaChaim: the cupbearer forgot, but the Holy One did not forget Joseph.",
+      "sources": [
+       {
+        "name": "Or HaChaim",
+        "ref": "Or HaChaim on Genesis 40:23:2",
+        "quote": "אבל הקדוש ברוך הוא לא שכחו"
+       }
+      ]
+     }
+    ],
+    "why": "It links Joseph's wait to trust in God rather than in people."
+   }
+  ],
+  "sources_consulted": [
+   "Malbim",
+   "Abarbanel",
+   "Shadal",
+   "Kli Yakar",
+   "Sforno",
+   "Ramban",
+   "Rashi",
+   "Or HaChaim",
+   "Midrash Lekach Tov",
+   "Gur Aryeh",
+   "HaKtav VeHaKabalah",
+   "Alshich",
+   "Haamek Davar",
+   "Bereshit Rabbah"
+  ]
+ },
+ "hebrew": {
+  "summary": "שר המשקים ושר האופים של פרעה חוטאים ונתונים במשמר בבית הסוהר שבו יוסף אסור, ויוסף מופקד עליהם. בלילה אחד חולם כל אחד חלום. יוסף מבחין בעצבותם, אומר שהפתרונות לאלהים, ושומע אותם. שלושת שריגי הגפן של שר המשקים פירושם שבעוד שלושה ימים יושב על כנו, ושלושת הסלים של שר האופים פירושם שבעוד שלושה ימים ייתלה. יוסף מבקש משר המשקים שיזכירו לפרעה. שני הפתרונות מתקיימים ביום הולדת פרעה, אך שר המשקים שוכח את יוסף.",
+  "questions": [
+   {
+    "title": "למה הפסוק קורא להם פעם 'משקה' ו'אופה' ופעם 'שר המשקים' ו'שר האופים'?",
+    "pasuk": {
+     "text": "חטאו משקה מלך מצרים והאפה לאדוניהם",
+     "ref": "Genesis 40:1",
+     "label": "בראשית מ, א"
+    },
+    "question": "בפסוק א נאמר שהמשקה והאופה חטאו, ובפסוק ב שפרעה קצף על שר המשקים ועל שר האופים. מי חטא בפועל, השרים או המשרתים שתחתם, ולמה התורה מחליפה את הכינויים?",
+    "asked_by": [
+     {
+      "name": "מלבי\"ם",
+      "ref": "Malbim on Genesis 40:1:1-2",
+      "era": "acharon",
+      "quote": "למה פעמים אומר משקה ואופה ופעמים אומר שר המשקים ושר האופים"
+     },
+     {
+      "name": "אברבנאל",
+      "ref": "Abarbanel on Torah, Genesis 40:1",
+      "era": "acharon",
+      "quote": "ולא אמר כאן שר המשקים ולא שר האופים אלא משקה ואופה"
+     },
+     {
+      "name": "שד\"ל",
+      "ref": "Shadal on Genesis 40:1:1",
+      "era": "acharon",
+      "quote": "פעמים שהוא קורא אותם שר המשקים ושר האופים ופעמים המשקה והאופה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "האברבנאל אומר שהמשרתים הקטנים חטאו, אך פרעה קצף על השרים שהעמידו אותם במקומם.",
+      "sources": [
+       {
+        "name": "אברבנאל",
+        "ref": "Abarbanel on Torah, Genesis 40:1",
+        "quote": "אבל קצף על השרים שהניחו אותם במקומם לעבוד"
+       }
+      ]
+     },
+     {
+      "text": "הכלי יקר מביא שהחטא היה של המשרתים, ועיקר הקצף על השרים שהושיבו הדיוטים כאלו; וכך גם הספורנו מכנה אותם עבדי השרים.",
+      "sources": [
+       {
+        "name": "כלי יקר",
+        "ref": "Kli Yakar on Genesis 40:1:1",
+        "quote": "היה עקר הקצף על השרים שהושיבו הדיוטים"
+       },
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 40:1:1",
+        "quote": "עבדי שר המשקים ועבדי שר האופים"
+       }
+      ]
+     },
+     {
+      "text": "השד\"ל טוען להפך: מחלומותם נראה שהם עצמם היו המשקה והאופה, ולכן הם עצמם חטאו.",
+      "sources": [
+       {
+        "name": "שד\"ל",
+        "ref": "Shadal on Genesis 40:1:1",
+        "quote": "כי הם עצמם חטאו"
+       }
+      ]
+     }
+    ],
+    "why": "זה קובע אם האסירים לצד יוסף היו חוטאים בעצמם או שרים שנתבעו על מעשי אחרים."
+   },
+   {
+    "title": "מה פירוש 'איש כפתרון חלומו'?",
+    "pasuk": {
+     "text": "ויחלמו חלום שניהם איש חלומו",
+     "ref": "Genesis 40:5",
+     "label": "בראשית מ, ה"
+    },
+    "question": "לכל אחד היה חלום משלו, ובכל זאת נאמר 'ויחלמו חלום שניהם'. ומה מוסיף 'איש כפתרון חלומו'?",
+    "asked_by": [
+     {
+      "name": "מלבי\"ם",
+      "ref": "Malbim on Genesis 40:1:1-2",
+      "era": "acharon",
+      "quote": "איש חלומו איש כפתרון חלומו המשקה והאופה הוא לשון מסורס ובלתי מדויק"
+     },
+     {
+      "name": "רמב\"ן",
+      "ref": "Ramban on Genesis 40:5:1",
+      "era": "rishon",
+      "quote": "ומה טעם שיאמר שר המשקים לפרעה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "מדרש רש\"י: כל אחד חלם את חלומו ואת פתרון חברו; והאור החיים מסביר בכך מדוע פניהם זועפים.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 40:5:1",
+        "quote": "שחלם את חלומו ופתרון חברו"
+       },
+       {
+        "name": "אור החיים",
+        "ref": "Or HaChaim on Genesis 40:6:1",
+        "quote": "שכל אחד חלם גם פתרון חלום חברו"
+       }
+      ]
+     },
+     {
+      "text": "הרמב\"ן, בשם האבן עזרא: כל אחד ראה בחלומו בדיוק מה שיארע לו, וזה אות שהיה חלום אמת.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 40:5:1",
+        "quote": "שראה כל אחד בחלומו מה שהיה פתרון חלומו"
+       }
+      ]
+     }
+    ],
+    "why": "זה מלמד כמה מהעתיד כבר נראה בחלומות לפני שיוסף דיבר."
+   },
+   {
+    "title": "למה הפסוק מדגיש 'אשר אתו במשמר בית אדוניו'?",
+    "pasuk": {
+     "text": "וישאל את סריסי פרעה אשר אתו במשמר בית אדניו",
+     "ref": "Genesis 40:7",
+     "label": "בראשית מ, ז"
+    },
+    "question": "היה די לומר 'וישאל אותם'. מה מלמדות המילים הנוספות, ואיך עבד העז לשאול שני שרים גדולים על פניהם?",
+    "asked_by": [
+     {
+      "name": "אור החיים",
+      "ref": "Or HaChaim on Genesis 40:7:1",
+      "era": "acharon",
+      "quote": "צריך לדעת למה הצרך לומר אשר אתו במשמר"
+     },
+     {
+      "name": "רמב\"ן",
+      "ref": "Ramban on Genesis 40:7:1",
+      "era": "rishon",
+      "quote": "היה ראוי שיאמר הכתוב וישאל אותם לאמר"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רמב\"ן: התורה האריכה כדי לספר בשבחו של יוסף, נער עבד ששאל שני שרים גדולים.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 40:7:1",
+        "quote": "כי רצה לספר בשבח יוסף"
+       }
+      ]
+     },
+     {
+      "text": "ספורנו: יוסף יכול היה לשאול רק מפני שאדוניו הפקיד אותם בידו.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 40:7:1",
+        "quote": "בשביל שהפקיד אותם אדוניו בידו"
+       }
+      ]
+     },
+     {
+      "text": "אור החיים: מכיוון שהיו עמו במשמר חש שזעפם נוגע לו, ובמשמר כל הפנים שוים.",
+      "sources": [
+       {
+        "name": "אור החיים",
+        "ref": "Or HaChaim on Genesis 40:7:2",
+        "quote": "כי להיותם עמו במשמר חש כי זעפם עמו הוא"
+       }
+      ]
+     },
+     {
+      "text": "מדרש לקח טוב: דרך החכם לשאול את מי שעמו.",
+      "sources": [
+       {
+        "name": "מדרש לקח טוב",
+        "ref": "Midrash Lekach Tov, Genesis 40:7:1",
+        "quote": "שכן דרך החכם לשאול לאשר עמו"
+       }
+      ]
+     }
+    ],
+    "why": "זה מלמד על אופיו של יוסף גם בבית הסוהר."
+   },
+   {
+    "title": "מנין ידע יוסף ששלושת השריגים הם שלושה ימים ולא שלוש שנים?",
+    "pasuk": {
+     "text": "שלשת השרגים שלשת ימים הם",
+     "ref": "Genesis 40:12",
+     "label": "בראשית מ, יב"
+    },
+    "question": "חלום משתמש בדימויים. מה אמר ליוסף ששלושת השריגים הם ימים ולא שבועות, חדשים או שנים?",
+    "asked_by": [
+     {
+      "name": "גור אריה",
+      "ref": "Gur Aryeh on Bereishit 40:12:1",
+      "era": "acharon",
+      "quote": "ואם תאמר ומנא ידע כי הם ג' ימים"
+     },
+     {
+      "name": "מלבי\"ם",
+      "ref": "Malbim on Genesis 40:1:1-2",
+      "era": "acharon",
+      "quote": "איך הכיר יוסף מן חלומותיהם ששר המשקים יושב על כנו ושר האופים יתלה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י אומר רק שהם סימן לשלושה ימים, ומציין שיש בזה הרבה מדרשי אגדה.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 40:12:1",
+        "quote": "סימן הם לך לשלשת ימים"
+       }
+      ]
+     },
+     {
+      "text": "גור אריה מנמק: אילו היו שלוש שנים היו שלוש גפנים, אבל גפן אחד עם שלושה שריגים מתאים לשנה אחת ובה שלושה ימים.",
+      "sources": [
+       {
+        "name": "גור אריה",
+        "ref": "Gur Aryeh on Bereishit 40:12:1",
+        "quote": "כי אם היו ג' שנים היו ג' גפנים"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה שהפתרון הוא הסקה מתוך דימויי החלום עצמם ולא ניחוש."
+   },
+   {
+    "title": "למה יוסף אומר 'אם זכרתני אתך', והאם טעה בבקשה?",
+    "pasuk": {
+     "text": "כי אם זכרתני אתך כאשר ייטב לך ועשית נא עמדי חסד",
+     "ref": "Genesis 40:14",
+     "label": "בראשית מ, יד"
+    },
+    "question": "הלשון תמוהה: 'זכרתני' בלשון עבר, והמילה המיותרת 'אתך'. מה כוונת יוסף, ומה היה החטא בפנייה לשר המשקים?",
+    "asked_by": [
+     {
+      "name": "הכתב והקבלה",
+      "ref": "HaKtav VeHaKabalah, Genesis 40:14:1",
+      "era": "acharon",
+      "quote": "היה ראוי לומר תזכרני, לא זכרתני לשון עבר"
+     },
+     {
+      "name": "אלשיך",
+      "ref": "Alshekh on Torah, Genesis 40:14:1",
+      "era": "acharon",
+      "quote": "עוד יתכן בשום לב אל ייתור אומרו אתך"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: מאחר שייטב לך כפתרוני, זכור אותי.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 40:14:1",
+        "quote": "מאחר שייטב לך כפתרוני"
+       }
+      ]
+     },
+     {
+      "text": "רמב\"ן: 'אתך' פירושו שתזכרני בלבך כאילו אני עמך.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 40:14:1",
+        "quote": "שתזכרני בלבך כאלו אני עמך"
+       }
+      ]
+     },
+     {
+      "text": "הכתב והקבלה: יוסף התכוון שגם הוא הוזכר בחלום, שהרי הגפן רומזת אליו.",
+      "sources": [
+       {
+        "name": "הכתב והקבלה",
+        "ref": "HaKtav VeHaKabalah, Genesis 40:14:1",
+        "quote": "הוא כאלו אמר גם אנכי יוסף הוזכרתי אתך"
+       }
+      ]
+     },
+     {
+      "text": "אור החיים: טעותו של יוסף היתה לחשוב שעלייתו תבוא מרצון שר המשקים, בעוד שה' יעשה זאת על כרחו.",
+      "sources": [
+       {
+        "name": "אור החיים",
+        "ref": "Or HaChaim on Genesis 40:14:2",
+        "quote": "כי טעה בחשבו כי מרצונו של שר המשקים תהיה מעלת יוסף"
+       }
+      ]
+     }
+    ],
+    "why": "זה נוגע לשאלה עד כמה מותר לצדיק להישען על דרכי הטבע."
+   },
+   {
+    "title": "למה יוסף אומר 'גנב גנבתי' ומזכיר את ארץ העברים?",
+    "pasuk": {
+     "text": "כי גנב גנבתי מארץ העברים",
+     "ref": "Genesis 40:15",
+     "label": "בראשית מ, טו"
+    },
+    "question": "למה הלשון הכפולה 'גנב גנבתי', ולמה לספר זאת לשר המשקים בתוך הפתרון?",
+    "asked_by": [
+     {
+      "name": "אור החיים",
+      "ref": "Or HaChaim on Genesis 40:15:1",
+      "era": "acharon",
+      "quote": "טעם כפל גנב"
+     }
+    ],
+    "answers": [
+     {
+      "text": "אור החיים: נעשו בו שתי גניבות, גניבת הגוף וגניבת דעת הקונים שחשבו שהוא עבד.",
+      "sources": [
+       {
+        "name": "אור החיים",
+        "ref": "Or HaChaim on Genesis 40:15:1",
+        "quote": "שני גנבות נעשו בו"
+       }
+      ]
+     },
+     {
+      "text": "העמק דבר: הסביר לו שהקנין אינו בצדק, כדי שלא יראה לו הדבר כבקשה גדולה מדי.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Genesis 40:15:1",
+        "quote": "הסביר לו שלא יהיה בעיניו בקשה זו לעולה בשנים"
+       }
+      ]
+     },
+     {
+      "text": "הרמב\"ן מפרש 'ארץ העברים' כחברון שבה גרו האבות, ומסביר מדוע יוסף אמר שהוא עברי.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 40:15:1",
+        "quote": "מארץ חברון אשר גרו שם אברהם יצחק ויעקב"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה איך יוסף מציג בשתי שורות את חפותו ואת זהותו."
+   },
+   {
+    "title": "מה עשה כל אחד מהם, ולמה האופה נתלה והמשקה הושב?",
+    "pasuk": {
+     "text": "ואת שר האפים תלה כאשר פתר להם יוסף",
+     "ref": "Genesis 40:22",
+     "label": "בראשית מ, כב"
+    },
+    "question": "רש\"י, על פי חז\"ל, אומר שזה נמצא זבוב בכוסו וזה נמצא צרור בלחמו. אם שניהם טעו, למה האחד נתלה והאחר נסלח?",
+    "asked_by": [
+     {
+      "name": "גור אריה",
+      "ref": "Gur Aryeh on Bereishit 40:1:2",
+      "era": "acharon",
+      "quote": "למה תלה שר האופים"
+     },
+     {
+      "name": "מלבי\"ם",
+      "ref": "Malbim on Genesis 40:2:1",
+      "era": "acharon",
+      "quote": "לפי עומק הדין היה ראוי ששר האופים יצא חפשי ושר המשקים יתלה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י עם בראשית רבה: זה נמצא זבוב בכוסו וזה נמצא צרור בלחמו.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 40:1:2",
+        "quote": "וזה נמצא צרור בגלוסקין שלו"
+       },
+       {
+        "name": "בראשית רבה",
+        "ref": "Bereshit Rabbah 88:2",
+        "quote": "זבוב נמצא בתוך פילי פוטירין שלו"
+       }
+      ]
+     },
+     {
+      "text": "גור אריה: זבוב יכול ליפול במקרה, אבל הצרור בוודאי היה בקמח מתחילה, ולכן האופה פשע.",
+      "sources": [
+       {
+        "name": "גור אריה",
+        "ref": "Gur Aryeh on Bereishit 40:1:2",
+        "quote": "אבל הצרור בודאי היה שם בקמח או בכלי מתחלה"
+       }
+      ]
+     },
+     {
+      "text": "מלבי\"ם: כשרים האחראים לפרעה, שר המשקים פשע בעצמו כי יכול היה לבדוק את הכוס, ושר האופים היה רק ערב; ולכן לפי הדין היה ראוי להפך, וזה מה שהפליא את פתרון יוסף.",
+      "sources": [
+       {
+        "name": "מלבי\"ם",
+        "ref": "Malbim on Genesis 40:2:1",
+        "quote": "אבל שר המשקים חטא בעצמו שהלא היה יכול לראות את היין בכוס"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה שהתוצאה לא באה לפי הדין הרגיל, ובכך נודע שפתרון יוסף אמת."
+   },
+   {
+    "title": "למה הפסוק אומר 'ולא זכר' וגם 'וישכחהו', ולמה עוד שנתיים?",
+    "pasuk": {
+     "text": "ולא זכר שר המשקים את יוסף וישכחהו",
+     "ref": "Genesis 40:23",
+     "label": "בראשית מ, כג"
+    },
+    "question": "שתי הלשונות אומרות דבר אחד. למה לכפול, ולמה נאסר יוסף עוד שנתיים?",
+    "asked_by": [
+     {
+      "name": "גור אריה",
+      "ref": "Gur Aryeh on Bereishit 40:23:1",
+      "era": "acharon",
+      "quote": "מאי נפקא מיניה דכתב"
+     },
+     {
+      "name": "מדרש לקח טוב",
+      "ref": "Midrash Lekach Tov, Genesis 40:23:1",
+      "era": "chazal",
+      "quote": "שמא תאמר מרצונו לא זכר"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: מפני שיוסף תלה בו שיזכרהו, הוזקק להיות אסור שתי שנים.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 40:23:2",
+        "quote": "מפני שתלה בו יוסף לזכרו"
+       }
+      ]
+     },
+     {
+      "text": "בראשית רבה: מפני שאמר 'זכרתני' ו'הזכרתני', נוספו לו שתי שנים.",
+      "sources": [
+       {
+        "name": "בראשית רבה",
+        "ref": "Bereshit Rabbah 89:3",
+        "quote": "נתוסף לו שתי שנים"
+       }
+      ]
+     },
+     {
+      "text": "מדרש לקח טוב: 'וישכחהו' פירושו בעל כרחו; בכל יום קבע לזכור ומלאך הפך זאת.",
+      "sources": [
+       {
+        "name": "מדרש לקח טוב",
+        "ref": "Midrash Lekach Tov, Genesis 40:23:1",
+        "quote": "מלמד שבכל יום ויום היה מתנה תנאים לזוכרו"
+       }
+      ]
+     },
+     {
+      "text": "גור אריה: שנה שהיה מצפה לו, ושנה שנענש כנגדה.",
+      "sources": [
+       {
+        "name": "גור אריה",
+        "ref": "Gur Aryeh on Bereishit 40:23:1",
+        "quote": "שנה שהיה מצפה לו, ושנה שנענש כנגדו"
+       }
+      ]
+     },
+     {
+      "text": "אור החיים: שר המשקים שכח, אבל הקדוש ברוך הוא לא שכח את יוסף.",
+      "sources": [
+       {
+        "name": "אור החיים",
+        "ref": "Or HaChaim on Genesis 40:23:2",
+        "quote": "אבל הקדוש ברוך הוא לא שכחו"
+       }
+      ]
+     }
+    ],
+    "why": "זה קושר את המתנה של יוסף לבטחון בה' ולא באדם."
+   }
+  ],
+  "sources_consulted": [
+   "מלבי\"ם",
+   "אברבנאל",
+   "שד\"ל",
+   "כלי יקר",
+   "ספורנו",
+   "רמב\"ן",
+   "רש\"י",
+   "אור החיים",
+   "מדרש לקח טוב",
+   "גור אריה",
+   "הכתב והקבלה",
+   "אלשיך",
+   "העמק דבר",
+   "בראשית רבה"
+  ]
+ }
+}
