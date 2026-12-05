@@ -1,0 +1,1377 @@
+{
+ "date": "2026-12-05",
+ "reading": {
+  "en": "Miketz",
+  "he": "מקץ",
+  "ref": "Genesis 41:1-44:17",
+  "slugs": [
+   "miketz"
+  ]
+ },
+ "aliyah": 1,
+ "aliyah_name": {
+  "en": "Rishon",
+  "he": "ראשון"
+ },
+ "range": "Genesis 41:1-41:14",
+ "hebrew_date": {
+  "hebrew": "כ״ה בְּכִסְלֵו תשפ״ז",
+  "english": "25 Kislev 5787"
+ },
+ "english": {
+  "summary": "Two years after the cupbearer's release, Pharaoh dreams that seven healthy, handsome cows rise from the Nile and graze, and are swallowed by seven thin, ugly cows that stand beside them. He wakes, sleeps and dreams again of seven full ears on one stalk swallowed by seven thin ears scorched by the east wind. In the morning his spirit is agitated; he calls all the magicians and sages of Egypt, and none can interpret the dreams for him. The chief cupbearer then mentions his offences and tells of the Hebrew youth in prison who interpreted the dreams of the cupbearer and the baker, and everything came true. Pharaoh sends for Joseph, who is rushed from the dungeon, shaves, changes his clothes and appears before Pharaoh.",
+  "questions": [
+   {
+    "title": "Two years of what? Why was Joseph left in prison two more years?",
+    "pasuk": {
+     "text": "ויהי מקץ שנתים ימים",
+     "ref": "Genesis 41:1",
+     "label": "Genesis 41:1"
+    },
+    "question": "The verse says 'at the end of two years' without saying when the count began. Why does it open the dream of Pharaoh with this count, and why was Joseph made to wait?",
+    "asked_by": [
+     {
+      "name": "Ibn Ezra",
+      "ref": "Ibn Ezra on Genesis 41:1:1",
+      "era": "rishon",
+      "quote": "לא פירש הכתוב תחלת זה החשבון"
+     },
+     {
+      "name": "Kli Yakar",
+      "ref": "Kli Yakar on Genesis 41:1:1",
+      "era": "acharon",
+      "quote": "לפי שלא פרש במקרא מתי התחילו שתי שנים אלו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Ibn Ezra suggests the count may run from the cupbearer's release from prison, or from Joseph's time there.",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Genesis 41:1:1",
+        "quote": "ויתכן להיות שזה החשבון ליציאת שר המשקים מבית הסהר או לשבת יוסף שם"
+       }
+      ]
+     },
+     {
+      "text": "Kli Yakar, citing Bereshit Rabbah, says Joseph had to stay in prison beyond what was decreed because he put his trust in the chief cupbearer.",
+      "sources": [
+       {
+        "name": "Kli Yakar",
+        "ref": "Kli Yakar on Genesis 41:1:1",
+        "quote": "הוזקק להיות אסור בבית הסהר יותר מן הנגזר עליו מפני שתלה בטחונו בשר המשקים"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Aggadah says he was delayed because he said 'if you remember me' and so left the Holy One aside.",
+      "sources": [
+       {
+        "name": "Midrash Aggadah",
+        "ref": "Midrash Aggadah, Genesis 41:1:1",
+        "quote": "לפי שאמר יוסף כי אם זכרתני אתך"
+       }
+      ]
+     },
+     {
+      "text": "Haamek Davar: in the first year Joseph still trusted the cupbearer; after a year a person puts a matter out of mind, and so he was punished measure for measure with a second year.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Genesis 41:1:1",
+        "quote": "ונענש במדה עוד שנה"
+       }
+      ]
+     },
+     {
+      "text": "Tzror HaMor: a person remembers a matter within its year, and when a second year passes it is forgotten completely, so the verse counts both years.",
+      "sources": [
+       {
+        "name": "Tzror HaMor",
+        "ref": "Tzror HaMor on Torah, Genesis 41:1:1-3",
+        "quote": "כי האדם זוכר הדבר בתוך שנתו"
+       }
+      ]
+     }
+    ],
+    "why": "It shows whether Joseph's long stay in prison was a delay in the cupbearer's memory or a lesson in trusting God."
+   },
+   {
+    "title": "If 'mikketz' already means 'at the end of', why does the verse add 'yamim'?",
+    "pasuk": {
+     "text": "ויהי מקץ שנתים ימים",
+     "ref": "Genesis 41:1",
+     "label": "Genesis 41:1"
+    },
+    "question": "Rashi says that every use of the word keitz means end. Then what does the added word 'yamim' teach?",
+    "asked_by": [
+     {
+      "name": "Siftei Chakhamim",
+      "ref": "Siftei Chakhamim, Genesis 41:1:1",
+      "era": "acharon",
+      "quote": "קשה ימים דכתיב בקרא למה לי"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: the word means 'from the end', and every use of keitz means end.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 41:1:1",
+        "quote": "כתרגומו מסוף וכל לשון קץ סוף הוא"
+       }
+      ]
+     },
+     {
+      "text": "Rashbam: 'yamim' means two complete years; without it, it would mean a year and one day.",
+      "sources": [
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Genesis 41:1:1",
+        "quote": "שתי שנים שלמות"
+       }
+      ]
+     },
+     {
+      "text": "Gur Aryeh: the end is when the two years were completed, since the decree on Joseph was not reduced by a single day.",
+      "sources": [
+       {
+        "name": "Gur Aryeh",
+        "ref": "Gur Aryeh on Bereishit 41:1:1",
+        "quote": "כי הסוף הוא שנשלם כל הב' שנים"
+       }
+      ]
+     },
+     {
+      "text": "Shadal: two complete years from the day the cupbearer left prison, and the dream came on Pharaoh's birthday.",
+      "sources": [
+       {
+        "name": "Shadal",
+        "ref": "Shadal on Genesis 41:1:1",
+        "quote": "שתי שנים שלמות מיום יציאת שר המשקים מבית הסהר"
+       }
+      ]
+     }
+    ],
+    "why": "It decides whether the dream came at the start, the middle or exactly at the close of two complete years."
+   },
+   {
+    "title": "Why does the verse say 'Pharaoh was dreaming' and 'standing on the Nile', not 'beside' it?",
+    "pasuk": {
+     "text": "ופרעה חולם והנה עומד על היאר",
+     "ref": "Genesis 41:1",
+     "label": "Genesis 41:1"
+    },
+    "question": "The wording is not the usual 'Pharaoh dreamed' and 'on the bank of the Nile'. What does the unusual phrasing add?",
+    "asked_by": [
+     {
+      "name": "Malbim",
+      "ref": "Malbim on Genesis 41:1:1",
+      "era": "acharon",
+      "quote": "והיל\"ל ויחלום פרעה"
+     },
+     {
+      "name": "Haamek Davar",
+      "ref": "Haamek Davar on Genesis 41:1:2",
+      "era": "acharon",
+      "quote": "אין הלשון מדוקדק והכי מיבעי ויחלום פרעה חלום"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Malbim: the dream of the officers had not helped him, but Pharaoh dreaming himself did; his dream concerned the whole kingdom.",
+      "sources": [
+       {
+        "name": "Malbim",
+        "ref": "Malbim on Genesis 41:1:1",
+        "quote": "וחלומו הוא בעניני הכלל כולו"
+       }
+      ]
+     },
+     {
+      "text": "Haamek Davar, citing Bereshit Rabbah: Pharaoh wondered who sustains whom, himself the Nile or the Nile him, and was shown that he stands on the Nile.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Genesis 41:1:2",
+        "quote": "מי מתקיים על מי אני על היאור או היאור עלי"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Tanchuma (Buber): the wicked stand on their gods, but the righteous trust in their Creator.",
+      "sources": [
+       {
+        "name": "Midrash Tanchuma Buber",
+        "ref": "Midrash Tanchuma Buber, Miketz 3:3",
+        "quote": "הרשעים מתקיימים על אלהיהם אבל הצדיקים בטוחים על בוראם"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Lekach Tov: the righteous keep the Shechinah above them, but the wicked rest on their gods, as it says of Pharaoh.",
+      "sources": [
+       {
+        "name": "Midrash Lekach Tov",
+        "ref": "Midrash Lekach Tov, Genesis 41:1:2",
+        "quote": "אבל הרשעים מתקיימין על אלהיהן"
+       }
+      ]
+     }
+    ],
+    "why": "It shows who stands on whom, the ruler or the source of his power."
+   },
+   {
+    "title": "Why is the Nile called 'ye'or' when other rivers are called 'nahar'?",
+    "pasuk": {
+     "text": "ופרעה חולם והנה עומד על היאר",
+     "ref": "Genesis 41:1",
+     "label": "Genesis 41:1"
+    },
+    "question": "Rashi says no other river is called ye'or except the Nile. But the Tigris is also called ye'or in Daniel.",
+    "asked_by": [
+     {
+      "name": "Ramban",
+      "ref": "Ramban on Genesis 41:1:1",
+      "era": "rishon",
+      "quote": "ומצינו כי חדקל נקרא יאור"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: only the Nile is called ye'or, because the whole land is made into dug channels by hand and the Nile rises in them.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 41:1:2",
+        "quote": "מפני שכל הארץ עשוים יאורים יאורים בידי אדם ונילוס עולה בתוכם"
+       }
+      ]
+     },
+     {
+      "text": "Gur Aryeh: no river is called ye'or on its own except the Nile; in Daniel the verse itself says it is the Tigris.",
+      "sources": [
+       {
+        "name": "Gur Aryeh",
+        "ref": "Gur Aryeh on Bereishit 41:1:2",
+        "quote": "שאין לך שנקרא בסתם יאור רק הנילוס"
+       }
+      ]
+     }
+    ],
+    "why": "It tests how exactly a word's meaning can be fixed from a single verse."
+   },
+   {
+    "title": "Why do the thin cows 'stand beside' the fat cows instead of grazing?",
+    "pasuk": {
+     "text": "ותעמדנה אצל הפרות על שפת היאר",
+     "ref": "Genesis 41:3",
+     "label": "Genesis 41:3"
+    },
+    "question": "The second set of cows stands next to the first before eating them. What does this closeness show?",
+    "asked_by": [
+     {
+      "name": "Radak",
+      "ref": "Radak on Genesis 41:3:1",
+      "era": "rishon",
+      "quote": "לא אמר ותרעינה אלא שהיו עומדות סמוכות לראשונות"
+     },
+     {
+      "name": "Haamek Davar",
+      "ref": "Haamek Davar on Genesis 41:3:2",
+      "era": "acharon",
+      "quote": "מוכיח ג\"כ שלא יהי' הרעב כ\"א במצרים"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Ramban: it is a sign that there would be no break between the years of plenty and the years of famine.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 41:3:1",
+        "quote": "סימן שלא יהא הפסק בין שני השבע ושני הרעב"
+       }
+      ]
+     },
+     {
+      "text": "Kli Yakar: the thin cows were so weak they could hardly stand; the years of plenty supported the years of famine.",
+      "sources": [
+       {
+        "name": "Kli Yakar",
+        "ref": "Kli Yakar on Genesis 41:3:2",
+        "quote": "סעד וסמך לשני הרעב מן שני השובע"
+       }
+      ]
+     },
+     {
+      "text": "Sforno: it shows that famine and plenty would exist together for some time.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 41:3:1",
+        "quote": "שיהיו הרעב והשבע יחדו באיזה זמן"
+       }
+      ]
+     },
+     {
+      "text": "Haamek Davar: it proves that the famine would be only in Egypt, as the cows were.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Genesis 41:3:2",
+        "quote": "שלא יהי' הרעב כ\"א במצרים"
+       }
+      ]
+     }
+    ],
+    "why": "It decides whether the famine would follow immediately and whether it would be limited to Egypt."
+   },
+   {
+    "title": "What does it mean that the thin cows ate the fat ones?",
+    "pasuk": {
+     "text": "ותאכלנה הפרות רעות המראה",
+     "ref": "Genesis 41:4",
+     "label": "Genesis 41:4"
+    },
+    "question": "Rashi takes the eating as a sign that the joy of plenty would be forgotten. Ramban objects, since Joseph later advises storing food. What does the eating teach?",
+    "asked_by": [
+     {
+      "name": "Gur Aryeh",
+      "ref": "Gur Aryeh on Bereishit 41:4:1",
+      "era": "acharon",
+      "quote": "והרמב\"ן הקשה על רש\"י"
+     },
+     {
+      "name": "Ramban",
+      "ref": "Ramban on Genesis 41:4:1",
+      "era": "rishon",
+      "quote": "ולא כדברי רש\"י שאמר"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: it is a sign that all the joy of the plenty would be forgotten in the days of famine.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 41:4:1",
+        "quote": "סימן שתהא כל שמחת השבע נשכחת בימי הרעב"
+       }
+      ]
+     },
+     {
+      "text": "Ramban: it is a sign that the years of famine would eat up the years of plenty, which is why Joseph advised storing.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 41:4:1",
+        "quote": "הוא סימן שיאכלו שני הרעב את שנות השבע"
+       }
+      ]
+     },
+     {
+      "text": "Radak: the years of famine ate the produce of the years of plenty.",
+      "sources": [
+       {
+        "name": "Radak",
+        "ref": "Radak on Genesis 41:4:1",
+        "quote": "בשבע שני הרעב אכלו תבואות שנות השבע"
+       }
+      ]
+     },
+     {
+      "text": "Gur Aryeh defends Rashi: the eating and 'it was not known that they had come inside' are one and the same, that the plenty would be forgotten.",
+      "sources": [
+       {
+        "name": "Gur Aryeh",
+        "ref": "Gur Aryeh on Bereishit 41:4:1",
+        "quote": "אחד הוא על שישכח השובע"
+       }
+      ]
+     }
+    ],
+    "why": "It decides whether Joseph's plan to store grain came from the dream itself or from his own advice."
+   },
+   {
+    "title": "Why do only the good ears grow 'on a single stalk'?",
+    "pasuk": {
+     "text": "עלות בקנה אחד בריאות וטבות",
+     "ref": "Genesis 41:5",
+     "label": "Genesis 41:5"
+    },
+    "question": "The seven good ears grow on one stalk, but the thin ears are not described this way. What is the difference?",
+    "asked_by": [
+     {
+      "name": "Kli Yakar",
+      "ref": "Kli Yakar on Genesis 41:5:1",
+      "era": "acharon",
+      "quote": "ואצל הרעות לא נאמר בקנה אחד"
+     },
+     {
+      "name": "Haamek Davar",
+      "ref": "Haamek Davar on Genesis 41:5:1",
+      "era": "acharon",
+      "quote": "עלות בקנה אחד גם זה בא להוכיח"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashbam: 'on one stalk' is a sign of plenty, a great number of kernels from each grain.",
+      "sources": [
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Genesis 41:5:1",
+        "quote": "זהו סימן לשובע לכל גרעין שבע שבלים"
+       }
+      ]
+     },
+     {
+      "text": "Ramban: the single stalk is a sign that the seven years would follow one another without a break.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 41:3:1",
+        "quote": "סימן שתהיינה שבע שנים רצופות"
+       }
+      ]
+     },
+     {
+      "text": "Kli Yakar: the years of plenty were consecutive, but the famine was interrupted when Jacob arrived, so it is not said of the thin ears.",
+      "sources": [
+       {
+        "name": "Kli Yakar",
+        "ref": "Kli Yakar on Genesis 41:5:1",
+        "quote": "ששבע שני השובע היו רצופים זה אחר זה"
+       }
+      ]
+     },
+     {
+      "text": "Haamek Davar: it proves the plenty would be in one place, Egypt, while the thin ears came on seven scattered stalks.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Genesis 41:5:1",
+        "quote": "להוכיח שיהי' השובע רק במקום אחד היינו במצרים"
+       }
+      ]
+     }
+    ],
+    "why": "It shows whether the years of plenty were one continuous block and where the famine would be felt."
+   },
+   {
+    "title": "Why could no one interpret the dreams for Pharaoh?",
+    "pasuk": {
+     "text": "ואין פותר אותם לפרעה",
+     "ref": "Genesis 41:8",
+     "label": "Genesis 41:8"
+    },
+    "question": "The interpretation looks plain. Why does the verse say none could interpret them 'for Pharaoh'?",
+    "asked_by": [
+     {
+      "name": "Gur Aryeh",
+      "ref": "Gur Aryeh on Bereishit 41:8:4",
+      "era": "acharon",
+      "quote": "דאם לא כן לפרעה למה לי"
+     },
+     {
+      "name": "Or HaChaim",
+      "ref": "Or HaChaim on Genesis 41:8:2",
+      "era": "acharon",
+      "quote": "ואמרו לפרעה ללא צורך"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: they did interpret them, but not for Pharaoh, whose ears did not take in their words, since they said he would father seven daughters and bury seven daughters.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 41:8:3",
+        "quote": "שלא היה קולן נכנס באזניו"
+       }
+      ]
+     },
+     {
+      "text": "Hadar Zekenim: they gave many interpretations, but none that settled on his heart.",
+      "sources": [
+       {
+        "name": "Hadar Zekenim",
+        "ref": "Hadar Zekenim on Torah, Genesis 41:8:3",
+        "quote": "אין פותרין לו דבר שהיה מיושב על הלב"
+       }
+      ]
+     },
+     {
+      "text": "Sforno: they thought these were two dreams, one with only the efficient cause and one with only the final cause, so they thought the interpreters had erred.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 41:8:1",
+        "quote": "מפני שחשבו שהם שנים טעו בפתרון"
+       }
+      ]
+     },
+     {
+      "text": "Malbim: the magicians took them to be two dreams, and interpreted private matters rather than a dream of the whole kingdom.",
+      "sources": [
+       {
+        "name": "Malbim",
+        "ref": "Malbim on Genesis 41:8:1",
+        "quote": "והחרטומים חשבו שהם שני חלומות"
+       }
+      ]
+     },
+     {
+      "text": "Radak: the wisdom of the wise men was lost so that Joseph would rise to greatness through the interpretation.",
+      "sources": [
+       {
+        "name": "Radak",
+        "ref": "Radak on Genesis 41:1:2",
+        "quote": "אבדה חכמת חכמיו כדי שיפתרהו ויעלה לגדולה על ידי הפתרון"
+       }
+      ]
+     }
+    ],
+    "why": "It shows what makes an interpretation acceptable to the one who dreamed it."
+   },
+   {
+    "title": "Why does the cupbearer speak of 'my sins' only now?",
+    "pasuk": {
+     "text": "את חטאי אני מזכיר היום",
+     "ref": "Genesis 41:9",
+     "label": "Genesis 41:9"
+    },
+    "question": "The cupbearer says 'I mention my sins today'. Why does he put it this way, and why only now?",
+    "asked_by": [
+     {
+      "name": "Radak",
+      "ref": "Radak on Genesis 41:9:1",
+      "era": "rishon",
+      "quote": "אף על פי שאינו מן המוסר להזכיר אדם חטאיו"
+     },
+     {
+      "name": "Haamek Davar",
+      "ref": "Haamek Davar on Genesis 41:9:1",
+      "era": "acharon",
+      "quote": "אל פרעה מיבעי וגם וידבר אינו מובן"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Radak: he mentions them now for the king's need, although it is not proper to recall one's sins to the king.",
+      "sources": [
+       {
+        "name": "Radak",
+        "ref": "Radak on Genesis 41:9:1",
+        "quote": "עתה אמר אני מזכיר אותם לצורך המלך"
+       }
+      ]
+     },
+     {
+      "text": "Sforno: he does not complain about the prison, since it came because of his sin.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 41:9:1",
+        "quote": "לא כמתרעם על שנתת אותי בבית הסהר כי בחטאי היה"
+       }
+      ]
+     },
+     {
+      "text": "Tzror HaMor: 'my sins' are two: ingratitude to Joseph, whom he did not mention until today, and his offence against the king.",
+      "sources": [
+       {
+        "name": "Tzror HaMor",
+        "ref": "Tzror HaMor on Torah, Genesis 41:9:1",
+        "quote": "שהיה כפוי טובה ליוסף"
+       }
+      ]
+     },
+     {
+      "text": "Haamek Davar: he is blaming himself before Pharaoh for not mentioning Joseph until today.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Genesis 41:9:1",
+        "quote": "כמתרעם על עצמו כמה חטא בזה שלא הזכיר את יוסף עד היום"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how the cupbearer admits both his offence against Pharaoh and his neglect of Joseph."
+   },
+   {
+    "title": "Why does the cupbearer call Joseph 'a Hebrew youth, a servant'?",
+    "pasuk": {
+     "text": "ושם אתנו נער עברי עבד לשר הטבחים",
+     "ref": "Genesis 41:12",
+     "label": "Genesis 41:12"
+    },
+    "question": "Three titles are given for one man: youth, Hebrew, servant. Is the cupbearer praising Joseph or insulting him?",
+    "asked_by": [
+     {
+      "name": "Siftei Chakhamim",
+      "ref": "Siftei Chakhamim, Genesis 41:12:3",
+      "era": "acharon",
+      "quote": "דעבד נמי מיותר"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: cursed are the wicked, whose goodness is not complete; he mentions him with a word of disgrace.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 41:12:1",
+        "quote": "ארורים הרשעים שאין טובתם שלמה"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Tanchuma: even the good the wicked do, they intend for evil; 'youth' means one without knowledge, 'servant' is a term of disgrace.",
+      "sources": [
+       {
+        "name": "Midrash Tanchuma",
+        "ref": "Midrash Tanchuma, Miketz 3:1",
+        "quote": "ארורים הרשעים שאפילו הטובה שעושים מתכוונים לרעה"
+       }
+      ]
+     },
+     {
+      "text": "Radak: he said 'youth' because Joseph served them in the prison, and 'servant of the chief of the butchers' so Pharaoh could ask for him by name.",
+      "sources": [
+       {
+        "name": "Radak",
+        "ref": "Radak on Genesis 41:12:1",
+        "quote": "לפי שהיה משרת אותם במשמר אמר כן"
+       }
+      ]
+     },
+     {
+      "text": "Malbim: he lists each detail so Pharaoh would not think Joseph knew the matter by age, by Egyptian custom or by family wisdom.",
+      "sources": [
+       {
+        "name": "Malbim",
+        "ref": "Malbim on Genesis 41:12:1",
+        "quote": "עברי ואינו יודע נמוסי ארצנו"
+       }
+      ]
+     },
+     {
+      "text": "Haamek Davar: each detail adds to the wonder, so it must be something from God.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Genesis 41:12:1",
+        "quote": "מוסיף פלא בכל פרט שהוא נער ולא למד חכמות"
+       }
+      ]
+     }
+    ],
+    "why": "It shows whether the cupbearer's good deed was complete or was done grudgingly."
+   }
+  ],
+  "sources_consulted": [
+   "Ibn Ezra",
+   "Kli Yakar",
+   "Midrash Aggadah",
+   "Haamek Davar",
+   "Tzror HaMor",
+   "Siftei Chakhamim",
+   "Rashi",
+   "Rashbam",
+   "Gur Aryeh",
+   "Shadal",
+   "Malbim",
+   "Midrash Tanchuma Buber",
+   "Midrash Lekach Tov",
+   "Ramban",
+   "Radak",
+   "Sforno",
+   "Or HaChaim",
+   "Hadar Zekenim",
+   "Midrash Tanchuma"
+  ]
+ },
+ "hebrew": {
+  "summary": "אחרי שנתיים מיציאת שר המשקים חולם פרעה שבע פרות יפות ובריאות עולות מן היאור ורועות, ושבע פרות רעות ודקות עומדות אצלן ובולעות אותן. הוא מתעורר, ישן וחולם שנית שבע שבלים בריאות בקנה אחד, ושבע שבלים דקות ושדופות קדים בולעות אותן. בבוקר נפעמת רוחו, והוא קורא לכל חרטומי מצרים וחכמיה ואין פותר אותם לפרעה. אז שר המשקים מזכיר את חטאיו ומספר על הנער העברי שבבית הסוהר שפתר את חלומותיהם, וכן היה. פרעה שולח וקורא ליוסף, ומריצים אותו מן הבור, והוא מגלח, מחליף שמלותיו ובא אל פרעה.",
+  "questions": [
+   {
+    "title": "שנתיים של מה? מדוע נשאר יוסף בבית הסוהר עוד שנתיים?",
+    "pasuk": {
+     "text": "ויהי מקץ שנתים ימים",
+     "ref": "Genesis 41:1",
+     "label": "בראשית מא, א"
+    },
+    "question": "הכתוב אומר 'מקץ שנתים ימים' ואינו מפרש מאימתי מונים. מדוע פותח הכתוב את חלום פרעה בחשבון זה, ומדוע הוצרך יוסף להמתין?",
+    "asked_by": [
+     {
+      "name": "אבן עזרא",
+      "ref": "Ibn Ezra on Genesis 41:1:1",
+      "era": "rishon",
+      "quote": "לא פירש הכתוב תחלת זה החשבון"
+     },
+     {
+      "name": "כלי יקר",
+      "ref": "Kli Yakar on Genesis 41:1:1",
+      "era": "acharon",
+      "quote": "לפי שלא פרש במקרא מתי התחילו שתי שנים אלו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "האבן עזרא מציע שהמנין הוא מיציאת שר המשקים מבית הסהר, או מישיבת יוסף שם.",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Genesis 41:1:1",
+        "quote": "ויתכן להיות שזה החשבון ליציאת שר המשקים מבית הסהר או לשבת יוסף שם"
+       }
+      ]
+     },
+     {
+      "text": "הכלי יקר, בשם בראשית רבה, מבאר שיוסף נאסר יותר מן הנגזר עליו מפני שתלה את בטחונו בשר המשקים.",
+      "sources": [
+       {
+        "name": "כלי יקר",
+        "ref": "Kli Yakar on Genesis 41:1:1",
+        "quote": "הוזקק להיות אסור בבית הסהר יותר מן הנגזר עליו מפני שתלה בטחונו בשר המשקים"
+       }
+      ]
+     },
+     {
+      "text": "מדרש אגדה: נתעכב מפני שאמר 'כי אם זכרתני אתך' והניח את הקב\"ה.",
+      "sources": [
+       {
+        "name": "מדרש אגדה",
+        "ref": "Midrash Aggadah, Genesis 41:1:1",
+        "quote": "לפי שאמר יוסף כי אם זכרתני אתך"
+       }
+      ]
+     },
+     {
+      "text": "העמק דבר: בשנה הראשונה עוד בטח יוסף בשר המשקים, ולאחר שנה אדם מסיח דעתו, ונענש במדה בשנה נוספת.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Genesis 41:1:1",
+        "quote": "ונענש במדה עוד שנה"
+       }
+      ]
+     },
+     {
+      "text": "צרור המור: אדם זוכר דבר בתוך שנתו, וכשעברה שנה שניה הדבר נשכח מכל וכל, ולכן מזכיר הכתוב שתי שנים.",
+      "sources": [
+       {
+        "name": "צרור המור",
+        "ref": "Tzror HaMor on Torah, Genesis 41:1:1-3",
+        "quote": "כי האדם זוכר הדבר בתוך שנתו"
+       }
+      ]
+     }
+    ],
+    "why": "מכאן נלמד אם עיכוב יוסף בבית הסוהר היה שכחת שר המשקים, או לימוד באמונה בה'."
+   },
+   {
+    "title": "אם 'מקץ' כבר פירושו 'מסוף', למה נוסף 'ימים'?",
+    "pasuk": {
+     "text": "ויהי מקץ שנתים ימים",
+     "ref": "Genesis 41:1",
+     "label": "בראשית מא, א"
+    },
+    "question": "רש\"י מפרש שכל לשון קץ הוא סוף. אם כן מה מלמדת המלה 'ימים' שנוספה בכתוב?",
+    "asked_by": [
+     {
+      "name": "שפתי חכמים",
+      "ref": "Siftei Chakhamim, Genesis 41:1:1",
+      "era": "acharon",
+      "quote": "קשה ימים דכתיב בקרא למה לי"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: 'מקץ' כתרגומו 'מסוף', וכל לשון קץ הוא סוף.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 41:1:1",
+        "quote": "כתרגומו מסוף וכל לשון קץ סוף הוא"
+       }
+      ]
+     },
+     {
+      "text": "רשב\"ם: 'ימים' מלמד שתי שנים שלמות, ובלעדיו היה משמע שנה ויום אחד.",
+      "sources": [
+       {
+        "name": "רשב\"ם",
+        "ref": "Rashbam on Genesis 41:1:1",
+        "quote": "שתי שנים שלמות"
+       }
+      ]
+     },
+     {
+      "text": "גור אריה: הסוף הוא שנשלמו שתי השנים, כי גזירת הקב\"ה אינה גורעת יום אחד.",
+      "sources": [
+       {
+        "name": "גור אריה",
+        "ref": "Gur Aryeh on Bereishit 41:1:1",
+        "quote": "כי הסוף הוא שנשלם כל הב' שנים"
+       }
+      ]
+     },
+     {
+      "text": "שד\"ל: שתי שנים שלמות מיום יציאת שר המשקים מבית הסהר, והחלום היה ביום לידתו של פרעה.",
+      "sources": [
+       {
+        "name": "שד\"ל",
+        "ref": "Shadal on Genesis 41:1:1",
+        "quote": "שתי שנים שלמות מיום יציאת שר המשקים מבית הסהר"
+       }
+      ]
+     }
+    ],
+    "why": "מכריעים בזה אם החלום בא בתחילת שתי השנים, באמצען, או בדיוק בסופן."
+   },
+   {
+    "title": "מדוע כתוב 'ופרעה חולם' ו'עומד על היאר', ולא 'ויחלום' ו'על שפת היאר'?",
+    "pasuk": {
+     "text": "ופרעה חולם והנה עומד על היאר",
+     "ref": "Genesis 41:1",
+     "label": "בראשית מא, א"
+    },
+    "question": "הלשון אינה כרגיל 'ויחלום פרעה' ו'על שפת היאר'. מה מוסיפה הלשון החריגה?",
+    "asked_by": [
+     {
+      "name": "מלבי\"ם",
+      "ref": "Malbim on Genesis 41:1:1",
+      "era": "acharon",
+      "quote": "והיל\"ל ויחלום פרעה"
+     },
+     {
+      "name": "העמק דבר",
+      "ref": "Haamek Davar on Genesis 41:1:2",
+      "era": "acharon",
+      "quote": "אין הלשון מדוקדק והכי מיבעי ויחלום פרעה חלום"
+     }
+    ],
+    "answers": [
+     {
+      "text": "מלבי\"ם: חלום השרים לא הועיל לו, ופרעה חולם בעצמו הועיל; וחלומו הוא בענייני הכלל כולו.",
+      "sources": [
+       {
+        "name": "מלבי\"ם",
+        "ref": "Malbim on Genesis 41:1:1",
+        "quote": "וחלומו הוא בעניני הכלל כולו"
+       }
+      ]
+     },
+     {
+      "text": "העמק דבר, בשם בראשית רבה: פרעה הסתפק מי מתקיים על מי, והוראו שהוא עומד על היאור.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Genesis 41:1:2",
+        "quote": "מי מתקיים על מי אני על היאור או היאור עלי"
+       }
+      ]
+     },
+     {
+      "text": "מדרש תנחומא בובר: הרשעים מתקיימים על אלהיהם, אבל הצדיקים בטוחים על בוראם.",
+      "sources": [
+       {
+        "name": "מדרש תנחומא בובר",
+        "ref": "Midrash Tanchuma Buber, Miketz 3:3",
+        "quote": "הרשעים מתקיימים על אלהיהם אבל הצדיקים בטוחים על בוראם"
+       }
+      ]
+     },
+     {
+      "text": "מדרש לקח טוב: הצדיקים מקיימין השכינה עליהם, אבל הרשעים מתקיימין על אלהיהן.",
+      "sources": [
+       {
+        "name": "מדרש לקח טוב",
+        "ref": "Midrash Lekach Tov, Genesis 41:1:2",
+        "quote": "אבל הרשעים מתקיימין על אלהיהן"
+       }
+      ]
+     }
+    ],
+    "why": "מבואר בכך מי עומד על מי, המלך או מקור כוחו."
+   },
+   {
+    "title": "מדוע נקרא הנילוס 'יאור' ואילו שאר הנהרות 'נהר'?",
+    "pasuk": {
+     "text": "ופרעה חולם והנה עומד על היאר",
+     "ref": "Genesis 41:1",
+     "label": "בראשית מא, א"
+    },
+    "question": "רש\"י אומר שאין נהר שנקרא יאור חוץ מנילוס. אך הרי חדקל נקרא יאור בספר דניאל.",
+    "asked_by": [
+     {
+      "name": "רמב\"ן",
+      "ref": "Ramban on Genesis 41:1:1",
+      "era": "rishon",
+      "quote": "ומצינו כי חדקל נקרא יאור"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: רק הנילוס נקרא יאור, מפני שכל הארץ עשויה יאורים בידי אדם והנילוס עולה בתוכם.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 41:1:2",
+        "quote": "מפני שכל הארץ עשוים יאורים יאורים בידי אדם ונילוס עולה בתוכם"
+       }
+      ]
+     },
+     {
+      "text": "גור אריה: אין נהר שנקרא 'יאור' סתם אלא הנילוס, ואילו בדניאל מפרש הכתוב שהוא חדקל.",
+      "sources": [
+       {
+        "name": "גור אריה",
+        "ref": "Gur Aryeh on Bereishit 41:1:2",
+        "quote": "שאין לך שנקרא בסתם יאור רק הנילוס"
+       }
+      ]
+     }
+    ],
+    "why": "בודקים בכך עד כמה אפשר לקבוע משמעות מלה מפסוק אחד."
+   },
+   {
+    "title": "מדוע הפרות הרעות 'עומדות אצל' הפרות הטובות ואינן רועות?",
+    "pasuk": {
+     "text": "ותעמדנה אצל הפרות על שפת היאר",
+     "ref": "Genesis 41:3",
+     "label": "בראשית מא, ג"
+    },
+    "question": "הפרות השניות עומדות בסמוך לראשונות לפני שאוכלות אותן. מה מורה סמיכות זו?",
+    "asked_by": [
+     {
+      "name": "רד\"ק",
+      "ref": "Radak on Genesis 41:3:1",
+      "era": "rishon",
+      "quote": "לא אמר ותרעינה אלא שהיו עומדות סמוכות לראשונות"
+     },
+     {
+      "name": "העמק דבר",
+      "ref": "Haamek Davar on Genesis 41:3:2",
+      "era": "acharon",
+      "quote": "מוכיח ג\"כ שלא יהי' הרעב כ\"א במצרים"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רמב\"ן: סימן שלא יהא הפסק בין שני השובע ושני הרעב.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 41:3:1",
+        "quote": "סימן שלא יהא הפסק בין שני השבע ושני הרעב"
+       }
+      ]
+     },
+     {
+      "text": "כלי יקר: הפרות כמעט לא היה להן כח לעמוד, והיו שני השובע סעד וסמך לשני הרעב.",
+      "sources": [
+       {
+        "name": "כלי יקר",
+        "ref": "Kli Yakar on Genesis 41:3:2",
+        "quote": "סעד וסמך לשני הרעב מן שני השובע"
+       }
+      ]
+     },
+     {
+      "text": "ספורנו: להורות שיהיו הרעב והשובע יחדיו באיזה זמן.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 41:3:1",
+        "quote": "שיהיו הרעב והשבע יחדו באיזה זמן"
+       }
+      ]
+     },
+     {
+      "text": "העמק דבר: מוכיח שהרעב לא יהיה אלא במצרים, כמו הפרות.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Genesis 41:3:2",
+        "quote": "שלא יהי' הרעב כ\"א במצרים"
+       }
+      ]
+     }
+    ],
+    "why": "מכריעים בכך אם הרעב בא מיד אחרי השובע, ואם היה מוגבל למצרים."
+   },
+   {
+    "title": "מה פירוש שהפרות הרעות אכלו את הטובות?",
+    "pasuk": {
+     "text": "ותאכלנה הפרות רעות המראה",
+     "ref": "Genesis 41:4",
+     "label": "בראשית מא, ד"
+    },
+    "question": "רש\"י מפרש שהאכילה סימן ששמחת השובע תישכח. הרמב\"ן מקשה, שהרי יוסף יעץ לאגור אוכל. מה מלמדת האכילה?",
+    "asked_by": [
+     {
+      "name": "גור אריה",
+      "ref": "Gur Aryeh on Bereishit 41:4:1",
+      "era": "acharon",
+      "quote": "והרמב\"ן הקשה על רש\"י"
+     },
+     {
+      "name": "רמב\"ן",
+      "ref": "Ramban on Genesis 41:4:1",
+      "era": "rishon",
+      "quote": "ולא כדברי רש\"י שאמר"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: סימן שתהא כל שמחת השובע נשכחת בימי הרעב.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 41:4:1",
+        "quote": "סימן שתהא כל שמחת השבע נשכחת בימי הרעב"
+       }
+      ]
+     },
+     {
+      "text": "רמב\"ן: סימן שיאכלו שני הרעב את שנות השובע, ומשם למד יוסף לייעץ לאגור.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 41:4:1",
+        "quote": "הוא סימן שיאכלו שני הרעב את שנות השבע"
+       }
+      ]
+     },
+     {
+      "text": "רד\"ק: בשבע שני הרעב אכלו תבואות שנות השבע.",
+      "sources": [
+       {
+        "name": "רד\"ק",
+        "ref": "Radak on Genesis 41:4:1",
+        "quote": "בשבע שני הרעב אכלו תבואות שנות השבע"
+       }
+      ]
+     },
+     {
+      "text": "גור אריה מגן על רש\"י: האכילה ו'לא נודע כי באו אל קרבנה' אחד הם, שישכח השובע.",
+      "sources": [
+       {
+        "name": "גור אריה",
+        "ref": "Gur Aryeh on Bereishit 41:4:1",
+        "quote": "אחד הוא על שישכח השובע"
+       }
+      ]
+     }
+    ],
+    "why": "מכריעים אם עצת יוסף לאגור תבואה באה מן החלום עצמו או מעצתו."
+   },
+   {
+    "title": "מדוע רק השבלים הטובות עולות 'בקנה אחד'?",
+    "pasuk": {
+     "text": "עלות בקנה אחד בריאות וטבות",
+     "ref": "Genesis 41:5",
+     "label": "בראשית מא, ה"
+    },
+    "question": "שבע השבלים הטובות עולות בקנה אחד, ואילו השבלים הרעות אינן מתוארות כך. מה ההבדל?",
+    "asked_by": [
+     {
+      "name": "כלי יקר",
+      "ref": "Kli Yakar on Genesis 41:5:1",
+      "era": "acharon",
+      "quote": "ואצל הרעות לא נאמר בקנה אחד"
+     },
+     {
+      "name": "העמק דבר",
+      "ref": "Haamek Davar on Genesis 41:5:1",
+      "era": "acharon",
+      "quote": "עלות בקנה אחד גם זה בא להוכיח"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רשב\"ם: 'בקנה אחד' סימן לשובע, לכל גרעין שבע שבלים.",
+      "sources": [
+       {
+        "name": "רשב\"ם",
+        "ref": "Rashbam on Genesis 41:5:1",
+        "quote": "זהו סימן לשובע לכל גרעין שבע שבלים"
+       }
+      ]
+     },
+     {
+      "text": "רמב\"ן: 'בקנה אחד' סימן שיהיו שבע שנים רצופות.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 41:3:1",
+        "quote": "סימן שתהיינה שבע שנים רצופות"
+       }
+      ]
+     },
+     {
+      "text": "כלי יקר: שנות השובע היו רצופות, אבל הרעב פסק כשבא יעקב, ולכן לא נאמר 'בקנה אחד' בשבלים הרעות.",
+      "sources": [
+       {
+        "name": "כלי יקר",
+        "ref": "Kli Yakar on Genesis 41:5:1",
+        "quote": "ששבע שני השובע היו רצופים זה אחר זה"
+       }
+      ]
+     },
+     {
+      "text": "העמק דבר: מוכיח שהשובע יהיה רק במקום אחד, במצרים, ואילו השבלים הרעות היו בשבעה קנים מפוזרים.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Genesis 41:5:1",
+        "quote": "להוכיח שיהי' השובע רק במקום אחד היינו במצרים"
+       }
+      ]
+     }
+    ],
+    "why": "מבואר בכך אם שני השובע היו רצף אחד ואיפה ירגישו הרעב."
+   },
+   {
+    "title": "מדוע לא היה מי שיפתור את החלומות לפרעה?",
+    "pasuk": {
+     "text": "ואין פותר אותם לפרעה",
+     "ref": "Genesis 41:8",
+     "label": "בראשית מא, ח"
+    },
+    "question": "הפתרון נראה פשוט. מדוע אומר הכתוב שאין פותר אותם 'לפרעה'?",
+    "asked_by": [
+     {
+      "name": "גור אריה",
+      "ref": "Gur Aryeh on Bereishit 41:8:4",
+      "era": "acharon",
+      "quote": "דאם לא כן לפרעה למה לי"
+     },
+     {
+      "name": "אור החיים",
+      "ref": "Or HaChaim on Genesis 41:8:2",
+      "era": "acharon",
+      "quote": "ואמרו לפרעה ללא צורך"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: פותרים היו, אבל לא לפרעה, שלא היה קולם נכנס באזניו, שאמרו שבע בנות אתה מוליד ושבע בנות אתה קובר.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 41:8:3",
+        "quote": "שלא היה קולן נכנס באזניו"
+       }
+      ]
+     },
+     {
+      "text": "הדר זקנים: פתרו פתרונים הרבה, אך לא דבר שהיה מיושב על הלב.",
+      "sources": [
+       {
+        "name": "הדר זקנים",
+        "ref": "Hadar Zekenim on Torah, Genesis 41:8:3",
+        "quote": "אין פותרין לו דבר שהיה מיושב על הלב"
+       }
+      ]
+     },
+     {
+      "text": "ספורנו: חשבו ששני חלומות הם, אחד בסיבה הפועלת ואחד בסיבה התכליתית, וחשבו שטעו בפתרון.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 41:8:1",
+        "quote": "מפני שחשבו שהם שנים טעו בפתרון"
+       }
+      ]
+     },
+     {
+      "text": "מלבי\"ם: החרטומים חשבו ששני חלומות הם, ופתרו על ענינים פרטיים ולא על חלום מלכות.",
+      "sources": [
+       {
+        "name": "מלבי\"ם",
+        "ref": "Malbim on Genesis 41:8:1",
+        "quote": "והחרטומים חשבו שהם שני חלומות"
+       }
+      ]
+     },
+     {
+      "text": "רד\"ק: אבדה חכמת חכמיו כדי שיפתרהו יוסף ויעלה לגדולה.",
+      "sources": [
+       {
+        "name": "רד\"ק",
+        "ref": "Radak on Genesis 41:1:2",
+        "quote": "אבדה חכמת חכמיו כדי שיפתרהו ויעלה לגדולה על ידי הפתרון"
+       }
+      ]
+     }
+    ],
+    "why": "מלמד מה גורם שפתרון יתקבל על לב החולם."
+   },
+   {
+    "title": "מדוע מזכיר שר המשקים את 'חטאיו' דווקא עכשיו?",
+    "pasuk": {
+     "text": "את חטאי אני מזכיר היום",
+     "ref": "Genesis 41:9",
+     "label": "בראשית מא, ט"
+    },
+    "question": "שר המשקים אומר 'את חטאי אני מזכיר היום'. מדוע כך הוא אומר, ומדוע רק עתה?",
+    "asked_by": [
+     {
+      "name": "רד\"ק",
+      "ref": "Radak on Genesis 41:9:1",
+      "era": "rishon",
+      "quote": "אף על פי שאינו מן המוסר להזכיר אדם חטאיו"
+     },
+     {
+      "name": "העמק דבר",
+      "ref": "Haamek Davar on Genesis 41:9:1",
+      "era": "acharon",
+      "quote": "אל פרעה מיבעי וגם וידבר אינו מובן"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רד\"ק: עתה מזכירם לצורך המלך, אף שאין מן המוסר להזכיר חטאים לפני המלך.",
+      "sources": [
+       {
+        "name": "רד\"ק",
+        "ref": "Radak on Genesis 41:9:1",
+        "quote": "עתה אמר אני מזכיר אותם לצורך המלך"
+       }
+      ]
+     },
+     {
+      "text": "ספורנו: אינו מתרעם על בית הסהר, כי בחטאו היה.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 41:9:1",
+        "quote": "לא כמתרעם על שנתת אותי בבית הסהר כי בחטאי היה"
+       }
+      ]
+     },
+     {
+      "text": "צרור המור: 'חטאי' הם שניים: כפיות טובה ליוסף שלא הזכירו עד היום, וחטאו נגד המלך.",
+      "sources": [
+       {
+        "name": "צרור המור",
+        "ref": "Tzror HaMor on Torah, Genesis 41:9:1",
+        "quote": "שהיה כפוי טובה ליוסף"
+       }
+      ]
+     },
+     {
+      "text": "העמק דבר: מתרעם על עצמו לפני פרעה שלא הזכיר את יוסף עד היום.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Genesis 41:9:1",
+        "quote": "כמתרעם על עצמו כמה חטא בזה שלא הזכיר את יוסף עד היום"
+       }
+      ]
+     }
+    ],
+    "why": "מראה שהוא מודה גם בחטאו נגד פרעה וגם בשכחתו את יוסף."
+   },
+   {
+    "title": "מדוע מכנה שר המשקים את יוסף 'נער עברי עבד'?",
+    "pasuk": {
+     "text": "ושם אתנו נער עברי עבד לשר הטבחים",
+     "ref": "Genesis 41:12",
+     "label": "בראשית מא, יב"
+    },
+    "question": "שלושה כינויים לאיש אחד: נער, עברי, עבד. האם שר המשקים משבח את יוסף או מבזה אותו?",
+    "asked_by": [
+     {
+      "name": "שפתי חכמים",
+      "ref": "Siftei Chakhamim, Genesis 41:12:3",
+      "era": "acharon",
+      "quote": "דעבד נמי מיותר"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: ארורים הרשעים שאין טובתם שלמה, מזכירו בלשון ביזיון.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 41:12:1",
+        "quote": "ארורים הרשעים שאין טובתם שלמה"
+       }
+      ]
+     },
+     {
+      "text": "מדרש תנחומא: אפילו הטובה שעושים הרשעים מתכוונים לרעה; נער שאינו בר דעת, עבד לשון גנאי.",
+      "sources": [
+       {
+        "name": "מדרש תנחומא",
+        "ref": "Midrash Tanchuma, Miketz 3:1",
+        "quote": "ארורים הרשעים שאפילו הטובה שעושים מתכוונים לרעה"
+       }
+      ]
+     },
+     {
+      "text": "רד\"ק: אמר 'נער' כי היה משרתם במשמר, ו'עבד לשר הטבחים' כדי שישאלו עליו.",
+      "sources": [
+       {
+        "name": "רד\"ק",
+        "ref": "Radak on Genesis 41:12:1",
+        "quote": "לפי שהיה משרת אותם במשמר אמר כן"
+       }
+      ]
+     },
+     {
+      "text": "מלבי\"ם: מפרט כל פרט כדי שלא יחשוב פרעה שיוסף ידע זאת מזקנה, ממנהגי מצרים או מחכמת אבותיו.",
+      "sources": [
+       {
+        "name": "מלבי\"ם",
+        "ref": "Malbim on Genesis 41:12:1",
+        "quote": "עברי ואינו יודע נמוסי ארצנו"
+       }
+      ]
+     },
+     {
+      "text": "העמק דבר: כל פרט מוסיף פלא, ואם כן הוא ענין אלהי.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Genesis 41:12:1",
+        "quote": "מוסיף פלא בכל פרט שהוא נער ולא למד חכמות"
+       }
+      ]
+     }
+    ],
+    "why": "מראה אם טובתו של שר המשקים הייתה שלמה או שעשאה בקמצנות."
+   }
+  ],
+  "sources_consulted": [
+   "אבן עזרא",
+   "כלי יקר",
+   "מדרש אגדה",
+   "העמק דבר",
+   "צרור המור",
+   "שפתי חכמים",
+   "רש\"י",
+   "רשב\"ם",
+   "גור אריה",
+   "שד\"ל",
+   "מלבי\"ם",
+   "מדרש תנחומא בובר",
+   "מדרש לקח טוב",
+   "רמב\"ן",
+   "רד\"ק",
+   "ספורנו",
+   "אור החיים",
+   "הדר זקנים",
+   "מדרש תנחומא"
+  ]
+ }
+}
