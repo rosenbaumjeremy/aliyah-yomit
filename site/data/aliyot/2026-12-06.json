@@ -1,0 +1,1015 @@
+{
+ "date": "2026-12-06",
+ "reading": {
+  "en": "Miketz",
+  "he": "מקץ",
+  "ref": "Genesis 41:1-44:17",
+  "slugs": [
+   "miketz"
+  ]
+ },
+ "aliyah": 2,
+ "aliyah_name": {
+  "en": "Sheni",
+  "he": "שני"
+ },
+ "range": "Genesis 41:15-41:38",
+ "hebrew_date": {
+  "hebrew": "כ״ו בכסלו תשפ״ז",
+  "english": "26 Kislev 5787"
+ },
+ "english": {
+  "summary": "Pharaoh tells Joseph his two dreams, of seven fat and seven thin cows and of seven full and seven thin ears of grain. Joseph answers that the interpretation is God's, not his own, and says that both dreams are one: seven years of great plenty in Egypt will be followed by seven years of famine so severe that the plenty will be forgotten. He explains that the dream was repeated because the matter is fixed by God and God is hastening to do it. He then advises Pharaoh to appoint a wise and discerning man over Egypt to collect and store grain during the good years. The plan pleases Pharaoh and his servants, and Pharaoh asks them whether such a man can be found, one in whom is the spirit of God.",
+  "questions": [
+   {
+    "title": "Why does Joseph answer Pharaoh with 'Not I' and mention God's name?",
+    "pasuk": {
+     "text": "בלעדי אלהים יענה את שלום פרעה",
+     "ref": "Genesis 41:16",
+     "label": "Genesis 41:16"
+    },
+    "question": "Pharaoh had summoned Joseph to interpret the dream. What does 'bil'adai' mean here, and why would Joseph speak this way?",
+    "asked_by": [
+     {
+      "name": "Gur Aryeh",
+      "ref": "Gur Aryeh on Bereishit 41:16:1",
+      "era": "acharon",
+      "quote": "דלמה ידבר כן, כיון שפרעה קרא לו שיפתור לו החלום"
+     },
+     {
+      "name": "Mizrachi",
+      "ref": "Mizrachi, Genesis 41:16:3",
+      "era": "acharon",
+      "quote": "דא\"כ לא היה לו ליוסף לפתור אחר שכבר אמר לו לפרעה שאין בו חכמה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: the wisdom is not mine; God will put an answer in my mouth for Pharaoh's welfare.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 41:16:1",
+        "quote": "אין החכמה משלי אלא אלהים יענה יתן ענייה בפי"
+       }
+      ]
+     },
+     {
+      "text": "Ibn Ezra: apart from my interpretation, God will give Pharaoh his answer; others say Joseph meant that God is the interpreter.",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Genesis 41:16:1",
+        "quote": "הוא הפותר והוא אלהים שיענה את שלום המלך"
+       }
+      ]
+     },
+     {
+      "text": "Radak: 'bil'adai' means 'besides me' - to interpret it by my own understanding.",
+      "sources": [
+       {
+        "name": "Radak",
+        "ref": "Radak on Genesis 41:16:1",
+        "quote": "זולתי לפתור אותו לפי שכלי"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Tanchuma: Joseph attributed greatness to its Owner, and God said that through this he would rise to greatness.",
+      "sources": [
+       {
+        "name": "Midrash Tanchuma",
+        "ref": "Midrash Tanchuma, Miketz 3:4",
+        "quote": "תָּלָה הַגְּדֻלָּה בִּבְעָלֶיהָ"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how Joseph frames his gift as God's, before he has said a word of interpretation."
+   },
+   {
+    "title": "Why does Pharaoh say 'you hear a dream to interpret it'?",
+    "pasuk": {
+     "text": "תשמע חלום לפתור אתו",
+     "ref": "Genesis 41:15",
+     "label": "Genesis 41:15"
+    },
+    "question": "Of course Joseph must hear a dream before interpreting it. Why the words 'saying' and 'you hear'?",
+    "asked_by": [
+     {
+      "name": "Or HaChaim",
+      "ref": "Or HaChaim on Genesis 41:15:2",
+      "era": "acharon",
+      "quote": "צריך לדעת אמרו לאמר עוד אמרו תשמע פשיטא שלא יפתור קודם שישמע"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Or HaChaim: Pharaoh was clever and bound Joseph - he reports Joseph's own claim, so Joseph must interpret or be guilty of deceiving people.",
+      "sources": [
+       {
+        "name": "Or HaChaim",
+        "ref": "Or HaChaim on Genesis 41:15:3",
+        "quote": "שנתחכם פרעה לחייב יוסף לפתור החלום מבלי תת אמתלאות"
+       }
+      ]
+     },
+     {
+      "text": "Sforno: that you understand the matter of the dream in order to interpret it by the wisdom of interpretation, not by chance.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 41:15:1",
+        "quote": "שתבין ענין החלום לפתור אותו כפי חכמת הפתרון ולא תפתור במקרה"
+       }
+      ]
+     },
+     {
+      "text": "Rashbam: you will understand a dream and know how to interpret it.",
+      "sources": [
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Genesis 41:15:1",
+        "quote": "תבין חלום ויודע לפותרו"
+       }
+      ]
+     }
+    ],
+    "why": "It tells us how Pharaoh pressed Joseph, and what 'hearing' a dream means."
+   },
+   {
+    "title": "Why does Pharaoh's retelling differ from the dream itself?",
+    "pasuk": {
+     "text": "שבע שבלים צנמות דקות שדפות קדים",
+     "ref": "Genesis 41:23",
+     "label": "Genesis 41:23"
+    },
+    "question": "Pharaoh adds the word 'tzenumot' to the thin ears, which was not in the dream as first told. Why does he change the details?",
+    "asked_by": [
+     {
+      "name": "Tur HaArokh",
+      "ref": "Tur HaArokh, Genesis 41:23:1",
+      "era": "rishon",
+      "quote": "ובסיפור שינה לומר לו בריאות בשר ויפות תואר והוא חלם יפות מראה ובריאות בשר"
+     },
+     {
+      "name": "Siftei Chakhamim",
+      "ref": "Siftei Chakhamim, Genesis 41:23:1",
+      "era": "acharon",
+      "quote": "וגם בחלומו לעיל לא אמר צנומות"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Tur HaArokh: he did so to test Joseph, and Joseph answered that the dream is one, so the interpretation does not change.",
+      "sources": [
+       {
+        "name": "Tur HaArokh",
+        "ref": "Tur HaArokh, Genesis 41:23:1",
+        "quote": "והוא עשה כן לנסותו והוא השיבו חלום פרעה אחד הוא"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Tanchuma: he sought to test him and kept reversing the dream; Joseph corrected each detail, and Pharaoh was astonished.",
+      "sources": [
+       {
+        "name": "Midrash Tanchuma",
+        "ref": "Midrash Tanchuma, Miketz 3:5",
+        "quote": "בִּקֵּשׁ לְבָדְקוֹ וְהָיָה מְהַפֵּךְ לוֹ אֶת הַחֲלוֹם"
+       }
+      ]
+     },
+     {
+      "text": "Siftei Chakhamim: Pharaoh wanted to check whether Joseph would interpret truthfully, so he said something he never saw.",
+      "sources": [
+       {
+        "name": "Siftei Chakhamim",
+        "ref": "Siftei Chakhamim, Genesis 41:23:1",
+        "quote": "שפרעה היה רוצה לבדוק את יוסף אם אמת יפתור או לא"
+       }
+      ]
+     }
+    ],
+    "why": "It shows Pharaoh testing Joseph before trusting him."
+   },
+   {
+    "title": "Why was the dream repeated, if one dream would have been enough?",
+    "pasuk": {
+     "text": "ועל השנות החלום אל פרעה פעמים",
+     "ref": "Genesis 41:32",
+     "label": "Genesis 41:32"
+    },
+    "question": "The ears of grain alone would have told of the famine. Why two dreams, and why does Joseph say the repetition means God is hastening it, when his own repeated dreams took twenty-two years?",
+    "asked_by": [
+     {
+      "name": "Ramban",
+      "ref": "Ramban on Genesis 41:32:1",
+      "era": "rishon",
+      "quote": "ואם כן נאמר שהיה די בשבלים כי הוא המודיע הרעב"
+     },
+     {
+      "name": "Chizkuni",
+      "ref": "Chizkuni, Genesis 41:32:1",
+      "era": "rishon",
+      "quote": "והלא חלומותיו של יוסף עצמו נשנו ולא נתקיימו עד לאחר עשרים ושתים שנה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Ibn Ezra: the repetition shows the matter is certain; that it came twice in one night shows God is hastening it. Ramban brings this view.",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Genesis 41:32:1",
+        "quote": "ובעבור היות שני החלומות בלילה אחד לעד כי ממהר האלהים לעשותו"
+       }
+      ]
+     },
+     {
+      "text": "Chizkuni: this dream was in one night, Joseph's in several nights.",
+      "sources": [
+       {
+        "name": "Chizkuni",
+        "ref": "Chizkuni, Genesis 41:32:1",
+        "quote": "שחלום זה היה בלילה אחד ושל יוסף בכמה לילות"
+       }
+      ]
+     },
+     {
+      "text": "Or HaChaim: that it came doubled in one night, not at distant times, tells that the time is near.",
+      "sources": [
+       {
+        "name": "Or HaChaim",
+        "ref": "Or HaChaim on Genesis 41:32:2",
+        "quote": "וְלֹא בָּא בִּשְׁנֵי זְמַנִּים מְרֻחָקִים לוֹמַר אֵלָיו שֶׁהַזְּמַן קָרוֹב הוּא"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Lekach Tov: any dream that is repeated and interpreted is destined to happen.",
+      "sources": [
+       {
+        "name": "Midrash Lekach Tov",
+        "ref": "Midrash Lekach Tov, Genesis 41:32:1",
+        "quote": "כל החלום שנשנה ונפתר החלום מזומן הוא"
+       }
+      ]
+     }
+    ],
+    "why": "It tells how to read a dream that comes twice, and why the famine was imminent."
+   },
+   {
+    "title": "Why does Joseph give advice no one asked for?",
+    "pasuk": {
+     "text": "ועתה ירא פרעה איש נבון וחכם",
+     "ref": "Genesis 41:33",
+     "label": "Genesis 41:33"
+    },
+    "question": "Pharaoh asked only for an interpretation. Why does Joseph go on to propose appointing a wise man over Egypt?",
+    "asked_by": [
+     {
+      "name": "Malbim",
+      "ref": "Malbim on Genesis 41:33:1-2",
+      "era": "acharon",
+      "quote": "מי בקש מידו ליעץ עצה"
+     },
+     {
+      "name": "Or HaChaim",
+      "ref": "Or HaChaim on Genesis 41:33:1",
+      "era": "acharon",
+      "quote": "והוא לא בקש ממנו אלא פתרון החלום"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Ramban: Joseph said all this so that they would choose him, for the wise man's eyes are in his head.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 41:33:1",
+        "quote": "ואמר יוסף כל זה בעבור שיבחרו אותו כי החכם עיניו בראשו"
+       }
+      ]
+     },
+     {
+      "text": "Or HaChaim: he came to give the reason God showed Pharaoh this - so that he appoint officers.",
+      "sources": [
+       {
+        "name": "Or HaChaim",
+        "ref": "Or HaChaim on Genesis 41:33:1",
+        "quote": "כי בא לתת לו טעם אשר הראהו ה' את אשר הוא עושה"
+       }
+      ]
+     },
+     {
+      "text": "Sforno: since God told of the famine so you would seek to save His people, and showed the plenty so you know how, it is fitting that you see to it.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 41:33:1",
+        "quote": "והראך השבע להודיעך במה תושיע"
+       }
+      ]
+     },
+     {
+      "text": "Bereshit Rabbati: Joseph knew his father and brothers would come down to Egypt, and gave advice so the Egyptians would treat them kindly.",
+      "sources": [
+       {
+        "name": "Bereshit Rabbati",
+        "ref": "Bereshit Rabbati, Parashat Miketz 32",
+        "quote": "וכדי שיסבירו להם המצרים פנים נתן להם עצה לינצל"
+       }
+      ]
+     }
+    ],
+    "why": "It shows Joseph turning an interpretation into a plan, and why."
+   },
+   {
+    "title": "What does 'vechimmesh' mean - taking a fifth, or something else?",
+    "pasuk": {
+     "text": "וחמש את ארץ מצרים בשבע שני השבע",
+     "ref": "Genesis 41:34",
+     "label": "Genesis 41:34"
+    },
+    "question": "Did Joseph advise taking one fifth of the grain, or does the word mean to arm or hasten the land?",
+    "asked_by": [
+     {
+      "name": "Shadal",
+      "ref": "Shadal on Genesis 41:34:3",
+      "era": "acharon",
+      "quote": "ואיך תהיה לחומש עתה בטרם תהיה שלו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Chizkuni: he commands them to collect a fifth of all the grain for the king's needs.",
+      "sources": [
+       {
+        "name": "Chizkuni",
+        "ref": "Chizkuni, Genesis 41:34:1",
+        "quote": "יצוה שיגבו חומש כל התבואות לצורך המלך"
+       }
+      ]
+     },
+     {
+      "text": "Mizrachi: not that he takes a fifth, as Ibn Ezra and Radak say, but as Targum, to hasten.",
+      "sources": [
+       {
+        "name": "Mizrachi",
+        "ref": "Mizrachi, Genesis 41:34:1",
+        "quote": "לא שיקח החומש כדברי רבי אברהם ן' עזרא והרד\"ק"
+       }
+      ]
+     },
+     {
+      "text": "Rabbeinu Bahya: he takes one fifth from each householder, or it means to hasten them, like 'chamushim'.",
+      "sources": [
+       {
+        "name": "Rabbeinu Bahya",
+        "ref": "Rabbeinu Bahya, Bereshit 41:34:2",
+        "quote": "שיטול מכל בעל הבית תבואה חלק אחד מחמשה או פירושו יזרזם"
+       }
+      ]
+     },
+     {
+      "text": "Shadal: like Targum and Rashi, to arm Egypt and prepare what it needs so it is not cut off by famine.",
+      "sources": [
+       {
+        "name": "Shadal",
+        "ref": "Shadal on Genesis 41:34:3",
+        "quote": "יזיין את ארץ מצרים ויכין לה מה שצריך לה לבלתי תכרת ברעב"
+       }
+      ]
+     }
+    ],
+    "why": "It decides whether Joseph's plan was a tax or a general readiness."
+   },
+   {
+    "title": "Why does Joseph say God 'told' Pharaoh and then 'showed' him?",
+    "pasuk": {
+     "text": "אשר האלהים עשה הראה את פרעה",
+     "ref": "Genesis 41:28",
+     "label": "Genesis 41:25-28"
+    },
+    "question": "Joseph says 'what God is doing He has told Pharaoh' and later 'what God is doing He has shown Pharaoh'. Why two verbs?",
+    "asked_by": [
+     {
+      "name": "Malbim",
+      "ref": "Malbim on Genesis 41:25:1-2",
+      "era": "acharon",
+      "quote": "למה כפל אשר האלהים עשה הגיד לפרעה אשר האלהים עשה הראה את פרעה"
+     },
+     {
+      "name": "Gur Aryeh",
+      "ref": "Gur Aryeh on Bereishit 41:26:2",
+      "era": "acharon",
+      "quote": "שייך גם כן על דבר מופלג והוי ליה לומר לשון"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Malbim: the first dream told the decree made among the angels; the second showed it already prepared to come, seen in the senses.",
+      "sources": [
+       {
+        "name": "Malbim",
+        "ref": "Malbim on Genesis 41:25:1-2",
+        "quote": "היינו שהגיד לו הגזרה שנזרה בסוד מלאכיו"
+       }
+      ]
+     },
+     {
+      "text": "Gur Aryeh: 'showed' is used for bad things, since it is not fitting to speak ill of a person aloud.",
+      "sources": [
+       {
+        "name": "Gur Aryeh",
+        "ref": "Gur Aryeh on Bereishit 41:26:2",
+        "quote": "אבל במידי דהוא רעה יאמר בו הראה לפי שאין ראוי להגיד לאדם דיבה רעה"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how careful the wording of Joseph's interpretation is."
+   },
+   {
+    "title": "Why does Pharaoh elevate Joseph before the interpretation comes true?",
+    "pasuk": {
+     "text": "הנמצא כזה איש אשר רוח אלהים בו",
+     "ref": "Genesis 41:38",
+     "label": "Genesis 41:38"
+    },
+    "question": "The cupbearer's dream interpretation had not yet been tested for Pharaoh. Why does Pharaoh praise Joseph and appoint him before knowing he is right?",
+    "asked_by": [
+     {
+      "name": "Abarbanel",
+      "ref": "Abarbanel on Torah, Genesis 41:1:11",
+      "era": "rishon",
+      "quote": "טרם ידע אם יצדקו דבריו ויצא הדבר לפועל"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Ramban: since the interpretation was good and right in their eyes, it was as if it had already come.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 41:38:1",
+        "quote": "היה בעיניהם כאלו כבר בא הכל כמו שפתר להם"
+       }
+      ]
+     },
+     {
+      "text": "Gur Aryeh: the words are tied to Joseph's advice - 'if we go and seek him'.",
+      "sources": [
+       {
+        "name": "Gur Aryeh",
+        "ref": "Gur Aryeh on Bereishit 41:38:1",
+        "quote": "רק שהוא מחובר אל דברי יוסף שאמר"
+       }
+      ]
+     },
+     {
+      "text": "Rashi: if we go and seek him, would we find one like him?",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 41:38:1",
+        "quote": "הנשכח כדין אם נלך ונבקשנו הנמצא כמוהו"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Aggadah: if we traveled from one end of the world to the other, we would not find one like this.",
+      "sources": [
+       {
+        "name": "Midrash Aggadah",
+        "ref": "Midrash Aggadah, Genesis 41:38:1",
+        "quote": "אם אנו נשוט מסוף העולם ועד סופו לא נמצא כזה"
+       }
+      ]
+     }
+    ],
+    "why": "It asks how much Pharaoh knew when he made Joseph viceroy."
+   }
+  ],
+  "sources_consulted": [
+   "Gur Aryeh",
+   "Mizrachi",
+   "Rashi",
+   "Ibn Ezra",
+   "Radak",
+   "Midrash Tanchuma",
+   "Or HaChaim",
+   "Sforno",
+   "Rashbam",
+   "Tur HaArokh",
+   "Siftei Chakhamim",
+   "Ramban",
+   "Chizkuni",
+   "Midrash Lekach Tov",
+   "Malbim",
+   "Bereshit Rabbati",
+   "Shadal",
+   "Rabbeinu Bahya",
+   "Abarbanel",
+   "Midrash Aggadah"
+  ]
+ },
+ "hebrew": {
+  "summary": "פרעה מספר ליוסף את שני חלומותיו, על שבע פרות בריאות ושבע דלות ועל שבע שבלים מלאות ושבע דקות. יוסף משיב שהפתרון מאת אלוהים ולא ממנו, ואומר ששני החלומות אחד הם: שבע שנות שבע גדול במצרים יבואו אחריהן שבע שנות רעב כבד עד שיישכח כל השבע. הוא מסביר שהחלום נשנה כי הדבר נכון מעם האלוהים והוא ממהר לעשותו. אחר כך הוא מייעץ לפרעה למנות איש נבון וחכם על מצרים, שיקבץ ויאגור תבואה בשנות השבע. הדבר מוצא חן בעיני פרעה ועבדיו, ופרעה שואל אם ימצא איש כזה אשר רוח אלוהים בו.",
+  "questions": [
+   {
+    "title": "מדוע משיב יוסף \"בלעדי\" ומזכיר את שם ה'?",
+    "pasuk": {
+     "text": "בלעדי אלהים יענה את שלום פרעה",
+     "ref": "Genesis 41:16",
+     "label": "בראשית מא, טז"
+    },
+    "question": "פרעה קרא ליוסף כדי שיפתור לו את החלום. מה פירוש \"בלעדי\" כאן, ולמה דיבר יוסף כך?",
+    "asked_by": [
+     {
+      "name": "גור אריה",
+      "ref": "Gur Aryeh on Bereishit 41:16:1",
+      "era": "acharon",
+      "quote": "דלמה ידבר כן, כיון שפרעה קרא לו שיפתור לו החלום"
+     },
+     {
+      "name": "המזרחי",
+      "ref": "Mizrachi, Genesis 41:16:3",
+      "era": "acharon",
+      "quote": "דא\"כ לא היה לו ליוסף לפתור אחר שכבר אמר לו לפרעה שאין בו חכמה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: אין החכמה שלי, אלא אלוהים ייתן ענייה בפי לשלום פרעה.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 41:16:1",
+        "quote": "אין החכמה משלי אלא אלהים יענה יתן ענייה בפי"
+       }
+      ]
+     },
+     {
+      "text": "אבן עזרא: זולת פתרוני אלוהים יענה את פרעה; ויש אומרים שאלוהים הוא הפותר.",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Genesis 41:16:1",
+        "quote": "הוא הפותר והוא אלהים שיענה את שלום המלך"
+       }
+      ]
+     },
+     {
+      "text": "רד\"ק: \"בלעדי\" - זולתי, לפתור אותו לפי שכלי.",
+      "sources": [
+       {
+        "name": "רד\"ק",
+        "ref": "Radak on Genesis 41:16:1",
+        "quote": "זולתי לפתור אותו לפי שכלי"
+       }
+      ]
+     },
+     {
+      "text": "מדרש תנחומא: יוסף תלה את הגדולה בבעליה, והקב\"ה אמר שבזכות זה יעלה לגדולה.",
+      "sources": [
+       {
+        "name": "מדרש תנחומא",
+        "ref": "Midrash Tanchuma, Miketz 3:4",
+        "quote": "תָּלָה הַגְּדֻלָּה בִּבְעָלֶיהָ"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה איך יוסף מציג את כישרונו כשלוחו של הקב\"ה עוד לפני שאמר מילת פתרון."
+   },
+   {
+    "title": "למה אומר פרעה \"תשמע חלום לפתור אותו\"?",
+    "pasuk": {
+     "text": "תשמע חלום לפתור אתו",
+     "ref": "Genesis 41:15",
+     "label": "בראשית מא, טו"
+    },
+    "question": "פשוט שיוסף צריך לשמוע חלום לפני שיפתור אותו. מדוע נאמר \"לאמר\" ו\"תשמע\"?",
+    "asked_by": [
+     {
+      "name": "אור החיים",
+      "ref": "Or HaChaim on Genesis 41:15:2",
+      "era": "acharon",
+      "quote": "צריך לדעת אמרו לאמר עוד אמרו תשמע פשיטא שלא יפתור קודם שישמע"
+     }
+    ],
+    "answers": [
+     {
+      "text": "אור החיים: פרעה התחכם וחייב את יוסף - מצטט את דברי יוסף עצמו, ומעתה או יפתור או יתחייב על שרימה.",
+      "sources": [
+       {
+        "name": "אור החיים",
+        "ref": "Or HaChaim on Genesis 41:15:3",
+        "quote": "שנתחכם פרעה לחייב יוסף לפתור החלום מבלי תת אמתלאות"
+       }
+      ]
+     },
+     {
+      "text": "ספורנו: שתבין את ענין החלום לפתור אותו לפי חכמת הפתרון ולא במקרה.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 41:15:1",
+        "quote": "שתבין ענין החלום לפתור אותו כפי חכמת הפתרון ולא תפתור במקרה"
+       }
+      ]
+     },
+     {
+      "text": "רשב\"ם: תבין חלום ותדע לפותרו.",
+      "sources": [
+       {
+        "name": "רשב\"ם",
+        "ref": "Rashbam on Genesis 41:15:1",
+        "quote": "תבין חלום ויודע לפותרו"
+       }
+      ]
+     }
+    ],
+    "why": "זה מלמד איך לחץ פרעה על יוסף, ומה פירוש \"שמיעת\" חלום."
+   },
+   {
+    "title": "מדוע סיפור החלום של פרעה שונה מהחלום עצמו?",
+    "pasuk": {
+     "text": "שבע שבלים צנמות דקות שדפות קדים",
+     "ref": "Genesis 41:23",
+     "label": "בראשית מא, כג"
+    },
+    "question": "פרעה מוסיף \"צנומות\" בשבלים הדקות, מילה שלא הופיעה בחלום כפי שנסופר בתחילה. מדוע הוא משנה את הפרטים?",
+    "asked_by": [
+     {
+      "name": "טור הארוך",
+      "ref": "Tur HaArokh, Genesis 41:23:1",
+      "era": "rishon",
+      "quote": "ובסיפור שינה לומר לו בריאות בשר ויפות תואר והוא חלם יפות מראה ובריאות בשר"
+     },
+     {
+      "name": "שפתי חכמים",
+      "ref": "Siftei Chakhamim, Genesis 41:23:1",
+      "era": "acharon",
+      "quote": "וגם בחלומו לעיל לא אמר צנומות"
+     }
+    ],
+    "answers": [
+     {
+      "text": "טור הארוך: עשה כן כדי לנסותו, ויוסף השיבו שהחלום אחד ואין הפתרון משתנה.",
+      "sources": [
+       {
+        "name": "טור הארוך",
+        "ref": "Tur HaArokh, Genesis 41:23:1",
+        "quote": "והוא עשה כן לנסותו והוא השיבו חלום פרעה אחד הוא"
+       }
+      ]
+     },
+     {
+      "text": "מדרש תנחומא: ביקש לבדקו והיה מהפך לו את החלום; יוסף תיקן כל פרט, ופרעה התפלא.",
+      "sources": [
+       {
+        "name": "מדרש תנחומא",
+        "ref": "Midrash Tanchuma, Miketz 3:5",
+        "quote": "בִּקֵּשׁ לְבָדְקוֹ וְהָיָה מְהַפֵּךְ לוֹ אֶת הַחֲלוֹם"
+       }
+      ]
+     },
+     {
+      "text": "שפתי חכמים: פרעה רצה לבדוק אם יפתור יוסף אמת, ולכן אמר דבר שלא ראה.",
+      "sources": [
+       {
+        "name": "שפתי חכמים",
+        "ref": "Siftei Chakhamim, Genesis 41:23:1",
+        "quote": "שפרעה היה רוצה לבדוק את יוסף אם אמת יפתור או לא"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה את פרעה בוחן את יוסף לפני שנתן בו אמון."
+   },
+   {
+    "title": "מדוע נשנה החלום, והרי די היה בחלום אחד?",
+    "pasuk": {
+     "text": "ועל השנות החלום אל פרעה פעמים",
+     "ref": "Genesis 41:32",
+     "label": "בראשית מא, לב"
+    },
+    "question": "די היה בשבלים כדי להודיע על הרעב. מדוע שני חלומות, ולמה אומר יוסף שהשנות החלום מורה שהקב\"ה ממהר, והרי חלומותיו שלו נשנו ולא נתקיימו עשרים ושתים שנה?",
+    "asked_by": [
+     {
+      "name": "רמב\"ן",
+      "ref": "Ramban on Genesis 41:32:1",
+      "era": "rishon",
+      "quote": "ואם כן נאמר שהיה די בשבלים כי הוא המודיע הרעב"
+     },
+     {
+      "name": "חזקוני",
+      "ref": "Chizkuni, Genesis 41:32:1",
+      "era": "rishon",
+      "quote": "והלא חלומותיו של יוסף עצמו נשנו ולא נתקיימו עד לאחר עשרים ושתים שנה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "אבן עזרא: ההשנות מורה שהדבר נכון, ושהיו שני החלומות בלילה אחד מורה שהקב\"ה ממהר.",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Genesis 41:32:1",
+        "quote": "ובעבור היות שני החלומות בלילה אחד לעד כי ממהר האלהים לעשותו"
+       }
+      ]
+     },
+     {
+      "text": "חזקוני: חלום זה היה בלילה אחד, ושל יוסף בכמה לילות.",
+      "sources": [
+       {
+        "name": "חזקוני",
+        "ref": "Chizkuni, Genesis 41:32:1",
+        "quote": "שחלום זה היה בלילה אחד ושל יוסף בכמה לילות"
+       }
+      ]
+     },
+     {
+      "text": "אור החיים: שבא כפול בלילה אחד ולא בזמנים רחוקים - לומר שהזמן קרוב.",
+      "sources": [
+       {
+        "name": "אור החיים",
+        "ref": "Or HaChaim on Genesis 41:32:2",
+        "quote": "וְלֹא בָּא בִּשְׁנֵי זְמַנִּים מְרֻחָקִים לוֹמַר אֵלָיו שֶׁהַזְּמַן קָרוֹב הוּא"
+       }
+      ]
+     },
+     {
+      "text": "מדרש לקח טוב: כל חלום שנשנה ונפתר - מזומן הוא.",
+      "sources": [
+       {
+        "name": "מדרש לקח טוב",
+        "ref": "Midrash Lekach Tov, Genesis 41:32:1",
+        "quote": "כל החלום שנשנה ונפתר החלום מזומן הוא"
+       }
+      ]
+     }
+    ],
+    "why": "זה מלמד איך לקרוא חלום החוזר פעמיים, ומדוע הרעב קרוב."
+   },
+   {
+    "title": "מדוע נותן יוסף עצה שלא נתבקש עליה?",
+    "pasuk": {
+     "text": "ועתה ירא פרעה איש נבון וחכם",
+     "ref": "Genesis 41:33",
+     "label": "בראשית מא, לג"
+    },
+    "question": "פרעה ביקש רק פתרון. מדוע ממשיך יוסף ומציע למנות איש חכם על מצרים?",
+    "asked_by": [
+     {
+      "name": "מלבי\"ם",
+      "ref": "Malbim on Genesis 41:33:1-2",
+      "era": "acharon",
+      "quote": "מי בקש מידו ליעץ עצה"
+     },
+     {
+      "name": "אור החיים",
+      "ref": "Or HaChaim on Genesis 41:33:1",
+      "era": "acharon",
+      "quote": "והוא לא בקש ממנו אלא פתרון החלום"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רמב\"ן: אמר יוסף כל זה כדי שיבחרו בו, כי החכם עיניו בראשו.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 41:33:1",
+        "quote": "ואמר יוסף כל זה בעבור שיבחרו אותו כי החכם עיניו בראשו"
+       }
+      ]
+     },
+     {
+      "text": "אור החיים: בא לתת טעם מדוע הראה ה' את החלום - כדי שיפקיד פקידים.",
+      "sources": [
+       {
+        "name": "אור החיים",
+        "ref": "Or HaChaim on Genesis 41:33:1",
+        "quote": "כי בא לתת לו טעם אשר הראהו ה' את אשר הוא עושה"
+       }
+      ]
+     },
+     {
+      "text": "ספורנו: מאחר שהאל הגיד את הרעב כדי שתתור להושיע, והראה את השבע להודיעך במה תושיע - ראוי לך לראות.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 41:33:1",
+        "quote": "והראך השבע להודיעך במה תושיע"
+       }
+      ]
+     },
+     {
+      "text": "בראשית רבתי: יוסף ידע שאביו ואחיו עתידים לרדת למצרים, ונתן עצה כדי שהמצרים יסבירו להם פנים.",
+      "sources": [
+       {
+        "name": "בראשית רבתי",
+        "ref": "Bereshit Rabbati, Parashat Miketz 32",
+        "quote": "וכדי שיסבירו להם המצרים פנים נתן להם עצה לינצל"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה את יוסף הופך פתרון לתוכנית, ומדוע."
+   },
+   {
+    "title": "מהו \"וחמש\" - לקיחת חומש, או משהו אחר?",
+    "pasuk": {
+     "text": "וחמש את ארץ מצרים בשבע שני השבע",
+     "ref": "Genesis 41:34",
+     "label": "בראשית מא, לד"
+    },
+    "question": "האם יעץ יוסף ללקוח חומש מן התבואה, או שהמילה פירושה לזרז ולהכין את הארץ?",
+    "asked_by": [
+     {
+      "name": "שד\"ל",
+      "ref": "Shadal on Genesis 41:34:3",
+      "era": "acharon",
+      "quote": "ואיך תהיה לחומש עתה בטרם תהיה שלו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "חזקוני: יצוה שיגבו חומש מכל התבואות לצורך המלך.",
+      "sources": [
+       {
+        "name": "חזקוני",
+        "ref": "Chizkuni, Genesis 41:34:1",
+        "quote": "יצוה שיגבו חומש כל התבואות לצורך המלך"
+       }
+      ]
+     },
+     {
+      "text": "המזרחי: לא שיקח חומש כדברי אבן עזרא ורד\"ק, אלא כתרגום - לזרז.",
+      "sources": [
+       {
+        "name": "המזרחי",
+        "ref": "Mizrachi, Genesis 41:34:1",
+        "quote": "לא שיקח החומש כדברי רבי אברהם ן' עזרא והרד\"ק"
+       }
+      ]
+     },
+     {
+      "text": "רבנו בחיי: שיטול מכל בעל בית חלק אחד מחמישה, או שפירושו לזרזם, כמו \"וחמשים עלו\".",
+      "sources": [
+       {
+        "name": "רבנו בחיי",
+        "ref": "Rabbeinu Bahya, Bereshit 41:34:2",
+        "quote": "שיטול מכל בעל הבית תבואה חלק אחד מחמשה או פירושו יזרזם"
+       }
+      ]
+     },
+     {
+      "text": "שד\"ל: כתרגום וכרש\"י - יזיין את ארץ מצרים ויכין לה מה שצריך לה שלא תכרת ברעב.",
+      "sources": [
+       {
+        "name": "שד\"ל",
+        "ref": "Shadal on Genesis 41:34:3",
+        "quote": "יזיין את ארץ מצרים ויכין לה מה שצריך לה לבלתי תכרת ברעב"
+       }
+      ]
+     }
+    ],
+    "why": "זה קובע אם תוכנית יוסף היתה מס או היערכות כללית."
+   },
+   {
+    "title": "מדוע אומר יוסף שהאל \"הגיד\" לפרעה ואחר כך \"הראה\"?",
+    "pasuk": {
+     "text": "אשר האלהים עשה הראה את פרעה",
+     "ref": "Genesis 41:28",
+     "label": "בראשית מא, כה-כח"
+    },
+    "question": "יוסף אומר \"אשר האלהים עשה הגיד לפרעה\" ואחר כך \"אשר האלהים עשה הראה את פרעה\". מדוע שני לשונות?",
+    "asked_by": [
+     {
+      "name": "מלבי\"ם",
+      "ref": "Malbim on Genesis 41:25:1-2",
+      "era": "acharon",
+      "quote": "למה כפל אשר האלהים עשה הגיד לפרעה אשר האלהים עשה הראה את פרעה"
+     },
+     {
+      "name": "גור אריה",
+      "ref": "Gur Aryeh on Bereishit 41:26:2",
+      "era": "acharon",
+      "quote": "שייך גם כן על דבר מופלג והוי ליה לומר לשון"
+     }
+    ],
+    "answers": [
+     {
+      "text": "מלבי\"ם: החלום הראשון הגיד את הגזרה שנזרה בסוד מלאכיו, והשני הראה שכבר הוכן לבוא.",
+      "sources": [
+       {
+        "name": "מלבי\"ם",
+        "ref": "Malbim on Genesis 41:25:1-2",
+        "quote": "היינו שהגיד לו הגזרה שנזרה בסוד מלאכיו"
+       }
+      ]
+     },
+     {
+      "text": "גור אריה: לשון \"הראה\" נאמר ברעה, כי אין ראוי להגיד לאדם דיבה רעה.",
+      "sources": [
+       {
+        "name": "גור אריה",
+        "ref": "Gur Aryeh on Bereishit 41:26:2",
+        "quote": "אבל במידי דהוא רעה יאמר בו הראה לפי שאין ראוי להגיד לאדם דיבה רעה"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה כמה מדוקדקת לשון הפתרון של יוסף."
+   },
+   {
+    "title": "מדוע מגדיל פרעה את יוסף לפני שהפתרון מתקיים?",
+    "pasuk": {
+     "text": "הנמצא כזה איש אשר רוח אלהים בו",
+     "ref": "Genesis 41:38",
+     "label": "בראשית מא, לח"
+    },
+    "question": "פתרון החלום עדיין לא נבחן. מדוע משבח פרעה את יוסף וממנה אותו לפני שידע אם צדק?",
+    "asked_by": [
+     {
+      "name": "אברבנאל",
+      "ref": "Abarbanel on Torah, Genesis 41:1:11",
+      "era": "rishon",
+      "quote": "טרם ידע אם יצדקו דבריו ויצא הדבר לפועל"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רמב\"ן: מאחר שהפתרון היה טוב ונכון בעיניהם, היה כאילו כבר בא.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 41:38:1",
+        "quote": "היה בעיניהם כאלו כבר בא הכל כמו שפתר להם"
+       }
+      ]
+     },
+     {
+      "text": "גור אריה: הדברים מחוברים לדברי יוסף - אם נלך ונבקשנו.",
+      "sources": [
+       {
+        "name": "גור אריה",
+        "ref": "Gur Aryeh on Bereishit 41:38:1",
+        "quote": "רק שהוא מחובר אל דברי יוסף שאמר"
+       }
+      ]
+     },
+     {
+      "text": "רש\"י: אם נלך ונבקשנו, הנמצא כמוהו?",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 41:38:1",
+        "quote": "הנשכח כדין אם נלך ונבקשנו הנמצא כמוהו"
+       }
+      ]
+     },
+     {
+      "text": "מדרש אגדה: אם נשוט מסוף העולם ועד סופו לא נמצא כזה.",
+      "sources": [
+       {
+        "name": "מדרש אגדה",
+        "ref": "Midrash Aggadah, Genesis 41:38:1",
+        "quote": "אם אנו נשוט מסוף העולם ועד סופו לא נמצא כזה"
+       }
+      ]
+     }
+    ],
+    "why": "זה שואל כמה ידע פרעה כשמינה את יוסף למשנה."
+   }
+  ],
+  "sources_consulted": [
+   "גור אריה",
+   "המזרחי",
+   "רש\"י",
+   "אבן עזרא",
+   "רד\"ק",
+   "מדרש תנחומא",
+   "אור החיים",
+   "ספורנו",
+   "רשב\"ם",
+   "טור הארוך",
+   "שפתי חכמים",
+   "רמב\"ן",
+   "חזקוני",
+   "מדרש לקח טוב",
+   "מלבי\"ם",
+   "בראשית רבתי",
+   "שד\"ל",
+   "רבנו בחיי",
+   "אברבנאל",
+   "מדרש אגדה"
+  ]
+ }
+}
