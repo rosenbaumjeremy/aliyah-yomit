@@ -1,0 +1,941 @@
+{
+ "date": "2026-12-07",
+ "reading": {
+  "en": "Miketz",
+  "he": "מקץ",
+  "ref": "Genesis 41:1-44:17",
+  "slugs": [
+   "miketz"
+  ]
+ },
+ "aliyah": 3,
+ "aliyah_name": {
+  "en": "Shlishi",
+  "he": "שלישי"
+ },
+ "range": "Genesis 41:39-41:52",
+ "hebrew_date": {
+  "hebrew": "כ״ז בְּכִסְלֵו תשפ״ז",
+  "english": "27 Kislev 5787"
+ },
+ "english": {
+  "summary": "Pharaoh tells Yosef that no one is as discerning and wise as he, since God has made all this known to him, and appoints him over his house and all of Egypt, second only to the throne. He gives him his ring, linen garments and a gold chain, has him ride in the second chariot, and has 'avrekh' proclaimed before him. Pharaoh names him Tzafnat Paneach and gives him Asenat, daughter of Poti-phera, priest of On, as a wife. Yosef, thirty years old, goes out over Egypt, gathers the grain of the seven good years in great quantity until he stops counting, and before the famine Asenat bears him Menasheh and Ephraim, whose names Yosef explains.",
+  "questions": [
+   {
+    "title": "Why does Pharaoh praise Yosef for what God revealed to him, when no one asked?",
+    "pasuk": {
+     "text": "אחרי הודיע אלהים אותך את כל זאת אין נבון וחכם כמוך",
+     "ref": "Genesis 41:39",
+     "label": "Genesis 41:39"
+    },
+    "question": "Pharaoh builds his appointment of Yosef on the very fact that God, not human cleverness, gave the interpretation. The commentators ask why that is part of the reason. Why does Pharaoh praise Yosef for what God revealed to him, when no one asked?",
+    "asked_by": [
+     {
+      "name": "Mizrachi",
+      "ref": "Mizrachi, Genesis 41:39:1",
+      "era": "acharon",
+      "quote": "דאם כן למה לא אמר לו זה אחר פתרונו מיד"
+     },
+     {
+      "name": "Siftei Chakhamim",
+      "ref": "Siftei Chakhamim, Genesis 41:39:1",
+      "era": "acharon",
+      "quote": "דאי לספר בשבחו של יוסף בא למה משבחו בפניו"
+     },
+     {
+      "name": "Birkat Asher",
+      "ref": "Birkat Asher on Torah, Genesis 41:39:1",
+      "era": "acharon",
+      "quote": "יש לשאול על דברי פרעה, מה לגילוי מן השמים ולתבונה ולחכמה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The Mizrachi: this is not a free compliment but Pharaoh's reply to Yosef's advice to find a wise man.",
+      "sources": [
+       {
+        "name": "Mizrachi",
+        "ref": "Mizrachi, Genesis 41:39:1",
+        "quote": "זאת היא תשובה על מאמר יוסף"
+       }
+      ]
+     },
+     {
+      "text": "Siftei Chakhamim: since the spirit of God is in Yosef, and he knows about the famine, he will know what to do about it.",
+      "sources": [
+       {
+        "name": "Siftei Chakhamim",
+        "ref": "Siftei Chakhamim, Genesis 41:39:1",
+        "quote": "מאחר שרוח אלהים בך שאתה יודע עניין הרעב"
+       }
+      ]
+     },
+     {
+      "text": "Haamek Davar: God's revealing it to Yosef shows that God's will is to help him run it.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Genesis 41:39:1",
+        "quote": "שרצון אלהים לסייעך בזה"
+       }
+      ]
+     },
+     {
+      "text": "Or HaChaim: no one fit for this task is like Yosef, who has the spirit of God, more than being wise and discerning.",
+      "sources": [
+       {
+        "name": "Or HaChaim",
+        "ref": "Or HaChaim on Genesis 41:39:1",
+        "quote": "שאתה יש בך רוח אלהים"
+       }
+      ]
+     }
+    ],
+    "why": "Why wisdom is to be sought when the solution came from heaven."
+   },
+   {
+    "title": "Having made Yosef head of his house, why does Pharaoh add 'only the throne will I make greater than you'?",
+    "pasuk": {
+     "text": "רק הכסא אגדל ממך",
+     "ref": "Genesis 41:40",
+     "label": "Genesis 41:40"
+    },
+    "question": "The midrash reads the verse as closing off a possible misunderstanding that Yosef is Pharaoh's equal. Having made Yosef head of his house, why does Pharaoh add 'only the throne will I make greater than you'?",
+    "asked_by": [
+     {
+      "name": "Midrash Lekach Tov",
+      "ref": "Midrash Lekach Tov, Genesis 41:40:5",
+      "era": "chazal",
+      "quote": "מאחר שאמר לו אתה תהיה על ביתי. יכול כמוני"
+     },
+     {
+      "name": "Rashi",
+      "ref": "Rashi on Genesis 41:44:1",
+      "era": "rishon",
+      "quote": "אני אהיה מלך ובלעדיך"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Bereshit Rabbah: the word 'rak' teaches that Pharaoh's greatness stays above Yosef's. From this we learn the same for God's greatness over Israel.",
+      "sources": [
+       {
+        "name": "Bereshit Rabbah",
+        "ref": "Bereshit Rabbah 90:2",
+        "quote": "תַּלְמוּד לוֹמַר רַק, גְּדֻלָּתִי לְמַעְלָה מִגְדֻלָּתֶךָ"
+       }
+      ]
+     },
+     {
+      "text": "Lekach Tov: 'only the throne' excludes equality with Pharaoh; my greatness is above yours.",
+      "sources": [
+       {
+        "name": "Midrash Lekach Tov",
+        "ref": "Midrash Lekach Tov, Genesis 41:40:5",
+        "quote": "ת\"ל רק הכסא אגדל ממך. גדולתי למעלה מגדולתך"
+       }
+      ]
+     }
+    ],
+    "why": "It marks the limit of Yosef's power."
+   },
+   {
+    "title": "Why does Pharaoh say 'I am Pharaoh... without you no one will lift his hand' after already giving Yosef authority?",
+    "pasuk": {
+     "text": "אני פרעה ובלעדיך לא ירים איש את ידו ואת רגלו",
+     "ref": "Genesis 41:44",
+     "label": "Genesis 41:44"
+    },
+    "question": "Pharaoh addresses Yosef three times, each time seeming to repeat the appointment. The commentators ask what each statement adds. Why does Pharaoh say 'I am Pharaoh... without you no one will lift his hand' after already giving Yosef authority?",
+    "asked_by": [
+     {
+      "name": "Malbim",
+      "ref": "Malbim on Genesis 41:39:1-2",
+      "era": "acharon",
+      "quote": "מ\"ש ג' פעמים ויאמר פרעה אל יוסף"
+     },
+     {
+      "name": "Birkat Asher",
+      "ref": "Birkat Asher on Torah, Genesis 41:44:1",
+      "era": "acharon",
+      "quote": "וקשה לרש\"י החזרה על האמור בפס' מ'"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Abarbanel: a third statement was needed because Yosef might fear that the Egyptians would envy him, so Pharaoh says 'I am Pharaoh'.",
+      "sources": [
+       {
+        "name": "Abarbanel",
+        "ref": "Abarbanel on Torah, Genesis 41:41",
+        "quote": "ולפי שאולי יוסף ירא ויפחד מהמצרים שיקנאו בו"
+       }
+      ]
+     },
+     {
+      "text": "Rashi: I have the power to decree for my kingdom, and I decree that no one lifts his hand without your permission.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 41:44:1",
+        "quote": "שֶׁיֵּשׁ יְכֹלֶת בְּיָדִי לִגְזֹר גְּזֵרָה עַל מַלְכוּתִי"
+       }
+      ]
+     },
+     {
+      "text": "Haamek Davar: the earlier appointment 'over my house' did not imply that every official acts only through him; now Pharaoh adds it.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Genesis 41:44:2",
+        "quote": "אינו במשמע אלא שיהי' הראש אבל לא שיהיו כל הפקידים נעשים רק על ידו"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how Yosef's authority was made secure."
+   },
+   {
+    "title": "How could Yosef, now ruler, marry a commoner, the daughter of Potiphera?",
+    "pasuk": {
+     "text": "ויתן לו את אסנת בת",
+     "ref": "Genesis 41:45",
+     "label": "Genesis 41:45"
+    },
+    "question": "Pharaoh gives Yosef a new name and gives him Asenat, daughter of Potiphera, as a wife. How could Yosef, now ruler, marry a commoner, the daughter of Potiphera?",
+    "asked_by": [
+     {
+      "name": "Da'at Zekenim",
+      "ref": "Da'at Zekenim on Genesis 41:45:2",
+      "era": "rishon",
+      "quote": "וא\"ת יוסף שהי' מלך איך נשא בת הדיוט"
+     },
+     {
+      "name": "Hadar Zekenim",
+      "ref": "Hadar Zekenim on Torah, Genesis 41:45:2",
+      "era": "rishon",
+      "quote": "היאך נשא בת הדיוט"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Because Yosef had been Potiphar's servant, he thought that if he did not marry his daughter, Potiphar would slight him.",
+      "sources": [
+       {
+        "name": "Da'at Zekenim",
+        "ref": "Da'at Zekenim on Genesis 41:45:2",
+        "quote": "אמר בלבו אם לא אעשה רצונו לישא בתו יזלזלני"
+       }
+      ]
+     },
+     {
+      "text": "Asenat was Dinah's daughter: Yaakov hung an amulet on her, she was cast away, and Potiphar found her and raised her in his house.",
+      "sources": [
+       {
+        "name": "Hadar Zekenim",
+        "ref": "Hadar Zekenim on Torah, Genesis 41:45:2",
+        "quote": "ותלה לה בצוארה קמיע אחד והשליכה תחת הסנה ופוטיפר מצא אותה וגדלה בביתו"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how the Rishonim saw Yosef's marriage."
+   },
+   {
+    "title": "Why does the verse repeat Yosef's age and say he left Pharaoh and 'passed through all Egypt'?",
+    "pasuk": {
+     "text": "ויוסף בן שלשים שנה בעמדו לפני פרעה מלך מצרים ויצא יוסף מלפני פרעה ויעבר בכל ארץ מצרים",
+     "ref": "Genesis 41:46",
+     "label": "Genesis 41:46"
+    },
+    "question": "The age was already given earlier, and the pasuk adds details that seem unneeded. Why does the verse repeat Yosef's age and say he left Pharaoh and 'passed through all Egypt'?",
+    "asked_by": [
+     {
+      "name": "Alshich",
+      "ref": "Alshekh on Torah, Genesis 41:46:1-2",
+      "era": "acharon",
+      "quote": "למעלה בבואו. היה צודק יאמר מספר שניו. וגם פה הוא לבלי צורך"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Alshich: it is told this way to show that Yosef's rise was not due to wisdom or luck; it all happened in a single day, so it came from God.",
+      "sources": [
+       {
+        "name": "Alshich",
+        "ref": "Alshekh on Torah, Genesis 41:46:1-2",
+        "quote": "כי אם הכל היה ביום תשלום הל' שנה באופן כי אין זה כי אם שמה' היתה לו"
+       }
+      ]
+     },
+     {
+      "text": "Sforno: 'he passed through all of Egypt' means he went to inspect the cities and arrange their affairs.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 41:46:1",
+        "quote": "לִפְקֹד הֶעָרִים וּלְסַדֵּר עִנְיְנֵיהֶם"
+       }
+      ]
+     }
+    ],
+    "why": "It points to what Yosef's rise really came from."
+   },
+   {
+    "title": "If the grain could not be counted, why does the verse say 'there is no number'? Any number can be reached.",
+    "pasuk": {
+     "text": "עד כי חדל לספר כי אין מספר",
+     "ref": "Genesis 41:49",
+     "label": "Genesis 41:49"
+    },
+    "question": "Yosef gathered grain like the sand of the sea until he stopped counting. If the grain could not be counted, why does the verse say 'there is no number'? Any number can be reached.",
+    "asked_by": [
+     {
+      "name": "Siftei Chakhamim",
+      "ref": "Siftei Chakhamim, Genesis 41:49:2",
+      "era": "acharon",
+      "quote": "ולמה לא ספר יותר כי אין מספר"
+     },
+     {
+      "name": "Birkat Asher",
+      "ref": "Birkat Asher on Torah, Genesis 41:49:1",
+      "era": "acharon",
+      "quote": "בכל דרך ספירה שהיא אפשר לספור עד אין סוף"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Sforno: there was no longer a number that could be pictured in the mind.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 41:49:1",
+        "quote": "לא היה עוד מספר נקרא בשם באופן שיצויר בנפש"
+       }
+      ]
+     },
+     {
+      "text": "Or HaChaim: the counting stopped because of the number of those bringing grain, who were not counted.",
+      "sources": [
+       {
+        "name": "Or HaChaim",
+        "ref": "Or HaChaim on Genesis 41:49:1",
+        "quote": "לְצַד כִּי אֵין מִסְפָּר מֵהַמְּבִיאִים"
+       }
+      ]
+     },
+     {
+      "text": "Siftei Chakhamim: the amount was so great that the counter stopped counting from the start.",
+      "sources": [
+       {
+        "name": "Siftei Chakhamim",
+        "ref": "Siftei Chakhamim, Genesis 41:49:2",
+        "quote": "שכל כך הרבה היה וחדל מתחילה הסופר לספור"
+       }
+      ]
+     }
+    ],
+    "why": "It explains what 'no number' means."
+   },
+   {
+    "title": "If marital relations are forbidden in famine years, how was Yocheved born to Levi 'between the walls'?",
+    "pasuk": {
+     "text": "ליוסף ילד שני בנים בטרם תבוא שנת הרעב",
+     "ref": "Genesis 41:50",
+     "label": "Genesis 41:50"
+    },
+    "question": "Yosef's two sons were born before the famine, from which Chazal learn the prohibition. Rashi notes this source. If marital relations are forbidden in famine years, how was Yocheved born to Levi 'between the walls'?",
+    "asked_by": [
+     {
+      "name": "Hadar Zekenim",
+      "ref": "Hadar Zekenim on Torah, Genesis 41:50:1",
+      "era": "rishon",
+      "quote": "וא\"ת היאך שמש לוי מטתו שהרי נולדה לו יוכבד בין החומות"
+     },
+     {
+      "name": "Siftei Chakhamim",
+      "ref": "Siftei Chakhamim, Genesis 41:50:1",
+      "era": "acharon",
+      "quote": "כתב רא\"ם וא\"ת והא לוי היה משמש מטתו בשני רעבון"
+     },
+     {
+      "name": "Birkat Asher",
+      "ref": "Birkat Asher on Torah, Genesis 41:50:2",
+      "era": "acharon",
+      "quote": "כיון שנולדה יוכבד בין החומות, קשה כיצד שימש לוי בשני רעבון"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Hadar Zekenim: the ban applies to a prophet who heard from God that a famine would come, like Yosef; Levi did not know for sure.",
+      "sources": [
+       {
+        "name": "Hadar Zekenim",
+        "ref": "Hadar Zekenim on Torah, Genesis 41:50:1",
+        "quote": "אבל לוי לא ידע הדבר בודאי ולפיכך שמש מטתו"
+       }
+      ]
+     },
+     {
+      "text": "Siftei Chakhamim, citing the Re'em: those without children may be intimate even in famine years.",
+      "sources": [
+       {
+        "name": "Siftei Chakhamim",
+        "ref": "Siftei Chakhamim, Genesis 41:50:1",
+        "quote": "י\"ל דחשוכי בנים מותר לשמש מטתו אפילו בשני רעבון"
+       }
+      ]
+     },
+     {
+      "text": "Or HaChaim: Levi was missing a daughter and so did not refrain, as the law allows.",
+      "sources": [
+       {
+        "name": "Or HaChaim",
+        "ref": "Or HaChaim on Genesis 41:50:3",
+        "quote": "לֵוִי לְצַד שֶׁהָיָה חָסֵר נְקֵבָה לֹא נִמְנַע מִלְּשַׁמֵּשׁ מִטָּתוֹ כַּהֲלָכָה"
+       }
+      ]
+     }
+    ],
+    "why": "It tests how far the law of famine years reaches."
+   },
+   {
+    "title": "Why does Yosef thank God for making him forget 'all my father's house'?",
+    "pasuk": {
+     "text": "כי נשני אלהים את כל עמלי ואת כל בית אבי",
+     "ref": "Genesis 41:51",
+     "label": "Genesis 41:51"
+    },
+    "question": "Yosef names his firstborn Menasheh. The commentators ask how he could rejoice at forgetting his family. Why does Yosef thank God for making him forget 'all my father's house'?",
+    "asked_by": [
+     {
+      "name": "Birkat Asher",
+      "ref": "Birkat Asher on Torah, Genesis 41:51:1",
+      "era": "acharon",
+      "quote": "וקשה לי, ולשמחה מה זו עושה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Radak: God gave him so much wealth and honor that he forgot all his toil since being sold, and also his father's house.",
+      "sources": [
+       {
+        "name": "Radak",
+        "ref": "Radak on Genesis 41:51:1",
+        "quote": "הִשְׁכִּיחַנִי כָּל עֲמָלִי שֶׁהָיָה לִי מִשֶּׁנִּמְכַּרְתִּי"
+       }
+      ]
+     },
+     {
+      "text": "Lekach Tov: it means the troubles that came to him from his father's house.",
+      "sources": [
+       {
+        "name": "Midrash Lekach Tov",
+        "ref": "Midrash Lekach Tov, Genesis 41:51:1",
+        "quote": "הצרות שבאו עליו מבית אביו"
+       }
+      ]
+     },
+     {
+      "text": "Sforno: it speaks of the future, as in 'the former troubles are forgotten'.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 41:51:1",
+        "quote": "כְּעִנְיָן לֶעָתִיד, כְּאָמְרוֹ \"כִּי נִשְׁכְּחוּ הַצָּרוֹת הָרִאשׁוֹנוֹת\""
+       }
+      ]
+     },
+     {
+      "text": "Haamek Davar: he thanks God that his heart was not pursued by his father's house, which would have distracted him from his great affairs.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Genesis 41:51:2",
+        "quote": "הודה ג״כ על שלא הי׳ לבו נרדף לבית אביו"
+       }
+      ]
+     }
+    ],
+    "why": "It shapes how we read Yosef's attitude to his family."
+   }
+  ],
+  "sources_consulted": [
+   "Mizrachi",
+   "Siftei Chakhamim",
+   "Birkat Asher",
+   "Haamek Davar",
+   "Or HaChaim",
+   "Midrash Lekach Tov",
+   "Rashi",
+   "Bereshit Rabbah",
+   "Malbim",
+   "Abarbanel",
+   "Da'at Zekenim",
+   "Hadar Zekenim",
+   "Alshich",
+   "Sforno",
+   "Radak"
+  ]
+ },
+ "hebrew": {
+  "summary": "פרעה אומר ליוסף שאין נבון וחכם כמוהו, אחרי שהודיע לו אלהים את כל זאת, וממנה אותו על ביתו ועל כל ארץ מצרים, ורק הכסא יהיה גדול ממנו. הוא נותן לו את טבעתו, בגדי שש ורביד זהב, מרכיב אותו במרכבת המשנה וקורא לפניו 'אברך'. פרעה קורא ליוסף צפנת פענח ונותן לו לאשה את אסנת בת פוטי פרע כהן און. יוסף, בן שלושים שנה, יוצא על ארץ מצרים, צובר בר הרבה מאוד עד שחדל לספור, ולפני בוא הרעב נולדים לו מנשה ואפרים מאסנת, ויוסף מבאר את שמותיהם.",
+  "questions": [
+   {
+    "title": "מדוע משבח פרעה את יוסף על מה שהודיע לו אלהים, והרי איש לא שאל?",
+    "pasuk": {
+     "text": "אחרי הודיע אלהים אותך את כל זאת אין נבון וחכם כמוך",
+     "ref": "Genesis 41:39",
+     "label": "בראשית מא, לט"
+    },
+    "question": "פרעה מנמק את מינויו של יוסף דווקא בכך שאלהים הודיע לו את הפתרון. המפרשים שואלים מה מקומו של נימוק זה. מדוע משבח פרעה את יוסף על מה שהודיע לו אלהים, והרי איש לא שאל?",
+    "asked_by": [
+     {
+      "name": "מזרחי",
+      "ref": "Mizrachi, Genesis 41:39:1",
+      "era": "acharon",
+      "quote": "דאם כן למה לא אמר לו זה אחר פתרונו מיד"
+     },
+     {
+      "name": "שפתי חכמים",
+      "ref": "Siftei Chakhamim, Genesis 41:39:1",
+      "era": "acharon",
+      "quote": "דאי לספר בשבחו של יוסף בא למה משבחו בפניו"
+     },
+     {
+      "name": "ברכת אשר",
+      "ref": "Birkat Asher on Torah, Genesis 41:39:1",
+      "era": "acharon",
+      "quote": "יש לשאול על דברי פרעה, מה לגילוי מן השמים ולתבונה ולחכמה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "המזרחי: אין זה שבח לשמו אלא תשובה למאמר יוסף שיבקש איש נבון וחכם.",
+      "sources": [
+       {
+        "name": "מזרחי",
+        "ref": "Mizrachi, Genesis 41:39:1",
+        "quote": "זאת היא תשובה על מאמר יוסף"
+       }
+      ]
+     },
+     {
+      "text": "שפתי חכמים: מאחר שרוח אלהים בו והוא יודע ענין הרעב, ידע גם מה לעשות בו.",
+      "sources": [
+       {
+        "name": "שפתי חכמים",
+        "ref": "Siftei Chakhamim, Genesis 41:39:1",
+        "quote": "מאחר שרוח אלהים בך שאתה יודע עניין הרעב"
+       }
+      ]
+     },
+     {
+      "text": "העמק דבר: מה שהודיע ה' לו מורה שרצון אלהים לסייעו בכך.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Genesis 41:39:1",
+        "quote": "שרצון אלהים לסייעך בזה"
+       }
+      ]
+     },
+     {
+      "text": "אור החיים: אין חכם ונבון הראוי לדבר הזה כיוסף, שיש בו רוח אלהים, יותר מנבון וחכם.",
+      "sources": [
+       {
+        "name": "אור החיים",
+        "ref": "Or HaChaim on Genesis 41:39:1",
+        "quote": "שאתה יש בך רוח אלהים"
+       }
+      ]
+     }
+    ],
+    "why": "מדוע דרושה חכמה כשהפתרון בא מן השמים."
+   },
+   {
+    "title": "לאחר שמינה את יוסף על ביתו, מדוע מוסיף פרעה 'רק הכסא אגדל ממך'?",
+    "pasuk": {
+     "text": "רק הכסא אגדל ממך",
+     "ref": "Genesis 41:40",
+     "label": "בראשית מא, מ"
+    },
+    "question": "המדרש קורא את הפסוק כסוגר על הטעות שיוסף שווה לפרעה. לאחר שמינה את יוסף על ביתו, מדוע מוסיף פרעה 'רק הכסא אגדל ממך'?",
+    "asked_by": [
+     {
+      "name": "מדרש לקח טוב",
+      "ref": "Midrash Lekach Tov, Genesis 41:40:5",
+      "era": "chazal",
+      "quote": "מאחר שאמר לו אתה תהיה על ביתי. יכול כמוני"
+     },
+     {
+      "name": "רש\"י",
+      "ref": "Rashi on Genesis 41:44:1",
+      "era": "rishon",
+      "quote": "אני אהיה מלך ובלעדיך"
+     }
+    ],
+    "answers": [
+     {
+      "text": "בראשית רבה: המילה 'רק' מלמדת שגדולת פרעה למעלה מגדולת יוסף, ומכאן לומדים גם על גדולת הקב\"ה.",
+      "sources": [
+       {
+        "name": "בראשית רבה",
+        "ref": "Bereshit Rabbah 90:2",
+        "quote": "תַּלְמוּד לוֹמַר רַק, גְּדֻלָּתִי לְמַעְלָה מִגְדֻלָּתֶךָ"
+       }
+      ]
+     },
+     {
+      "text": "לקח טוב: 'רק הכסא' בא למעט שוויון לפרעה: גדולתי למעלה מגדולתך.",
+      "sources": [
+       {
+        "name": "מדרש לקח טוב",
+        "ref": "Midrash Lekach Tov, Genesis 41:40:5",
+        "quote": "ת\"ל רק הכסא אגדל ממך. גדולתי למעלה מגדולתך"
+       }
+      ]
+     }
+    ],
+    "why": "הוא מסמן את גבול כוחו של יוסף."
+   },
+   {
+    "title": "מדוע אומר פרעה 'אני פרעה ובלעדיך לא ירים איש' אחרי שכבר נתן ליוסף סמכות?",
+    "pasuk": {
+     "text": "אני פרעה ובלעדיך לא ירים איש את ידו ואת רגלו",
+     "ref": "Genesis 41:44",
+     "label": "בראשית מא, מד"
+    },
+    "question": "פרעה פונה ליוסף שלוש פעמים, וכל פעם נראה שהוא חוזר על המינוי. המפרשים שואלים מה מוסיפה כל אמירה. מדוע אומר פרעה 'אני פרעה ובלעדיך לא ירים איש' אחרי שכבר נתן ליוסף סמכות?",
+    "asked_by": [
+     {
+      "name": "מלבי\"ם",
+      "ref": "Malbim on Genesis 41:39:1-2",
+      "era": "acharon",
+      "quote": "מ\"ש ג' פעמים ויאמר פרעה אל יוסף"
+     },
+     {
+      "name": "ברכת אשר",
+      "ref": "Birkat Asher on Torah, Genesis 41:44:1",
+      "era": "acharon",
+      "quote": "וקשה לרש\"י החזרה על האמור בפס' מ'"
+     }
+    ],
+    "answers": [
+     {
+      "text": "אברבנאל: נדרשה אמירה שלישית משום שיוסף עלול לפחד שהמצרים יקנאו בו, ולכן אמר פרעה 'אני פרעה'.",
+      "sources": [
+       {
+        "name": "אברבנאל",
+        "ref": "Abarbanel on Torah, Genesis 41:41",
+        "quote": "ולפי שאולי יוסף ירא ויפחד מהמצרים שיקנאו בו"
+       }
+      ]
+     },
+     {
+      "text": "רש\"י: יש בידי יכולת לגזור על מלכותי, ואני גוזר שלא ירים איש ידו בלעדיך.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 41:44:1",
+        "quote": "שֶׁיֵּשׁ יְכֹלֶת בְּיָדִי לִגְזֹר גְּזֵרָה עַל מַלְכוּתִי"
+       }
+      ]
+     },
+     {
+      "text": "העמק דבר: המינוי הקודם 'על ביתי' לא כלל שכל הפקידים פועלים רק על ידו, ועכשיו מוסיף פרעה זאת.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Genesis 41:44:2",
+        "quote": "אינו במשמע אלא שיהי' הראש אבל לא שיהיו כל הפקידים נעשים רק על ידו"
+       }
+      ]
+     }
+    ],
+    "why": "הוא מראה כיצד נקבעה סמכותו של יוסף."
+   },
+   {
+    "title": "איך נשא יוסף, שהיה מלך, בת הדיוט, בת פוטיפרע?",
+    "pasuk": {
+     "text": "ויתן לו את אסנת בת",
+     "ref": "Genesis 41:45",
+     "label": "בראשית מא, מה"
+    },
+    "question": "פרעה נותן ליוסף שם חדש ואת אסנת בת פוטי פרע לאשה. איך נשא יוסף, שהיה מלך, בת הדיוט, בת פוטיפרע?",
+    "asked_by": [
+     {
+      "name": "דעת זקנים",
+      "ref": "Da'at Zekenim on Genesis 41:45:2",
+      "era": "rishon",
+      "quote": "וא\"ת יוסף שהי' מלך איך נשא בת הדיוט"
+     },
+     {
+      "name": "הדר זקנים",
+      "ref": "Hadar Zekenim on Torah, Genesis 41:45:2",
+      "era": "rishon",
+      "quote": "היאך נשא בת הדיוט"
+     }
+    ],
+    "answers": [
+     {
+      "text": "מפני שיוסף היה עבד לפוטיפר, חשב שאם לא ישא את בתו יזלזל בו.",
+      "sources": [
+       {
+        "name": "דעת זקנים",
+        "ref": "Da'at Zekenim on Genesis 41:45:2",
+        "quote": "אמר בלבו אם לא אעשה רצונו לישא בתו יזלזלני"
+       }
+      ]
+     },
+     {
+      "text": "אסנת היתה בת דינה: יעקב תלה לה קמיע, היא הושלכה, ופוטיפר מצא אותה וגדלה בביתו.",
+      "sources": [
+       {
+        "name": "הדר זקנים",
+        "ref": "Hadar Zekenim on Torah, Genesis 41:45:2",
+        "quote": "ותלה לה בצוארה קמיע אחד והשליכה תחת הסנה ופוטיפר מצא אותה וגדלה בביתו"
+       }
+      ]
+     }
+    ],
+    "why": "מראה כיצד ראו הראשונים את נישואי יוסף."
+   },
+   {
+    "title": "מדוע חוזר הכתוב על גילו של יוסף ואומר שיצא מלפני פרעה ו'עבר בכל ארץ מצרים'?",
+    "pasuk": {
+     "text": "ויוסף בן שלשים שנה בעמדו לפני פרעה מלך מצרים ויצא יוסף מלפני פרעה ויעבר בכל ארץ מצרים",
+     "ref": "Genesis 41:46",
+     "label": "בראשית מא, מו"
+    },
+    "question": "הגיל כבר נאמר קודם, והפסוק מוסיף פרטים שנראים מיותרים. מדוע חוזר הכתוב על גילו של יוסף ואומר שיצא מלפני פרעה ו'עבר בכל ארץ מצרים'?",
+    "asked_by": [
+     {
+      "name": "אלשיך",
+      "ref": "Alshekh on Torah, Genesis 41:46:1-2",
+      "era": "acharon",
+      "quote": "למעלה בבואו. היה צודק יאמר מספר שניו. וגם פה הוא לבלי צורך"
+     }
+    ],
+    "answers": [
+     {
+      "text": "אלשיך: נאמר כך להראות שעלייתו לא באה מחכמה או ממזל; הכל היה ביום אחד, ולכן מה' היתה לו.",
+      "sources": [
+       {
+        "name": "אלשיך",
+        "ref": "Alshekh on Torah, Genesis 41:46:1-2",
+        "quote": "כי אם הכל היה ביום תשלום הל' שנה באופן כי אין זה כי אם שמה' היתה לו"
+       }
+      ]
+     },
+     {
+      "text": "ספורנו: 'ויעבר בכל ארץ מצרים' כדי לפקוד את הערים ולסדר את ענייניהן.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 41:46:1",
+        "quote": "לִפְקֹד הֶעָרִים וּלְסַדֵּר עִנְיְנֵיהֶם"
+       }
+      ]
+     }
+    ],
+    "why": "מצביע על מקור עלייתו של יוסף."
+   },
+   {
+    "title": "הרי אפשר תמיד לספור עוד, אז מה פירוש 'כי אין מספר'?",
+    "pasuk": {
+     "text": "עד כי חדל לספר כי אין מספר",
+     "ref": "Genesis 41:49",
+     "label": "בראשית מא, מט"
+    },
+    "question": "יוסף צבר בר כחול הים עד שחדל לספור. הרי אפשר תמיד לספור עוד, אז מה פירוש 'כי אין מספר'?",
+    "asked_by": [
+     {
+      "name": "שפתי חכמים",
+      "ref": "Siftei Chakhamim, Genesis 41:49:2",
+      "era": "acharon",
+      "quote": "ולמה לא ספר יותר כי אין מספר"
+     },
+     {
+      "name": "ברכת אשר",
+      "ref": "Birkat Asher on Torah, Genesis 41:49:1",
+      "era": "acharon",
+      "quote": "בכל דרך ספירה שהיא אפשר לספור עד אין סוף"
+     }
+    ],
+    "answers": [
+     {
+      "text": "ספורנו: לא היה עוד מספר הנקרא בשם באופן שיצויר בנפש.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 41:49:1",
+        "quote": "לא היה עוד מספר נקרא בשם באופן שיצויר בנפש"
+       }
+      ]
+     },
+     {
+      "text": "אור החיים: הספירה פסקה בגלל ריבוי המביאים, שלא נספרו.",
+      "sources": [
+       {
+        "name": "אור החיים",
+        "ref": "Or HaChaim on Genesis 41:49:1",
+        "quote": "לְצַד כִּי אֵין מִסְפָּר מֵהַמְּבִיאִים"
+       }
+      ]
+     },
+     {
+      "text": "שפתי חכמים: הכמות היתה גדולה כל כך שהסופר חדל מלספור מתחילה.",
+      "sources": [
+       {
+        "name": "שפתי חכמים",
+        "ref": "Siftei Chakhamim, Genesis 41:49:2",
+        "quote": "שכל כך הרבה היה וחדל מתחילה הסופר לספור"
+       }
+      ]
+     }
+    ],
+    "why": "הוא מבאר מה פירוש 'אין מספר'."
+   },
+   {
+    "title": "אם אסור לשמש בשני רעבון, איך נולדה יוכבד ללוי 'בין החומות'?",
+    "pasuk": {
+     "text": "ליוסף ילד שני בנים בטרם תבוא שנת הרעב",
+     "ref": "Genesis 41:50",
+     "label": "בראשית מא, נ"
+    },
+    "question": "שני בני יוסף נולדו לפני הרעב, ומכאן למדו חז\"ל את האיסור. רש\"י מציין מקור זה. אם אסור לשמש בשני רעבון, איך נולדה יוכבד ללוי 'בין החומות'?",
+    "asked_by": [
+     {
+      "name": "הדר זקנים",
+      "ref": "Hadar Zekenim on Torah, Genesis 41:50:1",
+      "era": "rishon",
+      "quote": "וא\"ת היאך שמש לוי מטתו שהרי נולדה לו יוכבד בין החומות"
+     },
+     {
+      "name": "שפתי חכמים",
+      "ref": "Siftei Chakhamim, Genesis 41:50:1",
+      "era": "acharon",
+      "quote": "כתב רא\"ם וא\"ת והא לוי היה משמש מטתו בשני רעבון"
+     },
+     {
+      "name": "ברכת אשר",
+      "ref": "Birkat Asher on Torah, Genesis 41:50:2",
+      "era": "acharon",
+      "quote": "כיון שנולדה יוכבד בין החומות, קשה כיצד שימש לוי בשני רעבון"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הדר זקנים: האיסור בנביא ששמע מהקב\"ה שיהיה רעב, כיוסף; לוי לא ידע זאת בוודאי.",
+      "sources": [
+       {
+        "name": "הדר זקנים",
+        "ref": "Hadar Zekenim on Torah, Genesis 41:50:1",
+        "quote": "אבל לוי לא ידע הדבר בודאי ולפיכך שמש מטתו"
+       }
+      ]
+     },
+     {
+      "text": "שפתי חכמים, בשם הרא\"ם: מי שאין לו בנים מותר לו אפילו בשני רעבון.",
+      "sources": [
+       {
+        "name": "שפתי חכמים",
+        "ref": "Siftei Chakhamim, Genesis 41:50:1",
+        "quote": "י\"ל דחשוכי בנים מותר לשמש מטתו אפילו בשני רעבון"
+       }
+      ]
+     },
+     {
+      "text": "אור החיים: לוי היה חסר נקבה ולכן לא נמנע, כדין.",
+      "sources": [
+       {
+        "name": "אור החיים",
+        "ref": "Or HaChaim on Genesis 41:50:3",
+        "quote": "לֵוִי לְצַד שֶׁהָיָה חָסֵר נְקֵבָה לֹא נִמְנַע מִלְּשַׁמֵּשׁ מִטָּתוֹ כַּהֲלָכָה"
+       }
+      ]
+     }
+    ],
+    "why": "בוחן עד היכן מגיע דין שני רעבון."
+   },
+   {
+    "title": "מדוע מודה יוסף לאלהים על ששכח 'את כל בית אבי'?",
+    "pasuk": {
+     "text": "כי נשני אלהים את כל עמלי ואת כל בית אבי",
+     "ref": "Genesis 41:51",
+     "label": "בראשית מא, נא"
+    },
+    "question": "יוסף קורא לבכור מנשה. המפרשים שואלים איך שמח על ששכח את משפחתו. מדוע מודה יוסף לאלהים על ששכח 'את כל בית אבי'?",
+    "asked_by": [
+     {
+      "name": "ברכת אשר",
+      "ref": "Birkat Asher on Torah, Genesis 41:51:1",
+      "era": "acharon",
+      "quote": "וקשה לי, ולשמחה מה זו עושה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רד\"ק: נתן לו ה' עושר וכבוד עד שהשכיחו כל עמלו מאז נמכר וגם בית אביו.",
+      "sources": [
+       {
+        "name": "רד\"ק",
+        "ref": "Radak on Genesis 41:51:1",
+        "quote": "הִשְׁכִּיחַנִי כָּל עֲמָלִי שֶׁהָיָה לִי מִשֶּׁנִּמְכַּרְתִּי"
+       }
+      ]
+     },
+     {
+      "text": "לקח טוב: הצרות שבאו עליו מבית אביו.",
+      "sources": [
+       {
+        "name": "מדרש לקח טוב",
+        "ref": "Midrash Lekach Tov, Genesis 41:51:1",
+        "quote": "הצרות שבאו עליו מבית אביו"
+       }
+      ]
+     },
+     {
+      "text": "ספורנו: הכוונה לעתיד, כמו 'כי נשכחו הצרות הראשונות'.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 41:51:1",
+        "quote": "כְּעִנְיָן לֶעָתִיד, כְּאָמְרוֹ \"כִּי נִשְׁכְּחוּ הַצָּרוֹת הָרִאשׁוֹנוֹת\""
+       }
+      ]
+     },
+     {
+      "text": "העמק דבר: הודה על שלא היה לבו נרדף לבית אביו, שהיה מבלבלו מעסקיו הגדולים.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Genesis 41:51:2",
+        "quote": "הודה ג״כ על שלא הי׳ לבו נרדף לבית אביו"
+       }
+      ]
+     }
+    ],
+    "why": "משפיע על הבנת יחסו של יוסף למשפחתו."
+   }
+  ],
+  "sources_consulted": [
+   "מזרחי",
+   "שפתי חכמים",
+   "ברכת אשר",
+   "העמק דבר",
+   "אור החיים",
+   "מדרש לקח טוב",
+   "רש\"י",
+   "בראשית רבה",
+   "מלבי\"ם",
+   "אברבנאל",
+   "דעת זקנים",
+   "הדר זקנים",
+   "אלשיך",
+   "ספורנו",
+   "רד\"ק"
+  ]
+ }
+}
