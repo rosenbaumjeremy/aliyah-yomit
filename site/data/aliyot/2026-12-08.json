@@ -1,0 +1,981 @@
+{
+ "date": "2026-12-08",
+ "reading": {
+  "en": "Miketz",
+  "he": "מקץ",
+  "ref": "Genesis 41:1-44:17",
+  "slugs": [
+   "miketz"
+  ]
+ },
+ "aliyah": 4,
+ "aliyah_name": {
+  "en": "Revi'i",
+  "he": "רביעי"
+ },
+ "range": "Genesis 41:53-42:18",
+ "hebrew_date": {
+  "hebrew": "כ״ח בְּכִסְלֵו תשפ״ז",
+  "english": "28 Kislev 5787"
+ },
+ "english": {
+  "summary": "Famine takes hold in Egypt, where Joseph opens the storehouses and sells grain to Egypt and to all the world. Jacob, seeing that there is grain in Egypt, sends ten of his sons down, keeping Benjamin back. The brothers bow to Joseph, who recognizes them but acts as a stranger, speaks harshly and accuses them of being spies. They answer that they are twelve brothers, one gone and the youngest with their father. He puts them in custody for three days and on the third day offers to keep one only.",
+  "questions": [
+   {
+    "title": "How can Egypt already be crying out for bread at the start of the famine, after seven years of plenty?",
+    "pasuk": {
+     "text": "ותרעב כל ארץ מצרים ויצעק העם אל פרעה ללחם",
+     "ref": "Genesis 41:55",
+     "label": "Genesis 41:55"
+    },
+    "question": "The Torah says the famine had only begun, yet the people already cry out to Pharaoh for bread. The commentators ask how seven years of plenty did not last longer than that.",
+    "asked_by": [
+     {
+      "name": "Abarbanel",
+      "ref": "Abarbanel on Torah, Genesis 41:54",
+      "era": "rishon",
+      "quote": "ואיך היו כבר המצרים צועקים אל פרעה ללחם"
+     },
+     {
+      "name": "Or HaChaim",
+      "ref": "Or HaChaim on Genesis 41:54:2",
+      "era": "acharon",
+      "quote": "איך ירגישו בהכר הרעב בתחלת שנת רעבון"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Or HaChaim reads the verse's 'as Joseph said' as the answer: the plenty was no real plenty, and the lack was felt from the first year.",
+      "sources": [
+       {
+        "name": "Or HaChaim",
+        "ref": "Or HaChaim on Genesis 41:54:2",
+        "quote": "יאכלו ולא ישבעו ודבר זה הוכר בהתחלת השנה"
+       }
+      ]
+     },
+     {
+      "text": "Haamek Davar: the plenty was in Egypt, but Joseph took the grain for the king's store and the vegetables rotted, so the famine was felt at once.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Genesis 41:53:1",
+        "quote": "מש״ה הרגישו מיד הרעב"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how the famine arrived exactly as Joseph said."
+   },
+   {
+    "title": "Why does the verse say Jacob 'saw' that there was grain in Egypt, when he only heard it?",
+    "pasuk": {
+     "text": "ויאמר יעקב לבניו למה תתראו",
+     "ref": "Genesis 42:1",
+     "label": "Genesis 42:1"
+    },
+    "question": "The verse says 'Jacob saw' that there is grain in Egypt, but Jacob himself then says 'I have heard'. What did he see, and what is the news that he heard?",
+    "asked_by": [
+     {
+      "name": "Rashi",
+      "ref": "Rashi on Genesis 42:1:1",
+      "era": "rishon",
+      "quote": "ומהיכן ראה והלא לא ראה אלא שמע"
+     },
+     {
+      "name": "Abarbanel",
+      "ref": "Abarbanel on Torah, Genesis 41:54",
+      "era": "rishon",
+      "quote": "ומה היא השמועה אשר שמע יעקב אבינו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: he saw through the 'lens of holiness' that there was still grain in Egypt, though it was not a full prophecy.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 42:1:1",
+        "quote": "ראה באספקלריא של קדש שעדיין יש לו שבר במצרים"
+       }
+      ]
+     },
+     {
+      "text": "Ibn Ezra: the senses are joined in one place, so one is used for another, as in 'he smelled' for a sound.",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Genesis 42:1:1",
+        "quote": "בעבור היות ההרגשות נחברות במקום אחר יחליפו זו בזו"
+       }
+      ]
+     },
+     {
+      "text": "Radak: he saw the people of the land coming with grain, asked where it came from, and heard 'from Egypt'.",
+      "sources": [
+       {
+        "name": "Radak",
+        "ref": "Radak on Genesis 42:1:1",
+        "quote": "כי ראה אנשי הארץ באים עם תבואה"
+       }
+      ]
+     },
+     {
+      "text": "Haamek Davar: 'saw' here is sight of the mind, which is common in Scripture.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Genesis 42:1:1",
+        "quote": "על ראיית השכל מצוי במקרא"
+       }
+      ]
+     },
+     {
+      "text": "Bereshit Rabbah: since Joseph was taken the holy spirit left Jacob, so he sees and does not see.",
+      "sources": [
+       {
+        "name": "Bereshit Rabbah",
+        "ref": "Bereshit Rabbah 91:6",
+        "quote": "מיום שנגנב יוסף נסתלקה רוח הקדש ממנו ורואה ואינו רואה"
+       }
+      ]
+     }
+    ],
+    "why": "It tells what kind of knowledge guided Jacob in his years of mourning."
+   },
+   {
+    "title": "What does Jacob mean by 'Why do you show yourselves?'",
+    "pasuk": {
+     "text": "ויאמר יעקב לבניו למה תתראו",
+     "ref": "Genesis 42:1",
+     "label": "Genesis 42:1"
+    },
+    "question": "Jacob asks his sons 'lamah titra'u'. The commentators ask what the word means, and Ramban even says he does not understand Rashi's explanation.",
+    "asked_by": [
+     {
+      "name": "Abarbanel",
+      "ref": "Abarbanel on Torah, Genesis 41:54",
+      "era": "rishon",
+      "quote": "ומה ענין למה תתראו שהקשו המפרשים בפירושו"
+     },
+     {
+      "name": "Ramban",
+      "ref": "Ramban on Genesis 42:1:1",
+      "era": "rishon",
+      "quote": "ומה שאומר אל תראו עצמכם שבעים בפני בני ישמעאל ובני עשו לא הבינותי"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: do not show yourselves as sated before the children of Ishmael and Esau.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 42:1:2",
+        "quote": "למה תראו עצמכם בפני בני ישמעאל ובני עשו כאלו אתם שבעים"
+       }
+      ]
+     },
+     {
+      "text": "Rashbam: why show yourselves before the people as if you have all the grain you need, while you sit here with none?",
+      "sources": [
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Genesis 42:1:1",
+        "quote": "למה תתראו בפני האנשים שיש לכם תבואה כל צרככם"
+       }
+      ]
+     },
+     {
+      "text": "Sforno: why look at one another, each waiting for his fellow to go and search?",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 42:1:1",
+        "quote": "למה תביטו זה אל זה וכל אחד מכם מצפה שילך חבירו ויתור"
+       }
+      ]
+     },
+     {
+      "text": "Bekhor Shor: if you hide your hunger, everyone will stare at you and wonder.",
+      "sources": [
+       {
+        "name": "Bekhor Shor",
+        "ref": "Bekhor Shor, Genesis 42:3:1",
+        "quote": "אם תתכחשו ברעב יהיו הכל מביטים בכל ותומהים"
+       }
+      ]
+     }
+    ],
+    "why": "The word sets the tone of Jacob's urgency and fear of envy."
+   },
+   {
+    "title": "Why did all ten brothers go down together, and why does the verse call them 'Joseph's brothers'?",
+    "pasuk": {
+     "text": "וירדו אחי יוסף עשרה לשבר בר ממצרים",
+     "ref": "Genesis 42:3",
+     "label": "Genesis 42:3"
+    },
+    "question": "Two or three brothers could have bought grain for the whole family. Why did all ten go, and why does the verse say 'Joseph's brothers' and not 'Jacob's sons'?",
+    "asked_by": [
+     {
+      "name": "Abarbanel",
+      "ref": "Abarbanel on Torah, Genesis 41:54",
+      "era": "rishon",
+      "quote": "למה ירדו אחי יוסף עשרה לשבור בר במצרים"
+     },
+     {
+      "name": "Rashi",
+      "ref": "Rashi on Genesis 42:3:2",
+      "era": "rishon",
+      "quote": "מה תלמוד לומר והלא כתיב ואת בנימין אחי יוסף לא שלח"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Sforno: the seller sold to a household only once, not for many, so that no one could trade in grain, as in famine years.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 42:3:1",
+        "quote": "כי לא היה המשביר מוכר לשום קונה אלא בעד בית אחד ולא בעד רבים"
+       }
+      ]
+     },
+     {
+      "text": "Or HaChaim: perhaps all went out of the usual fear in famine years, so that each would help his brother.",
+      "sources": [
+       {
+        "name": "Or HaChaim",
+        "ref": "Or HaChaim on Genesis 42:3:2",
+        "quote": "אולי הלכו כלן לחשש הרגיל בשני רעב"
+       }
+      ]
+     },
+     {
+      "text": "Rashi: in love they were divided, but in buying grain they were of one heart.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 42:3:2",
+        "quote": "אלא לענין האחוה היו חלוקין"
+       }
+      ]
+     },
+     {
+      "text": "Haamek Davar: now the first dream was fulfilled, when Benjamin was not with them.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Genesis 42:3:1",
+        "quote": "עתה נתקיים החלום הראשון של יוסף"
+       }
+      ]
+     }
+    ],
+    "why": "It shows the brothers' state of mind as they set out."
+   },
+   {
+    "title": "Why did Joseph disguise himself and speak harshly to his brothers?",
+    "pasuk": {
+     "text": "וירא יוסף את אחיו ויכרם ויתנכר אליהם וידבר אתם קשות",
+     "ref": "Genesis 42:7",
+     "label": "Genesis 42:7"
+    },
+    "question": "Joseph held no grudge, and the brothers' deed had been turned to good. Why then did he act as a stranger and speak roughly?",
+    "asked_by": [
+     {
+      "name": "Abarbanel",
+      "ref": "Abarbanel on Torah, Genesis 41:54",
+      "era": "rishon",
+      "quote": "למה התנכר יוסף לאחיו ודבר אתם קשות"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: he made himself a stranger to them in words, speaking harshly.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 42:7:1",
+        "quote": "נעשה להם כנכרי בדברים לדבר קשות"
+       }
+      ]
+     },
+     {
+      "text": "Ramban: as soon as he saw them he recognized them and feared they might recognize him.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 42:7:1",
+        "quote": "מיד שראה אותם הכירם ופחד אולי יכירוהו"
+       }
+      ]
+     },
+     {
+      "text": "Bekhor Shor: he thought that if he revealed himself at once they would be ashamed.",
+      "sources": [
+       {
+        "name": "Bekhor Shor",
+        "ref": "Bekhor Shor, Genesis 42:7:2",
+        "quote": "חשב אם אגלה להם עצמי מיד מפני שהם בושים על שמכרו אחיהם"
+       }
+      ]
+     },
+     {
+      "text": "Abarbanel: Joseph treated them measure for measure.",
+      "sources": [
+       {
+        "name": "Abarbanel",
+        "ref": "Abarbanel on Torah, Genesis 42:7",
+        "quote": "ולזה התנהג יוסף עמהם מדה כנגד מדה"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Lekach Tov: he was a stranger in words only; to do them harm was unthinkable.",
+      "sources": [
+       {
+        "name": "Midrash Lekach Tov",
+        "ref": "Midrash Lekach Tov, Genesis 42:7:3",
+        "quote": "אבל לעשות להם רעה חלילה"
+       }
+      ]
+     }
+    ],
+    "why": "It decides whether the test of the brothers was out of anger or out of care."
+   },
+   {
+    "title": "What do Joseph's dreams have to do with calling the brothers spies?",
+    "pasuk": {
+     "text": "ויזכר יוסף את החלמות אשר חלם להם",
+     "ref": "Genesis 42:9",
+     "label": "Genesis 42:9"
+    },
+    "question": "The verse says Joseph remembered the dreams and then said 'You are spies'. What is the link between them?",
+    "asked_by": [
+     {
+      "name": "Abarbanel",
+      "ref": "Abarbanel on Torah, Genesis 41:54",
+      "era": "rishon",
+      "quote": "כי מה ענין החלומות אצל מאמר מרגלים אתם"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: he knew the dreams had been fulfilled, since they bowed to him.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 42:9:1",
+        "quote": "וידע שנתקיימו שהרי השתחוו לו"
+       }
+      ]
+     },
+     {
+      "text": "Ramban disagrees: he knew that not one of the dreams had yet been fulfilled.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 42:9:1",
+        "quote": "וידע שלא נתקיים אחד מהם בפעם הזאת"
+       }
+      ]
+     },
+     {
+      "text": "Sforno: he wanted all of them to come, so that the dream would be fulfilled.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 42:9:1",
+        "quote": "ולכן רצה שיבאו כלם ויבשרם"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Lekach Tov: when they bowed to him with faces to the ground he remembered the dreams.",
+      "sources": [
+       {
+        "name": "Midrash Lekach Tov",
+        "ref": "Midrash Lekach Tov, Genesis 42:9:1",
+        "quote": "כיון שהשתחוו לו אפים ארצה זכר את החלומות"
+       }
+      ]
+     }
+    ],
+    "why": "It reveals what drove Joseph's handling of his brothers."
+   },
+   {
+    "title": "On what grounds does Joseph accuse ten brothers of being spies?",
+    "pasuk": {
+     "text": "ויאמר אליהם מרגלים אתם לראות את ערות הארץ באתם",
+     "ref": "Genesis 42:9",
+     "label": "Genesis 42:9"
+    },
+    "question": "The viceroy accuses a group of grain buyers of spying, with no visible claim. What was the pretext?",
+    "asked_by": [
+     {
+      "name": "Abarbanel",
+      "ref": "Abarbanel on Torah, Genesis 41:54",
+      "era": "rishon",
+      "quote": "איך אמר אליהם מרגלים אתם מבלי טענה כלל"
+     },
+     {
+      "name": "Ramban",
+      "ref": "Ramban on Genesis 42:9:2",
+      "era": "rishon",
+      "quote": "העלילה הזאת יצטרך להיות בה טעם או אמתלא"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi (from Bereshit Rabbah): you entered through ten city gates; why not one?",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 42:12:1",
+        "quote": "שהרי נכנסתם בי' שערי העיר למה לא נכנסתם בשער א'"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Lekach Tov: 'If you are honest, why did you not all enter one gate?' They said: our father Jacob commanded us so, because of the evil eye.",
+      "sources": [
+       {
+        "name": "Midrash Lekach Tov",
+        "ref": "Midrash Lekach Tov, Genesis 42:7:1",
+        "quote": "אם כנים אתם למה לא נכנסתם כלכם בפתח אחד אמרו לו כך צוה עלינו יעקב אבינו"
+       }
+      ]
+     },
+     {
+      "text": "Ramban: perhaps he saw they were dignified men, and told them it is not the way of such men to come to buy food.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 42:9:2",
+        "quote": "אין דרך אנשים נכבדים ככם לבא לשבר אוכל"
+       }
+      ]
+     },
+     {
+      "text": "Sforno: it is not the way of other buyers to come ten together.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 42:9:2",
+        "quote": "כי אין מנהג שאר הבאים שיהיו עשרה יחדיו שואלים"
+       }
+      ]
+     },
+     {
+      "text": "Kli Yakar (the brothers' reply): our father told us 'why do you show yourselves', so we hid among the arrivals.",
+      "sources": [
+       {
+        "name": "Kli Yakar",
+        "ref": "Kli Yakar on Genesis 42:10:1",
+        "quote": "וכן צוה לנו אבינו למה תתראו … ומזה למדנו להטמין עצמנו בתוך הבאים"
+       }
+      ]
+     }
+    ],
+    "why": "It explains how an innocent crowd can be made to look suspect."
+   }
+  ],
+  "sources_consulted": [
+   "Abarbanel",
+   "Or HaChaim",
+   "Haamek Davar",
+   "Rashi",
+   "Ibn Ezra",
+   "Radak",
+   "Bereshit Rabbah",
+   "Ramban",
+   "Rashbam",
+   "Sforno",
+   "Bekhor Shor",
+   "Midrash Lekach Tov",
+   "Kli Yakar"
+  ]
+ },
+ "hebrew": {
+  "summary": "הרעב מתחזק במצרים ויוסף פותח את האוצרות ומוכר תבואה למצרים ולכל העולם. יעקב רואה שיש שבר במצרים ושולח עשרה מבניו, ואת בנימין הוא משאיר. האחים משתחווים ליוסף, והוא מכיר אותם אך מתנכר, מדבר קשות ומאשים אותם שהם מרגלים. הם משיבים שהם שנים עשר אחים, האחד איננו והקטן עם אביהם. הוא אוסף אותם אל משמר שלושה ימים, וביום השלישי מציע לעצור רק אחד.",
+  "questions": [
+   {
+    "title": "איך כבר צועקים המצרים ללחם בתחילת הרעב, אחרי שבע שנות שובע?",
+    "pasuk": {
+     "text": "ותרעב כל ארץ מצרים ויצעק העם אל פרעה ללחם",
+     "ref": "Genesis 41:55",
+     "label": "בראשית מא, נה"
+    },
+    "question": "הכתוב אומר שהרעב רק התחיל, ואף על פי כן העם כבר צועק אל פרעה ללחם. המפרשים שואלים איך לא הספיקו שבע שנות השובע יותר מזה.",
+    "asked_by": [
+     {
+      "name": "אברבנאל",
+      "ref": "Abarbanel on Torah, Genesis 41:54",
+      "era": "rishon",
+      "quote": "ואיך היו כבר המצרים צועקים אל פרעה ללחם"
+     },
+     {
+      "name": "אור החיים",
+      "ref": "Or HaChaim on Genesis 41:54:2",
+      "era": "acharon",
+      "quote": "איך ירגישו בהכר הרעב בתחלת שנת רעבון"
+     }
+    ],
+    "answers": [
+     {
+      "text": "אור החיים מפרש שהמילים 'כאשר אמר יוסף' הן התשובה: השובע לא היה שובע של ממש, והחסרון הורגש כבר בתחילת השנה.",
+      "sources": [
+       {
+        "name": "אור החיים",
+        "ref": "Or HaChaim on Genesis 41:54:2",
+        "quote": "יאכלו ולא ישבעו ודבר זה הוכר בהתחלת השנה"
+       }
+      ]
+     },
+     {
+      "text": "העמק דבר: השובע היה במצרים, אך יוסף לקח את התבואה לאוצר המלך והירקות נרקבו, ולכן הרגישו את הרעב מיד.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Genesis 41:53:1",
+        "quote": "מש״ה הרגישו מיד הרעב"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה איך הרעב בא בדיוק כפי שאמר יוסף."
+   },
+   {
+    "title": "למה כתוב שיעקב 'ראה' שיש שבר במצרים, והרי רק שמע?",
+    "pasuk": {
+     "text": "ויאמר יעקב לבניו למה תתראו",
+     "ref": "Genesis 42:1",
+     "label": "בראשית מב, א"
+    },
+    "question": "הכתוב אומר 'וירא יעקב' כי יש שבר במצרים, ויעקב עצמו אומר 'הנה שמעתי'. מה ראה, ומהי השמועה ששמע?",
+    "asked_by": [
+     {
+      "name": "רש\"י",
+      "ref": "Rashi on Genesis 42:1:1",
+      "era": "rishon",
+      "quote": "ומהיכן ראה והלא לא ראה אלא שמע"
+     },
+     {
+      "name": "אברבנאל",
+      "ref": "Abarbanel on Torah, Genesis 41:54",
+      "era": "rishon",
+      "quote": "ומה היא השמועה אשר שמע יעקב אבינו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: ראה באספקלריא של קודש שיש עדיין שבר במצרים, אף שלא הייתה זו נבואה ממש.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 42:1:1",
+        "quote": "ראה באספקלריא של קדש שעדיין יש לו שבר במצרים"
+       }
+      ]
+     },
+     {
+      "text": "אבן עזרא: ההרגשות מחוברות במקום אחד ולכן מחליפים ביניהן.",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Genesis 42:1:1",
+        "quote": "בעבור היות ההרגשות נחברות במקום אחר יחליפו זו בזו"
+       }
+      ]
+     },
+     {
+      "text": "רד\"ק: ראה את אנשי הארץ באים עם תבואה, שאל מאין, ואמרו לו ממצרים.",
+      "sources": [
+       {
+        "name": "רד\"ק",
+        "ref": "Radak on Genesis 42:1:1",
+        "quote": "כי ראה אנשי הארץ באים עם תבואה"
+       }
+      ]
+     },
+     {
+      "text": "העמק דבר: 'וירא' הוא ראיית השכל, והדבר מצוי במקרא.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Genesis 42:1:1",
+        "quote": "על ראיית השכל מצוי במקרא"
+       }
+      ]
+     },
+     {
+      "text": "בראשית רבה: מיום שנגנב יוסף נסתלקה רוח הקודש מיעקב, ולכן הוא רואה ואינו רואה.",
+      "sources": [
+       {
+        "name": "בראשית רבה",
+        "ref": "Bereshit Rabbah 91:6",
+        "quote": "מיום שנגנב יוסף נסתלקה רוח הקדש ממנו ורואה ואינו רואה"
+       }
+      ]
+     }
+    ],
+    "why": "זה מלמד איזו ידיעה הנחתה את יעקב בשנות האבל."
+   },
+   {
+    "title": "מה פירוש דברי יעקב 'למה תתראו'?",
+    "pasuk": {
+     "text": "ויאמר יעקב לבניו למה תתראו",
+     "ref": "Genesis 42:1",
+     "label": "בראשית מב, א"
+    },
+    "question": "יעקב שואל את בניו 'למה תתראו'. המפרשים שואלים מה פירוש המילה, והרמב\"ן אף אומר שאינו מבין את פירוש רש\"י.",
+    "asked_by": [
+     {
+      "name": "אברבנאל",
+      "ref": "Abarbanel on Torah, Genesis 41:54",
+      "era": "rishon",
+      "quote": "ומה ענין למה תתראו שהקשו המפרשים בפירושו"
+     },
+     {
+      "name": "רמב\"ן",
+      "ref": "Ramban on Genesis 42:1:1",
+      "era": "rishon",
+      "quote": "ומה שאומר אל תראו עצמכם שבעים בפני בני ישמעאל ובני עשו לא הבינותי"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: אל תראו עצמכם שבעים בפני בני ישמעאל ובני עשו.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 42:1:2",
+        "quote": "למה תראו עצמכם בפני בני ישמעאל ובני עשו כאלו אתם שבעים"
+       }
+      ]
+     },
+     {
+      "text": "רשב\"ם: למה אתם מראים עצמכם לפני האנשים כאילו יש לכם תבואה, ואתם יושבים כאן בלי תבואה?",
+      "sources": [
+       {
+        "name": "רשב\"ם",
+        "ref": "Rashbam on Genesis 42:1:1",
+        "quote": "למה תתראו בפני האנשים שיש לכם תבואה כל צרככם"
+       }
+      ]
+     },
+     {
+      "text": "ספורנו: למה אתם מביטים זה אל זה, וכל אחד מצפה שחברו ילך ויתור?",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 42:1:1",
+        "quote": "למה תביטו זה אל זה וכל אחד מכם מצפה שילך חבירו ויתור"
+       }
+      ]
+     },
+     {
+      "text": "בכור שור: אם תתכחשו לרעב, כולם יביטו בכם ויתמהו.",
+      "sources": [
+       {
+        "name": "בכור שור",
+        "ref": "Bekhor Shor, Genesis 42:3:1",
+        "quote": "אם תתכחשו ברעב יהיו הכל מביטים בכל ותומהים"
+       }
+      ]
+     }
+    ],
+    "why": "המילה קובעת את גוון הדחיפות והחשש מקנאה אצל יעקב."
+   },
+   {
+    "title": "למה ירדו כל עשרת האחים יחד, ולמה הכתוב קורא להם 'אחי יוסף'?",
+    "pasuk": {
+     "text": "וירדו אחי יוסף עשרה לשבר בר ממצרים",
+     "ref": "Genesis 42:3",
+     "label": "בראשית מב, ג"
+    },
+    "question": "שניים או שלושה אחים היו יכולים לקנות תבואה לכל הבית. למה ירדו כולם, ולמה כתוב 'אחי יוסף' ולא 'בני יעקב'?",
+    "asked_by": [
+     {
+      "name": "אברבנאל",
+      "ref": "Abarbanel on Torah, Genesis 41:54",
+      "era": "rishon",
+      "quote": "למה ירדו אחי יוסף עשרה לשבור בר במצרים"
+     },
+     {
+      "name": "רש\"י",
+      "ref": "Rashi on Genesis 42:3:2",
+      "era": "rishon",
+      "quote": "מה תלמוד לומר והלא כתיב ואת בנימין אחי יוסף לא שלח"
+     }
+    ],
+    "answers": [
+     {
+      "text": "ספורנו: המשביר לא מכר אלא לבית אחד ולא לרבים, כדי שלא יסחרו בתבואה כמנהג בשנות רעב.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 42:3:1",
+        "quote": "כי לא היה המשביר מוכר לשום קונה אלא בעד בית אחד ולא בעד רבים"
+       }
+      ]
+     },
+     {
+      "text": "אור החיים: אולי הלכו כולם מתוך החשש הרגיל בשנות רעב, כדי שאיש את אחיו יעזרו.",
+      "sources": [
+       {
+        "name": "אור החיים",
+        "ref": "Or HaChaim on Genesis 42:3:2",
+        "quote": "אולי הלכו כלן לחשש הרגיל בשני רעב"
+       }
+      ]
+     },
+     {
+      "text": "רש\"י: לענין האחוה היו חלוקים, אבל לענין לשבור בר כולם לב אחד.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 42:3:2",
+        "quote": "אלא לענין האחוה היו חלוקין"
+       }
+      ]
+     },
+     {
+      "text": "העמק דבר: עתה נתקיים החלום הראשון, כשבנימין לא היה עמהם.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Genesis 42:3:1",
+        "quote": "עתה נתקיים החלום הראשון של יוסף"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה את מצב רוחם של האחים בצאתם לדרך."
+   },
+   {
+    "title": "למה התנכר יוסף לאחיו ודיבר אתם קשות?",
+    "pasuk": {
+     "text": "וירא יוסף את אחיו ויכרם ויתנכר אליהם וידבר אתם קשות",
+     "ref": "Genesis 42:7",
+     "label": "בראשית מב, ז"
+    },
+    "question": "יוסף לא נטר איבה, והמעשה נהפך לטובה. מדוע אפוא התנכר ודיבר קשות?",
+    "asked_by": [
+     {
+      "name": "אברבנאל",
+      "ref": "Abarbanel on Torah, Genesis 41:54",
+      "era": "rishon",
+      "quote": "למה התנכר יוסף לאחיו ודבר אתם קשות"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: נעשה להם כנכרי בדברים, לדבר קשות.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 42:7:1",
+        "quote": "נעשה להם כנכרי בדברים לדבר קשות"
+       }
+      ]
+     },
+     {
+      "text": "רמב\"ן: מיד כשראה אותם הכירם ופחד שמא יכירוהו.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 42:7:1",
+        "quote": "מיד שראה אותם הכירם ופחד אולי יכירוהו"
+       }
+      ]
+     },
+     {
+      "text": "בכור שור: חשב שאם יגלה עצמו מיד הם יתביישו.",
+      "sources": [
+       {
+        "name": "בכור שור",
+        "ref": "Bekhor Shor, Genesis 42:7:2",
+        "quote": "חשב אם אגלה להם עצמי מיד מפני שהם בושים על שמכרו אחיהם"
+       }
+      ]
+     },
+     {
+      "text": "אברבנאל: יוסף נהג עמהם מידה כנגד מידה.",
+      "sources": [
+       {
+        "name": "אברבנאל",
+        "ref": "Abarbanel on Torah, Genesis 42:7",
+        "quote": "ולזה התנהג יוסף עמהם מדה כנגד מדה"
+       }
+      ]
+     },
+     {
+      "text": "מדרש לקח טוב: התנכר בדברים בלבד, אבל לעשות להם רעה חלילה.",
+      "sources": [
+       {
+        "name": "מדרש לקח טוב",
+        "ref": "Midrash Lekach Tov, Genesis 42:7:3",
+        "quote": "אבל לעשות להם רעה חלילה"
+       }
+      ]
+     }
+    ],
+    "why": "זה קובע אם בחינת האחים נבעה מכעס או מדאגה."
+   },
+   {
+    "title": "מה הקשר בין החלומות של יוסף לבין האשמת האחים בריגול?",
+    "pasuk": {
+     "text": "ויזכר יוסף את החלמות אשר חלם להם",
+     "ref": "Genesis 42:9",
+     "label": "בראשית מב, ט"
+    },
+    "question": "הכתוב אומר שיוסף זכר את החלומות ואז אמר 'מרגלים אתם'. מה הקשר ביניהם?",
+    "asked_by": [
+     {
+      "name": "אברבנאל",
+      "ref": "Abarbanel on Torah, Genesis 41:54",
+      "era": "rishon",
+      "quote": "כי מה ענין החלומות אצל מאמר מרגלים אתם"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: ידע שהחלומות נתקיימו, שהרי השתחוו לו.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 42:9:1",
+        "quote": "וידע שנתקיימו שהרי השתחוו לו"
+       }
+      ]
+     },
+     {
+      "text": "הרמב\"ן חולק: ידע שעדיין לא נתקיים אף אחד מהחלומות.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 42:9:1",
+        "quote": "וידע שלא נתקיים אחד מהם בפעם הזאת"
+       }
+      ]
+     },
+     {
+      "text": "ספורנו: רצה שיבואו כולם, כדי שהחלום יתקיים.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 42:9:1",
+        "quote": "ולכן רצה שיבאו כלם ויבשרם"
+       }
+      ]
+     },
+     {
+      "text": "מדרש לקח טוב: כשהשתחוו לו אפים ארצה זכר את החלומות.",
+      "sources": [
+       {
+        "name": "מדרש לקח טוב",
+        "ref": "Midrash Lekach Tov, Genesis 42:9:1",
+        "quote": "כיון שהשתחוו לו אפים ארצה זכר את החלומות"
+       }
+      ]
+     }
+    ],
+    "why": "זה מגלה מה הנחה את יוסף בהתנהגותו עם אחיו."
+   },
+   {
+    "title": "על סמך מה מאשים יוסף את עשרת האחים בריגול?",
+    "pasuk": {
+     "text": "ויאמר אליהם מרגלים אתם לראות את ערות הארץ באתם",
+     "ref": "Genesis 42:9",
+     "label": "בראשית מב, ט"
+    },
+    "question": "המשנה למלך מאשים קבוצת קונים בריגול, בלי טענה גלויה. מהי העילה?",
+    "asked_by": [
+     {
+      "name": "אברבנאל",
+      "ref": "Abarbanel on Torah, Genesis 41:54",
+      "era": "rishon",
+      "quote": "איך אמר אליהם מרגלים אתם מבלי טענה כלל"
+     },
+     {
+      "name": "רמב\"ן",
+      "ref": "Ramban on Genesis 42:9:2",
+      "era": "rishon",
+      "quote": "העלילה הזאת יצטרך להיות בה טעם או אמתלא"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י (מבראשית רבה): נכנסתם בעשרה שערי העיר, למה לא בשער אחד?",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 42:12:1",
+        "quote": "שהרי נכנסתם בי' שערי העיר למה לא נכנסתם בשער א'"
+       }
+      ]
+     },
+     {
+      "text": "מדרש לקח טוב: 'אם כנים אתם למה לא נכנסתם בפתח אחד?' אמרו: כך ציווה עלינו יעקב אבינו מפני העין.",
+      "sources": [
+       {
+        "name": "מדרש לקח טוב",
+        "ref": "Midrash Lekach Tov, Genesis 42:7:1",
+        "quote": "אם כנים אתם למה לא נכנסתם כלכם בפתח אחד אמרו לו כך צוה עלינו יעקב אבינו"
+       }
+      ]
+     },
+     {
+      "text": "רמב\"ן: אולי ראה שהם אנשים נכבדים ואמר להם שאין דרכם של כאלה לבוא לקנות אוכל.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 42:9:2",
+        "quote": "אין דרך אנשים נכבדים ככם לבא לשבר אוכל"
+       }
+      ]
+     },
+     {
+      "text": "ספורנו: אין מנהג שאר הבאים לבוא עשרה יחד.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 42:9:2",
+        "quote": "כי אין מנהג שאר הבאים שיהיו עשרה יחדיו שואלים"
+       }
+      ]
+     },
+     {
+      "text": "כלי יקר (תשובת האחים): אבינו צוה עלינו 'למה תתראו', ולכן הטמנו עצמנו בתוך הבאים.",
+      "sources": [
+       {
+        "name": "כלי יקר",
+        "ref": "Kli Yakar on Genesis 42:10:1",
+        "quote": "וכן צוה לנו אבינו למה תתראו … ומזה למדנו להטמין עצמנו בתוך הבאים"
+       }
+      ]
+     }
+    ],
+    "why": "זה מסביר איך אפשר לגרום לקהל תמים להיראות חשוד."
+   }
+  ],
+  "sources_consulted": [
+   "אברבנאל",
+   "אור החיים",
+   "העמק דבר",
+   "רש\"י",
+   "אבן עזרא",
+   "רד\"ק",
+   "בראשית רבה",
+   "רמב\"ן",
+   "רשב\"ם",
+   "ספורנו",
+   "בכור שור",
+   "מדרש לקח טוב",
+   "כלי יקר"
+  ]
+ }
+}
