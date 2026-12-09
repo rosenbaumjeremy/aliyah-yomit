@@ -1,0 +1,1053 @@
+{
+ "date": "2026-12-09",
+ "reading": {
+  "en": "Miketz",
+  "he": "מקץ",
+  "ref": "Genesis 41:1-44:17",
+  "slugs": [
+   "miketz"
+  ]
+ },
+ "aliyah": 5,
+ "aliyah_name": {
+  "en": "Chamishi",
+  "he": "חמישי"
+ },
+ "range": "Genesis 42:19-43:15",
+ "hebrew_date": {
+  "hebrew": "כ״ט בְּכִסְלֵו תשפ״ז",
+  "english": "29 Kislev 5787"
+ },
+ "english": {
+  "summary": "Joseph says that if the brothers are honest, one of them will stay bound while the rest bring grain home and return with the youngest brother. The brothers say to each other that this is punishment for Joseph, and Reuven reminds them he warned them. Joseph turns away and weeps, then binds Shimon before their eyes, has their vessels filled and their money returned. At the inn one finds his money, and at home the others do; Jacob, hearing it all, refuses to send Benjamin, rejecting Reuven's pledge. When the grain is finished and the famine is heavy, Judah takes responsibility, Jacob agrees, sends a gift, double money and a prayer, and the brothers stand before Joseph.",
+  "questions": [
+   {
+    "title": "Why did Joseph weep at that moment, and not earlier when he imprisoned them?",
+    "pasuk": {
+     "text": "ויסב מעליהם ויבך",
+     "ref": "Genesis 42:24",
+     "label": "Genesis 42:24"
+    },
+    "question": "Joseph has been harsh with the brothers for days. Why does the Torah say he turned away and wept only now, when he overhears their words?",
+    "asked_by": [
+     {
+      "name": "Siftei Chakhamim",
+      "ref": "Siftei Chakhamim, Genesis 42:24:1",
+      "era": "acharon",
+      "quote": "דקשה לרש\"י למה בכה היה לו לרגז עליהם כששמע שהם עצמם מתודים"
+     },
+     {
+      "name": "Gur Aryeh",
+      "ref": "Gur Aryeh on Bereishit 42:24:1",
+      "era": "acharon",
+      "quote": "דאם כן למה עתה ולא כשהיה מאסר אותם בבית האסורים"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi says he wept because he heard them regretting what they had done.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 42:24:2",
+        "quote": "לפי ששמע שהיו מתחרטין"
+       }
+      ]
+     },
+     {
+      "text": "Radak: he wept because he heard that they had confessed about him.",
+      "sources": [
+       {
+        "name": "Radak",
+        "ref": "Radak on Genesis 42:24:1",
+        "quote": "כי שמע שהתודו עליו"
+       }
+      ]
+     },
+     {
+      "text": "Bereshit Rabbati: on hearing their repentance he understood that the sale was decreed from Heaven; or, hearing the words 'his blood is required', he was reminded of his father's grief and wept.",
+      "sources": [
+       {
+        "name": "Bereshit Rabbati",
+        "ref": "Bereshit Rabbati, Parashat Miketz 45",
+        "quote": "שמן השמים היתה גזרה שימכרוהו אחיו"
+       },
+       {
+        "name": "Bereshit Rabbati",
+        "ref": "Bereshit Rabbati, Parashat Miketz 45",
+        "quote": "שהזכירו לו צער אביו מיד בכה"
+       }
+      ]
+     },
+     {
+      "text": "Sforno: he wept when he saw their distress.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 42:24:1",
+        "quote": "כאשר ראה בצרתם"
+       }
+      ]
+     }
+    ],
+    "why": "It shows what moved Joseph: their regret, not their suffering."
+   },
+   {
+    "title": "Why did Joseph take Shimon and not Reuven, the firstborn?",
+    "pasuk": {
+     "text": "ויקח מאתם את שמעון",
+     "ref": "Genesis 42:24",
+     "label": "Genesis 42:24"
+    },
+    "question": "Joseph takes one brother as a hostage. Why Shimon in particular, and not Reuven, the eldest?",
+    "asked_by": [
+     {
+      "name": "Bekhor Shor",
+      "ref": "Bekhor Shor, Genesis 42:22:1",
+      "era": "rishon",
+      "quote": "מפ' לך הכתוב למה לקח שמעון"
+     },
+     {
+      "name": "Midrash Aggadah",
+      "ref": "Midrash Aggadah, Genesis 42:24:1",
+      "era": "chazal",
+      "quote": "ולמה לקח לשמעון יותר מכולם"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: Shimon was the one who threw Joseph into the pit and said to Levi 'Here comes the dreamer'.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 42:24:3",
+        "quote": "הוא השליכו לבור הוא שאמר ללוי הנה בעל החלומות הלזה בא"
+       }
+      ]
+     },
+     {
+      "text": "Rashbam: to separate him from Levi, so the two would not plot together as at Shechem.",
+      "sources": [
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Genesis 42:24:1",
+        "quote": "להפרידו מלוי שלא יתייעצו בין שניהם לעשות תחבולה"
+       }
+      ]
+     },
+     {
+      "text": "Bekhor Shor: Joseph first meant to take Reuven, the eldest, but on hearing that Reuven tried to save him he did not want to pain him and took Shimon instead.",
+      "sources": [
+       {
+        "name": "Bekhor Shor",
+        "ref": "Bekhor Shor, Genesis 42:22:1",
+        "quote": "וכיון ששמע שראובן ראה להצילו לא רצה לצערו ויקח את שמעון"
+       }
+      ]
+     },
+     {
+      "text": "Ibn Ezra: when many sin, the eldest among them is punished more, and Reuven was left because he had saved him.",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Genesis 42:23:2",
+        "quote": "כי כאשר יחטאו רבים הגדול שבהם בשנים יענש יותר ועזב ראובן כי הוא הצילו"
+       }
+      ]
+     }
+    ],
+    "why": "Each answer reads a different motive into Joseph: justice, prevention, or kindness to Reuven."
+   },
+   {
+    "title": "Why does the verse stress that Shimon was bound 'before their eyes'?",
+    "pasuk": {
+     "text": "ויאסר אתו לעיניהם",
+     "ref": "Genesis 42:24",
+     "label": "Genesis 42:24"
+    },
+    "question": "The Torah could have said only that Shimon was bound. What does 'before their eyes' add?",
+    "asked_by": [
+     {
+      "name": "Mizrachi",
+      "ref": "Mizrachi, Genesis 42:24:4",
+      "era": "acharon",
+      "quote": "דאל\"כ לעיניהם למה לי"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: he bound him only before their eyes; once they left he took him out and fed and gave him drink.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 42:24:4",
+        "quote": "לא אסרו אלא לעיניהם וכיון שיצאו הוציאו והאכילו והשקהו"
+       }
+      ]
+     },
+     {
+      "text": "Radak, citing Bereshit Rabbah: once they left he took him out, fed him, gave him drink, washed and anointed him.",
+      "sources": [
+       {
+        "name": "Radak",
+        "ref": "Radak on Genesis 42:24:3",
+        "quote": "כיון שיצאו הוציאו והיה מאכילו ומשקהו ומרחיצו וסכו"
+       }
+      ]
+     },
+     {
+      "text": "Bekhor Shor: he bound him before their eyes so they would see him in chains and hurry back.",
+      "sources": [
+       {
+        "name": "Bekhor Shor",
+        "ref": "Bekhor Shor, Genesis 42:22:1",
+        "quote": "ויאסור אותו לעיניהם כדי שיראו אותו כבול ואסור וימהרו לחזור"
+       }
+      ]
+     }
+    ],
+    "why": "It shows Joseph acting with kindness behind a harsh show."
+   },
+   {
+    "title": "Why did only one brother find his money at the inn?",
+    "pasuk": {
+     "text": "ויפתח האחד את שקו לתת מספוא לחמרו במלון וירא את כספו והנה הוא בפי אמתחתו",
+     "ref": "Genesis 42:27",
+     "label": "Genesis 42:27"
+    },
+    "question": "Joseph ordered each man's money returned. Why did one find his at the inn while the rest found theirs only at home?",
+    "asked_by": [
+     {
+      "name": "Alshich",
+      "ref": "Alshekh on Torah, Genesis 42:25:1-2",
+      "era": "acharon",
+      "quote": "ואחיו לא מצאו צרורות כספיהם עד היותם מריקים שקיהם בבית"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Alshich: Joseph put Levi's money at the mouth of the amtachat so that he would find it at once at the inn, while the others' money was placed inside the grain.",
+      "sources": [
+       {
+        "name": "Alshich",
+        "ref": "Alshekh on Torah, Genesis 42:25:1-2",
+        "quote": "ואת כסף לוי שם בפי אמתחת אשר בפי השק למען ימצאנו מיד בפותחו במלון"
+       }
+      ]
+     },
+     {
+      "text": "Abarbanel: the steward put the money in each sack; in one it happened to lie near the mouth, so it was found at the inn.",
+      "sources": [
+       {
+        "name": "Abarbanel",
+        "ref": "Abarbanel on Torah, Genesis 42:25",
+        "quote": "בשומו הכסף באחד מהם במקרה שמו קרוב לפי השק"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how carefully the verses are read, and whether Joseph planned it."
+   },
+   {
+    "title": "Does Rashi mean Jacob knew his sons had sold Joseph?",
+    "pasuk": {
+     "text": "אתי שכלתם יוסף איננו ושמעון איננו",
+     "ref": "Genesis 42:36",
+     "label": "Genesis 42:36"
+    },
+    "question": "Rashi says Jacob suspected them of selling Shimon 'like Joseph'. That seems to say Jacob knew Joseph was sold or killed. How can that be?",
+    "asked_by": [
+     {
+      "name": "Mizrachi",
+      "ref": "Mizrachi, Genesis 42:36:1",
+      "era": "acharon",
+      "quote": "תימה דמהכא משמע שיעקב אבינו נודע לו עכשיו"
+     },
+     {
+      "name": "Gur Aryeh",
+      "ref": "Gur Aryeh on Bereishit 42:36:1",
+      "era": "acharon",
+      "quote": "הקשה הרא\"ם דמשמע שיעקב ידע שיוסף חי"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: it teaches that Jacob suspected them of having killed Shimon or sold him, like Joseph.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 42:36:1",
+        "quote": "מלמד שחשדן שמא הרגוהו או מכרוהו כיוסף"
+       }
+      ]
+     },
+     {
+      "text": "Gur Aryeh: this is no difficulty. It means only that he suspected them of selling Shimon, as he suspected them about Joseph, not that he knew it for certain.",
+      "sources": [
+       {
+        "name": "Gur Aryeh",
+        "ref": "Gur Aryeh on Bereishit 42:36:1",
+        "quote": "אין פירושו רק שהיה חושד אותם שמכרו את שמעון כמו שהיה חושד אותם על יוסף"
+       }
+      ]
+     }
+    ],
+    "why": "It touches what Jacob knew about Joseph's disappearance."
+   },
+   {
+    "title": "Why did Jacob reject Reuven's offer of his two sons?",
+    "pasuk": {
+     "text": "את שני בני תמית אם לא אביאנו אליך",
+     "ref": "Genesis 42:37",
+     "label": "Genesis 42:37"
+    },
+    "question": "Reuven offers his own two sons as a pledge. Why does Jacob refuse, and answer only 'My son shall not go down with you'?",
+    "asked_by": [
+     {
+      "name": "Gur Aryeh",
+      "ref": "Gur Aryeh on Bereishit 42:38:1",
+      "era": "acharon",
+      "quote": "למה לא השיב על דברי ראובן שאמר את שני בני תמית"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: Jacob did not accept Reuven's words: 'A foolish firstborn! He speaks of killing his sons, as if they were his and not mine?'",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 42:38:1",
+        "quote": "בכור שוטה הוא זה הוא אומר להמית בניו וכי בניו הם ולא בני"
+       }
+      ]
+     },
+     {
+      "text": "Ramban: Jacob did not trust Reuven as he trusted Judah, since Judah prevailed among his brothers and Reuven had already wronged his father.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 42:37:1",
+        "quote": "יעקב לא בטח בראובן כאשר בטח ביהודה כי יהודה גבר באחיו"
+       }
+      ]
+     },
+     {
+      "text": "Mizrachi: Jacob's words about disaster on the way were only a brush-off, so as not to shame Reuven by saying he did not accept his words.",
+      "sources": [
+       {
+        "name": "Mizrachi",
+        "ref": "Mizrachi, Genesis 42:38:1",
+        "quote": "וטענת וקרהו אסון דחייה בעלמא היא שלא רצה לביישו"
+       }
+      ]
+     },
+     {
+      "text": "Bekhor Shor: what good would it do if I put your sons to death? Then three would be lost.",
+      "sources": [
+       {
+        "name": "Bekhor Shor",
+        "ref": "Bekhor Shor, Genesis 42:38:2",
+        "quote": "ועוד מה מועיל אם אמית את בניך הרי שלשה אבודים"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how Jacob weighed trust, and why Judah later succeeds where Reuven failed."
+   },
+   {
+    "title": "Why does Judah alone answer when Jacob speaks to all the brothers?",
+    "pasuk": {
+     "text": "ויאמר אליו יהודה לאמר העד העד בנו האיש",
+     "ref": "Genesis 43:3",
+     "label": "Genesis 43:3"
+    },
+    "question": "Jacob says 'Go back, buy us a little food' to all of them. Why is it Judah alone who answers?",
+    "asked_by": [
+     {
+      "name": "Mizrachi",
+      "ref": "Mizrachi, Genesis 43:1:1",
+      "era": "acharon",
+      "quote": "למה ענה יהודה לבדו כשאמר להם אביהם שובו שברו לנו"
+     },
+     {
+      "name": "Siftei Chakhamim",
+      "ref": "Siftei Chakhamim, Genesis 43:2:1",
+      "era": "acharon",
+      "quote": "דאם לא כן למה ענה יהודה לבדו על שבו שברו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: Judah told them to wait until the food in the house was finished.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 43:2:1",
+        "quote": "יהודה אמר להם המתינו לזקן עד שתכלה פת מן הבית"
+       }
+      ]
+     },
+     {
+      "text": "Ramban: Judah's counsel was good, to leave the old man until the bread in the house ran out, and then he would listen.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 42:37:1",
+        "quote": "היתה עצת יהודה טובה להניחו לזקן עד שיכלה פת מן הבית"
+       }
+      ]
+     }
+    ],
+    "why": "It explains how Judah became the one who leads the brothers."
+   },
+   {
+    "title": "Why does Jacob blame the brothers for telling the man about Benjamin?",
+    "pasuk": {
+     "text": "ויאמר ישראל למה הרעתם לי להגיד לאיש העוד לכם אח",
+     "ref": "Genesis 43:6",
+     "label": "Genesis 43:6"
+    },
+    "question": "The man asked directly about their family. Why does Jacob say they harmed him by answering?",
+    "asked_by": [
+     {
+      "name": "Shadal",
+      "ref": "Shadal on Genesis 43:6:1",
+      "era": "acharon",
+      "quote": "למה נכנסתם בענין זה להגיד לו אם יש לכם אח אם אין"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Bereshit Rabbah: Jacob never said anything idle; the Holy One said, 'I am busy making his son king in Egypt, and he says, why have you done me harm'.",
+      "sources": [
+       {
+        "name": "Bereshit Rabbah",
+        "ref": "Bereshit Rabbah 91:10",
+        "quote": "אני עוסק להמליך את בנו במצרים והוא אומר למה הרעתם לי"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Lekach Tov gives the same: 'I am busy making his son king in Egypt, and he says, why did you harm me'.",
+      "sources": [
+       {
+        "name": "Midrash Lekach Tov",
+        "ref": "Midrash Lekach Tov, Genesis 43:5:1",
+        "quote": "אני עסוק להמליך את בנו במצרים והוא אומר למה הרעותם לי"
+       }
+      ]
+     },
+     {
+      "text": "Haamek Davar: for the man's question, 'Is your father still alive?', it was right to give the true answer, since nothing hidden could be suspected.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Genesis 43:7:1",
+        "quote": "וע\"ז השאלה ראוי להשיב האמת כל עוד שאין לשער שיש דברים בגו"
+       }
+      ]
+     }
+    ],
+    "why": "It sets Jacob's complaint beside the midrash that hears Heaven's plan behind it."
+   },
+   {
+    "title": "Why does Jacob bless them specifically with the name 'El Shaddai'?",
+    "pasuk": {
+     "text": "ואל שדי יתן לכם רחמים לפני האיש",
+     "ref": "Genesis 43:14",
+     "label": "Genesis 43:14"
+    },
+    "question": "Of all God's names, Jacob uses Shaddai here. Why this name?",
+    "asked_by": [
+     {
+      "name": "Mizrachi",
+      "ref": "Mizrachi, Genesis 43:14:2",
+      "era": "acharon",
+      "quote": "דאם לא כן למה קראו כאן בשם שדי"
+     },
+     {
+      "name": "Gur Aryeh",
+      "ref": "Gur Aryeh on Bereishit 43:14:2",
+      "era": "acharon",
+      "quote": "דאם לא כן למה התפלל בשם הזה יותר מבשם אחר"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: Shaddai means He suffices to give mercy and has the ability; the midrash: He who said 'enough' to the world will say 'enough' to my troubles.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 43:14:2",
+        "quote": "שדי בנתינת רחמיו וכדי היכולת בידו ליתן"
+       },
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 43:14:2",
+        "quote": "מי שאמר לעולם די יאמר די לצרותי"
+       }
+      ]
+     },
+     {
+      "text": "Ibn Ezra: the sense of 'El Shaddai' is that He has the power to do such things.",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Genesis 43:14:1",
+        "quote": "וטעם ואל שדי שיש לו כח לעשות כאלה"
+       }
+      ]
+     },
+     {
+      "text": "Rabbeinu Bahya, citing the midrash: he blessed them with El Shaddai to teach how many sufferings had passed over Jacob.",
+      "sources": [
+       {
+        "name": "Rabbeinu Bahya",
+        "ref": "Rabbeinu Bahya, Bereshit 43:14:2-3",
+        "quote": "מה שראה לברכם באל שדי ללמדך שהרבה יסורין עברו על יעקב"
+       }
+      ]
+     }
+    ],
+    "why": "The name tells us what Jacob asked for as he sent Benjamin."
+   }
+  ],
+  "sources_consulted": [
+   "Siftei Chakhamim",
+   "Gur Aryeh",
+   "Rashi",
+   "Radak",
+   "Bereshit Rabbati",
+   "Sforno",
+   "Bekhor Shor",
+   "Midrash Aggadah",
+   "Rashbam",
+   "Ibn Ezra",
+   "Mizrachi",
+   "Alshich",
+   "Abarbanel",
+   "Ramban",
+   "Shadal",
+   "Bereshit Rabbah",
+   "Midrash Lekach Tov",
+   "Haamek Davar",
+   "Rabbeinu Bahya"
+  ]
+ },
+ "hebrew": {
+  "summary": "יוסף אומר שאם האחים כנים, אחד מהם יישאר אסור והשאר יביאו שבר לבתיהם ויחזרו עם אחיהם הקטן. האחים אומרים זה לזה שזהו עונש על יוסף, וראובן מזכיר להם שהזהיר אותם. יוסף מסתובב ובוכה, ואחר כך אוסר את שמעון לעיניהם, ומצווה למלא את כליהם ולהשיב את כספם. במלון אחד מוצא את כספו, ובבית מוצאים השאר; יעקב, ששומע הכול, מסרב לשלוח את בנימין ודוחה את ערבות ראובן. כשכלה השבר והרעב כבד, יהודה נוטל אחריות, יעקב מסכים, שולח מנחה, כסף משנה ותפילה, והאחים עומדים לפני יוסף.",
+  "questions": [
+   {
+    "title": "למה בכה יוסף דווקא עכשיו, ולא כשאסר אותם קודם?",
+    "pasuk": {
+     "text": "ויסב מעליהם ויבך",
+     "ref": "Genesis 42:24",
+     "label": "בראשית מב, כד"
+    },
+    "question": "יוסף היה קשה עם האחים כבר ימים. מדוע הכתוב מספר שהסתובב ובכה רק עכשיו, כששמע את דבריהם?",
+    "asked_by": [
+     {
+      "name": "שפתי חכמים",
+      "ref": "Siftei Chakhamim, Genesis 42:24:1",
+      "era": "acharon",
+      "quote": "דקשה לרש\"י למה בכה היה לו לרגז עליהם כששמע שהם עצמם מתודים"
+     },
+     {
+      "name": "גור אריה",
+      "ref": "Gur Aryeh on Bereishit 42:24:1",
+      "era": "acharon",
+      "quote": "דאם כן למה עתה ולא כשהיה מאסר אותם בבית האסורים"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: הוא בכה מפני ששמע שהם מתחרטים.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 42:24:2",
+        "quote": "לפי ששמע שהיו מתחרטין"
+       }
+      ]
+     },
+     {
+      "text": "רד\"ק: בכה כששמע שהם מתוודים עליו.",
+      "sources": [
+       {
+        "name": "רד\"ק",
+        "ref": "Radak on Genesis 42:24:1",
+        "quote": "כי שמע שהתודו עליו"
+       }
+      ]
+     },
+     {
+      "text": "בראשית רבתי: כששמע את חרטתם הבין שמן השמים נגזרה מכירתו; ועוד, כששמע 'וגם דמו הנה נדרש' נזכר בצער אביו ובכה.",
+      "sources": [
+       {
+        "name": "בראשית רבתי",
+        "ref": "Bereshit Rabbati, Parashat Miketz 45",
+        "quote": "שמן השמים היתה גזרה שימכרוהו אחיו"
+       },
+       {
+        "name": "בראשית רבתי",
+        "ref": "Bereshit Rabbati, Parashat Miketz 45",
+        "quote": "שהזכירו לו צער אביו מיד בכה"
+       }
+      ]
+     },
+     {
+      "text": "ספורנו: בכה כשראה את צרתם.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 42:24:1",
+        "quote": "כאשר ראה בצרתם"
+       }
+      ]
+     }
+    ],
+    "why": "מראה מה ריגש את יוסף: חרטתם ולא סבלם."
+   },
+   {
+    "title": "למה לקח יוסף את שמעון ולא את ראובן הבכור?",
+    "pasuk": {
+     "text": "ויקח מאתם את שמעון",
+     "ref": "Genesis 42:24",
+     "label": "בראשית מב, כד"
+    },
+    "question": "יוסף לוקח אח אחד כערב. מדוע דווקא שמעון, ולא ראובן הגדול?",
+    "asked_by": [
+     {
+      "name": "בכור שור",
+      "ref": "Bekhor Shor, Genesis 42:22:1",
+      "era": "rishon",
+      "quote": "מפ' לך הכתוב למה לקח שמעון"
+     },
+     {
+      "name": "מדרש אגדה",
+      "ref": "Midrash Aggadah, Genesis 42:24:1",
+      "era": "chazal",
+      "quote": "ולמה לקח לשמעון יותר מכולם"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: שמעון הוא שהשליך את יוסף לבור והוא שאמר ללוי 'הנה בעל החלומות הלזה בא'.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 42:24:3",
+        "quote": "הוא השליכו לבור הוא שאמר ללוי הנה בעל החלומות הלזה בא"
+       }
+      ]
+     },
+     {
+      "text": "רשב\"ם: כדי להפריד אותו מלוי, שלא יתייעצו שניהם לעשות תחבולה.",
+      "sources": [
+       {
+        "name": "רשב\"ם",
+        "ref": "Rashbam on Genesis 42:24:1",
+        "quote": "להפרידו מלוי שלא יתייעצו בין שניהם לעשות תחבולה"
+       }
+      ]
+     },
+     {
+      "text": "בכור שור: תחילה התכוון יוסף לקחת את ראובן הבכור, אך כששמע שראובן ביקש להצילו לא רצה לצערו ולקח את שמעון.",
+      "sources": [
+       {
+        "name": "בכור שור",
+        "ref": "Bekhor Shor, Genesis 42:22:1",
+        "quote": "וכיון ששמע שראובן ראה להצילו לא רצה לצערו ויקח את שמעון"
+       }
+      ]
+     },
+     {
+      "text": "אבן עזרא: כשחוטאים רבים הגדול שבהם נענש יותר, ואת ראובן עזב כי הוא הצילו.",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Genesis 42:23:2",
+        "quote": "כי כאשר יחטאו רבים הגדול שבהם בשנים יענש יותר ועזב ראובן כי הוא הצילו"
+       }
+      ]
+     }
+    ],
+    "why": "כל תשובה מוצאת ביוסף כוונה אחרת: דין, מניעה או חסד כלפי ראובן."
+   },
+   {
+    "title": "למה מדגיש הכתוב שאסרו 'לעיניהם'?",
+    "pasuk": {
+     "text": "ויאסר אתו לעיניהם",
+     "ref": "Genesis 42:24",
+     "label": "בראשית מב, כד"
+    },
+    "question": "הכתוב יכול היה לומר רק שאסרו. מה מוסיף 'לעיניהם'?",
+    "asked_by": [
+     {
+      "name": "מזרחי",
+      "ref": "Mizrachi, Genesis 42:24:4",
+      "era": "acharon",
+      "quote": "דאל\"כ לעיניהם למה לי"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: לא אסרו אלא לעיניהם, וכשיצאו הוציאו והאכילו והשקהו.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 42:24:4",
+        "quote": "לא אסרו אלא לעיניהם וכיון שיצאו הוציאו והאכילו והשקהו"
+       }
+      ]
+     },
+     {
+      "text": "רד\"ק (בשם בראשית רבה): כשיצאו הוציאו, והיה מאכילו ומשקהו ומרחיצו וסכו.",
+      "sources": [
+       {
+        "name": "רד\"ק",
+        "ref": "Radak on Genesis 42:24:3",
+        "quote": "כיון שיצאו הוציאו והיה מאכילו ומשקהו ומרחיצו וסכו"
+       }
+      ]
+     },
+     {
+      "text": "בכור שור: אסר אותו לעיניהם כדי שיראוהו כבול ואסור וימהרו לחזור.",
+      "sources": [
+       {
+        "name": "בכור שור",
+        "ref": "Bekhor Shor, Genesis 42:22:1",
+        "quote": "ויאסור אותו לעיניהם כדי שיראו אותו כבול ואסור וימהרו לחזור"
+       }
+      ]
+     }
+    ],
+    "why": "מראה שיוסף פעל ברחמים מאחורי מראה קשה."
+   },
+   {
+    "title": "למה רק אחד מהאחים מצא את כספו במלון?",
+    "pasuk": {
+     "text": "ויפתח האחד את שקו לתת מספוא לחמרו במלון וירא את כספו והנה הוא בפי אמתחתו",
+     "ref": "Genesis 42:27",
+     "label": "בראשית מב, כז"
+    },
+    "question": "יוסף ציווה להשיב את כסף כל איש. למה אחד מצא את כספו כבר במלון, ואילו השאר מצאו רק בבית?",
+    "asked_by": [
+     {
+      "name": "אלשיך",
+      "ref": "Alshekh on Torah, Genesis 42:25:1-2",
+      "era": "acharon",
+      "quote": "ואחיו לא מצאו צרורות כספיהם עד היותם מריקים שקיהם בבית"
+     }
+    ],
+    "answers": [
+     {
+      "text": "אלשיך: את כסף לוי שם יוסף בפי האמתחת כדי שימצאנו מיד במלון, ואת כסף האחרים שם בתוך התבואה.",
+      "sources": [
+       {
+        "name": "אלשיך",
+        "ref": "Alshekh on Torah, Genesis 42:25:1-2",
+        "quote": "ואת כסף לוי שם בפי אמתחת אשר בפי השק למען ימצאנו מיד בפותחו במלון"
+       }
+      ]
+     },
+     {
+      "text": "אברבנאל: האיש שם את הכסף בכל שק, ובאחד מהם הוא היה במקרה קרוב לפי השק ולכן נמצא במלון.",
+      "sources": [
+       {
+        "name": "אברבנאל",
+        "ref": "Abarbanel on Torah, Genesis 42:25",
+        "quote": "בשומו הכסף באחד מהם במקרה שמו קרוב לפי השק"
+       }
+      ]
+     }
+    ],
+    "why": "מראה כמה מדקדקים בפסוקים, והאם יוסף תכנן זאת."
+   },
+   {
+    "title": "האם רש\"י מתכוון שיעקב ידע שבניו מכרו את יוסף?",
+    "pasuk": {
+     "text": "אתי שכלתם יוסף איננו ושמעון איננו",
+     "ref": "Genesis 42:36",
+     "label": "בראשית מב, לו"
+    },
+    "question": "רש\"י אומר שיעקב חשד שמכרו את שמעון 'כיוסף'. נראה מכך שיעקב ידע שיוסף נמכר או נהרג. איך זה מתיישב?",
+    "asked_by": [
+     {
+      "name": "מזרחי",
+      "ref": "Mizrachi, Genesis 42:36:1",
+      "era": "acharon",
+      "quote": "תימה דמהכא משמע שיעקב אבינו נודע לו עכשיו"
+     },
+     {
+      "name": "גור אריה",
+      "ref": "Gur Aryeh on Bereishit 42:36:1",
+      "era": "acharon",
+      "quote": "הקשה הרא\"ם דמשמע שיעקב ידע שיוסף חי"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: מלמד שחשד בהם שמא הרגו את שמעון או מכרוהו כיוסף.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 42:36:1",
+        "quote": "מלמד שחשדן שמא הרגוהו או מכרוהו כיוסף"
+       }
+      ]
+     },
+     {
+      "text": "גור אריה: אין זו קושיה; הכוונה רק שחשד בהם שמכרו את שמעון, כשם שחשד בהם על יוסף, ולא שידע זאת בוודאות.",
+      "sources": [
+       {
+        "name": "גור אריה",
+        "ref": "Gur Aryeh on Bereishit 42:36:1",
+        "quote": "אין פירושו רק שהיה חושד אותם שמכרו את שמעון כמו שהיה חושד אותם על יוסף"
+       }
+      ]
+     }
+    ],
+    "why": "נוגע למה שידע יעקב על היעלמות יוסף."
+   },
+   {
+    "title": "למה דחה יעקב את הצעת ראובן לתת את שני בניו?",
+    "pasuk": {
+     "text": "את שני בני תמית אם לא אביאנו אליך",
+     "ref": "Genesis 42:37",
+     "label": "בראשית מב, לז"
+    },
+    "question": "ראובן מציע את שני בניו כערובה. למה יעקב מסרב ואומר רק 'לא ירד בני עמכם'?",
+    "asked_by": [
+     {
+      "name": "גור אריה",
+      "ref": "Gur Aryeh on Bereishit 42:38:1",
+      "era": "acharon",
+      "quote": "למה לא השיב על דברי ראובן שאמר את שני בני תמית"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: לא קיבל יעקב את דברי ראובן: 'בכור שוטה הוא זה, הוא אומר להמית בניו, וכי בניו הם ולא בני?'",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 42:38:1",
+        "quote": "בכור שוטה הוא זה הוא אומר להמית בניו וכי בניו הם ולא בני"
+       }
+      ]
+     },
+     {
+      "text": "רמב\"ן: יעקב לא בטח בראובן כפי שבטח ביהודה, כי יהודה גבר באחיו.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 42:37:1",
+        "quote": "יעקב לא בטח בראובן כאשר בטח ביהודה כי יהודה גבר באחיו"
+       }
+      ]
+     },
+     {
+      "text": "מזרחי: טענת 'וקראהו אסון' היא דחייה בעלמא, שלא רצה יעקב לביישו.",
+      "sources": [
+       {
+        "name": "מזרחי",
+        "ref": "Mizrachi, Genesis 42:38:1",
+        "quote": "וטענת וקרהו אסון דחייה בעלמא היא שלא רצה לביישו"
+       }
+      ]
+     },
+     {
+      "text": "בכור שור: מה תועיל המתת בניך? הרי יהיו שלושה אבודים.",
+      "sources": [
+       {
+        "name": "בכור שור",
+        "ref": "Bekhor Shor, Genesis 42:38:2",
+        "quote": "ועוד מה מועיל אם אמית את בניך הרי שלשה אבודים"
+       }
+      ]
+     }
+    ],
+    "why": "מראה כיצד שקל יעקב אמון, ולמה יהודה מצליח במקום ראובן."
+   },
+   {
+    "title": "למה יהודה לבדו עונה כשיעקב פונה לכל האחים?",
+    "pasuk": {
+     "text": "ויאמר אליו יהודה לאמר העד העד בנו האיש",
+     "ref": "Genesis 43:3",
+     "label": "בראשית מג, ג"
+    },
+    "question": "יעקב אומר לכולם 'שבו שברו לנו מעט אוכל'. למה רק יהודה עונה?",
+    "asked_by": [
+     {
+      "name": "מזרחי",
+      "ref": "Mizrachi, Genesis 43:1:1",
+      "era": "acharon",
+      "quote": "למה ענה יהודה לבדו כשאמר להם אביהם שובו שברו לנו"
+     },
+     {
+      "name": "שפתי חכמים",
+      "ref": "Siftei Chakhamim, Genesis 43:2:1",
+      "era": "acharon",
+      "quote": "דאם לא כן למה ענה יהודה לבדו על שבו שברו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: יהודה אמר להם 'המתינו לזקן עד שתכלה פת מן הבית'.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 43:2:1",
+        "quote": "יהודה אמר להם המתינו לזקן עד שתכלה פת מן הבית"
+       }
+      ]
+     },
+     {
+      "text": "רמב\"ן: עצת יהודה הייתה טובה, להניח לזקן עד שתכלה הפת מן הבית, ואז ישמע.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 42:37:1",
+        "quote": "היתה עצת יהודה טובה להניחו לזקן עד שיכלה פת מן הבית"
+       }
+      ]
+     }
+    ],
+    "why": "מסביר איך נעשה יהודה למנהיג האחים."
+   },
+   {
+    "title": "למה מאשים יעקב את בניו שהגידו לאיש על בנימין?",
+    "pasuk": {
+     "text": "ויאמר ישראל למה הרעתם לי להגיד לאיש העוד לכם אח",
+     "ref": "Genesis 43:6",
+     "label": "בראשית מג, ו"
+    },
+    "question": "האיש שאל אותם ישירות על משפחתם. למה אומר להם יעקב שהרעו לו כשענו?",
+    "asked_by": [
+     {
+      "name": "שד\"ל",
+      "ref": "Shadal on Genesis 43:6:1",
+      "era": "acharon",
+      "quote": "למה נכנסתם בענין זה להגיד לו אם יש לכם אח אם אין"
+     }
+    ],
+    "answers": [
+     {
+      "text": "בראשית רבה: מעולם לא אמר יעקב דבר של בטלה; אמר הקב\"ה 'אני עוסק להמליך את בנו במצרים, והוא אומר למה הרעתם לי'.",
+      "sources": [
+       {
+        "name": "בראשית רבה",
+        "ref": "Bereshit Rabbah 91:10",
+        "quote": "אני עוסק להמליך את בנו במצרים והוא אומר למה הרעתם לי"
+       }
+      ]
+     },
+     {
+      "text": "לקח טוב: אותו רעיון — 'אני עסוק להמליך את בנו במצרים, והוא אומר למה הרעותם לי'.",
+      "sources": [
+       {
+        "name": "מדרש לקח טוב",
+        "ref": "Midrash Lekach Tov, Genesis 43:5:1",
+        "quote": "אני עסוק להמליך את בנו במצרים והוא אומר למה הרעותם לי"
+       }
+      ]
+     },
+     {
+      "text": "העמק דבר: על שאלה כזו ראוי היה להשיב את האמת, כל עוד אין לשער שיש דברים בגו.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Genesis 43:7:1",
+        "quote": "וע\"ז השאלה ראוי להשיב האמת כל עוד שאין לשער שיש דברים בגו"
+       }
+      ]
+     }
+    ],
+    "why": "מעמיד את תרעומת יעקב מול המדרש השומע בה את תכנית השמים."
+   },
+   {
+    "title": "למה מברך יעקב דווקא בשם 'אל שדי'?",
+    "pasuk": {
+     "text": "ואל שדי יתן לכם רחמים לפני האיש",
+     "ref": "Genesis 43:14",
+     "label": "בראשית מג, יד"
+    },
+    "question": "מכל שמות ה', יעקב משתמש כאן בשם שדי. למה דווקא בו?",
+    "asked_by": [
+     {
+      "name": "מזרחי",
+      "ref": "Mizrachi, Genesis 43:14:2",
+      "era": "acharon",
+      "quote": "דאם לא כן למה קראו כאן בשם שדי"
+     },
+     {
+      "name": "גור אריה",
+      "ref": "Gur Aryeh on Bereishit 43:14:2",
+      "era": "acharon",
+      "quote": "דאם לא כן למה התפלל בשם הזה יותר מבשם אחר"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: 'שדי' – די בנתינת רחמיו וכדי היכולת בידו; ומדרשו: מי שאמר לעולם די יאמר די לצרותי.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 43:14:2",
+        "quote": "שדי בנתינת רחמיו וכדי היכולת בידו ליתן"
+       },
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 43:14:2",
+        "quote": "מי שאמר לעולם די יאמר די לצרותי"
+       }
+      ]
+     },
+     {
+      "text": "אבן עזרא: טעם 'ואל שדי' שיש לו כוח לעשות כאלה.",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Genesis 43:14:1",
+        "quote": "וטעם ואל שדי שיש לו כח לעשות כאלה"
+       }
+      ]
+     },
+     {
+      "text": "רבנו בחיי (בשם המדרש): מה שברכם באל שדי, ללמדך שהרבה יסורים עברו על יעקב.",
+      "sources": [
+       {
+        "name": "רבנו בחיי",
+        "ref": "Rabbeinu Bahya, Bereshit 43:14:2-3",
+        "quote": "מה שראה לברכם באל שדי ללמדך שהרבה יסורין עברו על יעקב"
+       }
+      ]
+     }
+    ],
+    "why": "השם מלמד על מה ביקש יעקב כששלח את בנימין."
+   }
+  ],
+  "sources_consulted": [
+   "שפתי חכמים",
+   "גור אריה",
+   "רש\"י",
+   "רד\"ק",
+   "בראשית רבתי",
+   "ספורנו",
+   "בכור שור",
+   "מדרש אגדה",
+   "רשב\"ם",
+   "אבן עזרא",
+   "מזרחי",
+   "אלשיך",
+   "אברבנאל",
+   "רמב\"ן",
+   "שד\"ל",
+   "בראשית רבה",
+   "מדרש לקח טוב",
+   "העמק דבר",
+   "רבנו בחיי"
+  ]
+ }
+}
