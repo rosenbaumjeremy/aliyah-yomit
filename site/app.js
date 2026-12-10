@@ -559,15 +559,15 @@ function pasukLine(chapter, i, lang) {
       rashi.hidden = !rashi.hidden;
       toggle.setAttribute("aria-expanded", String(!rashi.hidden));
     };
-    row.appendChild(toggle);
+    row.appendChild(node("div", "pbtns")).appendChild(toggle);
     line.append(explain, rashi);
   } else {
-    row.appendChild(node("span", "rashibtn none"));
+    row.appendChild(node("div", "pbtns")).appendChild(node("span", "rashibtn none"));
     line.appendChild(explain);
   }
-  line.append(node("div", "mefbtns"), node("div", "mefpanels"));
-  // the chips go just under the pasuk, before the panels that open below it
-  line.insertBefore(line.querySelector(".mefbtns"), row.nextSibling);
+  // the other mefarshim's buttons stand under Rashi's, beside the pasuk; their panels open below it
+  row.querySelector(".pbtns").appendChild(node("div", "mefbtns"));
+  line.appendChild(node("div", "mefpanels"));
   fillMefarshim(line, lang);
   return line;
 }
@@ -597,6 +597,8 @@ const MEFARSHIM = [
   { id: "shadal", group: "acharon", he: "שד״ל", en: "Shadal", title: (b) => `Shadal on ${b}` },
   { id: "malbim", group: "acharon", he: "מלבי״ם", en: "Malbim", title: (b) => `Malbim on ${b}` },
   { id: "haamek", group: "acharon", he: "העמק דבר", en: "Haamek Davar", title: (b) => `Haamek Davar on ${b}` },
+  // arranged by parasha, not by pasuk: found through Sefaria's links from the chapter
+  { id: "meshech", group: "acharon", he: "משך חכמה", en: "Meshech Chochmah", linked: "Meshekh Chokhmah" },
 ];
 const MEF_KEY = "aliyah-mefarshim";
 let mefChosen = [];
@@ -607,8 +609,56 @@ const mefName = (m) => (state.lang === "hebrew" ? m.he : m.en);
 // "ramban|Genesis|41" -> promise of {he: [[comment, ..] per pasuk], en: [..]}; rejects with "missing" (not on Sefaria) or "failed"
 const mefTexts = new Map();
 const mefStatus = new Map();  // "ramban|Genesis" -> "missing" | "failed"
+/** Sefaria's links from a chapter (one download, shared by every mefaresh found through them). */
+const chapterLinks = new Map();
+function loadLinks(book, chapter) {
+  const key = `${book}.${chapter}`;
+  if (!chapterLinks.has(key)) {
+    chapterLinks.set(key, fetch(`https://www.sefaria.org/api/links/${encodeURIComponent(key)}?with_text=0`)
+      .then((r) => { if (!r.ok) throw new Error("failed"); return r.json(); })
+      .catch((error) => { chapterLinks.delete(key); throw new Error(error.message === "missing" ? "missing" : "failed"); }));
+  }
+  return chapterLinks.get(key);
+}
+
+/** A mefaresh arranged by its own sections (e.g. by parasha): its comments linked to each pasuk of the chapter. */
+async function loadLinked(m, book, chapter) {
+  const links = (await loadLinks(book, chapter)).filter((l) => l.index_title === m.linked && l.type === "commentary");
+  if (!links.length) throw new Error("missing");
+  const sections = new Map();  // "Meshekh Chokhmah, Miketz" -> promise of its comments
+  const out = { he: [], en: [] };
+  await Promise.all(links.map(async (l) => {
+    const at = (l.anchorRef || "").match(/:(\d+)/), where = (l.ref || "").match(/^(.+) (\d+)$/);
+    if (!at || !where) return;
+    if (!sections.has(where[1])) {
+      sections.set(where[1], fetch(`https://www.sefaria.org/api/v3/texts/${encodeURIComponent(where[1])}?version=hebrew`)
+        .then((r) => { if (!r.ok) throw new Error("failed"); return r.json(); })
+        .then((data) => ((data.versions || [])[0] || {}).text || []));
+    }
+    const text = (await sections.get(where[1]))[Number(where[2]) - 1];
+    const i = Number(at[1]) - 1;
+    (Array.isArray(text) ? text.flat(Infinity) : [text]).filter((c) => typeof c === "string" && c.trim())
+      .forEach((c) => { (out.he[i] = out.he[i] || []).push({ n: Number(where[2]), c }); });
+  }));
+  // in the mefaresh's own order within each pasuk
+  out.he = Array.from(out.he, (list) => (list || []).sort((a, b) => a.n - b.n).map((x) => x.c));
+  return out;
+}
+
 function loadMefaresh(m, book, chapter) {
   const key = `${m.id}|${book}|${chapter}`;
+  if (!mefTexts.has(key) && m.linked) {
+    mefTexts.set(key, loadLinked(m, book, chapter)
+      .then((out) => { mefStatus.delete(`${m.id}|${book}`); return out; })
+      .catch((error) => {
+        // no comment on this chapter is not "missing from the sefer": just nothing to show here
+        if (error.message === "missing") return { he: [], en: [] };
+        mefStatus.set(`${m.id}|${book}`, "failed");
+        mefTexts.delete(key);
+        document.querySelectorAll(`.mefpicker [data-status="${m.id}"]`).forEach(updateMefStatus);
+        throw error;
+      }));
+  }
   if (!mefTexts.has(key)) {
     const url = `https://www.sefaria.org/api/v3/texts/${encodeURIComponent(`${m.title(book)} ${chapter}`)}?version=hebrew&version=english`;
     const perPasuk = (text) => (Array.isArray(text) ? text : []).map((v) =>

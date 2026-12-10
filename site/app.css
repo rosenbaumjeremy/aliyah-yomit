@@ -432,11 +432,16 @@ details.qitem p { margin: 0 0 6px; }
 .explain[hidden], .rashi[hidden] { display: none; }
 
 /* more mefarshim from Sefaria: chips under the pasuk, a checklist in the toolbar */
-.mefbtns { display: flex; flex-wrap: wrap; gap: 4px; margin: 0 6px 2px; }
+.pbtns { flex: none; display: flex; flex-direction: column; align-items: stretch; gap: 3px; min-width: 4.2em; }
+.pbtns { margin-top: calc(6px * var(--fs)); }
+.pbtns .rashibtn { width: auto; margin-top: 0; }
+/* no Rashi on this pasuk: the other mefarshim move up into his place */
+.pbtns .rashibtn.none:has(+ .mefbtns:not(:empty)) { display: none; }
+.mefbtns { display: flex; flex-direction: column; gap: 3px; }
 .mefbtns:empty { display: none; }
 .mefbtn {
-  border: 1px solid var(--line); background: var(--card); color: var(--accent);
-  border-radius: 12px; padding: 1px 9px; font: inherit; font-size: 12px; font-weight: 600; cursor: pointer;
+  border: 1px solid var(--line); background: var(--card); color: var(--accent); white-space: nowrap;
+  border-radius: 12px; padding: 1px 8px; font: inherit; font-size: 12px; font-weight: 600; cursor: pointer;
 }
 .mefbtn:hover, .mefbtn[aria-expanded="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
 .mefpanel { border-inline-start-color: var(--gold); }
