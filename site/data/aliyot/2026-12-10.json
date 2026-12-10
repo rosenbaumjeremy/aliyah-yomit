@@ -1,0 +1,1111 @@
+{
+ "date": "2026-12-10",
+ "reading": {
+  "en": "Miketz",
+  "he": "מקץ",
+  "ref": "Genesis 41:1-44:17",
+  "slugs": [
+   "miketz"
+  ]
+ },
+ "aliyah": 6,
+ "aliyah_name": {
+  "en": "Shishi",
+  "he": "שישי"
+ },
+ "range": "Genesis 43:16-43:29",
+ "hebrew_date": {
+  "hebrew": "ל׳ בְּכִסְלֵו תשפ״ז",
+  "english": "30 Kislev 5787"
+ },
+ "english": {
+  "summary": "Joseph sees Benjamin with the brothers and orders his steward to bring them into his house for a noon meal. The brothers are afraid it is a trap over the money found in their bags, and they explain themselves to the steward at the door. The steward tells them not to fear, says their God must have given them a treasure, and brings out Simeon. They prepare their gift and bow when Joseph comes home. He asks about their father, then sees Benjamin and blesses him.",
+  "questions": [
+   {
+    "title": "Why does Joseph say 'vetavoach tevach' and not the ordinary command?",
+    "pasuk": {
+     "text": "וטבח טבח והכן",
+     "ref": "Genesis 43:16",
+     "label": "Genesis 43:16"
+    },
+    "question": "Joseph's order to the steward uses the unusual form 'vetavoach tevach vehakhen' and not the ordinary command. Why?",
+    "asked_by": [
+     {
+      "name": "Rashi",
+      "ref": "Rashi on Genesis 43:16:1",
+      "quote": "ואין טבח לשון צווי שהיה לו לומר",
+      "era": "rishon"
+     },
+     {
+      "name": "Mizrachi",
+      "ref": "Mizrachi, Genesis 43:16:1",
+      "quote": "שהיה לו לומר וטבח על",
+      "era": "acharon"
+     },
+     {
+      "name": "Gur Aryeh",
+      "ref": "Gur Aryeh on Bereishit 43:16:1",
+      "quote": "שהיה לומר וטבח רוצה לומר",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi says the form is an infinitive, as if written 'to slaughter and to prepare'.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 43:16:1",
+        "quote": "כמו ולטבח טבח ולהכין"
+       }
+      ]
+     },
+     {
+      "text": "Mizrachi explains that the word is built on the pattern of the infinitive, like 'shaloach'.",
+      "sources": [
+       {
+        "name": "Mizrachi",
+        "ref": "Mizrachi, Genesis 43:16:1",
+        "quote": "שהוא על משקל שלוח שרים שהוא"
+       }
+      ]
+     },
+     {
+      "text": "The Midrash reads the doubled wording as an instruction to take out the gid hanasheh in front of them, so they would see the food was kosher.",
+      "sources": [
+       {
+        "name": "Midrash Aggadah",
+        "ref": "Midrash Aggadah, Genesis 43:16:3",
+        "quote": "טול גיד הנשה בפניהם"
+       },
+       {
+        "name": "Torah Temimah",
+        "ref": "Torah Temimah on Torah, Genesis 43:16:2",
+        "quote": "פרע להם בית השחיטה"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Aggadah and Bereshit Rabbah read 'vehakhen' as Shabbat: Joseph kept the Shabbat before it was given.",
+      "sources": [
+       {
+        "name": "Midrash Aggadah",
+        "ref": "Midrash Aggadah, Genesis 43:16:4",
+        "quote": "מכאן ששימר יוסף את השבת קודם"
+       },
+       {
+        "name": "Bereshit Rabbah",
+        "ref": "Bereshit Rabbah 92:4",
+        "quote": "ששמר יוסף את השבת קדם"
+       }
+      ]
+     },
+     {
+      "text": "Alshich: Joseph feared the brothers would refuse to eat, so he had the food slaughtered and prepared in their sight, to show everything was kosher.",
+      "sources": [
+       {
+        "name": "Alshich",
+        "ref": "Alshekh on Torah, Genesis 43:16:1",
+        "quote": "וגם והכן שהוא מליחה ובשול שיראו"
+       }
+      ]
+     }
+    ],
+    "why": "The Midrash and later commentators also find halakhic hints in the same words."
+   },
+   {
+    "title": "Why were ten strong men afraid of being brought to Joseph's house?",
+    "pasuk": {
+     "text": "וייראו האנשים כי הובאו בית יוסף",
+     "ref": "Genesis 43:18",
+     "label": "Genesis 43:18"
+    },
+    "question": "Why does the text say they were afraid at being brought to Joseph's house, when they were only invited to a meal?",
+    "asked_by": [
+     {
+      "name": "Tzror HaMor",
+      "ref": "Tzror HaMor on Torah, Genesis 43:18:1",
+      "quote": "וכי עשרה אנשים גבורים כארי היו מתיראים מן נער אחד של יוסף אלא",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Tzror HaMor: they feared sin, not the steward.",
+      "sources": [
+       {
+        "name": "Tzror HaMor",
+        "ref": "Tzror HaMor on Torah, Genesis 43:18:1",
+        "quote": "אלא שפחדו מן החטא"
+       }
+      ]
+     },
+     {
+      "text": "Rashi and Bekhor Shor: no other grain buyer lodged at Joseph's house, so they thought they were being taken into custody over the money.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 43:18:2",
+        "quote": "שאין זה אלא לאספם אל"
+       },
+       {
+        "name": "Bekhor Shor",
+        "ref": "Bekhor Shor, Genesis 43:18:1",
+        "quote": "סברו כי למשמר מביאים אותם על דבר הכסף"
+       }
+      ]
+     },
+     {
+      "text": "Malbim: until now they were unsure why the money was returned; being brought to the house showed them it was a pretext.",
+      "sources": [
+       {
+        "name": "Malbim",
+        "ref": "Malbim on Genesis 43:18:1",
+        "quote": "וייראו ממה שהובאו בית יוסף כי אמרו שעל דבר הכסף אנחנו מובאים להתגולל"
+       }
+      ]
+     },
+     {
+      "text": "Chizkuni: even their donkeys were brought, so this could only be to bring a charge against them.",
+      "sources": [
+       {
+        "name": "Chizkuni",
+        "ref": "Chizkuni, Genesis 43:18:2",
+        "quote": "אין זה אלא להביא עלינו עלילה"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how they read the returned money."
+   },
+   {
+    "title": "Why did the brothers fear for their donkeys, if they expected to be slaves?",
+    "pasuk": {
+     "text": "ולקחת אתנו לעבדים ואת חמרינו",
+     "ref": "Genesis 43:18",
+     "label": "Genesis 43:18"
+    },
+    "question": "They feared being made slaves, yet they also mention their donkeys. Why would that matter to them?",
+    "asked_by": [
+     {
+      "name": "Shadal",
+      "ref": "Shadal on Genesis 43:18:2",
+      "quote": "אחר שהיו הם עצמם עבדים מה איכפת להם אם יקחו את חמוריהם?",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Shadal: the point is that this lord is making up a charge for his own benefit, to take both them and the donkeys.",
+      "sources": [
+       {
+        "name": "Shadal",
+        "ref": "Shadal on Genesis 43:18:2",
+        "quote": "אך הכוונה לומר האדון הזה מעליל עלינו איזו"
+       }
+      ]
+     },
+     {
+      "text": "Tur HaArokh: they worried that with the donkeys taken they would have nothing to send grain home with.",
+      "sources": [
+       {
+        "name": "Tur HaArokh",
+        "ref": "Tur HaArokh, Genesis 43:18:1",
+        "quote": "ואין לנו במה לשלוח תבואה לבתינו"
+       }
+      ]
+     },
+     {
+      "text": "Rabbeinu Bahya: for a traveller the animal is his life.",
+      "sources": [
+       {
+        "name": "Rabbeinu Bahya",
+        "ref": "Rabbeinu Bahya, Bereshit 43:18:2",
+        "quote": "לפי שהבהמה בדרך היא חיי האדם"
+       }
+      ]
+     }
+    ],
+    "why": "It shows what the brothers were afraid of losing."
+   },
+   {
+    "title": "Why does the steward say 'your God and the God of your father'?",
+    "pasuk": {
+     "text": "אלהיכם ואלהי אביכם נתן לכם מטמון",
+     "ref": "Genesis 43:23",
+     "label": "Genesis 43:23"
+    },
+    "question": "The same sentence says 'your God' and also 'the God of your father'. Why are both needed?",
+    "asked_by": [
+     {
+      "name": "Mizrachi",
+      "ref": "Mizrachi, Genesis 43:23:1",
+      "quote": "למה לי תרתי בחד סגי",
+      "era": "acharon"
+     },
+     {
+      "name": "Gur Aryeh",
+      "ref": "Gur Aryeh on Bereishit 43:23:1",
+      "quote": "דאם לא כן ואלהי אביכם למה לי",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi (from the Midrash): 'your God' in your merit; and if your merit is not enough, 'the God of your father', in his merit.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 43:23:1",
+        "quote": "בזכותכם ואם אין זכותכם כדאי ואלהי אביכם בזכות אביכם"
+       },
+       {
+        "name": "Bereshit Rabbah",
+        "ref": "Bereshit Rabbah 92:4",
+        "quote": "בין בזכותכם בין בזכות אבותיכם"
+       },
+       {
+        "name": "Midrash Lekach Tov",
+        "ref": "Midrash Lekach Tov, Genesis 43:23:1",
+        "quote": "בזכותכם ובזכות אבותיכם"
+       }
+      ]
+     },
+     {
+      "text": "Malbim: it was not known whether the great wealth they would take out of Egypt would come in their own merit or their fathers', so he says both.",
+      "sources": [
+       {
+        "name": "Malbim",
+        "ref": "Malbim on Genesis 43:23:1",
+        "quote": "ובאשר לא נודע באיזה זכות יהיה מה שיצאו ברכוש גדול"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how Chazal read the merits behind the miracle."
+   },
+   {
+    "title": "How can a treasure from God be reconciled with 'your money came to me'?",
+    "pasuk": {
+     "text": "נתן לכם מטמון באמתחתיכם כספכם בא אלי",
+     "ref": "Genesis 43:23",
+     "label": "Genesis 43:23"
+    },
+    "question": "Joseph says God gave them a treasure, and in the same verse that their money came to him. How can both be true, and how did each man's money come back in exact weight?",
+    "asked_by": [
+     {
+      "name": "Ramban",
+      "ref": "Ramban on Genesis 43:23:1",
+      "quote": "כי איך יצא לכל אחד כספו במשקלו",
+      "era": "rishon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Ramban: any covered thing is called a 'matmon' - the money was hidden under the grain and poured into their bags.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 43:23:1",
+        "quote": "אבל כל דבר מכסה יקרא"
+       }
+      ]
+     },
+     {
+      "text": "Ibn Ezra (cited by Ralbag): a man may have hidden a treasure in the grain Joseph took from him, so it came to them by lot.",
+      "sources": [
+       {
+        "name": "Ralbag",
+        "ref": "Ralbag Beur HaMilot on Torah, Genesis 43:23:1",
+        "quote": "ויתכן שהיה לאחד מהם מטמון בבר אשר לקח ממנו יוסף"
+       }
+      ]
+     },
+     {
+      "text": "Or HaChaim: someone hid the money and God gave it to them, since the owners had given up hope and Noahides need not announce a lost item.",
+      "sources": [
+       {
+        "name": "Or HaChaim",
+        "ref": "Or HaChaim on Genesis 43:23:2",
+        "quote": "איזה אדם טמן שם הכסף וה נתנו לכם ביאוש הבעלים"
+       }
+      ]
+     },
+     {
+      "text": "Radak: if you found money, it is God's blessing like one who finds a treasure; but your money came to me, so do not fear.",
+      "sources": [
+       {
+        "name": "Radak",
+        "ref": "Radak on Genesis 43:23:1",
+        "quote": "אם מצאתם כסף ברכת האל היא שנתן לכם כאדם שמוצא מטמון"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how the commentators explain the returned money."
+   },
+   {
+    "title": "Why does Joseph ask 'Is your father well?' and then 'Is he still alive?'",
+    "pasuk": {
+     "text": "השלום אביכם הזקן אשר אמרתם העודנו חי",
+     "ref": "Genesis 43:27",
+     "label": "Genesis 43:27"
+    },
+    "question": "Joseph asks whether their father is well and then whether he is still alive. What does the second question add?",
+    "asked_by": [
+     {
+      "name": "Or HaChaim",
+      "ref": "Or HaChaim on Genesis 43:27:2",
+      "quote": "קשה איך יצדק לשאול השלום קודם שאלת העודנו חי?",
+      "era": "acharon"
+     },
+     {
+      "name": "Alshich",
+      "ref": "Alshekh on Torah, Genesis 43:27:1",
+      "quote": "ומה צורך לומר עודנו חי",
+      "era": "acharon"
+     },
+     {
+      "name": "Haamek Davar",
+      "ref": "Haamek Davar on Genesis 43:27:1",
+      "quote": "פי המפרשים תמוה",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Haamek Davar: 'is your father at peace' asks whether Jacob is angry at Joseph over taking his youngest son.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Genesis 43:27:1",
+        "quote": "אם אינו בכעס עלי על לקיחת בן זקונים"
+       }
+      ]
+     },
+     {
+      "text": "Or HaChaim: he asked whether his strength is as it was before, or weakened by age.",
+      "sources": [
+       {
+        "name": "Or HaChaim",
+        "ref": "Or HaChaim on Genesis 43:27:3",
+        "quote": "אם ככחו אז כחו עתה או החלש לצד"
+       }
+      ]
+     },
+     {
+      "text": "Alshich: 'alive' means his holy spirit, which had left him in his grief for Joseph.",
+      "sources": [
+       {
+        "name": "Alshich",
+        "ref": "Alshekh on Torah, Genesis 43:27:1",
+        "quote": "ובמה אדע השלום לו ביודעי העודנו חי האם היותו בו הוא רוח"
+       }
+      ]
+     },
+     {
+      "text": "Shadal: because he is old, it cannot be that he has full peace, so Joseph asks whether he is still alive.",
+      "sources": [
+       {
+        "name": "Shadal",
+        "ref": "Shadal on Genesis 43:27:2",
+        "quote": "להיותו זקן לא יתכן שיהיה לו שלום"
+       }
+      ]
+     }
+    ],
+    "why": "It shows what Joseph wanted to learn about his father."
+   },
+   {
+    "title": "Why do the brothers bow again, when they have already bowed?",
+    "pasuk": {
+     "text": "עודנו חי ויקדו",
+     "ref": "Genesis 43:28",
+     "label": "Genesis 43:28"
+    },
+    "question": "Verse 26 already says they bowed to the ground. Why does verse 28 say they bowed again?",
+    "asked_by": [
+     {
+      "name": "Gur Aryeh",
+      "ref": "Gur Aryeh on Bereishit 43:28:1",
+      "quote": "דאם לא כן הרי כבר נראו לפניו והשתחוו פסוק כו ולמה חזרו והשתחוו ליוסף",
+      "era": "acharon"
+     },
+     {
+      "name": "Mizrachi",
+      "ref": "Mizrachi, Genesis 43:28:1",
+      "quote": "לא על שנראו לפניו כי כבר כתוב ויביאו לו את המנחה וישתחוו לו ארצה",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: the bowing is for his asking after their welfare; 'kidah' is bending the head, 'hishtachava' is lying flat on the ground.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 43:28:1",
+        "quote": "על שאלת שלום קידה – כפיפת קדקד השתחואה"
+       }
+      ]
+     },
+     {
+      "text": "Radak: they bowed to him for the sake of their father.",
+      "sources": [
+       {
+        "name": "Radak",
+        "ref": "Radak on Genesis 43:28:1",
+        "quote": "לשם אביהם השתחוו"
+       }
+      ]
+     },
+     {
+      "text": "Haamek Davar: for his pleasant face and concern for their father, or in their father's name, fulfilling the dream of the sun bowing.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Genesis 43:28:1",
+        "quote": "על סבר פנים יפות ושחושש לחיות אביהם או"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how the commentators read the second bowing."
+   },
+   {
+    "title": "Why does Joseph bless Benjamin with 'God be gracious to you'?",
+    "pasuk": {
+     "text": "ויאמר אלהים יחנך בני",
+     "ref": "Genesis 43:29",
+     "label": "Genesis 43:29"
+    },
+    "question": "Joseph blesses Benjamin with 'yachnecha' and not 'may He bless or guard you'. Why this word?",
+    "asked_by": [
+     {
+      "name": "Midrash Aggadah",
+      "ref": "Midrash Aggadah, Genesis 43:29:2",
+      "quote": "ולמה לא אמר ישמרך או יברכך",
+      "era": "chazal"
+     },
+     {
+      "name": "Alshich",
+      "ref": "Alshekh on Torah, Genesis 43:28:1-3",
+      "quote": "וגם למה נתייחדה לו ברכת אלהים",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi and the Midrash: the other tribes were blessed with 'chanina' ('whom God has graciously given'), but Benjamin was not yet born, so Joseph blesses him with it.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 43:29:1",
+        "quote": "בשאר שבטים שמענו חנינה אשר חנן אלהים את עבדך … ובנימין עדין לא נולד לכך ברכו"
+       },
+       {
+        "name": "Bereshit Rabbah",
+        "ref": "Bereshit Rabbah 92:5",
+        "quote": "לפי ששמענו חנינה באחד עשר שבטים ולא שמענו"
+       },
+       {
+        "name": "Midrash Aggadah",
+        "ref": "Midrash Aggadah, Genesis 43:29:2",
+        "quote": "ועדיין בנימין היה במעי אמו"
+       }
+      ]
+     },
+     {
+      "text": "Sforno: since he was the only son of his mother, may God give him favor so his brothers will draw near to him.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 43:29:1",
+        "quote": "אלהים יתן לך חן שיקרבוך אחיך וזולתם"
+       }
+      ]
+     },
+     {
+      "text": "Haamek Davar: after saying he was not a small one, it looked like an evil eye on his growth, so he ended with a blessing.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Genesis 43:29:3",
+        "quote": "הי נראה כנותן עין רעה על גידולו"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how Chazal tie this blessing to Benjamin's birth."
+   }
+  ],
+  "sources_consulted": [
+   "Rashi",
+   "Mizrachi",
+   "Gur Aryeh",
+   "Midrash Aggadah",
+   "Torah Temimah",
+   "Bereshit Rabbah",
+   "Alshich",
+   "Tzror HaMor",
+   "Bekhor Shor",
+   "Malbim",
+   "Chizkuni",
+   "Shadal",
+   "Tur HaArokh",
+   "Rabbeinu Bahya",
+   "Midrash Lekach Tov",
+   "Ramban",
+   "Ralbag",
+   "Or HaChaim",
+   "Radak",
+   "Haamek Davar",
+   "Sforno"
+  ]
+ },
+ "hebrew": {
+  "summary": "יוסף רואה את בנימין עם האחים ומצווה את הממונה על ביתו להביאם לבית לסעודת צהריים. האחים חוששים שזו מלכודת בגלל הכסף שנמצא באמתחותיהם, ומסבירים את עצמם לממונה בפתח הבית. הממונה אומר להם לא לפחד, שאלהיהם נתן להם מטמון, ומוציא אליהם את שמעון. הם מכינים את המנחה ומשתחווים כשיוסף בא הביתה. הוא שואל על אביהם, רואה את בנימין ומברך אותו.",
+  "questions": [
+   {
+    "title": "למה אומר יוסף 'וטבח טבח' ולא בלשון ציווי רגילה?",
+    "pasuk": {
+     "text": "וטבח טבח והכן",
+     "ref": "Genesis 43:16",
+     "label": "בראשית מג, טז"
+    },
+    "question": "מדוע הוראתו של יוסף לממונה על ביתו מנוסחת בצורה החריגה 'וטבח טבח והכן', ולא בציווי רגיל?",
+    "asked_by": [
+     {
+      "name": "רש\"י",
+      "ref": "Rashi on Genesis 43:16:1",
+      "quote": "ואין טבח לשון צווי שהיה לו לומר",
+      "era": "rishon"
+     },
+     {
+      "name": "מזרחי",
+      "ref": "Mizrachi, Genesis 43:16:1",
+      "quote": "שהיה לו לומר וטבח על",
+      "era": "acharon"
+     },
+     {
+      "name": "גור אריה",
+      "ref": "Gur Aryeh on Bereishit 43:16:1",
+      "quote": "שהיה לומר וטבח רוצה לומר",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: זו צורת מקור, כאילו נכתב 'ולטבוח ולהכין'.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 43:16:1",
+        "quote": "כמו ולטבח טבח ולהכין"
+       }
+      ]
+     },
+     {
+      "text": "המזרחי מבאר שהמילה בנויה על משקל המקור, כמו 'שלוח'.",
+      "sources": [
+       {
+        "name": "מזרחי",
+        "ref": "Mizrachi, Genesis 43:16:1",
+        "quote": "שהוא על משקל שלוח שרים שהוא"
+       }
+      ]
+     },
+     {
+      "text": "המדרש קורא את הכפל כהוראה להסיר את גיד הנשה לעיניהם, כדי שיראו שהאוכל כשר.",
+      "sources": [
+       {
+        "name": "מדרש אגדה",
+        "ref": "Midrash Aggadah, Genesis 43:16:3",
+        "quote": "טול גיד הנשה בפניהם"
+       },
+       {
+        "name": "תורה תמימה",
+        "ref": "Torah Temimah on Torah, Genesis 43:16:2",
+        "quote": "פרע להם בית השחיטה"
+       }
+      ]
+     },
+     {
+      "text": "מדרש אגדה ובראשית רבה דורשים 'והכן' כשבת: יוסף שמר את השבת קודם שניתנה.",
+      "sources": [
+       {
+        "name": "מדרש אגדה",
+        "ref": "Midrash Aggadah, Genesis 43:16:4",
+        "quote": "מכאן ששימר יוסף את השבת קודם"
+       },
+       {
+        "name": "בראשית רבה",
+        "ref": "Bereshit Rabbah 92:4",
+        "quote": "ששמר יוסף את השבת קדם"
+       }
+      ]
+     },
+     {
+      "text": "האלשיך: יוסף חשש שהאחים לא יאכלו, ולכן הכין הכול לפניהם כדי שיראו שהכול בכשרות.",
+      "sources": [
+       {
+        "name": "אלשיך",
+        "ref": "Alshekh on Torah, Genesis 43:16:1",
+        "quote": "וגם והכן שהוא מליחה ובשול שיראו"
+       }
+      ]
+     }
+    ],
+    "why": "המדרש ופרשנים מאוחרים מוצאים בדברים אלה גם רמזים להלכות."
+   },
+   {
+    "title": "למה פחדו עשרה אנשים גבורים כשהובאו אל בית יוסף?",
+    "pasuk": {
+     "text": "וייראו האנשים כי הובאו בית יוסף",
+     "ref": "Genesis 43:18",
+     "label": "בראשית מג, יח"
+    },
+    "question": "מדוע אומר הכתוב שהאחים פחדו כשהובאו אל בית יוסף, והרי הוזמנו לסעודה?",
+    "asked_by": [
+     {
+      "name": "צרור המור",
+      "ref": "Tzror HaMor on Torah, Genesis 43:18:1",
+      "quote": "וכי עשרה אנשים גבורים כארי היו מתיראים מן נער אחד של יוסף אלא",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "צרור המור: הם פחדו מן החטא, לא מן הנער.",
+      "sources": [
+       {
+        "name": "צרור המור",
+        "ref": "Tzror HaMor on Torah, Genesis 43:18:1",
+        "quote": "אלא שפחדו מן החטא"
+       }
+      ]
+     },
+     {
+      "text": "רש\"י ובכור שור: אין דרך הקונים ללון בבית יוסף, ולכן סברו שמביאים אותם למשמר על הכסף.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 43:18:2",
+        "quote": "שאין זה אלא לאספם אל"
+       },
+       {
+        "name": "בכור שור",
+        "ref": "Bekhor Shor, Genesis 43:18:1",
+        "quote": "סברו כי למשמר מביאים אותם על דבר הכסף"
+       }
+      ]
+     },
+     {
+      "text": "המלבי\"ם: עד עתה היו מסופקים למה הושב הכסף, ועתה ראו שזה עלילה.",
+      "sources": [
+       {
+        "name": "מלבי\"ם",
+        "ref": "Malbim on Genesis 43:18:1",
+        "quote": "וייראו ממה שהובאו בית יוסף כי אמרו שעל דבר הכסף אנחנו מובאים להתגולל"
+       }
+      ]
+     },
+     {
+      "text": "חזקוני: גם החמורים הובאו, ולכן אין זה אלא להביא עליהם עלילה.",
+      "sources": [
+       {
+        "name": "חזקוני",
+        "ref": "Chizkuni, Genesis 43:18:2",
+        "quote": "אין זה אלא להביא עלינו עלילה"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה איך הבינו את הכסף שהושב."
+   },
+   {
+    "title": "למה דאגו האחים לחמורים, אם הם עצמם עתידים להיות עבדים?",
+    "pasuk": {
+     "text": "ולקחת אתנו לעבדים ואת חמרינו",
+     "ref": "Genesis 43:18",
+     "label": "בראשית מג, יח"
+    },
+    "question": "הם פחדו להיעשות עבדים, ובכל זאת הזכירו גם את החמורים. למה זה חשוב להם?",
+    "asked_by": [
+     {
+      "name": "שד\"ל",
+      "ref": "Shadal on Genesis 43:18:2",
+      "quote": "אחר שהיו הם עצמם עבדים מה איכפת להם אם יקחו את חמוריהם?",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "שד\"ל: הכוונה שהאדון מעליל עליהם עלילה להנאתו כדי לקחת גם אותם וגם את החמורים.",
+      "sources": [
+       {
+        "name": "שד\"ל",
+        "ref": "Shadal on Genesis 43:18:2",
+        "quote": "אך הכוונה לומר האדון הזה מעליל עלינו איזו"
+       }
+      ]
+     },
+     {
+      "text": "טור הארוך: הם דאגו שאם יילקחו החמורים לא יהיה להם במה לשלוח תבואה הביתה.",
+      "sources": [
+       {
+        "name": "טור הארוך",
+        "ref": "Tur HaArokh, Genesis 43:18:1",
+        "quote": "ואין לנו במה לשלוח תבואה לבתינו"
+       }
+      ]
+     },
+     {
+      "text": "רבנו בחיי: הבהמה בדרך היא חיי האדם.",
+      "sources": [
+       {
+        "name": "רבנו בחיי",
+        "ref": "Rabbeinu Bahya, Bereshit 43:18:2",
+        "quote": "לפי שהבהמה בדרך היא חיי האדם"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה ממה פחדו האחים."
+   },
+   {
+    "title": "למה אומר הממונה 'אלהיכם ואלהי אביכם'?",
+    "pasuk": {
+     "text": "אלהיכם ואלהי אביכם נתן לכם מטמון",
+     "ref": "Genesis 43:23",
+     "label": "בראשית מג, כג"
+    },
+    "question": "במשפט אחד נאמר 'אלהיכם' וגם 'אלהי אביכם'. למה צריך את שניהם?",
+    "asked_by": [
+     {
+      "name": "מזרחי",
+      "ref": "Mizrachi, Genesis 43:23:1",
+      "quote": "למה לי תרתי בחד סגי",
+      "era": "acharon"
+     },
+     {
+      "name": "גור אריה",
+      "ref": "Gur Aryeh on Bereishit 43:23:1",
+      "quote": "דאם לא כן ואלהי אביכם למה לי",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י (מן המדרש): 'אלהיכם' בזכותכם, ואם אין זכותכם כדאי, 'אלהי אביכם' בזכות אביכם.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 43:23:1",
+        "quote": "בזכותכם ואם אין זכותכם כדאי ואלהי אביכם בזכות אביכם"
+       },
+       {
+        "name": "בראשית רבה",
+        "ref": "Bereshit Rabbah 92:4",
+        "quote": "בין בזכותכם בין בזכות אבותיכם"
+       },
+       {
+        "name": "מדרש לקח טוב",
+        "ref": "Midrash Lekach Tov, Genesis 43:23:1",
+        "quote": "בזכותכם ובזכות אבותיכם"
+       }
+      ]
+     },
+     {
+      "text": "המלבי\"ם: לא נודע אם הרכוש הגדול שיצאו בו יהיה בזכותם או בזכות אבותיהם, ולכן אמר שניהם.",
+      "sources": [
+       {
+        "name": "מלבי\"ם",
+        "ref": "Malbim on Genesis 43:23:1",
+        "quote": "ובאשר לא נודע באיזה זכות יהיה מה שיצאו ברכוש גדול"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה איך קראו חז\"ל את הזכויות שמאחורי הנס."
+   },
+   {
+    "title": "איך מתיישב 'נתן לכם מטמון' עם 'כספכם בא אלי'?",
+    "pasuk": {
+     "text": "נתן לכם מטמון באמתחתיכם כספכם בא אלי",
+     "ref": "Genesis 43:23",
+     "label": "בראשית מג, כג"
+    },
+    "question": "יוסף אומר שה' נתן להם מטמון, ובאותו פסוק שכספם בא אליו. איך שניהם נכונים, ואיך חזר לכל אחד כספו במשקלו?",
+    "asked_by": [
+     {
+      "name": "רמב\"ן",
+      "ref": "Ramban on Genesis 43:23:1",
+      "quote": "כי איך יצא לכל אחד כספו במשקלו",
+      "era": "rishon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הרמב\"ן: כל דבר מכוסה נקרא 'מטמון' - הכסף היה טמון תחת התבואה ונשפך לכליהם.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 43:23:1",
+        "quote": "אבל כל דבר מכסה יקרא"
+       }
+      ]
+     },
+     {
+      "text": "אבן עזרא (כפי שמביא הרלב\"ג): ייתכן שהיה לאחד מטמון בתבואה, ויצא בגורלם.",
+      "sources": [
+       {
+        "name": "רלב\"ג",
+        "ref": "Ralbag Beur HaMilot on Torah, Genesis 43:23:1",
+        "quote": "ויתכן שהיה לאחד מהם מטמון בבר אשר לקח ממנו יוסף"
+       }
+      ]
+     },
+     {
+      "text": "אור החיים: מישהו טמן שם את הכסף וה' נתנו להם ביאוש הבעלים, ובני נח אינם מצווים על השבת אבדה.",
+      "sources": [
+       {
+        "name": "אור החיים",
+        "ref": "Or HaChaim on Genesis 43:23:2",
+        "quote": "איזה אדם טמן שם הכסף וה נתנו לכם ביאוש הבעלים"
+       }
+      ]
+     },
+     {
+      "text": "רד\"ק: אם מצאתם כסף, זו ברכת ה' כמוצא מטמון, אבל כספכם בא אלי ואל תיראו.",
+      "sources": [
+       {
+        "name": "רד\"ק",
+        "ref": "Radak on Genesis 43:23:1",
+        "quote": "אם מצאתם כסף ברכת האל היא שנתן לכם כאדם שמוצא מטמון"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה איך הפרשנים מסבירים את הכסף שהושב."
+   },
+   {
+    "title": "למה שואל יוסף 'השלום אביכם' ואחר כך 'העודנו חי'?",
+    "pasuk": {
+     "text": "השלום אביכם הזקן אשר אמרתם העודנו חי",
+     "ref": "Genesis 43:27",
+     "label": "בראשית מג, כז"
+    },
+    "question": "יוסף שואל אם אביהם בשלום, ואז אם עודנו חי. מה מוסיפה השאלה השנייה?",
+    "asked_by": [
+     {
+      "name": "אור החיים",
+      "ref": "Or HaChaim on Genesis 43:27:2",
+      "quote": "קשה איך יצדק לשאול השלום קודם שאלת העודנו חי?",
+      "era": "acharon"
+     },
+     {
+      "name": "אלשיך",
+      "ref": "Alshekh on Torah, Genesis 43:27:1",
+      "quote": "ומה צורך לומר עודנו חי",
+      "era": "acharon"
+     },
+     {
+      "name": "העמק דבר",
+      "ref": "Haamek Davar on Genesis 43:27:1",
+      "quote": "פי המפרשים תמוה",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "העמק דבר: 'השלום אביכם' שואל אם אביהם אינו כועס עליו על לקיחת בן זקונים.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Genesis 43:27:1",
+        "quote": "אם אינו בכעס עלי על לקיחת בן זקונים"
+       }
+      ]
+     },
+     {
+      "text": "אור החיים: הוא שאל אם כוחו כמקודם או שהוחלש מחמת הזקנה.",
+      "sources": [
+       {
+        "name": "אור החיים",
+        "ref": "Or HaChaim on Genesis 43:27:3",
+        "quote": "אם ככחו אז כחו עתה או החלש לצד"
+       }
+      ]
+     },
+     {
+      "text": "האלשיך: 'חי' הכוונה לרוח הקודש שנסתלקה ממנו בעצבונו על יוסף.",
+      "sources": [
+       {
+        "name": "אלשיך",
+        "ref": "Alshekh on Torah, Genesis 43:27:1",
+        "quote": "ובמה אדע השלום לו ביודעי העודנו חי האם היותו בו הוא רוח"
+       }
+      ]
+     },
+     {
+      "text": "שד\"ל: מפני זקנתו אי אפשר שיהיה לו שלום ממש, ולכן שאל אם עודנו חי.",
+      "sources": [
+       {
+        "name": "שד\"ל",
+        "ref": "Shadal on Genesis 43:27:2",
+        "quote": "להיותו זקן לא יתכן שיהיה לו שלום"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה מה רצה יוסף לדעת על אביו."
+   },
+   {
+    "title": "למה משתחווים האחים שוב, אחרי שכבר השתחוו?",
+    "pasuk": {
+     "text": "עודנו חי ויקדו",
+     "ref": "Genesis 43:28",
+     "label": "בראשית מג, כח"
+    },
+    "question": "בפסוק כו כבר השתחוו ארצה. מדוע בפסוק כח הם משתחווים שוב?",
+    "asked_by": [
+     {
+      "name": "גור אריה",
+      "ref": "Gur Aryeh on Bereishit 43:28:1",
+      "quote": "דאם לא כן הרי כבר נראו לפניו והשתחוו פסוק כו ולמה חזרו והשתחוו ליוסף",
+      "era": "acharon"
+     },
+     {
+      "name": "מזרחי",
+      "ref": "Mizrachi, Genesis 43:28:1",
+      "quote": "לא על שנראו לפניו כי כבר כתוב ויביאו לו את המנחה וישתחוו לו ארצה",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: ההשתחוויה על שאילת שלום; קידה היא כפיפת קדקד והשתחוויה היא משתטח לארץ.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 43:28:1",
+        "quote": "על שאלת שלום קידה – כפיפת קדקד השתחואה"
+       }
+      ]
+     },
+     {
+      "text": "רד\"ק: לשם אביהם השתחוו לו.",
+      "sources": [
+       {
+        "name": "רד\"ק",
+        "ref": "Radak on Genesis 43:28:1",
+        "quote": "לשם אביהם השתחוו"
+       }
+      ]
+     },
+     {
+      "text": "העמק דבר: על סבר פנים יפות וחשש לאביהם, או בשם אביהם, וכך נתקיים חלום השמש.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Genesis 43:28:1",
+        "quote": "על סבר פנים יפות ושחושש לחיות אביהם או"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה איך הפרשנים מבינים את ההשתחוויה השנייה."
+   },
+   {
+    "title": "למה מברך יוסף את בנימין בלשון 'אלהים יחנך'?",
+    "pasuk": {
+     "text": "ויאמר אלהים יחנך בני",
+     "ref": "Genesis 43:29",
+     "label": "בראשית מג, כט"
+    },
+    "question": "יוסף מברך את בנימין ב'יחנך' ולא ב'יברכך' או 'ישמרך'. למה דווקא מילה זו?",
+    "asked_by": [
+     {
+      "name": "מדרש אגדה",
+      "ref": "Midrash Aggadah, Genesis 43:29:2",
+      "quote": "ולמה לא אמר ישמרך או יברכך",
+      "era": "chazal"
+     },
+     {
+      "name": "אלשיך",
+      "ref": "Alshekh on Torah, Genesis 43:28:1-3",
+      "quote": "וגם למה נתייחדה לו ברכת אלהים",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י והמדרש: בשאר השבטים נאמרה חנינה, ובנימין עדיין לא נולד, ולכן ברכו יוסף בחנינה.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 43:29:1",
+        "quote": "בשאר שבטים שמענו חנינה אשר חנן אלהים את עבדך … ובנימין עדין לא נולד לכך ברכו"
+       },
+       {
+        "name": "בראשית רבה",
+        "ref": "Bereshit Rabbah 92:5",
+        "quote": "לפי ששמענו חנינה באחד עשר שבטים ולא שמענו"
+       },
+       {
+        "name": "מדרש אגדה",
+        "ref": "Midrash Aggadah, Genesis 43:29:2",
+        "quote": "ועדיין בנימין היה במעי אמו"
+       }
+      ]
+     },
+     {
+      "text": "ספורנו: מאחר שהוא יחיד לאמו, יתן לו אלהים חן שיקרבוהו אחיו.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 43:29:1",
+        "quote": "אלהים יתן לך חן שיקרבוך אחיך וזולתם"
+       }
+      ]
+     },
+     {
+      "text": "העמק דבר: אחרי שאמר שאינו קטן, נראה כנותן עין רעה בגידולו, ולכן סיים בברכה.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Genesis 43:29:3",
+        "quote": "הי נראה כנותן עין רעה על גידולו"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה איך חז\"ל קושרים את הברכה ללידת בנימין."
+   }
+  ],
+  "sources_consulted": [
+   "רש\"י",
+   "מזרחי",
+   "גור אריה",
+   "מדרש אגדה",
+   "תורה תמימה",
+   "בראשית רבה",
+   "אלשיך",
+   "צרור המור",
+   "בכור שור",
+   "מלבי\"ם",
+   "חזקוני",
+   "שד\"ל",
+   "טור הארוך",
+   "רבנו בחיי",
+   "מדרש לקח טוב",
+   "רמב\"ן",
+   "רלב\"ג",
+   "אור החיים",
+   "רד\"ק",
+   "העמק דבר",
+   "ספורנו"
+  ]
+ }
+}
