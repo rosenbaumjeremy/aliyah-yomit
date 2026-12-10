@@ -430,6 +430,28 @@ details.qitem p { margin: 0 0 6px; }
 .rashi p { margin: 0 0 6px; }
 .rashi p:last-child { margin: 0; }
 .explain[hidden], .rashi[hidden] { display: none; }
+
+/* more mefarshim from Sefaria: chips under the pasuk, a checklist in the toolbar */
+.mefbtns { display: flex; flex-wrap: wrap; gap: 4px; margin: 0 6px 2px; }
+.mefbtns:empty { display: none; }
+.mefbtn {
+  border: 1px solid var(--line); background: var(--card); color: var(--accent);
+  border-radius: 12px; padding: 1px 9px; font: inherit; font-size: 12px; font-weight: 600; cursor: pointer;
+}
+.mefbtn:hover, .mefbtn[aria-expanded="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+.mefpanel { border-inline-start-color: var(--gold); }
+.mefpanel .label { color: var(--gold); font-weight: 700; }
+.mefpanel[hidden], .allmef[hidden], .mefpicker[hidden] { display: none; }
+.mefpicker {
+  flex-basis: 100%; max-height: 60vh; overflow-y: auto; margin-top: 4px; padding: 8px 10px;
+  border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg);
+}
+.mefhint { margin: 0 0 6px; font-size: 13px; color: var(--muted); }
+.mefgroup { border: 0; margin: 0 0 6px; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 14px; }
+.mefgroup legend { padding: 0; margin-bottom: 2px; font-size: 12px; font-weight: 700; color: var(--gold); }
+.mefitem { font-size: 14px; cursor: pointer; white-space: nowrap; }
+.mefstatus { font-size: 12px; color: var(--muted); }
+.mefactions { display: flex; gap: 8px; justify-content: flex-end; margin-top: 4px; }
 .brief .credit { font-size: 12px; margin: 12px 0 0; }
 
 /* an aliyah not published yet: its text, and this note where the summary and questions will be */
@@ -494,7 +516,7 @@ html[dir="ltr"] .others-folded .sidetoggle .arrow { transform: rotate(180deg); }
   }
   .others-folded .brief > .sidetoggle .text { writing-mode: vertical-rl; font-size: 12px; }
 }
-@media print { .fontsize, .sidetoggle, .rashibtn, .fullbtn { display: none !important; } }
+@media print { .fontsize, .sidetoggle, .rashibtn, .fullbtn, .mefbtns, .mefopen, .allmef, .mefpicker { display: none !important; } }
 
 /* ---------- full screen: only the aliyah, without the top bar and the parasha's tabs ---------- */
 
