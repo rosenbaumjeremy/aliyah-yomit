@@ -1,0 +1,1000 @@
+{
+ "date": "2026-12-11",
+ "reading": {
+  "en": "Miketz",
+  "he": "מקץ",
+  "ref": "Genesis 41:1-44:17",
+  "slugs": [
+   "miketz"
+  ]
+ },
+ "aliyah": 7,
+ "aliyah_name": {
+  "en": "Shevi'i",
+  "he": "שביעי"
+ },
+ "range": "Genesis 43:30-44:17",
+ "maftir": "Numbers 7:54-8:4",
+ "hebrew_date": {
+  "hebrew": "א׳ בְּטֵבֵת תשפ״ז",
+  "english": "1 Tevet 5787"
+ },
+ "english": {
+  "summary": "Joseph sees Benjamin, is overcome with feeling and weeps privately, then washes his face and orders the meal. The Egyptians eat apart, the brothers are seated in birth order, and Benjamin receives five times the others' portions. Joseph then has his silver cup placed in Benjamin's sack, sends his steward after the brothers, and the cup is found. They tear their clothes and return, and Judah says that God has found the sin of the servants. Joseph answers that only the one in whose hand the cup was found will be his slave.",
+  "questions": [
+   {
+    "title": "Why were the brothers astonished at their seating?",
+    "pasuk": {
+     "text": "וישבו לפניו הבכר כבכרתו והצעיר כצעירתו ויתמהו האנשים",
+     "ref": "Genesis 43:33",
+     "label": "Genesis 43:33"
+    },
+    "question": "The brothers sat before Joseph in birth order and 'the men looked at one another in amazement'. What was amazing, and how did the Egyptian viceroy know their order?",
+    "asked_by": [
+     {
+      "name": "Chizkuni",
+      "ref": "Chizkuni, Genesis 43:33:2",
+      "era": "rishon",
+      "quote": "על כרחך לא היתה התימה"
+     },
+     {
+      "name": "Rashbam",
+      "ref": "Rashbam on Genesis 43:33:2",
+      "era": "rishon",
+      "quote": "שהרי כולם נולדו בשבע שנים ואין להבחין איזה קודם לזה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Chizkuni says the amazement was not the seating itself, since they sat of their own accord, but that Joseph sat apart, with them apart and the Egyptians apart.",
+      "sources": [
+       {
+        "name": "Chizkuni",
+        "ref": "Chizkuni, Genesis 43:33:2",
+        "quote": "תמהו על אשר ראו וישימו לו לבדם ולהם לבדם"
+       }
+      ]
+     },
+     {
+      "text": "Rashi, from the Midrash, says Joseph tapped his goblet and called the names in the order of the mothers and births; at Benjamin he said that he too had no mother and so Benjamin should sit by him.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 43:33:1",
+        "quote": "מכה בגביע וקורא ראובן שמעון לוי יהודה"
+       },
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 43:33:1",
+        "quote": "זה אין לו אם ואני אין לי אם ישב אצלי"
+       }
+      ]
+     },
+     {
+      "text": "Bekhor Shor says they were amazed that he knew the order in which they were born.",
+      "sources": [
+       {
+        "name": "Bekhor Shor",
+        "ref": "Bekhor Shor, Genesis 43:33:1",
+        "quote": "על שהיה יודע דרך לידתן"
+       }
+      ]
+     },
+     {
+      "text": "Torah Temimah says the purpose of this seating was to place Benjamin next to Joseph.",
+      "sources": [
+       {
+        "name": "Torah Temimah",
+        "ref": "Torah Temimah on Torah, Genesis 43:34:1",
+        "quote": "כדי שיכוין מושב בנימין סמוך לו"
+       }
+      ]
+     }
+    ],
+    "why": "It is the first sign to the brothers that this ruler knows them better than a stranger should."
+   },
+   {
+    "title": "Why did the brothers drink wine and get drunk with Joseph?",
+    "pasuk": {
+     "text": "וישתו וישכרו עמו",
+     "ref": "Genesis 43:34",
+     "label": "Genesis 43:34"
+    },
+    "question": "The brothers believed Joseph was a stranger who had just called them spies. Why did they drink and get drunk with him, when the Midrash says that neither side had tasted wine since the sale?",
+    "asked_by": [
+     {
+      "name": "Gur Aryeh",
+      "ref": "Gur Aryeh on Bereishit 43:34:1",
+      "era": "acharon",
+      "quote": "קשה דלמה שתו עכשיו כיון שלא ידעו שיוסף הוא"
+     },
+     {
+      "name": "Siftei Chakhamim",
+      "ref": "Siftei Chakhamim, Genesis 43:34:1",
+      "era": "acharon",
+      "quote": "וקשה למה שתו עכשיו כיון שלא ידעו שיוסף הוא"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi, citing the Midrash, says that from the day they sold Joseph neither they nor he drank wine, and on that day they drank.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 43:34:3",
+        "quote": "ומיום שמכרוהו לא שתו יין"
+       }
+      ]
+     },
+     {
+      "text": "Gur Aryeh says they feared that a refusal would look like fear of revealing a secret, so they chose to drink and be drunk and let nothing be heard from them.",
+      "sources": [
+       {
+        "name": "Gur Aryeh",
+        "ref": "Gur Aryeh on Bereishit 43:34:1",
+        "quote": "נשתה עמו יין ונשכר ולא ישמע מאתנו שום דבר"
+       }
+      ]
+     },
+     {
+      "text": "Sforno says the royal wine was unfamiliar to them and they did not take care to drink only what they needed.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 43:34:3",
+        "quote": "ולא השגיחו שלא לשתות כל צרכם מן הראשון"
+       }
+      ]
+     },
+     {
+      "text": "Chizkuni says the drinking was permitted since the decree against gentile wine had not yet been made.",
+      "sources": [
+       {
+        "name": "Chizkuni",
+        "ref": "Chizkuni, Genesis 43:34:2",
+        "quote": "שעדיין לא גזרו על סתם יינם"
+       }
+      ]
+     }
+    ],
+    "why": "It explains why the brothers did not notice what was done to their sacks the next morning."
+   },
+   {
+    "title": "Why did Benjamin receive five times the portions?",
+    "pasuk": {
+     "text": "ותרב משאת בנימן ממשאת כלם חמש ידות",
+     "ref": "Genesis 43:34",
+     "label": "Genesis 43:34"
+    },
+    "question": "Benjamin's portion was five times each of the others'. Ibn Ezra notes it is hard to read this as five portions from every brother. Why was Benjamin given so much?",
+    "asked_by": [
+     {
+      "name": "Ibn Ezra",
+      "ref": "Ibn Ezra on Genesis 43:34:3",
+      "era": "rishon",
+      "quote": "כי רחוק לתת לו חמש ידות"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Ibn Ezra reads it as five parts out of the portion of each of them.",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Genesis 43:34:3",
+        "quote": "מדורון כל אחד מהם"
+       }
+      ]
+     },
+     {
+      "text": "Rashi counts the five as his share with his brothers plus the portions of Joseph, Asenath, Manasseh and Ephraim.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 43:34:2",
+        "quote": "חלקו עם אחיו ומשאת יוסף ואסנת ומנשה ואפרים"
+       }
+      ]
+     },
+     {
+      "text": "Sforno says Joseph sent Benjamin a portion with each of the shares sent to two of them, to show his importance, and wished to see whether they would be jealous of him.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 43:34:2",
+        "quote": "להראות חשיבותו על כלם"
+       },
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 43:34:1",
+        "quote": "לראות אם יקנאו בו"
+       }
+      ]
+     },
+     {
+      "text": "Bekhor Shor says Benjamin's portions were multiplied, and the brothers assumed it was because he came at the viceroy's command.",
+      "sources": [
+       {
+        "name": "Bekhor Shor",
+        "ref": "Bekhor Shor, Genesis 43:34:1",
+        "quote": "שהיה מרבה לו משאות והיו סבורים על שבא במצותו"
+       }
+      ]
+     }
+    ],
+    "why": "It tests the brothers for the very jealousy that once led to the sale of Joseph."
+   },
+   {
+    "title": "Why does the steward give such a long speech about the cup?",
+    "pasuk": {
+     "text": "הלוא זה אשר ישתה אדני בו והוא נחש ינחש בו",
+     "ref": "Genesis 44:5",
+     "label": "Genesis 44:5"
+    },
+    "question": "Joseph tells his steward to ask 'why have you repaid evil for good?' and to say the cup is the one 'my lord drinks from and divines with'. Why does Joseph put such a long speech into his steward's mouth?",
+    "asked_by": [
+     {
+      "name": "Malbim",
+      "ref": "Malbim on Genesis 44:4:1",
+      "era": "acharon",
+      "quote": "למה שם בפיו מאמר הארוך הזה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Malbim says the steward rules out that they took the cup for its small value, so only revenge, contempt for the owner or its divining power remain as motives.",
+      "sources": [
+       {
+        "name": "Malbim",
+        "ref": "Malbim on Genesis 44:4:2",
+        "quote": "איני חושד אתכם לגנבים בעבור הגביע עצמו שערכו מעט"
+       }
+      ]
+     },
+     {
+      "text": "Ramban says that 'which my lord drinks from' is a pretext to enlarge their guilt.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 44:5:2",
+        "quote": "עלילה להגדיל עליהם האשם"
+       }
+      ]
+     },
+     {
+      "text": "Ibn Ezra reads 'divines with it' as Joseph having tested them with it to see whether they are thieves.",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Genesis 44:5:1",
+        "quote": "הוא נסה אתכם בו לדעת אם אתם גנבים"
+       }
+      ]
+     },
+     {
+      "text": "Rashbam says Joseph presented himself as one who knows hidden things through divination.",
+      "sources": [
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Genesis 44:5:1",
+        "quote": "היה מראה עצמו לעיניהם כיודע עניינים על ידי קסם ונחש"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Sekhel Tov says the steward is to use words of rebuke that break their hearts, since his master fed them and gave them drink for free.",
+      "sources": [
+       {
+        "name": "Midrash Sekhel Tov",
+        "ref": "Midrash Sekhel Tov, Bereshit 44:4:5",
+        "quote": "אדוני זימן אתכם למשתה והאכיל והשקה אתכם חנם"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how Joseph shapes the accusation so that the brothers are forced to face their loyalty to Benjamin."
+   },
+   {
+    "title": "How can Joseph say 'as you say' when he changes their words?",
+    "pasuk": {
+     "text": "גם עתה כדבריכם כן הוא אשר ימצא אתו יהיה לי עבד ואתם תהיו נקיים",
+     "ref": "Genesis 44:10",
+     "label": "Genesis 44:10"
+    },
+    "question": "The brothers had proposed that the thief die and the rest be slaves. Joseph's steward says 'as you say, so it is', yet he rules that only the thief is a slave and the others are free. In what way is it as they said?",
+    "asked_by": [
+     {
+      "name": "Kli Yakar",
+      "ref": "Kli Yakar on Genesis 44:10:1",
+      "era": "acharon",
+      "quote": "איך אמר כדבריכם כן הוא הלא המה אמרו שהגנב בן מות"
+     },
+     {
+      "name": "Da'at Zekenim",
+      "ref": "Da'at Zekenim on Genesis 44:10:1",
+      "era": "rishon",
+      "quote": "תימה והלא אין זה כדבריהם"
+     },
+     {
+      "name": "Mizrachi",
+      "ref": "Mizrachi, Genesis 44:10:1",
+      "era": "acharon",
+      "quote": "ואין לשון גם עתה נופל יפה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi says that by strict law it is as they said, that all ten are liable, but he will go beyond the line of the law. Bereshit Rabbah and Rashbam also say that the law makes all of them liable.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 44:10:1",
+        "quote": "אבל אני אעשה לכם לפנים משורת הדין"
+       },
+       {
+        "name": "Bereshit Rabbah",
+        "ref": "Bereshit Rabbah 92:8",
+        "quote": "שנמצא אחד מהן בגנבה אין כלם באסירה"
+       },
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Genesis 44:10:1",
+        "quote": "שהרי כולכם שותפים וכן מנהג סוחרים ללקות זה על זה"
+       }
+      ]
+     },
+     {
+      "text": "Da'at Zekenim says the words refer to what the brothers decreed on themselves, and that is the law of the one found with the cup.",
+      "sources": [
+       {
+        "name": "Da'at Zekenim",
+        "ref": "Da'at Zekenim on Genesis 44:10:1",
+        "quote": "כדבריכם אשר גזרתם על עצמכם כן הוא דינו של אותו שנמצא אתו"
+       }
+      ]
+     },
+     {
+      "text": "Kli Yakar says in the viceroy's law monetary theft is punished by slavery and not death, and he lays out tiers of status for the thief and for the brothers.",
+      "sources": [
+       {
+        "name": "Kli Yakar",
+        "ref": "Kli Yakar on Genesis 44:10:2",
+        "quote": "ואין דנין מיתה על גנבת ממון כי אם עבדות"
+       }
+      ]
+     },
+     {
+      "text": "Sforno says that although the law is as they said, only the one found with it will be Joseph's slave, and he will not die.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 44:10:1",
+        "quote": "ולא כלכם וגם הוא לא ימות כמו שהיה מן הדין"
+       }
+      ]
+     }
+    ],
+    "why": "It decides whether the brothers are being offered an escape or a trap."
+   },
+   {
+    "title": "What did Judah mean: 'God has found the sin of your servants'?",
+    "pasuk": {
+     "text": "האלהים מצא את עון עבדיך",
+     "ref": "Genesis 44:16",
+     "label": "Genesis 44:16"
+    },
+    "question": "Judah knows the brothers did not steal the cup. What sin did God find, and why does he say 'both we and he in whose hand the cup was found'?",
+    "asked_by": [
+     {
+      "name": "Toledot Yitzchak",
+      "ref": "Toledot Yitzchak on Torah, Genesis 44:16:1",
+      "era": "acharon",
+      "quote": "יש להקשות איך אמר גם אשר נמצא הגביע בידו"
+     },
+     {
+      "name": "Gur Aryeh",
+      "ref": "Gur Aryeh on Bereishit 44:16:1",
+      "era": "acharon",
+      "quote": "מאי מצא עונינו דקאמר"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi, and Bereshit Rabbah before him, say a creditor found a place to collect his bond.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 44:16:1",
+        "quote": "מצא בעל חוב מקום לגבות שטר חובו"
+       },
+       {
+        "name": "Bereshit Rabbah",
+        "ref": "Bereshit Rabbah 92:9",
+        "quote": "מצא בעל חוב מקום לגבות שטרו"
+       }
+      ]
+     },
+     {
+      "text": "Sforno says they are being punished not for this but for the sin they committed in earlier days.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 44:16:4",
+        "quote": "בשביל עון שעשינו לימים ראשונים רצה האל להענישנו"
+       }
+      ]
+     },
+     {
+      "text": "Toledot Yitzchak says the old sin is the sale of Joseph, so even Benjamin, who did not share in it, will be a slave.",
+      "sources": [
+       {
+        "name": "Toledot Yitzchak",
+        "ref": "Toledot Yitzchak on Torah, Genesis 44:16:1",
+        "quote": "והוא חטא מכירת יוסף"
+       }
+      ]
+     }
+    ],
+    "why": "It is the moment Judah first admits the old sin, which prepares the next parasha's confrontation."
+   },
+   {
+    "title": "Why does the Targum render 'chalilah' as 'chas' here?",
+    "pasuk": {
+     "text": "חלילה לעבדיך מעשות כדבר הזה",
+     "ref": "Genesis 44:7",
+     "label": "Genesis 44:7"
+    },
+    "question": "The brothers answer the steward with 'chalilah la'avadekha'. Why does Targum Onkelos render it 'chas' here, though in the verse 'chalilah lekha' of Abraham it renders differently?",
+    "asked_by": [
+     {
+      "name": "Siftei Chakhamim",
+      "ref": "Siftei Chakhamim, Genesis 44:7:1",
+      "era": "acharon",
+      "quote": "חלילה לך מעשות כדבר הזה תרגם אותו קושטא"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi says 'chalilah' is a word of disgrace and the Targum 'chas' means 'God forbid this be upon us'.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 44:7:1",
+        "quote": "חס מאת הקדוש ברוך הוא יהי עלינו"
+       }
+      ]
+     },
+     {
+      "text": "Siftei Chakhamim, citing Mizrachi, says the Targum avoids 'chas' when speaking to God, since it implies asking Him to take pity.",
+      "sources": [
+       {
+        "name": "Siftei Chakhamim",
+        "ref": "Siftei Chakhamim, Genesis 44:7:1",
+        "quote": "מפני שלא יפול אצל השם"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Sekhel Tov says 'chalilah' means it is profane for the servants to do such a thing.",
+      "sources": [
+       {
+        "name": "Midrash Sekhel Tov",
+        "ref": "Midrash Sekhel Tov, Bereshit 44:7:2",
+        "quote": "חולין הוא לעבדיך מעשות כדבר הזה"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how the same word is read differently when Abraham speaks to God and when brothers speak to a ruler."
+   }
+  ],
+  "sources_consulted": [
+   "Chizkuni",
+   "Rashbam",
+   "Rashi",
+   "Bekhor Shor",
+   "Torah Temimah",
+   "Gur Aryeh",
+   "Siftei Chakhamim",
+   "Sforno",
+   "Ibn Ezra",
+   "Malbim",
+   "Ramban",
+   "Midrash Sekhel Tov",
+   "Kli Yakar",
+   "Da'at Zekenim",
+   "Mizrachi",
+   "Bereshit Rabbah",
+   "Toledot Yitzchak"
+  ]
+ },
+ "hebrew": {
+  "summary": "יוסף רואה את בנימין, נכמרים רחמיו ובוכה בחדרו, ואז רוחץ פניו ומצווה להגיש את הסעודה. המצרים אוכלים לבדם, האחים יושבים לפי סדר לידתם, ובנימין מקבל פי חמש. אחר כך מושם גביע הכסף באמתחת בנימין, המשרת רודף אחרי האחים והגביע נמצא. הם קורעים שמלותם וחוזרים, ויהודה אומר שהאלהים מצא את עון העבדים. יוסף משיב שרק מי שנמצא הגביע בידו יהיה לו עבד.",
+  "questions": [
+   {
+    "title": "מדוע תמהו האחים על סדר הישיבה?",
+    "pasuk": {
+     "text": "וישבו לפניו הבכר כבכרתו והצעיר כצעירתו ויתמהו האנשים",
+     "ref": "Genesis 43:33",
+     "label": "בראשית מג, לג"
+    },
+    "question": "האחים ישבו לפני יוסף לפי סדר לידתם, ו'ויתמהו האנשים איש אל רעהו'. מה היה התימה, ואיך ידע שליט מצרים את סדרם?",
+    "asked_by": [
+     {
+      "name": "חזקוני",
+      "ref": "Chizkuni, Genesis 43:33:2",
+      "era": "rishon",
+      "quote": "על כרחך לא היתה התימה"
+     },
+     {
+      "name": "רשב\"ם",
+      "ref": "Rashbam on Genesis 43:33:2",
+      "era": "rishon",
+      "quote": "שהרי כולם נולדו בשבע שנים ואין להבחין איזה קודם לזה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "החזקוני: התימה לא היתה על הישיבה עצמה, שהרי ישבו מעצמם, אלא על כך שיוסף ישב לבדו, והם לבדם, והמצרים לבדם.",
+      "sources": [
+       {
+        "name": "חזקוני",
+        "ref": "Chizkuni, Genesis 43:33:2",
+        "quote": "תמהו על אשר ראו וישימו לו לבדם ולהם לבדם"
+       }
+      ]
+     },
+     {
+      "text": "רש\"י, על פי המדרש: יוסף היה מכה בגביע וקורא בשמותיהם לפי סדר האמהות והלידות, ובהגיעו לבנימין אמר שגם לו אין אם וישב אצלו.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 43:33:1",
+        "quote": "מכה בגביע וקורא ראובן שמעון לוי יהודה"
+       },
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 43:33:1",
+        "quote": "זה אין לו אם ואני אין לי אם ישב אצלי"
+       }
+      ]
+     },
+     {
+      "text": "בכור שור: התמהון היה על שידע את סדר לידתם.",
+      "sources": [
+       {
+        "name": "בכור שור",
+        "ref": "Bekhor Shor, Genesis 43:33:1",
+        "quote": "על שהיה יודע דרך לידתן"
+       }
+      ]
+     },
+     {
+      "text": "תורה תמימה: תכלית הישיבה הזו היתה להושיב את בנימין סמוך ליוסף.",
+      "sources": [
+       {
+        "name": "תורה תמימה",
+        "ref": "Torah Temimah on Torah, Genesis 43:34:1",
+        "quote": "כדי שיכוין מושב בנימין סמוך לו"
+       }
+      ]
+     }
+    ],
+    "why": "זהו הרמז הראשון לאחים ששליט זה מכיר אותם יותר ממה שראוי לזר."
+   },
+   {
+    "title": "מדוע שתו האחים יין והשתכרו עם יוסף?",
+    "pasuk": {
+     "text": "וישתו וישכרו עמו",
+     "ref": "Genesis 43:34",
+     "label": "בראשית מג, לד"
+    },
+    "question": "האחים סברו שיוסף זר שזה עתה קרא להם מרגלים. מדוע שתו והשתכרו עמו, אם לפי המדרש לא שתו יין, לא הם ולא יוסף, מיום המכירה?",
+    "asked_by": [
+     {
+      "name": "גור אריה",
+      "ref": "Gur Aryeh on Bereishit 43:34:1",
+      "era": "acharon",
+      "quote": "קשה דלמה שתו עכשיו כיון שלא ידעו שיוסף הוא"
+     },
+     {
+      "name": "שפתי חכמים",
+      "ref": "Siftei Chakhamim, Genesis 43:34:1",
+      "era": "acharon",
+      "quote": "וקשה למה שתו עכשיו כיון שלא ידעו שיוסף הוא"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י, על פי המדרש: מיום שמכרוהו לא שתו יין ולא הוא שתה, ובאותו יום שתו.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 43:34:3",
+        "quote": "ומיום שמכרוהו לא שתו יין"
+       }
+      ]
+     },
+     {
+      "text": "גור אריה: חששו שסירוב ייראה כפחד שמא יגלו סוד, ולכן בחרו לשתות ולהשתכר ולא להשמיע דבר.",
+      "sources": [
+       {
+        "name": "גור אריה",
+        "ref": "Gur Aryeh on Bereishit 43:34:1",
+        "quote": "נשתה עמו יין ונשכר ולא ישמע מאתנו שום דבר"
+       }
+      ]
+     },
+     {
+      "text": "ספורנו: יין המלכות לא היה מוכר להם ולא שמו לב שלא לשתות יותר מצרכם.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 43:34:3",
+        "quote": "ולא השגיחו שלא לשתות כל צרכם מן הראשון"
+       }
+      ]
+     },
+     {
+      "text": "החזקוני: שתו כי עדיין לא גזרו על סתם יינם.",
+      "sources": [
+       {
+        "name": "חזקוני",
+        "ref": "Chizkuni, Genesis 43:34:2",
+        "quote": "שעדיין לא גזרו על סתם יינם"
+       }
+      ]
+     }
+    ],
+    "why": "זה מסביר למה לא שמו לב למה שנעשה באמתחותיהם למחרת."
+   },
+   {
+    "title": "מדוע ניתנו לבנימין חמש מנות?",
+    "pasuk": {
+     "text": "ותרב משאת בנימן ממשאת כלם חמש ידות",
+     "ref": "Genesis 43:34",
+     "label": "בראשית מג, לד"
+    },
+    "question": "משאת בנימין היתה פי חמש מכולם. האבן עזרא מעיר שקשה לפרש חמש ידות מכל אחד מהם. מדוע ניתן לבנימין כל כך הרבה?",
+    "asked_by": [
+     {
+      "name": "אבן עזרא",
+      "ref": "Ibn Ezra on Genesis 43:34:3",
+      "era": "rishon",
+      "quote": "כי רחוק לתת לו חמש ידות"
+     }
+    ],
+    "answers": [
+     {
+      "text": "אבן עזרא: מדורון כל אחד מהם, חמש ידות.",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Genesis 43:34:3",
+        "quote": "מדורון כל אחד מהם"
+       }
+      ]
+     },
+     {
+      "text": "רש\"י: חלקו עם אחיו, ומשאת יוסף ואסנת ומנשה ואפרים.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 43:34:2",
+        "quote": "חלקו עם אחיו ומשאת יוסף ואסנת ומנשה ואפרים"
+       }
+      ]
+     },
+     {
+      "text": "ספורנו: עם כל חלק ששלח לשנים מהם שלח חלק לבנימין, להראות חשיבותו על כולם, ורצה לראות אם יקנאו בו.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 43:34:2",
+        "quote": "להראות חשיבותו על כלם"
+       },
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 43:34:1",
+        "quote": "לראות אם יקנאו בו"
+       }
+      ]
+     },
+     {
+      "text": "בכור שור: הרבה לו משאות, והם סברו שהדבר היה כי בא במצוות השליט.",
+      "sources": [
+       {
+        "name": "בכור שור",
+        "ref": "Bekhor Shor, Genesis 43:34:1",
+        "quote": "שהיה מרבה לו משאות והיו סבורים על שבא במצותו"
+       }
+      ]
+     }
+    ],
+    "why": "זו בדיקה בדיוק של הקנאה שהביאה פעם למכירת יוסף."
+   },
+   {
+    "title": "מדוע נשא משרת יוסף נאום ארוך על הגביע?",
+    "pasuk": {
+     "text": "הלוא זה אשר ישתה אדני בו והוא נחש ינחש בו",
+     "ref": "Genesis 44:5",
+     "label": "בראשית מד, ה"
+    },
+    "question": "יוסף מורה למשרתו לשאול 'למה שלמתם רעה תחת טובה' ולומר שהגביע הוא 'אשר ישתה אדוני בו והוא נחש ינחש בו'. מדוע שם בפיו דברים כה רבים?",
+    "asked_by": [
+     {
+      "name": "מלבי\"ם",
+      "ref": "Malbim on Genesis 44:4:1",
+      "era": "acharon",
+      "quote": "למה שם בפיו מאמר הארוך הזה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "מלבי\"ם: המשרת שולל את האפשרות שלקחו בגלל ערכו הקטן, ונשארים רק נקמה, בוז לבעלים או סגולת הניחוש.",
+      "sources": [
+       {
+        "name": "מלבי\"ם",
+        "ref": "Malbim on Genesis 44:4:2",
+        "quote": "איני חושד אתכם לגנבים בעבור הגביע עצמו שערכו מעט"
+       }
+      ]
+     },
+     {
+      "text": "רמב\"ן: 'אשר ישתה אדוני בו' הוא עלילה להגדיל עליהם את האשם.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 44:5:2",
+        "quote": "עלילה להגדיל עליהם האשם"
+       }
+      ]
+     },
+     {
+      "text": "אבן עזרא: יוסף נסה אותם בגביע לדעת אם גנבים הם.",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Genesis 44:5:1",
+        "quote": "הוא נסה אתכם בו לדעת אם אתם גנבים"
+       }
+      ]
+     },
+     {
+      "text": "רשב\"ם: יוסף הראה עצמו כיודע דברים על ידי קסם ונחש.",
+      "sources": [
+       {
+        "name": "רשב\"ם",
+        "ref": "Rashbam on Genesis 44:5:1",
+        "quote": "היה מראה עצמו לעיניהם כיודע עניינים על ידי קסם ונחש"
+       }
+      ]
+     },
+     {
+      "text": "מדרש שכל טוב: על המשרת לומר דברי תוכחה שישברו את לבם, שהרי אדונו האכילם והשקם חינם.",
+      "sources": [
+       {
+        "name": "מדרש שכל טוב",
+        "ref": "Midrash Sekhel Tov, Bereshit 44:4:5",
+        "quote": "אדוני זימן אתכם למשתה והאכיל והשקה אתכם חנם"
+       }
+      ]
+     }
+    ],
+    "why": "כך מעצב יוסף את האשמה, כדי שהאחים יעמדו מול נאמנותם לבנימין."
+   },
+   {
+    "title": "איך אומר יוסף 'כדבריכם' כשהוא משנה את דבריהם?",
+    "pasuk": {
+     "text": "גם עתה כדבריכם כן הוא אשר ימצא אתו יהיה לי עבד ואתם תהיו נקיים",
+     "ref": "Genesis 44:10",
+     "label": "בראשית מד, י"
+    },
+    "question": "האחים הציעו שהגנב ימות והשאר יהיו עבדים. משרת יוסף אומר 'כדבריכם כן הוא', ובכל זאת פוסק שרק הגנב עבד והשאר נקיים. במה זה כדבריהם?",
+    "asked_by": [
+     {
+      "name": "כלי יקר",
+      "ref": "Kli Yakar on Genesis 44:10:1",
+      "era": "acharon",
+      "quote": "איך אמר כדבריכם כן הוא הלא המה אמרו שהגנב בן מות"
+     },
+     {
+      "name": "דעת זקנים",
+      "ref": "Da'at Zekenim on Genesis 44:10:1",
+      "era": "rishon",
+      "quote": "תימה והלא אין זה כדבריהם"
+     },
+     {
+      "name": "מזרחי",
+      "ref": "Mizrachi, Genesis 44:10:1",
+      "era": "acharon",
+      "quote": "ואין לשון גם עתה נופל יפה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: מן הדין כדבריהם, שכולם חייבים, אבל יעשה לפנים משורת הדין. כך גם בראשית רבה והרשב\"ם: הדין תופס את כולם.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 44:10:1",
+        "quote": "אבל אני אעשה לכם לפנים משורת הדין"
+       },
+       {
+        "name": "בראשית רבה",
+        "ref": "Bereshit Rabbah 92:8",
+        "quote": "שנמצא אחד מהן בגנבה אין כלם באסירה"
+       },
+       {
+        "name": "רשב\"ם",
+        "ref": "Rashbam on Genesis 44:10:1",
+        "quote": "שהרי כולכם שותפים וכן מנהג סוחרים ללקות זה על זה"
+       }
+      ]
+     },
+     {
+      "text": "דעת זקנים: 'כדבריכם' הוא מה שגזרו על עצמם, וזה דינו של שנמצא אתו.",
+      "sources": [
+       {
+        "name": "דעת זקנים",
+        "ref": "Da'at Zekenim on Genesis 44:10:1",
+        "quote": "כדבריכם אשר גזרתם על עצמכם כן הוא דינו של אותו שנמצא אתו"
+       }
+      ]
+     },
+     {
+      "text": "כלי יקר: במשפט השליט גניבת ממון בעבדות ולא במיתה, והוא מבאר דרגות שונות לגנב ולאחים.",
+      "sources": [
+       {
+        "name": "כלי יקר",
+        "ref": "Kli Yakar on Genesis 44:10:2",
+        "quote": "ואין דנין מיתה על גנבת ממון כי אם עבדות"
+       }
+      ]
+     },
+     {
+      "text": "ספורנו: אף שהדין כדבריהם, רק מי שנמצא אתו יהיה עבד, והוא לא ימות.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 44:10:1",
+        "quote": "ולא כלכם וגם הוא לא ימות כמו שהיה מן הדין"
+       }
+      ]
+     }
+    ],
+    "why": "זה מכריע אם האחים מקבלים מוצא או פח."
+   },
+   {
+    "title": "מה כוונת יהודה ב'האלהים מצא את עון עבדיך'?",
+    "pasuk": {
+     "text": "האלהים מצא את עון עבדיך",
+     "ref": "Genesis 44:16",
+     "label": "בראשית מד, טז"
+    },
+    "question": "יהודה יודע שהאחים לא גנבו את הגביע. איזה עון מצא האלהים, ומדוע 'גם אנחנו גם אשר נמצא הגביע בידו'?",
+    "asked_by": [
+     {
+      "name": "תולדות יצחק",
+      "ref": "Toledot Yitzchak on Torah, Genesis 44:16:1",
+      "era": "acharon",
+      "quote": "יש להקשות איך אמר גם אשר נמצא הגביע בידו"
+     },
+     {
+      "name": "גור אריה",
+      "ref": "Gur Aryeh on Bereishit 44:16:1",
+      "era": "acharon",
+      "quote": "מאי מצא עונינו דקאמר"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י ובראשית רבה: מצא בעל חוב מקום לגבות את שטרו.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 44:16:1",
+        "quote": "מצא בעל חוב מקום לגבות שטר חובו"
+       },
+       {
+        "name": "בראשית רבה",
+        "ref": "Bereshit Rabbah 92:9",
+        "quote": "מצא בעל חוב מקום לגבות שטרו"
+       }
+      ]
+     },
+     {
+      "text": "ספורנו: אין הם נענשים על זה, אלא על עון שעשו לימים ראשונים.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 44:16:4",
+        "quote": "בשביל עון שעשינו לימים ראשונים רצה האל להענישנו"
+       }
+      ]
+     },
+     {
+      "text": "תולדות יצחק: העון הישן הוא מכירת יוסף, ולכן גם בנימין שלא היה שותף יהיה עבד.",
+      "sources": [
+       {
+        "name": "תולדות יצחק",
+        "ref": "Toledot Yitzchak on Torah, Genesis 44:16:1",
+        "quote": "והוא חטא מכירת יוסף"
+       }
+      ]
+     }
+    ],
+    "why": "זו הפעם הראשונה שיהודה מודה בחטא הישן, והיא מכינה את העימות בפרשה הבאה."
+   },
+   {
+    "title": "מדוע מתרגם התרגום 'חלילה' כ'חס' כאן?",
+    "pasuk": {
+     "text": "חלילה לעבדיך מעשות כדבר הזה",
+     "ref": "Genesis 44:7",
+     "label": "בראשית מד, ז"
+    },
+    "question": "האחים משיבים 'חלילה לעבדיך'. מדוע מתרגם אונקלוס כאן 'חס', ובפסוק 'חלילה לך' אצל אברהם תרגם אחרת?",
+    "asked_by": [
+     {
+      "name": "שפתי חכמים",
+      "ref": "Siftei Chakhamim, Genesis 44:7:1",
+      "era": "acharon",
+      "quote": "חלילה לך מעשות כדבר הזה תרגם אותו קושטא"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: 'חלילה' לשון גנאי, ותרגום 'חס' הוא חס מאת הקדוש ברוך הוא שלא נעשה זאת.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 44:7:1",
+        "quote": "חס מאת הקדוש ברוך הוא יהי עלינו"
+       }
+      ]
+     },
+     {
+      "text": "שפתי חכמים, בשם הרא\"ם: התרגום נמנע מ'חס' כשמדברים אל השם, כי הוא משמע שירחמו עליו.",
+      "sources": [
+       {
+        "name": "שפתי חכמים",
+        "ref": "Siftei Chakhamim, Genesis 44:7:1",
+        "quote": "מפני שלא יפול אצל השם"
+       }
+      ]
+     },
+     {
+      "text": "מדרש שכל טוב: 'חלילה' פירושו חולין הוא לעבדיך לעשות כדבר הזה.",
+      "sources": [
+       {
+        "name": "מדרש שכל טוב",
+        "ref": "Midrash Sekhel Tov, Bereshit 44:7:2",
+        "quote": "חולין הוא לעבדיך מעשות כדבר הזה"
+       }
+      ]
+     }
+    ],
+    "why": "כך אותה מילה נקראת אחרת כשאברהם פונה אל השם וכשאחים פונים אל שליט."
+   }
+  ],
+  "sources_consulted": [
+   "חזקוני",
+   "רשב\"ם",
+   "רש\"י",
+   "בכור שור",
+   "תורה תמימה",
+   "גור אריה",
+   "שפתי חכמים",
+   "ספורנו",
+   "אבן עזרא",
+   "מלבי\"ם",
+   "רמב\"ן",
+   "מדרש שכל טוב",
+   "כלי יקר",
+   "דעת זקנים",
+   "מזרחי",
+   "בראשית רבה",
+   "תולדות יצחק"
+  ]
+ }
+}
