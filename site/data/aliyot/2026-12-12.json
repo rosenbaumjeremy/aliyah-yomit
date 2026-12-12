@@ -1,0 +1,879 @@
+{
+ "date": "2026-12-12",
+ "reading": {
+  "en": "Vayigash",
+  "he": "ויגש",
+  "ref": "Genesis 44:18-47:27",
+  "slugs": [
+   "vayigash"
+  ]
+ },
+ "aliyah": 1,
+ "aliyah_name": {
+  "en": "Rishon",
+  "he": "ראשון"
+ },
+ "range": "Genesis 44:18-44:30",
+ "hebrew_date": {
+  "hebrew": "ב׳ בְּטֵבֵת תשפ״ז",
+  "english": "2 Tevet 5787"
+ },
+ "english": {
+  "summary": "Judah steps forward to speak to Joseph, the ruler of Egypt, after the goblet was found in Benjamin's sack. He asks to speak privately and begins by comparing Joseph to Pharaoh. He then retells how Joseph asked about their family, how they said they had an old father and a youngest brother, and how Joseph demanded that the brother be brought down. He recounts how Jacob at first refused, since Rachel bore him only two sons, one of whom is gone, and how he feared that losing this one too would send him down to Sheol in sorrow. The aliyah ends as Judah says that if he returns to his father without the boy, whose life is bound up with his, the consequences will be grave.",
+  "questions": [
+   {
+    "title": "What does Judah mean by “for you are like Pharaoh”?",
+    "pasuk": {
+     "text": "כִּ֥י כָמ֖וֹךָ כְּפַרְעֹֽה",
+     "ref": "Genesis 44:18",
+     "label": "Genesis 44:18"
+    },
+    "question": "Why does Judah open by telling Joseph “you are like Pharaoh”: is it respect, a warning, or something else?",
+    "asked_by": [
+     {
+      "name": "Malbim",
+      "ref": "Malbim on Genesis 44:18:1",
+      "quote": "מ\"ש כי כמוך כפרעה",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi gives the plain sense, that Joseph is as important to Judah as a king, and a midrashic sense, that Pharaoh decrees and does not carry it out, and so will Joseph.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 44:18:3",
+        "quote": "חָשׁוּב אַתָּה בְעֵינַי כְּמֶלֶךְ, זֶהוּ פְשׁוּטו"
+       },
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 44:18:3",
+        "quote": "מַה פַּרְעֹה גוֹזֵר וְאֵינוֹ מְקַיֵּם, מַבְטִיחַ וְאֵינוֹ עוֹשֶׂה, אַף אַתָּה כֵן"
+       }
+      ]
+     },
+     {
+      "text": "Ibn Ezra reads it as brief wording: you are like a king and a king is like you.",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Genesis 44:18:1",
+        "quote": "אתה כמלך והמלך כמוך"
+       }
+      ]
+     },
+     {
+      "text": "The Haamek Davar says Judah had to say it so that Joseph, like Pharaoh, could act outside the usual rules of the country and let Judah be a slave in Benjamin's place.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Genesis 44:18:2",
+        "quote": "הוצרך יהודה להקדים ולומר ליוסף כי כמהו כפרעה יכול לעשות דבר שלא כנימוסי המדינה"
+       }
+      ]
+     },
+     {
+      "text": "Bereshit Rabbah has Judah add that Joseph, like Pharaoh, is eager after males.",
+      "sources": [
+       {
+        "name": "Bereshit Rabbah",
+        "ref": "Bereshit Rabbah 93:6",
+        "quote": "מַה פַּרְעֹה לָהוּט אַחַר הַזְּכָרִים אַף אַתָּה כֵּן"
+       }
+      ]
+     }
+    ],
+    "why": "It sets the tone of Judah's whole speech: flattery, warning, or a plea that Joseph use royal authority."
+   },
+   {
+    "title": "What kind of “approach” was Judah's?",
+    "pasuk": {
+     "text": "וַיִּגַּ֨שׁ אֵלָ֜יו יְהוּדָ֗ה",
+     "ref": "Genesis 44:18",
+     "label": "Genesis 44:18"
+    },
+    "question": "Why does the verse say Judah “drew near”, and why does he begin “bi adoni”, “in me, my lord”?",
+    "asked_by": [
+     {
+      "name": "Alshich",
+      "ref": "Alshekh on Torah, Genesis 44:18:1-2",
+      "quote": "מה הגשה זו לפי הפשט",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Bereshit Rabbah records three views: an approach for war, for appeasement, or for prayer. Rabbi Elazar reads “bi”: whether for war, appeasement or prayer, I am the one to come.",
+      "sources": [
+       {
+        "name": "Bereshit Rabbah",
+        "ref": "Bereshit Rabbah 93:6",
+        "quote": "רַבִּי יְהוּדָה אוֹמֵר הֲגָשָׁה לְמִלְחָמָה, הֵיךְ מָה דְאַתְּ אָמַר (שמואל ב י, יג): וַיִּגַּשׁ יוֹאָב וְהָעָם אֲשֶׁר עִמּוֹ לַמִּלְחָמָה, רַבִּי נְחֶמְיָה אוֹמֵר הֲגָשָׁה לְפִיּוּס"
+       },
+       {
+        "name": "Bereshit Rabbah",
+        "ref": "Bereshit Rabbah 93:6",
+        "quote": "רַבָּנָן אָמְרֵי הֲגָשָׁה לִתְפִלָּה"
+       }
+      ]
+     },
+     {
+      "text": "The Malbim says that one in trouble can seek merit through law or ask forgiveness through kindness. Judah knew he could not win through law, so he came to Joseph alone to ask for kindness.",
+      "sources": [
+       {
+        "name": "Malbim",
+        "ref": "Malbim on Genesis 44:18:1-2",
+        "quote": "המתחייב במשפט יש לפניו שני דרכים, או שיבקש זכות דרך משפט, או שיבקש שימחול לו חטאו דרך חסד"
+       }
+      ]
+     }
+    ],
+    "why": "It tells us whether Judah came to fight, argue his case or plead, which shapes the speech that follows."
+   },
+   {
+    "title": "Did Joseph really ask about their father and brother?",
+    "pasuk": {
+     "text": "אֲדֹנִ֣י שָׁאַ֔ל אֶת־עֲבָדָ֖יו",
+     "ref": "Genesis 44:19",
+     "label": "Genesis 44:19"
+    },
+    "question": "Judah says “my lord asked his servants”, but the Torah never records that Joseph asked this. What does he mean?",
+    "asked_by": [
+     {
+      "name": "Chizkuni",
+      "ref": "Chizkuni, Genesis 44:19:1",
+      "quote": "לא מצינו ששאל זה",
+      "era": "rishon"
+     },
+     {
+      "name": "Malbim",
+      "ref": "Malbim on Genesis 44:18:1",
+      "quote": "ומ\"ש אדוני שאל אינו אמת",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Chizkuni says that Joseph must have asked, as the earlier verse says “the man asked about us and our family”.",
+      "sources": [
+       {
+        "name": "Chizkuni",
+        "ref": "Chizkuni, Genesis 44:19:1",
+        "quote": "יש לנו לומר ששאל להם כי איך ימלאנו לבו להוציא שקרים עליו בפניו. והוא שנאמר למעלה שאול שאל האיש לנו ולמולדתנו"
+       }
+      ]
+     },
+     {
+      "text": "Rashi reads it as a complaint: from the start Joseph came at them with a pretext, since why should he have asked all this, were they seeking his daughter or sister?",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 44:19:1",
+        "quote": "מִתְּחִלָּה בַעֲלִילָה בָאתָ עָלֵינוּ, לָמָּה הָיָה לְךָ לִשְׁאֹל כָּל אֵלֶּה? בִּתְּךָ הָיִינוּ מְבַקְּשִׁים"
+       }
+      ]
+     },
+     {
+      "text": "The Bekhor Shor says Judah is saying: do you ask this of everyone who comes, and still we told you the truth.",
+      "sources": [
+       {
+        "name": "Bekhor Shor",
+        "ref": "Bekhor Shor, Genesis 44:19:1",
+        "quote": "וכי לכל הבאים אתה שואל על משפחתם ואעפ\"כ הגדנו לך"
+       }
+      ]
+     },
+     {
+      "text": "The Rashbam says Judah means that Joseph himself caused them to bring Benjamin, and so it is a plain matter for Joseph to hold him back.",
+      "sources": [
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Genesis 44:19:1",
+        "quote": "אתה גרמת לנו להביאו הנה"
+       }
+      ]
+     }
+    ],
+    "why": "Judah's argument depends on this opening, so it matters whether it is a fact or a rebuke."
+   },
+   {
+    "title": "Why does Judah retell everything Joseph already knows?",
+    "pasuk": {
+     "text": "אֲדֹנִ֣י שָׁאַ֔ל אֶת־עֲבָדָ֖יו",
+     "ref": "Genesis 44:19",
+     "label": "Genesis 44:19"
+    },
+    "question": "Why does Judah go on at such length, retelling what had already passed between them?",
+    "asked_by": [
+     {
+      "name": "Ramban",
+      "ref": "Ramban on Genesis 44:19:1",
+      "quote": "לֹא יָדַעְתִּי טַעַם לַאֲרִיכוּת דִּבְרֵי יְהוּדָה",
+      "era": "rishon"
+     },
+     {
+      "name": "Malbim",
+      "ref": "Malbim on Genesis 44:18:1",
+      "quote": "ולמה האריך בכל הספור",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The Ramban says that in the plain sense these are only entreaties to rouse Joseph's compassion.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 44:19:1",
+        "quote": "שֶׁאֵינָם רַק תַּחֲנוּנִים לְהָעִיר רַחֲמָיו"
+       }
+      ]
+     },
+     {
+      "text": "The Radak says Judah told the whole matter as it was so that Joseph's mercy would stir for the old man and he would not hold back the boy.",
+      "sources": [
+       {
+        "name": "Radak",
+        "ref": "Radak on Genesis 44:19:1",
+        "quote": "סִפֵּר לוֹ כָּל הַדְּבָרִים כְּמוֹ שֶׁהָיָה, שֶׁיֶּהֱמוּ רַחֲמָיו עַל הַזָּקֵן וְלֹא יְעַכֵּב הַנַּעַר"
+       }
+      ]
+     },
+     {
+      "text": "The Ramban also brings the Midrash that Judah hinted that Joseph came upon them with a pretext, since he asked them what he did not ask others.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 44:19:1",
+        "quote": "שֶׁבַּעֲלִילָה בָּאתָ עָלֵינוּ, כַּמָּה מְדִינוֹת יָרְדוּ לִקַּח אֹכֶל, כְּלוּם שָׁאַלְתָּ אוֹתָם כְּמוֹ שֶׁשָּׁאַלְתָּ לָנו"
+       }
+      ]
+     }
+    ],
+    "why": "The length of the speech is itself part of the plea."
+   },
+   {
+    "title": "What did Joseph mean by “that I may set my eye upon him”?",
+    "pasuk": {
+     "text": "וְאָשִׂ֥ימָה עֵינִ֖י עָלָֽיו",
+     "ref": "Genesis 44:21",
+     "label": "Genesis 44:21"
+    },
+    "question": "Was “setting an eye” only seeing Benjamin, and if so why did Joseph demand him?",
+    "asked_by": [
+     {
+      "name": "Bekhor Shor",
+      "ref": "Bekhor Shor, Genesis 44:20:1",
+      "quote": "וכי לאחינו היית צריך",
+      "era": "rishon"
+     },
+     {
+      "name": "Ramban",
+      "ref": "Ramban on Genesis 44:21:1",
+      "quote": "וְלֹא מָצָאתִי בַּכָּתוּב שִׂימַת עַיִן עַל הָרְאִיָּה בִּלְבַד",
+      "era": "rishon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The Bekhor Shor asks sharply: did Joseph need their brother, and is this the setting of the eye, to hold him as a servant on a pretext?",
+      "sources": [
+       {
+        "name": "Bekhor Shor",
+        "ref": "Bekhor Shor, Genesis 44:20:1",
+        "quote": "וכי לאחינו היית צריך למה שאלת להביאו והיכן היא שימת העין שלך אפי' גנב לך היה לך לעבור על פשעו ואתה רוצה להבקיעו (לעכבו) אליך ולהשתעבד בו הזה חסדך שאמרת אשימה עיני עליו"
+       }
+      ]
+     },
+     {
+      "text": "Bereshit Rabbah has Judah say that this is the “setting of the eye” he was promised, and now it has turned into blindness.",
+      "sources": [
+       {
+        "name": "Bereshit Rabbah",
+        "ref": "Bereshit Rabbah 93:6",
+        "quote": "זוֹ הִיא הַשָּׂמַת עַיִן, נֶהְפַּךְ הַדָּבָר שֶׁאָמַרְתָּ לְסַמְיוּת עֵינַיִם"
+       }
+      ]
+     },
+     {
+      "text": "The Ramban says that “setting an eye” elsewhere means watching over for good, so Joseph vowed to have pity on him and guard him.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 44:21:1",
+        "quote": "נָדַר לָהֶם יוֹסֵף לַחְמֹל עָלָיו וּלְשָׁמְרו"
+       }
+      ]
+     },
+     {
+      "text": "The Radak says: if he did not wrong you there is no need to set an eye on him, and if he did wrong you, then bearing his sin is the setting of the eye.",
+      "sources": [
+       {
+        "name": "Radak",
+        "ref": "Radak on Genesis 44:30:1",
+        "quote": "אִם לֹא חָטָא לְךָ אֵינוֹ צָרִיךְ לְהַשָּׂמַת עַיִן"
+       }
+      ]
+     }
+    ],
+    "why": "Judah's plea is built on holding Joseph to his own word."
+   },
+   {
+    "title": "Why does the verse say “and his father would die”?",
+    "pasuk": {
+     "text": "וְעָזַ֥ב אֶת־אָבִ֖יו וָמֵֽת",
+     "ref": "Genesis 44:22",
+     "label": "Genesis 44:22"
+    },
+    "question": "Whose death is meant, and in what sense will the father die if the boy leaves, when Jacob in fact let him go and did not die?",
+    "asked_by": [
+     {
+      "name": "Mizrachi",
+      "ref": "Mizrachi, Genesis 44:22:1",
+      "quote": "ואין זה אמת שהרי עזבו ולא מת",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi says that they feared that the boy might die on the road, since his mother died on the road.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 44:22:1",
+        "quote": "דּוֹאֲגִים אָנוּ שֶׁמָּא יָמוּת בַּדֶּרֶךְ, שֶׁהֲרֵי אִמּוֹ בַּדֶּרֶךְ מֵתָה"
+       }
+      ]
+     },
+     {
+      "text": "The Ramban says the boy cannot leave because he is still a child, a child of his father's delight, and if he went on the way he would die.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 44:22:1",
+        "quote": "מִפְּנֵי נַעֲרוּתוֹ וֶהֱיוֹתוֹ יֶלֶד שַׁעֲשׁוּעִים בְּחֵיק אָבִיו אֲשֶׁר אֲהֵבוֹ, וְאִם יַעַזְבֶנּוּ וְיָבֹא בַּדֶּרֶךְ יָמוּת הַנַּעַר"
+       }
+      ]
+     },
+     {
+      "text": "The Sforno says that once he leaves his father's longing and countenance he will grieve, fall ill and die.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 44:22:1",
+        "quote": "יִתְעַצֵּב וְנָפַל לְמִשְׁכָּב"
+       }
+      ]
+     },
+     {
+      "text": "The Bekhor Shor takes it as Judah's complaint: his father would die the day he did not see him.",
+      "sources": [
+       {
+        "name": "Bekhor Shor",
+        "ref": "Bekhor Shor, Genesis 44:22:1",
+        "quote": "אביו ביום שלא יראנו ימות"
+       }
+      ]
+     }
+    ],
+    "why": "It decides whether Judah is speaking of the boy's frailty or the father's grief."
+   },
+   {
+    "title": "Why does Jacob say “my wife bore me two sons”?",
+    "pasuk": {
+     "text": "שְׁנַ֖יִם יָֽלְדָה־לִּ֥י אִשְׁתִּֽי",
+     "ref": "Genesis 44:27",
+     "label": "Genesis 44:27"
+    },
+    "question": "Jacob had many sons, so why does he say that only two were born to him by his wife?",
+    "asked_by": [
+     {
+      "name": "Ramban",
+      "ref": "Ramban on Genesis 44:27:1",
+      "quote": "מָה טַעַם בָּזֶה שֶׁתֵּרֵד שֵׂיבָתוֹ בְּרָעָה שְׁאוֹלָה",
+      "era": "rishon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The Ramban says Jacob took only Rachel as a wife by his own will, so he put his love in her two sons as though they were his only ones.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 44:27:1",
+        "quote": "יַעֲקֹב לֹא לָקַח אִשָּׁה מִדַּעְתּוֹ רַק רָחֵל, וְזֶה טַעַם \"יָלְדָה לִּי אִשְׁתִּי\", כִּי לֹא נוֹלְדוּ לִי מֵאִשָּׁה אֲשֶׁר הִיא אִשְׁתִּי בִּרְצוֹנִי רַק שְׁנַיִם, וְשַׂמְתִּי אַהֲבָתִי בָּהֶם"
+       }
+      ]
+     },
+     {
+      "text": "Rashi, on a later verse, says that Jacob would be consoled for his wife and the other son by Benjamin, and if he died it would seem that all three died on one day.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 44:29:2",
+        "quote": "אֲנִי מִתְנַחֵם בּוֹ עַל אִמּוֹ וְעַל אָחִיו, וְאִם יָמוּת זֶה, דּוֹמֶה עָלַי שֶׁשְּׁלָשְׁתָּן מֵתוּ בְּיוֹם אֶחָד"
+       }
+      ]
+     },
+     {
+      "text": "The Midrash Aggadah gives the image of a lamp with three mouths: when one goes out all three go out.",
+      "sources": [
+       {
+        "name": "Midrash Aggadah",
+        "ref": "Midrash Aggadah, Genesis 44:29:1",
+        "quote": "לנר שהוא דולק ולו ג' פיות, כבתה האחת כבו השלשה"
+       }
+      ]
+     }
+    ],
+    "why": "It shows why Benjamin's loss would be more than the loss of one son."
+   }
+  ],
+  "sources_consulted": [
+   "Malbim",
+   "Rashi",
+   "Ibn Ezra",
+   "Haamek Davar",
+   "Bereshit Rabbah",
+   "Alshich",
+   "Chizkuni",
+   "Bekhor Shor",
+   "Rashbam",
+   "Ramban",
+   "Radak",
+   "Mizrachi",
+   "Sforno",
+   "Midrash Aggadah"
+  ]
+ },
+ "hebrew": {
+  "summary": "יהודה ניגש אל יוסף, שליט מצרים, אחרי שהגביע נמצא באמתחת בנימין. הוא מבקש לדבר באזני יוסף ופותח בכך שהוא דומה לפרעה. אחר כך הוא מספר שוב איך שאל יוסף על משפחתם, איך אמרו שיש להם אב זקן ואח קטן, ואיך דרש יוסף להורידו אליו. הוא מזכיר שיעקב סירב בתחילה, כי רחל ילדה לו רק שני בנים, אחד מהם איננו, וחשש שאם יילקח גם זה יוריד את שיבתו שאולה ברעה. העלייה מסתיימת כשיהודה אומר שאם יבוא אל אביו והנער איננו אתם, ונפשו קשורה בנפשו, התוצאה תהיה קשה.",
+  "questions": [
+   {
+    "title": "מה פירוש דברי יהודה “כי כמוך כפרעה”?",
+    "pasuk": {
+     "text": "כִּ֥י כָמ֖וֹךָ כְּפַרְעֹֽה",
+     "ref": "Genesis 44:18",
+     "label": "בראשית מד, יח"
+    },
+    "question": "מדוע פותח יהודה ואומר ליוסף “כי כמוך כפרעה”: האם זו כבוד, אזהרה או דבר אחר?",
+    "asked_by": [
+     {
+      "name": "מלבי\"ם",
+      "ref": "Malbim on Genesis 44:18:1",
+      "quote": "מ\"ש כי כמוך כפרעה",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י מפרש בפשט שחשוב יוסף בעיני יהודה כמלך, ובמדרש שפרעה גוזר ואינו מקיים, וכך גם יוסף.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 44:18:3",
+        "quote": "חָשׁוּב אַתָּה בְעֵינַי כְּמֶלֶךְ, זֶהוּ פְשׁוּטו"
+       },
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 44:18:3",
+        "quote": "מַה פַּרְעֹה גוֹזֵר וְאֵינוֹ מְקַיֵּם, מַבְטִיחַ וְאֵינוֹ עוֹשֶׂה, אַף אַתָּה כֵן"
+       }
+      ]
+     },
+     {
+      "text": "אבן עזרא מבאר שזו לשון קצרה: אתה כמלך והמלך כמוך.",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Genesis 44:18:1",
+        "quote": "אתה כמלך והמלך כמוך"
+       }
+      ]
+     },
+     {
+      "text": "בעל העמק דבר מסביר שיהודה נצרך לומר זאת כדי שיוסף, כפרעה, יוכל לעשות דבר שלא כנימוסי המדינה ולהניח ליהודה להיות עבד תחת בנימין.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Genesis 44:18:2",
+        "quote": "הוצרך יהודה להקדים ולומר ליוסף כי כמהו כפרעה יכול לעשות דבר שלא כנימוסי המדינה"
+       }
+      ]
+     },
+     {
+      "text": "בראשית רבה מוסיף שיהודה אמר ליוסף שכפרעה הוא להוט אחר הזכרים.",
+      "sources": [
+       {
+        "name": "בראשית רבה",
+        "ref": "Bereshit Rabbah 93:6",
+        "quote": "מַה פַּרְעֹה לָהוּט אַחַר הַזְּכָרִים אַף אַתָּה כֵּן"
+       }
+      ]
+     }
+    ],
+    "why": "זה קובע את הטון של כל דברי יהודה: חנופה, אזהרה, או בקשה שיוסף ישתמש בסמכות המלכות."
+   },
+   {
+    "title": "איזו מין “הגשה” היתה הגשת יהודה?",
+    "pasuk": {
+     "text": "וַיִּגַּ֨שׁ אֵלָ֜יו יְהוּדָ֗ה",
+     "ref": "Genesis 44:18",
+     "label": "בראשית מד, יח"
+    },
+    "question": "מדוע נאמר שיהודה “ויגש”, ומדוע פותח “בי אדני”?",
+    "asked_by": [
+     {
+      "name": "אלשיך",
+      "ref": "Alshekh on Torah, Genesis 44:18:1-2",
+      "quote": "מה הגשה זו לפי הפשט",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "בראשית רבה מביא שלוש דעות: הגשה למלחמה, לפיוס או לתפילה. ורבי אלעזר מפרש “בי”: בין אם למלחמה, לפיוס או לתפילה, אני הוא הבא.",
+      "sources": [
+       {
+        "name": "בראשית רבה",
+        "ref": "Bereshit Rabbah 93:6",
+        "quote": "רַבִּי יְהוּדָה אוֹמֵר הֲגָשָׁה לְמִלְחָמָה, הֵיךְ מָה דְאַתְּ אָמַר (שמואל ב י, יג): וַיִּגַּשׁ יוֹאָב וְהָעָם אֲשֶׁר עִמּוֹ לַמִּלְחָמָה, רַבִּי נְחֶמְיָה אוֹמֵר הֲגָשָׁה לְפִיּוּס"
+       },
+       {
+        "name": "בראשית רבה",
+        "ref": "Bereshit Rabbah 93:6",
+        "quote": "רַבָּנָן אָמְרֵי הֲגָשָׁה לִתְפִלָּה"
+       }
+      ]
+     },
+     {
+      "text": "המלבי\"ם מסביר שהמתחייב יכול לבקש זכות דרך משפט או מחילה דרך חסד. יהודה ידע שלא יזכה דרך משפט, ולכן בא ליוסף לבדו לבקש חסד.",
+      "sources": [
+       {
+        "name": "מלבי\"ם",
+        "ref": "Malbim on Genesis 44:18:1-2",
+        "quote": "המתחייב במשפט יש לפניו שני דרכים, או שיבקש זכות דרך משפט, או שיבקש שימחול לו חטאו דרך חסד"
+       }
+      ]
+     }
+    ],
+    "why": "זה מלמד אם בא יהודה להילחם, לטעון או להתחנן, וכך מוסבר המשך דבריו."
+   },
+   {
+    "title": "האם באמת שאל יוסף על האב והאח?",
+    "pasuk": {
+     "text": "אֲדֹנִ֣י שָׁאַ֔ל אֶת־עֲבָדָ֖יו",
+     "ref": "Genesis 44:19",
+     "label": "בראשית מד, יט"
+    },
+    "question": "יהודה אומר “אדני שאל את עבדיו”, אך בתורה לא מוזכר שיוסף שאל זאת. מה כוונתו?",
+    "asked_by": [
+     {
+      "name": "חזקוני",
+      "ref": "Chizkuni, Genesis 44:19:1",
+      "quote": "לא מצינו ששאל זה",
+      "era": "rishon"
+     },
+     {
+      "name": "מלבי\"ם",
+      "ref": "Malbim on Genesis 44:18:1",
+      "quote": "ומ\"ש אדוני שאל אינו אמת",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "החזקוני אומר שיש לומר ששאל להם, כמו שנאמר למעלה “שאול שאל האיש לנו ולמולדתנו”.",
+      "sources": [
+       {
+        "name": "חזקוני",
+        "ref": "Chizkuni, Genesis 44:19:1",
+        "quote": "יש לנו לומר ששאל להם כי איך ימלאנו לבו להוציא שקרים עליו בפניו. והוא שנאמר למעלה שאול שאל האיש לנו ולמולדתנו"
+       }
+      ]
+     },
+     {
+      "text": "רש\"י מפרש כטענה: מתחילה בעלילה באת עלינו, ולמה היה לך לשאול כל אלה, האם בתך היינו מבקשים?",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 44:19:1",
+        "quote": "מִתְּחִלָּה בַעֲלִילָה בָאתָ עָלֵינוּ, לָמָּה הָיָה לְךָ לִשְׁאֹל כָּל אֵלֶּה? בִּתְּךָ הָיִינוּ מְבַקְּשִׁים"
+       }
+      ]
+     },
+     {
+      "text": "בכור שור אומר שיהודה שואל: וכי לכל הבאים אתה שואל על משפחתם, ואף על פי כן הגדנו לך.",
+      "sources": [
+       {
+        "name": "בכור שור",
+        "ref": "Bekhor Shor, Genesis 44:19:1",
+        "quote": "וכי לכל הבאים אתה שואל על משפחתם ואעפ\"כ הגדנו לך"
+       }
+      ]
+     },
+     {
+      "text": "הרשב\"ם אומר שיהודה מתכוון שיוסף עצמו גרם להביא את בנימין, ולכן חול הוא לו לעכבו.",
+      "sources": [
+       {
+        "name": "רשב\"ם",
+        "ref": "Rashbam on Genesis 44:19:1",
+        "quote": "אתה גרמת לנו להביאו הנה"
+       }
+      ]
+     }
+    ],
+    "why": "טענת יהודה נשענת על פתיחה זו, ולכן חשוב אם זו עובדה או תוכחה."
+   },
+   {
+    "title": "למה מספר יהודה שוב את כל מה שיוסף כבר יודע?",
+    "pasuk": {
+     "text": "אֲדֹנִ֣י שָׁאַ֔ל אֶת־עֲבָדָ֖יו",
+     "ref": "Genesis 44:19",
+     "label": "בראשית מד, יט"
+    },
+    "question": "מדוע מאריך יהודה כל כך ומספר מה שכבר היה ביניהם?",
+    "asked_by": [
+     {
+      "name": "רמב\"ן",
+      "ref": "Ramban on Genesis 44:19:1",
+      "quote": "לֹא יָדַעְתִּי טַעַם לַאֲרִיכוּת דִּבְרֵי יְהוּדָה",
+      "era": "rishon"
+     },
+     {
+      "name": "מלבי\"ם",
+      "ref": "Malbim on Genesis 44:18:1",
+      "quote": "ולמה האריך בכל הספור",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הרמב\"ן אומר שעל דרך הפשט אלה רק תחנונים כדי לעורר את רחמיו.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 44:19:1",
+        "quote": "שֶׁאֵינָם רַק תַּחֲנוּנִים לְהָעִיר רַחֲמָיו"
+       }
+      ]
+     },
+     {
+      "text": "הרד\"ק אומר שיהודה ספר לו כל הדברים כמו שהיה, כדי שיהמו רחמיו על הזקן ולא יעכב את הנער.",
+      "sources": [
+       {
+        "name": "רד\"ק",
+        "ref": "Radak on Genesis 44:19:1",
+        "quote": "סִפֵּר לוֹ כָּל הַדְּבָרִים כְּמוֹ שֶׁהָיָה, שֶׁיֶּהֱמוּ רַחֲמָיו עַל הַזָּקֵן וְלֹא יְעַכֵּב הַנַּעַר"
+       }
+      ]
+     },
+     {
+      "text": "הרמב\"ן מביא גם את המדרש שיהודה רמז שיוסף בא עליהם בעלילה, שהרי שאל אותם מה שלא שאל אחרים.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 44:19:1",
+        "quote": "שֶׁבַּעֲלִילָה בָּאתָ עָלֵינוּ, כַּמָּה מְדִינוֹת יָרְדוּ לִקַּח אֹכֶל, כְּלוּם שָׁאַלְתָּ אוֹתָם כְּמוֹ שֶׁשָּׁאַלְתָּ לָנו"
+       }
+      ]
+     }
+    ],
+    "why": "אורך הדברים הוא עצמו חלק מן הבקשה."
+   },
+   {
+    "title": "מה פירוש “ואשימה עיני עליו”?",
+    "pasuk": {
+     "text": "וְאָשִׂ֥ימָה עֵינִ֖י עָלָֽיו",
+     "ref": "Genesis 44:21",
+     "label": "בראשית מד, כא"
+    },
+    "question": "האם “שימת עין” היא רק ראייה, ואם כן מדוע דרש יוסף את בנימין?",
+    "asked_by": [
+     {
+      "name": "בכור שור",
+      "ref": "Bekhor Shor, Genesis 44:20:1",
+      "quote": "וכי לאחינו היית צריך",
+      "era": "rishon"
+     },
+     {
+      "name": "רמב\"ן",
+      "ref": "Ramban on Genesis 44:21:1",
+      "quote": "וְלֹא מָצָאתִי בַּכָּתוּב שִׂימַת עַיִן עַל הָרְאִיָּה בִּלְבַד",
+      "era": "rishon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "בכור שור שואל בחריפות: וכי לאחינו היית צריך, והאם זו שימת העין, לעכבו אליו לעבד בעלילה?",
+      "sources": [
+       {
+        "name": "בכור שור",
+        "ref": "Bekhor Shor, Genesis 44:20:1",
+        "quote": "וכי לאחינו היית צריך למה שאלת להביאו והיכן היא שימת העין שלך אפי' גנב לך היה לך לעבור על פשעו ואתה רוצה להבקיעו (לעכבו) אליך ולהשתעבד בו הזה חסדך שאמרת אשימה עיני עליו"
+       }
+      ]
+     },
+     {
+      "text": "בראשית רבה מביא שיהודה אומר שזו השמת העין שהובטחה, ונהפכה לסמיות עינים.",
+      "sources": [
+       {
+        "name": "בראשית רבה",
+        "ref": "Bereshit Rabbah 93:6",
+        "quote": "זוֹ הִיא הַשָּׂמַת עַיִן, נֶהְפַּךְ הַדָּבָר שֶׁאָמַרְתָּ לְסַמְיוּת עֵינַיִם"
+       }
+      ]
+     },
+     {
+      "text": "הרמב\"ן אומר ש“שימת עין” במקומות אחרים היא שמירה לטובה, ולכן נדר להם יוסף לחמל עליו ולשמרו.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 44:21:1",
+        "quote": "נָדַר לָהֶם יוֹסֵף לַחְמֹל עָלָיו וּלְשָׁמְרו"
+       }
+      ]
+     },
+     {
+      "text": "הרד\"ק אומר שאם לא חטא לך אינו צריך להשמת עין, ואם חטא נשיאת עוונו היא תשומת העין.",
+      "sources": [
+       {
+        "name": "רד\"ק",
+        "ref": "Radak on Genesis 44:30:1",
+        "quote": "אִם לֹא חָטָא לְךָ אֵינוֹ צָרִיךְ לְהַשָּׂמַת עַיִן"
+       }
+      ]
+     }
+    ],
+    "why": "בקשת יהודה בנויה על כך שיעמוד יוסף בדבריו."
+   },
+   {
+    "title": "מדוע נאמר “ועזב את אביו ומת”?",
+    "pasuk": {
+     "text": "וְעָזַ֥ב אֶת־אָבִ֖יו וָמֵֽת",
+     "ref": "Genesis 44:22",
+     "label": "בראשית מד, כב"
+    },
+    "question": "מי הוא המת, ובאיזה אופן ימות אם יעזוב הנער, והרי יעקב שלח אותו ולא מת?",
+    "asked_by": [
+     {
+      "name": "מזרחי",
+      "ref": "Mizrachi, Genesis 44:22:1",
+      "quote": "ואין זה אמת שהרי עזבו ולא מת",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י אומר שדואגים אנו שמא ימות בדרך, שהרי אמו בדרך מתה.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 44:22:1",
+        "quote": "דּוֹאֲגִים אָנוּ שֶׁמָּא יָמוּת בַּדֶּרֶךְ, שֶׁהֲרֵי אִמּוֹ בַּדֶּרֶךְ מֵתָה"
+       }
+      ]
+     },
+     {
+      "text": "הרמב\"ן אומר שאינו יכול לעזוב מפני נערותו, שהוא ילד שעשועים, ואם יעזבנו ויבוא בדרך ימות הנער.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 44:22:1",
+        "quote": "מִפְּנֵי נַעֲרוּתוֹ וֶהֱיוֹתוֹ יֶלֶד שַׁעֲשׁוּעִים בְּחֵיק אָבִיו אֲשֶׁר אֲהֵבוֹ, וְאִם יַעַזְבֶנּוּ וְיָבֹא בַּדֶּרֶךְ יָמוּת הַנַּעַר"
+       }
+      ]
+     },
+     {
+      "text": "הספורנו אומר שמשעה שיעזוב את געגועי אביו יתעצב ויפול למשכב ואז ימות.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 44:22:1",
+        "quote": "יִתְעַצֵּב וְנָפַל לְמִשְׁכָּב"
+       }
+      ]
+     },
+     {
+      "text": "בכור שור מפרש כטענה של יהודה: אביו ביום שלא יראנו ימות.",
+      "sources": [
+       {
+        "name": "בכור שור",
+        "ref": "Bekhor Shor, Genesis 44:22:1",
+        "quote": "אביו ביום שלא יראנו ימות"
+       }
+      ]
+     }
+    ],
+    "why": "זה מכריע אם מדבר יהודה על חולשת הנער או על צער האב."
+   },
+   {
+    "title": "מדוע אומר יעקב “שנים ילדה לי אשתי”?",
+    "pasuk": {
+     "text": "שְׁנַ֖יִם יָֽלְדָה־לִּ֥י אִשְׁתִּֽי",
+     "ref": "Genesis 44:27",
+     "label": "בראשית מד, כז"
+    },
+    "question": "הרי היו ליעקב בנים רבים, ומדוע אומר שנולדו לו רק שנים מאשתו?",
+    "asked_by": [
+     {
+      "name": "רמב\"ן",
+      "ref": "Ramban on Genesis 44:27:1",
+      "quote": "מָה טַעַם בָּזֶה שֶׁתֵּרֵד שֵׂיבָתוֹ בְּרָעָה שְׁאוֹלָה",
+      "era": "rishon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הרמב\"ן אומר שיעקב לא לקח אשה מדעתו רק רחל, ולכן שם אהבתו בשני בניה כאילו הם יחידים לו.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 44:27:1",
+        "quote": "יַעֲקֹב לֹא לָקַח אִשָּׁה מִדַּעְתּוֹ רַק רָחֵל, וְזֶה טַעַם \"יָלְדָה לִּי אִשְׁתִּי\", כִּי לֹא נוֹלְדוּ לִי מֵאִשָּׁה אֲשֶׁר הִיא אִשְׁתִּי בִּרְצוֹנִי רַק שְׁנַיִם, וְשַׂמְתִּי אַהֲבָתִי בָּהֶם"
+       }
+      ]
+     },
+     {
+      "text": "רש\"י בפסוק שאחריו אומר שיעקב מתנחם בבנימין על אמו ועל אחיו, ואם ימות יהיה כאילו שלשתן מתו ביום אחד.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 44:29:2",
+        "quote": "אֲנִי מִתְנַחֵם בּוֹ עַל אִמּוֹ וְעַל אָחִיו, וְאִם יָמוּת זֶה, דּוֹמֶה עָלַי שֶׁשְּׁלָשְׁתָּן מֵתוּ בְּיוֹם אֶחָד"
+       }
+      ]
+     },
+     {
+      "text": "מדרש אגדה מביא משל לנר שהוא דולק ולו שלשה פיות: כבתה האחת כבו השלשה.",
+      "sources": [
+       {
+        "name": "מדרש אגדה",
+        "ref": "Midrash Aggadah, Genesis 44:29:1",
+        "quote": "לנר שהוא דולק ולו ג' פיות, כבתה האחת כבו השלשה"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה מדוע אובדן בנימין יהיה יותר מאובדן בן אחד."
+   }
+  ],
+  "sources_consulted": [
+   "מלבי\"ם",
+   "רש\"י",
+   "אבן עזרא",
+   "העמק דבר",
+   "בראשית רבה",
+   "אלשיך",
+   "חזקוני",
+   "בכור שור",
+   "רשב\"ם",
+   "רמב\"ן",
+   "רד\"ק",
+   "מזרחי",
+   "ספורנו",
+   "מדרש אגדה"
+  ]
+ }
+}
