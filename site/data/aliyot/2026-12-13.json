@@ -1,0 +1,1033 @@
+{
+ "date": "2026-12-13",
+ "reading": {
+  "en": "Vayigash",
+  "he": "ויגש",
+  "ref": "Genesis 44:18-47:27",
+  "slugs": [
+   "vayigash"
+  ]
+ },
+ "aliyah": 2,
+ "aliyah_name": {
+  "en": "Sheni",
+  "he": "שני"
+ },
+ "range": "Genesis 44:31-45:7",
+ "hebrew_date": {
+  "hebrew": "ג׳ בְּטֵבֵת תשפ״ז",
+  "english": "3 Tevet 5787"
+ },
+ "english": {
+  "summary": "Judah ends his plea to Joseph by telling how Jacob will die of grief if Benjamin does not return, and asks to remain as a slave in the boy’s place. Joseph can no longer hold himself back and has everyone withdraw. He weeps so loudly that the Egyptians and Pharaoh’s household hear. He tells his brothers “I am Joseph” and asks whether his father is still alive, but they cannot answer, so shaken are they. He calls them closer and says that God sent him ahead of them to keep them alive through the famine, which has two years behind it and five still to come.",
+  "questions": [
+   {
+    "title": "Who is the “he” that dies when Jacob sees the boy is missing?",
+    "pasuk": {
+     "text": "והיה כראותו כי אין הנער ומת",
+     "ref": "Genesis 44:31",
+     "label": "Genesis 44:31"
+    },
+    "question": "Judah says “when he sees that the boy is not with us, he will die.” Who dies: the boy, or Jacob? And if it is Jacob, why would he die at the mere sight of the boy’s absence?",
+    "asked_by": [
+     {
+      "name": "Gur Aryeh",
+      "ref": "Gur Aryeh on Bereishit 44:31:1",
+      "era": "acharon",
+      "quote": "לא ומת הנער שאם היה פירושו"
+     },
+     {
+      "name": "Mizrachi",
+      "ref": "Mizrachi, Genesis 44:31:1",
+      "era": "acharon",
+      "quote": "לא הנער דאם כן יהי' פי' ומת ויחשוב שמת"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi reads it as Jacob: “and his father dies of his distress.”",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 44:31:1",
+        "quote": "כי אין הנער ומת. אביו מצרתו"
+       }
+      ]
+     },
+     {
+      "text": "Sforno says Jacob will die when he sees the boy is not there, without even asking what happened, because Judah stood surety for him and so Jacob will take it that he is lost.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 44:32:1",
+        "quote": "שימות בראותו כי אין הנער מבלתי שישאל מה היה לו"
+       }
+      ]
+     }
+    ],
+    "why": "It fixes whom Judah is speaking about in the climax of his plea."
+   },
+   {
+    "title": "Why does Judah step forward more than his older brothers?",
+    "pasuk": {
+     "text": "כי עבדך ערב את הנער מעם אבי",
+     "ref": "Genesis 44:32",
+     "label": "Genesis 44:32"
+    },
+    "question": "Why does Judah speak before Joseph in place of his brothers, some of whom are older than he, and why does he offer himself as a slave?",
+    "asked_by": [
+     {
+      "name": "Bekhor Shor",
+      "ref": "Bekhor Shor, Genesis 44:32:1",
+      "era": "rishon",
+      "quote": "אם תאמר למה אני מדבר לפני אחי שהם גדולים ממני"
+     },
+     {
+      "name": "Hadar Zekenim",
+      "ref": "Hadar Zekenim on Torah, Genesis 44:32:1",
+      "era": "rishon",
+      "quote": "וא\"ת למה אני מדבר יותר מאחי"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: the others are outside the matter, while Judah bound himself with a strong bond, to be put under a ban in two worlds.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 44:32:1",
+        "quote": "הם כלם מבחוץ ואני נתקשרתי בקשר חזק להיות מנודה"
+       }
+      ]
+     },
+     {
+      "text": "Rashbam: this is the reason Judah speaks more than all his brothers.",
+      "sources": [
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Genesis 44:32:1",
+        "quote": "לכך אני מדבר יותר מכל אחי"
+       }
+      ]
+     },
+     {
+      "text": "Ramban: Jacob would not send the boy until Judah became his surety and Jacob trusted him, and so Judah asks to stay in the boy’s place.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 44:32:1",
+        "quote": "עד שנעשיתי לו ערב עליו ובטח בי"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Tanchuma: Joseph asks why Judah says so much when greater brothers are silent; Judah answers that none of them is concerned but he, since he is the surety.",
+      "sources": [
+       {
+        "name": "Midrash Tanchuma Buber",
+        "ref": "Midrash Tanchuma Buber, Vayigash 4:1",
+        "quote": "מכל אלו אין אחד מהם חושש בו אלא אני בעצמי שאני ערב"
+       }
+      ]
+     }
+    ],
+    "why": "It shows that Judah’s plea rests on his own guarantee, not on rank."
+   },
+   {
+    "title": "What was it that Joseph could no longer hold back?",
+    "pasuk": {
+     "text": "ולא יכל יוסף להתאפק לכל הנצבים עליו",
+     "ref": "Genesis 45:1",
+     "label": "Genesis 45:1"
+    },
+    "question": "The verse says Joseph could not restrain himself “before all those standing by him,” yet he had him withdraw everyone. What exactly could he not bear, and why does the verse say it before he has revealed himself?",
+    "asked_by": [
+     {
+      "name": "Gur Aryeh",
+      "ref": "Gur Aryeh on Bereishit 45:1:1",
+      "era": "acharon",
+      "quote": "ועוד תימה לי מה דחקיה לרש\"י לפרש"
+     },
+     {
+      "name": "Siftei Chakhamim",
+      "ref": "Siftei Chakhamim, Genesis 45:1:1",
+      "era": "acharon",
+      "quote": "דאל\"כ למה הוציאם"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: he could not bear that the Egyptians stand over him and hear his brothers being shamed when he made himself known.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 45:1:1",
+        "quote": "לא היה יכול לסבול שיהיו מצרים נצבים עליו ושומעין שאחיו מתביישין"
+       }
+      ]
+     },
+     {
+      "text": "Ibn Ezra: the verse means until all those standing by him had gone out, so he had to call for them to be removed.",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Genesis 45:1:2",
+        "quote": "טעמו עד שיצאו כל הנצבים עליו והוצרך לקרוא להוציאם"
+       }
+      ]
+     },
+     {
+      "text": "Ramban: many Egyptians and members of Pharaoh’s house were pleading with Joseph to forgive Benjamin, so he could not stand firm before them all.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 45:1:1",
+        "quote": "היו שם מבית פרעה ומן המצרים אנשים רבים יחלו פניו למחול לבנימין"
+       }
+      ]
+     },
+     {
+      "text": "Radak: once Judah mentioned his father’s suffering again and again, Joseph’s compassion was stirred and he could not keep from weeping.",
+      "sources": [
+       {
+        "name": "Radak",
+        "ref": "Radak on Genesis 45:1:1",
+        "quote": "כיון שהזכיר כמה פעמים רעת אביו"
+       }
+      ]
+     },
+     {
+      "text": "Rashbam: until now Joseph had done everything by holding himself in his heart.",
+      "sources": [
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Genesis 45:1:1",
+        "quote": "עד עתה היה עושה כל מעשיו ע\"י שהיה מתאפק בלבו"
+       }
+      ]
+     }
+    ],
+    "why": "Whether his breaking point was shame for his brothers, pity for Jacob, or the crowd, changes how the scene of revelation is read."
+   },
+   {
+    "title": "Why does Joseph ask “Is my father still alive?”",
+    "pasuk": {
+     "text": "אני יוסף העוד אבי חי",
+     "ref": "Genesis 45:3",
+     "label": "Genesis 45:3"
+    },
+    "question": "Judah has just spoken at length about their father, and Joseph had already been told Jacob was alive. What is the meaning of the question “Is my father still alive?”",
+    "asked_by": [
+     {
+      "name": "Haamek Davar",
+      "ref": "Haamek Davar on Genesis 45:3:2",
+      "era": "acharon",
+      "quote": "אינו מובן שאלה זו וכי לא ידע שהוא חי"
+     },
+     {
+      "name": "Beit HaLevi",
+      "ref": "Beit HaLevi on Torah, Vayigash 5",
+      "era": "acharon",
+      "quote": "ומה מקום יש לשואלם עכשיו שנית"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Haamek Davar: Chazal understood it as an astonished remark, that Jacob had not died of worry for Joseph, which was itself a rebuke to the brothers.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Genesis 45:3:2",
+        "quote": "חז\"ל הבינו פשט הקרא שהוא כמתמיה אם באמת עוד אבי חי ולא מת מדאגתו עלי"
+       }
+      ]
+     },
+     {
+      "text": "Sforno: it cannot be that Jacob did not die of his worry for me.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 45:3:1",
+        "quote": "אי אפשר שלא מת מדאגתו עלי"
+       }
+      ]
+     },
+     {
+      "text": "Kli Yakar: Joseph thought they might have said so only to stir his pity; and the words “my father,” not “your father,” reminded them they had not spared Jacob’s pain.",
+      "sources": [
+       {
+        "name": "Kli Yakar",
+        "ref": "Kli Yakar on Genesis 45:3:1",
+        "quote": "אולי אמרו כן כדי שיכמרו רחמיו על הזקן"
+       },
+       {
+        "name": "Kli Yakar",
+        "ref": "Kli Yakar on Genesis 45:3:1",
+        "quote": "שאביו הוא ולא אביכם"
+       }
+      ]
+     },
+     {
+      "text": "Shadal: the end of Judah’s words shook Joseph’s imagination, as though his father were in danger.",
+      "sources": [
+       {
+        "name": "Shadal",
+        "ref": "Shadal on Genesis 45:3:1",
+        "quote": "חתימת דברי יהודה החרידה את דמיונו"
+       }
+      ]
+     }
+    ],
+    "why": "The question seems to repeat what Joseph knew, so its purpose shapes the whole revelation."
+   },
+   {
+    "title": "Why could the brothers not answer Joseph?",
+    "pasuk": {
+     "text": "ולא יכלו אחיו לענות אתו כי נבהלו מפניו",
+     "ref": "Genesis 45:3",
+     "label": "Genesis 45:3"
+    },
+    "question": "Joseph’s question could simply have been answered with “yes.” Why does the verse say the brothers were unable to answer him?",
+    "asked_by": [
+     {
+      "name": "Midrash Sekhel Tov",
+      "ref": "Midrash Sekhel Tov, Bereshit 45:3:2",
+      "era": "chazal",
+      "quote": "אפילו על שלום אביו למה"
+     },
+     {
+      "name": "Haamek Davar",
+      "ref": "Haamek Davar on Genesis 45:3:2",
+      "era": "acharon",
+      "quote": "מה הי' להם לענות לולי לא נבהלו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: they were stunned out of shame.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 45:3:1",
+        "quote": "נבהלו מפניו. מפני הבושה"
+       }
+      ]
+     },
+     {
+      "text": "Chizkuni: they feared and worried over what they had done to him.",
+      "sources": [
+       {
+        "name": "Chizkuni",
+        "ref": "Chizkuni, Genesis 45:3:1",
+        "quote": "יראו ודאגו על אשר עשו לו"
+       }
+      ]
+     },
+     {
+      "text": "Kli Yakar: Joseph said “I am Joseph” without “your brother,” so they trembled, fearing he had cut himself off from brotherhood and would take revenge.",
+      "sources": [
+       {
+        "name": "Kli Yakar",
+        "ref": "Kli Yakar on Genesis 45:3:2",
+        "quote": "לפי שאמר אני יוסף ולא הזכיר אחיכם"
+       }
+      ]
+     },
+     {
+      "text": "Bereshit Rabbah: if the brothers could not stand Joseph’s rebuke, all the more so no one can stand before the Holy One, blessed be He, in judgment.",
+      "sources": [
+       {
+        "name": "Bereshit Rabbah",
+        "ref": "Bereshit Rabbah 93:11",
+        "quote": "ומה יוסף הצדיק שהוא בשר ודם כשהוכיח את אחיו לא יכלו לעמוד בתוכחתו"
+       }
+      ]
+     }
+    ],
+    "why": "It turns a moment of silence into either guilt, fear or a lesson about the day of judgment."
+   },
+   {
+    "title": "Why does Joseph say “come close to me”, when they are already standing before him?",
+    "pasuk": {
+     "text": "גשו נא אלי ויגשו",
+     "ref": "Genesis 45:4",
+     "label": "Genesis 45:4"
+    },
+    "question": "The brothers are already in front of Joseph. What does “come close to me” add?",
+    "asked_by": [
+     {
+      "name": "Siftei Chakhamim",
+      "ref": "Siftei Chakhamim, Genesis 45:4:1",
+      "era": "acharon",
+      "quote": "ולמה היו צריכין ליגש כל כך קרוב לו"
+     },
+     {
+      "name": "Alshekh",
+      "ref": "Alshekh on Torah, Genesis 45:4:1-26",
+      "era": "acharon",
+      "quote": "כי לפי הפשט יקשה מה זו הגשה והמה לפניו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: he saw them shrinking back, so he called them in gentle, pleading words, and showed them he was circumcised.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 45:4:1",
+        "quote": "ראה אותם נסוגים לאחור אמר עכשיו אחי נכלמים קרא להם בלשון רכה ותחנונים"
+       }
+      ]
+     },
+     {
+      "text": "Sforno: so that those who heard the weeping would not hear about the sale.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 45:4:1",
+        "quote": "שלא ישמעו שומעי הבכי את מכירתו"
+       }
+      ]
+     },
+     {
+      "text": "Or HaChaim: he wanted to tell them of the sale only in a whisper, so he asked them to come close.",
+      "sources": [
+       {
+        "name": "Or HaChaim",
+        "ref": "Or HaChaim on Genesis 45:4:1",
+        "quote": "לא רצה לומר להם אלא בלחישה"
+       }
+      ]
+     },
+     {
+      "text": "Gur Aryeh: the verse is not speaking of brothers who had already retreated, but of the call to draw near so he could show them the circumcision.",
+      "sources": [
+       {
+        "name": "Gur Aryeh",
+        "ref": "Gur Aryeh on Bereishit 45:4:1",
+        "quote": "שכוונתו היה שיגשו אליו לגמרי כדי להראות להם המילה"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how Joseph chose to reveal himself without the Egyptians learning of the sale."
+   },
+   {
+    "title": "Why does Joseph say both “do not be distressed” and “do not be angry”?",
+    "pasuk": {
+     "text": "ועתה אל תעצבו ואל יחר בעיניכם",
+     "ref": "Genesis 45:5",
+     "label": "Genesis 45:5"
+    },
+    "question": "Why does Joseph repeat himself with two different words, and what does “now” (“ve’atah”) mean here?",
+    "asked_by": [
+     {
+      "name": "Malbim",
+      "ref": "Malbim on Genesis 45:5:1",
+      "era": "acharon",
+      "quote": "למה כפל אל תעצבו ואל יחר בעיניכם"
+     },
+     {
+      "name": "Or HaChaim",
+      "ref": "Or HaChaim on Genesis 45:5:1",
+      "era": "acharon",
+      "quote": "למה כפל לומר אל תעצבו ואל יחר"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Haamek Davar: distress is about how a person falls in his own eyes, anger is grief over a wrong done to another, and Joseph answers both with divine providence.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Genesis 45:5:1",
+        "quote": "עצבון הוא כמו שנופל בעיני עצמו וחרי הוא בצער על שהרע לו אחר"
+       }
+      ]
+     },
+     {
+      "text": "Malbim: “do not be distressed” answers those who regret the sale itself, and “do not be angry” answers those still angry that he rose to greatness.",
+      "sources": [
+       {
+        "name": "Malbim",
+        "ref": "Malbim on Genesis 45:5:1-2",
+        "quote": "לעומת הצד שמתעצבים ומתחרטים על המעשה אמר אל תעצבו"
+       }
+      ]
+     },
+     {
+      "text": "Or HaChaim: he knows they grieve over the sale, and now that what they sought is found they should put the grief aside.",
+      "sources": [
+       {
+        "name": "Or HaChaim",
+        "ref": "Or HaChaim on Genesis 45:5:2",
+        "quote": "יודע אני כי אתם נעצבים על המכר"
+       }
+      ]
+     }
+    ],
+    "why": "It shows what Joseph thought was going on in his brothers’ hearts."
+   },
+   {
+    "title": "Why did Joseph, for twenty-two years, never send word to his father?",
+    "pasuk": {
+     "text": "אני יוסף אחיכם אשר מכרתם אתי מצרימה",
+     "ref": "Genesis 45:4",
+     "label": "Genesis 45:4"
+    },
+    "question": "Joseph cared for his father’s honor, yet over twenty-two years he never sent word that he was alive. Why the silence?",
+    "asked_by": [
+     {
+      "name": "Alshekh",
+      "ref": "Alshekh on Torah, Genesis 45:4:1-26",
+      "era": "acharon",
+      "quote": "ולא אמר ביום מן הימים ההם אשלחה ואגידה לאבי"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Alshekh: perhaps Joseph’s case was like Isaac’s, for God knows the matter and will tell Jacob Himself, so Joseph too kept silent.",
+      "sources": [
+       {
+        "name": "Alshekh",
+        "ref": "Alshekh on Torah, Genesis 45:4:1-26",
+        "quote": "כי כמקרה יצחק אביו קרה ליוסף"
+       }
+      ]
+     }
+    ],
+    "why": "It asks how the same son who later provided for his father could leave him grieving for so long."
+   }
+  ],
+  "sources_consulted": [
+   "Gur Aryeh",
+   "Mizrachi",
+   "Rashi",
+   "Sforno",
+   "Bekhor Shor",
+   "Hadar Zekenim",
+   "Rashbam",
+   "Ramban",
+   "Midrash Tanchuma Buber",
+   "Siftei Chakhamim",
+   "Ibn Ezra",
+   "Radak",
+   "Haamek Davar",
+   "Beit HaLevi",
+   "Kli Yakar",
+   "Shadal",
+   "Midrash Sekhel Tov",
+   "Chizkuni",
+   "Bereshit Rabbah",
+   "Alshekh",
+   "Or HaChaim",
+   "Malbim"
+  ]
+ },
+ "hebrew": {
+  "summary": "יהודה מסיים את תחינתו ליוסף בכך שיעקב ימות מצער אם בנימין לא ישוב, ומבקש להישאר עבד תחת הנער. יוסף אינו יכול עוד להתאפק ומוציא את כולם מעליו. הוא בוכה בקול רם עד ששומעים המצרים ובית פרעה. הוא אומר לאחיו “אני יוסף” ושואל אם אביו עוד חי, והם אינם יכולים לענות מרוב בהלה. הוא קורא להם להתקרב ואומר שאלוהים שלח אותו לפניהם להחיותם ברעב, שכבר עברו ממנו שנתיים ועוד חמש שנים לפניו.",
+  "questions": [
+   {
+    "title": "מי הוא המת בפסוק “כי אין הנער ומת”?",
+    "pasuk": {
+     "text": "והיה כראותו כי אין הנער ומת",
+     "ref": "Genesis 44:31",
+     "label": "בראשית מד, לא"
+    },
+    "question": "יהודה אומר “והיה כראותו כי אין הנער ומת”. מי מת כאן, הנער או יעקב? ואם יעקב, מדוע ימות רק מעצם ראייתו שהנער איננו?",
+    "asked_by": [
+     {
+      "name": "גור אריה",
+      "ref": "Gur Aryeh on Bereishit 44:31:1",
+      "era": "acharon",
+      "quote": "לא ומת הנער שאם היה פירושו"
+     },
+     {
+      "name": "מזרחי",
+      "ref": "Mizrachi, Genesis 44:31:1",
+      "era": "acharon",
+      "quote": "לא הנער דאם כן יהי' פי' ומת ויחשוב שמת"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש״י מפרש שהמת הוא יעקב: “אביו מצרתו”.",
+      "sources": [
+       {
+        "name": "רש״י",
+        "ref": "Rashi on Genesis 44:31:1",
+        "quote": "כי אין הנער ומת. אביו מצרתו"
+       }
+      ]
+     },
+     {
+      "text": "הספורנו מסביר שיעקב ימות בראותו שהנער איננו, בלי לשאול מה היה לו, מפני שיהודה ערב לו, ולכן יחשוב שאבד.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 44:32:1",
+        "quote": "שימות בראותו כי אין הנער מבלתי שישאל מה היה לו"
+       }
+      ]
+     }
+    ],
+    "why": "זה קובע על מי מדבר יהודה בשיאה של תחינתו."
+   },
+   {
+    "title": "מדוע יהודה נכנס לדבר יותר מאחיו הגדולים?",
+    "pasuk": {
+     "text": "כי עבדך ערב את הנער מעם אבי",
+     "ref": "Genesis 44:32",
+     "label": "בראשית מד, לב"
+    },
+    "question": "מדוע יהודה הוא המדבר לפני יוסף במקום אחיו, שחלקם גדולים ממנו, ומדוע הוא מציע את עצמו לעבד?",
+    "asked_by": [
+     {
+      "name": "בכור שור",
+      "ref": "Bekhor Shor, Genesis 44:32:1",
+      "era": "rishon",
+      "quote": "אם תאמר למה אני מדבר לפני אחי שהם גדולים ממני"
+     },
+     {
+      "name": "הדר זקנים",
+      "ref": "Hadar Zekenim on Torah, Genesis 44:32:1",
+      "era": "rishon",
+      "quote": "וא\"ת למה אני מדבר יותר מאחי"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש״י: כולם מבחוץ, ויהודה נקשר בקשר חזק להיות מנודה בשני עולמות.",
+      "sources": [
+       {
+        "name": "רש״י",
+        "ref": "Rashi on Genesis 44:32:1",
+        "quote": "הם כלם מבחוץ ואני נתקשרתי בקשר חזק להיות מנודה"
+       }
+      ]
+     },
+     {
+      "text": "רשב״ם: זו הסיבה שיהודה מדבר יותר מכל אחיו.",
+      "sources": [
+       {
+        "name": "רשב״ם",
+        "ref": "Rashbam on Genesis 44:32:1",
+        "quote": "לכך אני מדבר יותר מכל אחי"
+       }
+      ]
+     },
+     {
+      "text": "רמב״ן: יעקב לא רצה לשלח את הנער עד שיהודה נעשה לו ערב ויעקב בטח בו, ולכן מבקש יהודה לשבת תחתיו.",
+      "sources": [
+       {
+        "name": "רמב״ן",
+        "ref": "Ramban on Genesis 44:32:1",
+        "quote": "עד שנעשיתי לו ערב עליו ובטח בי"
+       }
+      ]
+     },
+     {
+      "text": "מדרש תנחומא: יוסף שואל מדוע יהודה מרבה דברים כשאחים גדולים ממנו שותקים; ויהודה משיב שאיש מהם אינו חושש אלא הוא, שהוא הערב.",
+      "sources": [
+       {
+        "name": "מדרש תנחומא בובר",
+        "ref": "Midrash Tanchuma Buber, Vayigash 4:1",
+        "quote": "מכל אלו אין אחד מהם חושש בו אלא אני בעצמי שאני ערב"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה שתחינת יהודה נשענת על ערבותו שלו ולא על מעמדו."
+   },
+   {
+    "title": "מה לא היה יכול יוסף להתאפק?",
+    "pasuk": {
+     "text": "ולא יכל יוסף להתאפק לכל הנצבים עליו",
+     "ref": "Genesis 45:1",
+     "label": "בראשית מה, א"
+    },
+    "question": "הכתוב אומר שיוסף “לא יכל להתאפק לכל הנצבים עליו”, אך הוא הוציא את כולם. מה בדיוק לא יכול לסבול, ומדוע נאמר הדבר עוד לפני שהתוודע?",
+    "asked_by": [
+     {
+      "name": "גור אריה",
+      "ref": "Gur Aryeh on Bereishit 45:1:1",
+      "era": "acharon",
+      "quote": "ועוד תימה לי מה דחקיה לרש\"י לפרש"
+     },
+     {
+      "name": "שפתי חכמים",
+      "ref": "Siftei Chakhamim, Genesis 45:1:1",
+      "era": "acharon",
+      "quote": "דאל\"כ למה הוציאם"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש״י: לא היה יכול לסבול שהמצרים נצבים עליו ושומעים שאחיו מתביישים בהודעו להם.",
+      "sources": [
+       {
+        "name": "רש״י",
+        "ref": "Rashi on Genesis 45:1:1",
+        "quote": "לא היה יכול לסבול שיהיו מצרים נצבים עליו ושומעין שאחיו מתביישין"
+       }
+      ]
+     },
+     {
+      "text": "אבן עזרא: הכוונה עד שיצאו כל הנצבים עליו, ולכן הוצרך לקרוא להוציאם.",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Genesis 45:1:2",
+        "quote": "טעמו עד שיצאו כל הנצבים עליו והוצרך לקרוא להוציאם"
+       }
+      ]
+     },
+     {
+      "text": "רמב״ן: אנשים רבים מבית פרעה ומן המצרים התחננו לפניו שימחל לבנימין, ויוסף לא יכול להתחזק לכולם.",
+      "sources": [
+       {
+        "name": "רמב״ן",
+        "ref": "Ramban on Genesis 45:1:1",
+        "quote": "היו שם מבית פרעה ומן המצרים אנשים רבים יחלו פניו למחול לבנימין"
+       }
+      ]
+     },
+     {
+      "text": "רד״ק: מאחר שיהודה הזכיר כמה פעמים את רעת אביו, נכמרו רחמיו של יוסף ולא יכול להחזיק עצמו מלבכות.",
+      "sources": [
+       {
+        "name": "רד״ק",
+        "ref": "Radak on Genesis 45:1:1",
+        "quote": "כיון שהזכיר כמה פעמים רעת אביו"
+       }
+      ]
+     },
+     {
+      "text": "רשב״ם: עד עתה עשה יוסף את כל מעשיו מתוך שהיה מתאפק בלבו.",
+      "sources": [
+       {
+        "name": "רשב״ם",
+        "ref": "Rashbam on Genesis 45:1:1",
+        "quote": "עד עתה היה עושה כל מעשיו ע\"י שהיה מתאפק בלבו"
+       }
+      ]
+     }
+    ],
+    "why": "אם נקודת השבירה הייתה בושת האחים, רחמי יעקב או ההמון, משתנה קריאת מעמד ההתגלות."
+   },
+   {
+    "title": "מדוע יוסף שואל “העוד אבי חי”?",
+    "pasuk": {
+     "text": "אני יוסף העוד אבי חי",
+     "ref": "Genesis 45:3",
+     "label": "בראשית מה, ג"
+    },
+    "question": "יהודה זה עתה דיבר בהרחבה על אביהם, ויוסף כבר שמע שיעקב חי. מה פשר השאלה “העוד אבי חי”?",
+    "asked_by": [
+     {
+      "name": "העמק דבר",
+      "ref": "Haamek Davar on Genesis 45:3:2",
+      "era": "acharon",
+      "quote": "אינו מובן שאלה זו וכי לא ידע שהוא חי"
+     },
+     {
+      "name": "בית הלוי",
+      "ref": "Beit HaLevi on Torah, Vayigash 5",
+      "era": "acharon",
+      "quote": "ומה מקום יש לשואלם עכשיו שנית"
+     }
+    ],
+    "answers": [
+     {
+      "text": "העמק דבר: חז״ל הבינו שזו תמיהה אם באמת אביו חי ולא מת מדאגתו, ותמיהה זו הייתה תוכחה לאחים.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Genesis 45:3:2",
+        "quote": "חז\"ל הבינו פשט הקרא שהוא כמתמיה אם באמת עוד אבי חי ולא מת מדאגתו עלי"
+       }
+      ]
+     },
+     {
+      "text": "ספורנו: אי אפשר שלא מת מדאגתו עליו.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 45:3:1",
+        "quote": "אי אפשר שלא מת מדאגתו עלי"
+       }
+      ]
+     },
+     {
+      "text": "כלי יקר: יוסף חשש שאמרו כן כדי לעורר את רחמיו, והמילים “אבי” ולא “אביכם” הזכירו שלא חסו על צערו.",
+      "sources": [
+       {
+        "name": "כלי יקר",
+        "ref": "Kli Yakar on Genesis 45:3:1",
+        "quote": "אולי אמרו כן כדי שיכמרו רחמיו על הזקן"
+       },
+       {
+        "name": "כלי יקר",
+        "ref": "Kli Yakar on Genesis 45:3:1",
+        "quote": "שאביו הוא ולא אביכם"
+       }
+      ]
+     },
+     {
+      "text": "שד״ל: סיום דברי יהודה החריד את דמיונו של יוסף, כאילו אביו בסכנה.",
+      "sources": [
+       {
+        "name": "שד״ל",
+        "ref": "Shadal on Genesis 45:3:1",
+        "quote": "חתימת דברי יהודה החרידה את דמיונו"
+       }
+      ]
+     }
+    ],
+    "why": "נראה שהשאלה חוזרת על מה שיוסף ידע, ולכן תכליתה מעצבת את כל מעמד ההתגלות."
+   },
+   {
+    "title": "מדוע לא יכלו האחים לענות ליוסף?",
+    "pasuk": {
+     "text": "ולא יכלו אחיו לענות אתו כי נבהלו מפניו",
+     "ref": "Genesis 45:3",
+     "label": "בראשית מה, ג"
+    },
+    "question": "על שאלת יוסף אפשר היה פשוט להשיב “כן”. מדוע הכתוב אומר שהאחים לא יכלו לענות אותו?",
+    "asked_by": [
+     {
+      "name": "מדרש שכל טוב",
+      "ref": "Midrash Sekhel Tov, Bereshit 45:3:2",
+      "era": "chazal",
+      "quote": "אפילו על שלום אביו למה"
+     },
+     {
+      "name": "העמק דבר",
+      "ref": "Haamek Davar on Genesis 45:3:2",
+      "era": "acharon",
+      "quote": "מה הי' להם לענות לולי לא נבהלו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש״י: נבהלו מפני הבושה.",
+      "sources": [
+       {
+        "name": "רש״י",
+        "ref": "Rashi on Genesis 45:3:1",
+        "quote": "נבהלו מפניו. מפני הבושה"
+       }
+      ]
+     },
+     {
+      "text": "חזקוני: יראו ודאגו על אשר עשו לו.",
+      "sources": [
+       {
+        "name": "חזקוני",
+        "ref": "Chizkuni, Genesis 45:3:1",
+        "quote": "יראו ודאגו על אשר עשו לו"
+       }
+      ]
+     },
+     {
+      "text": "כלי יקר: יוסף אמר “אני יוסף” ולא הזכיר “אחיכם”, ולכן נבהלו ורעדה אחזתם, פן יהיה אויב ומתנקם.",
+      "sources": [
+       {
+        "name": "כלי יקר",
+        "ref": "Kli Yakar on Genesis 45:3:2",
+        "quote": "לפי שאמר אני יוסף ולא הזכיר אחיכם"
+       }
+      ]
+     },
+     {
+      "text": "בראשית רבה: אם יוסף, בשר ודם, הוכיח את אחיו ולא יכלו לעמוד בתוכחתו, על אחת כמה וכמה לפני הקדוש ברוך הוא בדין.",
+      "sources": [
+       {
+        "name": "בראשית רבה",
+        "ref": "Bereshit Rabbah 93:11",
+        "quote": "ומה יוסף הצדיק שהוא בשר ודם כשהוכיח את אחיו לא יכלו לעמוד בתוכחתו"
+       }
+      ]
+     }
+    ],
+    "why": "זה הופך רגע של שתיקה לאשמה, לפחד או ללקח על יום הדין."
+   },
+   {
+    "title": "מדוע אומר יוסף “גשו נא אלי” והם כבר עומדים לפניו?",
+    "pasuk": {
+     "text": "גשו נא אלי ויגשו",
+     "ref": "Genesis 45:4",
+     "label": "בראשית מה, ד"
+    },
+    "question": "האחים כבר עומדים לפני יוסף. מה מוסיפה הקריאה “גשו נא אלי”?",
+    "asked_by": [
+     {
+      "name": "שפתי חכמים",
+      "ref": "Siftei Chakhamim, Genesis 45:4:1",
+      "era": "acharon",
+      "quote": "ולמה היו צריכין ליגש כל כך קרוב לו"
+     },
+     {
+      "name": "אלשיך",
+      "ref": "Alshekh on Torah, Genesis 45:4:1-26",
+      "era": "acharon",
+      "quote": "כי לפי הפשט יקשה מה זו הגשה והמה לפניו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש״י: ראה אותם נסוגים לאחור, קרא להם בלשון רכה ותחנונים, והראה להם שהוא מהול.",
+      "sources": [
+       {
+        "name": "רש״י",
+        "ref": "Rashi on Genesis 45:4:1",
+        "quote": "ראה אותם נסוגים לאחור אמר עכשיו אחי נכלמים קרא להם בלשון רכה ותחנונים"
+       }
+      ]
+     },
+     {
+      "text": "ספורנו: כדי שאלה ששמעו את הבכי לא ישמעו את המכירה.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 45:4:1",
+        "quote": "שלא ישמעו שומעי הבכי את מכירתו"
+       }
+      ]
+     },
+     {
+      "text": "אור החיים: רצה לומר להם את עניין המכירה רק בלחישה, ולכן אמר “גשו”.",
+      "sources": [
+       {
+        "name": "אור החיים",
+        "ref": "Or HaChaim on Genesis 45:4:1",
+        "quote": "לא רצה לומר להם אלא בלחישה"
+       }
+      ]
+     },
+     {
+      "text": "גור אריה: כוונת הכתוב להגשה גמורה כדי להראות להם את המילה.",
+      "sources": [
+       {
+        "name": "גור אריה",
+        "ref": "Gur Aryeh on Bereishit 45:4:1",
+        "quote": "שכוונתו היה שיגשו אליו לגמרי כדי להראות להם המילה"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה איך בחר יוסף להתגלות מבלי שהמצרים ידעו על המכירה."
+   },
+   {
+    "title": "מדוע אומר יוסף גם “אל תעצבו” וגם “אל יחר בעיניכם”?",
+    "pasuk": {
+     "text": "ועתה אל תעצבו ואל יחר בעיניכם",
+     "ref": "Genesis 45:5",
+     "label": "בראשית מה, ה"
+    },
+    "question": "מדוע יוסף מכפיל בשתי לשונות, ומה פירוש “ועתה” כאן?",
+    "asked_by": [
+     {
+      "name": "מלבי״ם",
+      "ref": "Malbim on Genesis 45:5:1",
+      "era": "acharon",
+      "quote": "למה כפל אל תעצבו ואל יחר בעיניכם"
+     },
+     {
+      "name": "אור החיים",
+      "ref": "Or HaChaim on Genesis 45:5:1",
+      "era": "acharon",
+      "quote": "למה כפל לומר אל תעצבו ואל יחר"
+     }
+    ],
+    "answers": [
+     {
+      "text": "העמק דבר: עצבון הוא כשאדם נופל בעיני עצמו, וחרי הוא בצער על שהרע לאחר, ויוסף משיב על שניהם בהשגחה.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Genesis 45:5:1",
+        "quote": "עצבון הוא כמו שנופל בעיני עצמו וחרי הוא בצער על שהרע לו אחר"
+       }
+      ]
+     },
+     {
+      "text": "מלבי״ם: “אל תעצבו” נגד אלה המתחרטים על המעשה, “ואל יחר” נגד אלה שחרה להם שעלה לגדולה.",
+      "sources": [
+       {
+        "name": "מלבי״ם",
+        "ref": "Malbim on Genesis 45:5:1-2",
+        "quote": "לעומת הצד שמתעצבים ומתחרטים על המעשה אמר אל תעצבו"
+       }
+      ]
+     },
+     {
+      "text": "אור החיים: יודע יוסף שהם נעצבים על המכר, ועתה שנמצא מבוקשם יסירו את העצבון.",
+      "sources": [
+       {
+        "name": "אור החיים",
+        "ref": "Or HaChaim on Genesis 45:5:2",
+        "quote": "יודע אני כי אתם נעצבים על המכר"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה מה חשב יוסף שמתרחש בלב אחיו."
+   },
+   {
+    "title": "מדוע יוסף לא שלח במשך עשרים ושתיים שנה הודעה לאביו?",
+    "pasuk": {
+     "text": "אני יוסף אחיכם אשר מכרתם אתי מצרימה",
+     "ref": "Genesis 45:4",
+     "label": "בראשית מה, ד"
+    },
+    "question": "יוסף חש בכבוד אביו, ובכל זאת במשך עשרים ושתיים שנה לא שלח הודעה שהוא חי. מה פשר השתיקה?",
+    "asked_by": [
+     {
+      "name": "אלשיך",
+      "ref": "Alshekh on Torah, Genesis 45:4:1-26",
+      "era": "acharon",
+      "quote": "ולא אמר ביום מן הימים ההם אשלחה ואגידה לאבי"
+     }
+    ],
+    "answers": [
+     {
+      "text": "אלשיך: אולי מקרהו של יוסף כמקרה יצחק, שהקב״ה יודיע ליעקב בעצמו, ולכן שתק גם הוא.",
+      "sources": [
+       {
+        "name": "אלשיך",
+        "ref": "Alshekh on Torah, Genesis 45:4:1-26",
+        "quote": "כי כמקרה יצחק אביו קרה ליוסף"
+       }
+      ]
+     }
+    ],
+    "why": "זה שואל איך אותו בן שאחר כך פרנס את אביו השאיר אותו באבלו זמן כה רב."
+   }
+  ],
+  "sources_consulted": [
+   "גור אריה",
+   "מזרחי",
+   "רש״י",
+   "ספורנו",
+   "בכור שור",
+   "הדר זקנים",
+   "רשב״ם",
+   "רמב״ן",
+   "מדרש תנחומא בובר",
+   "שפתי חכמים",
+   "אבן עזרא",
+   "רד״ק",
+   "העמק דבר",
+   "בית הלוי",
+   "כלי יקר",
+   "שד״ל",
+   "מדרש שכל טוב",
+   "חזקוני",
+   "בראשית רבה",
+   "אלשיך",
+   "אור החיים",
+   "מלבי״ם"
+  ]
+ }
+}
