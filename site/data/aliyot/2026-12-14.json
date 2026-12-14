@@ -1,0 +1,885 @@
+{
+ "date": "2026-12-14",
+ "reading": {
+  "en": "Vayigash",
+  "he": "ויגש",
+  "ref": "Genesis 44:18-47:27",
+  "slugs": [
+   "vayigash"
+  ]
+ },
+ "aliyah": 3,
+ "aliyah_name": {
+  "en": "Shlishi",
+  "he": "שלישי"
+ },
+ "range": "Genesis 45:8-45:18",
+ "hebrew_date": {
+  "hebrew": "ד׳ בְּטֵבֵת תשפ״ז",
+  "english": "4 Tevet 5787"
+ },
+ "english": {
+  "summary": "Joseph tells his brothers it was God, not they, who sent him to Egypt, making him a father to Pharaoh, lord of his house and ruler of the land. He tells them to hurry to Jacob, invite him to live in Goshen near him, and promises to provide for the household through the five remaining years of famine. Joseph embraces Benjamin, kisses all his brothers and weeps, and only then do they speak with him. When Pharaoh hears that Joseph’s brothers have come, he is pleased, and tells Joseph to send them to Canaan for their father and households and promises them the best of the land of Egypt.",
+  "questions": [
+   {
+    "title": "What does it mean that Joseph is “a father to Pharaoh”?",
+    "pasuk": {
+     "text": "וישימני לאב לפרעה",
+     "ref": "Genesis 45:8",
+     "label": "Genesis 45:8"
+    },
+    "question": "Joseph says God made him “a father to Pharaoh.” Pharaoh is the king, so in what sense is Joseph a father to him? Rashi translates the word with two terms, “friend” and “patron”; why does he need both?",
+    "asked_by": [
+     {
+      "name": "Gur Aryeh",
+      "ref": "Gur Aryeh on Bereishit 45:8:1",
+      "era": "acharon",
+      "quote": "ומה שהוצרך לומר חבר ולא סגי בפירוש פטרון"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi explains “father” as “friend and patron.”",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 45:8:1",
+        "quote": "לאב. לחבר ולפטרון"
+       }
+      ]
+     },
+     {
+      "text": "Ibn Ezra takes “father” to mean “teacher,” as in “the father of all who handle the harp.”",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Genesis 45:8:2",
+        "quote": "טעמו למורה וכן אבי כל תופש"
+       }
+      ]
+     },
+     {
+      "text": "Gur Aryeh: “friend” is needed because Pharaoh, not Joseph, is the ruler; Joseph is a “patron” only because he is Pharaoh’s friend and Pharaoh does everything on his word.",
+      "sources": [
+       {
+        "name": "Gur Aryeh",
+        "ref": "Gur Aryeh on Bereishit 45:8:1",
+        "quote": "ומפני שהוא חבר לו עושה הכל על פיו"
+       }
+      ]
+     }
+    ],
+    "why": "It sets how Joseph sees his own position when he tells his brothers who he has become."
+   },
+   {
+    "title": "What does “lest you be impoverished — you, your household and all that is yours” mean?",
+    "pasuk": {
+     "text": "פן תורש אתה וביתך וכל אשר לך",
+     "ref": "Genesis 45:11",
+     "label": "Genesis 45:11"
+    },
+    "question": "Joseph tells Jacob to come “lest you be impoverished (tivarésh).” What does the word mean, and how can it be said of “all that is yours,” including animals and servants, when Joseph is feeding the whole land?",
+    "asked_by": [
+     {
+      "name": "Mizrachi",
+      "ref": "Mizrachi, Genesis 45:11:1",
+      "era": "acharon",
+      "quote": "אך קשה שהמסכנות והעוני אינה נופלת רק על יעקב ובניו"
+     },
+     {
+      "name": "Gur Aryeh",
+      "ref": "Gur Aryeh on Bereishit 45:11:1",
+      "era": "acharon",
+      "quote": "והקשה הרמב\"ן בשלמא לשון 'מוריש' יתפרש שפיר על האדם"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi reads tivarésh as “lest you become poor,” from the language of “making poor and making rich”; Mizrachi adds that Jacob would have been spending all his money on bread in the famine years.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 45:11:1",
+        "quote": "דלמא תתמסכן לשון מוריש ומעשיר"
+       },
+       {
+        "name": "Mizrachi",
+        "ref": "Mizrachi, Genesis 45:11:1",
+        "quote": "כי בלי ספק הי' מפזר כל ממונו בלחם בז' שני הרעב"
+       }
+      ]
+     },
+     {
+      "text": "Ibn Ezra reads it as “lest you be cut off,” like “to dispossess nations.”",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Genesis 45:11:1",
+        "quote": "פן תורש. כמו תכרת"
+       }
+      ]
+     },
+     {
+      "text": "Gur Aryeh answers the problem of “all that is yours”: the word fits servants, maidservants and animals, who go without the food they need.",
+      "sources": [
+       {
+        "name": "Gur Aryeh",
+        "ref": "Gur Aryeh on Bereishit 45:11:1",
+        "quote": "ויראה לי דשייך על עבדים ושפחות ובהמות"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how seriously Joseph presented the danger of staying in Canaan."
+   },
+   {
+    "title": "“Your eyes see… that it is my mouth speaking to you” — what is there to see?",
+    "pasuk": {
+     "text": "כי פי המדבר אליכם",
+     "ref": "Genesis 45:12",
+     "label": "Genesis 45:12"
+    },
+    "question": "Joseph says “your eyes see… that it is my mouth that speaks to you.” Speaking is heard, not seen, so what do their eyes see? And if the proof is that he speaks Hebrew, is that a proof, when many in Egypt could speak it?",
+    "asked_by": [
+     {
+      "name": "Gur Aryeh",
+      "ref": "Gur Aryeh on Bereishit 45:12:1",
+      "era": "acharon",
+      "quote": "דלא שייך ראיה בזה אלא שמיעה"
+     },
+     {
+      "name": "Ramban",
+      "ref": "Ramban on Genesis 45:12:1",
+      "era": "rishon",
+      "quote": "כי איננה ראיה שידבר אדם אחד במצרים בלשון הקודש"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: the proof is that he speaks to them in the holy tongue, with no interpreter.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 45:12:1",
+        "quote": "כי פי המדבר אליכם בלשון הקדש"
+       }
+      ]
+     },
+     {
+      "text": "Bekhor Shor: they can recognise him from his words, since they know he did not die but was sold.",
+      "sources": [
+       {
+        "name": "Bekhor Shor",
+        "ref": "Bekhor Shor, Genesis 45:12:1",
+        "quote": "ולידע שאני הוא מתוך דברי"
+       }
+      ]
+     },
+     {
+      "text": "Bereshit Rabbati: what they see is his honour, and it matches what his mouth tells them.",
+      "sources": [
+       {
+        "name": "Bereshit Rabbati",
+        "ref": "Bereshit Rabbati, Parashat Vayigash 28",
+        "quote": "אתם רואים את כבודי בעיניכם שכן הוא כמו שפי מדבר אליכם"
+       }
+      ]
+     },
+     {
+      "text": "Ramban, who doubts the proof from language, says Joseph may have said this only as a pretext and to appease them.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 45:12:1",
+        "quote": "ויתכן שאמר להם כך לאמתלא ולפיוס"
+       }
+      ]
+     }
+    ],
+    "why": "It decides what convinces the brothers that the man before them is really Joseph."
+   },
+   {
+    "title": "Why is Benjamin’s neck written in the plural?",
+    "pasuk": {
+     "text": "ויפל על צוארי בנימן אחיו ויבך",
+     "ref": "Genesis 45:14",
+     "label": "Genesis 45:14"
+    },
+    "question": "The verse says Joseph fell on “the necks (tzavarei) of Benjamin.” Did Benjamin have two necks? And why does Joseph’s weeping have to be about something other than the plain meeting of brothers?",
+    "asked_by": [
+     {
+      "name": "Bereshit Rabbah",
+      "ref": "Bereshit Rabbah 93:12",
+      "era": "chazal",
+      "quote": "וכי שני צוארים היו לו לבנימין"
+     },
+     {
+      "name": "Siftei Chakhamim",
+      "ref": "Siftei Chakhamim, Genesis 45:14:2",
+      "era": "acharon",
+      "quote": "וא\"ת דלמא כפשוטו בשלמא מה שפירש לעיל גבי יוסף"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Bereshit Rabbah and Rashi: Joseph saw by ruach hakodesh that two Temples would stand in Benjamin’s portion and be destroyed, and Benjamin wept for the Mishkan of Shiloh in Joseph’s portion.",
+      "sources": [
+       {
+        "name": "Bereshit Rabbah",
+        "ref": "Bereshit Rabbah 93:12",
+        "quote": "ששני בית המקדשות עתידין לבנות בחלקו של בנימין ועתידין לחרב"
+       },
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 45:14:1",
+        "quote": "על שני מקדשות שעתידין להיות בחלקו של בנימין וסופן לחרב"
+       }
+      ]
+     },
+     {
+      "text": "Gur Aryeh gives a plain reason for the plural: the neck joins the two sides of the body, so it can be called by a plural.",
+      "sources": [
+       {
+        "name": "Gur Aryeh",
+        "ref": "Gur Aryeh on Bereishit 45:14:1",
+        "quote": "מפני שהוא חבור שני הצדדין"
+       }
+      ]
+     }
+    ],
+    "why": "It turns a reunion of brothers into a glimpse of what their descendants will lose."
+   },
+   {
+    "title": "Why was Pharaoh pleased that Joseph’s brothers had come?",
+    "pasuk": {
+     "text": "וייטב בעיני פרעה ובעיני עבדיו",
+     "ref": "Genesis 45:16",
+     "label": "Genesis 45:16"
+    },
+    "question": "The report was only “Joseph’s brothers have come,” and “Pharaoh and his servants were pleased.” What in this news pleased them, and what does the word “saying” add?",
+    "asked_by": [
+     {
+      "name": "Bekhor Shor",
+      "ref": "Bekhor Shor, Genesis 45:16:1",
+      "era": "rishon",
+      "quote": "והיה קשה להם שאדם שאינו מהוגן מושל עליהם"
+     },
+     {
+      "name": "Alshekh",
+      "ref": "Alshekh on Torah, Genesis 45:16:1",
+      "era": "acharon",
+      "quote": "אומרו לאמר הוא משולל הבנה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Ramban: it had shamed them that a foreigner, a slave from the prison, ruled over them; brothers of standing showed Joseph deserved to stand before kings.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 45:16:2",
+        "quote": "כי היה הדבר להם לחרפה שימשול בהם איש נכרי עבד מבית האסורים יצא למלוך"
+       }
+      ]
+     },
+     {
+      "text": "Bekhor Shor: they had not known Joseph’s family and feared he came from a poor one; hearing he was from the line of Abraham and Isaac raised his honour.",
+      "sources": [
+       {
+        "name": "Bekhor Shor",
+        "ref": "Bekhor Shor, Genesis 45:16:1",
+        "quote": "אבל אחר ששמעו שבאו אחיו והוא מגדולים מאברהם שהוא נשיא אלהים"
+       }
+      ]
+     },
+     {
+      "text": "Sforno: Pharaoh thought Joseph would now look after the land as a native and not as a foreign guide.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 45:16:1",
+        "quote": "מכאן ואילך תהיה השגחת יוסף על הארץ לא כהשגחת גר מנהיג אבל בהשגחת אזרח"
+       }
+      ]
+     },
+     {
+      "text": "Alshekh: the voice said only that Joseph’s brothers had come; had they heard of the sale, they would not have been pleased.",
+      "sources": [
+       {
+        "name": "Alshekh",
+        "ref": "Alshekh on Torah, Genesis 45:16:1",
+        "quote": "ועל כן ויטב בעיני פרעה ובעיני עבדיו משא\"כ לו שמעו מהמכירה כי לא ייטב בעיניהם"
+       }
+      ]
+     },
+     {
+      "text": "Bereshit Rabbah reads the verse as the praise of the tribes: “Daughters saw her and called her happy.”",
+      "sources": [
+       {
+        "name": "Bereshit Rabbah",
+        "ref": "Bereshit Rabbah 94:1",
+        "quote": "אלו השבטים שנאמר והקל נשמע בית פרעה"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how Joseph’s standing in Egypt depended on his family."
+   },
+   {
+    "title": "What does “tin’u et be’irchem” mean?",
+    "pasuk": {
+     "text": "טענו את בעירכם ולכו באו ארצה כנען",
+     "ref": "Genesis 45:17",
+     "label": "Genesis 45:17"
+    },
+    "question": "Pharaoh says “taanu et be’irchem.” If it means loading the animals, why say it, when Joseph was sending wagons to carry much more? What else could it mean?",
+    "asked_by": [
+     {
+      "name": "Tur HaArokh",
+      "ref": "Tur HaArokh, Genesis 45:17:1",
+      "era": "rishon",
+      "quote": "וכי לא עגלות שלח שיוכלו לטעון הרבה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Radak, Ibn Ezra and Rashi read it as loading: Radak says “a matter of a burden,” Ibn Ezra compares “burdens,” and Rashi says what they load is grain.",
+      "sources": [
+       {
+        "name": "Radak",
+        "ref": "Radak on Genesis 45:17:1",
+        "quote": "טענו את בעירכם. ענין משא"
+       },
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Genesis 45:17:1",
+        "quote": "שימו משא ומטעני חרב"
+       },
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 45:17:1",
+        "quote": "טענו את בעירכם. תבואה"
+       }
+      ]
+     },
+     {
+      "text": "Radak’s father, as Radak cites him, reads it as goading; Haamek Davar also reads it as pricking the donkeys to speed them up.",
+      "sources": [
+       {
+        "name": "Radak",
+        "ref": "Radak on Genesis 45:17:1",
+        "quote": "ואדני אבי זקני זכרונו לברכה פירש ענין דקירה"
+       },
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Genesis 45:17:1",
+        "quote": "אלא מלשון דקירה כי דרך החמור לילך פסיעות מדודות"
+       }
+      ]
+     }
+    ],
+    "why": "It decides whether Pharaoh is telling them to carry grain or to hurry."
+   },
+   {
+    "title": "Why does Pharaoh himself give the invitation?",
+    "pasuk": {
+     "text": "וקחו את אביכם ואת בתיכם ובאו אלי",
+     "ref": "Genesis 45:18",
+     "label": "Genesis 45:18"
+    },
+    "question": "Joseph had already invited his father to come. Why does Pharaoh now speak, and why is his speech out of order, mentioning the father and households before the best of Egypt’s land?",
+    "asked_by": [
+     {
+      "name": "Haamek Davar",
+      "ref": "Haamek Davar on Genesis 45:18:1",
+      "era": "acharon",
+      "quote": "מאמר פרעה אינו מסודר לכאורה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Malbim: by Egyptian custom the viceroy could not admit foreigners as permanent settlers; that needed the king, though he could let them come temporarily.",
+      "sources": [
+       {
+        "name": "Malbim",
+        "ref": "Malbim on Genesis 45:17:3",
+        "quote": "המשנה לא היה כח בידו לקבל זרים אל הארץ שיהיה דינם כאזרחי הארץ לישב שם בקביעות"
+       }
+      ]
+     },
+     {
+      "text": "Or HaChaim: the wagons could be taken only with Pharaoh’s authority, which was the custom of Egypt.",
+      "sources": [
+       {
+        "name": "Or HaChaim",
+        "ref": "Or HaChaim on Genesis 45:17:1",
+        "quote": "אבל העגלות אינכם יכולין לעשות כי אם ברשות"
+       }
+      ]
+     },
+     {
+      "text": "Haamek Davar: Pharaoh wanted Israel to come under his authority and settle in Egypt, and the order of his speech reflects that aim.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Genesis 45:18:1",
+        "quote": "פרעה רצה שיבואו בני ישראל תחת רשותו וישתקעו במצרים"
+       }
+      ]
+     }
+    ],
+    "why": "It shows that the move to Egypt rested on Pharaoh’s own invitation and not only on Joseph’s."
+   }
+  ],
+  "sources_consulted": [
+   "Gur Aryeh",
+   "Rashi",
+   "Ibn Ezra",
+   "Mizrachi",
+   "Ramban",
+   "Bekhor Shor",
+   "Bereshit Rabbati",
+   "Bereshit Rabbah",
+   "Siftei Chakhamim",
+   "Alshekh",
+   "Sforno",
+   "Tur HaArokh",
+   "Radak",
+   "Haamek Davar",
+   "Malbim",
+   "Or HaChaim"
+  ]
+ },
+ "hebrew": {
+  "summary": "יוסף אומר לאחיו שאלהים, ולא הם, שלח אותו למצרים, ושם אותו לאב לפרעה ולאדון לכל ביתו ולמושל בכל הארץ. הוא מורה להם למהר אל יעקב ולהזמין אותו לשבת בארץ גשן קרוב אליו, ומבטיח לכלכל את כל ביתו בחמש שנות הרעב שנותרו. יוסף נופל על צוארי בנימין ובוכה, מנשק את כל אחיו ובוכה עליהם, ורק אחר כך דברו אחיו אתו. פרעה שומע שבאו אחי יוסף, וייטב בעיניו, ואומר ליוסף לשלוח אותם לכנען להביא את אביהם ואת בתיהם, ומבטיח להם את טוב ארץ מצרים.",
+  "questions": [
+   {
+    "title": "מה פירוש “לאב לפרעה”?",
+    "pasuk": {
+     "text": "וישימני לאב לפרעה",
+     "ref": "Genesis 45:8",
+     "label": "בראשית מה, ח"
+    },
+    "question": "יוסף אומר שאלהים שמו “לאב לפרעה”. פרעה הוא המלך, ובאיזה אופן יוסף הוא אב לו? רש\"י מתרגם בשתי מילים, “חבר” ו“פטרון”; למה הוא צריך את שתיהן?",
+    "asked_by": [
+     {
+      "name": "גור אריה",
+      "ref": "Gur Aryeh on Bereishit 45:8:1",
+      "era": "acharon",
+      "quote": "ומה שהוצרך לומר חבר ולא סגי בפירוש פטרון"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י מפרש “לאב” – “לחבר ולפטרון”.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 45:8:1",
+        "quote": "לאב. לחבר ולפטרון"
+       }
+      ]
+     },
+     {
+      "text": "אבן עזרא מבאר שטעם “אב” הוא “מורה”, וכמו “אבי כל תופש”.",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Genesis 45:8:2",
+        "quote": "טעמו למורה וכן אבי כל תופש"
+       }
+      ]
+     },
+     {
+      "text": "הגור אריה: צריך את “חבר” כי פרעה הוא המושל ולא יוסף; יוסף “פטרון” רק מפני שהוא חבר לפרעה, ופרעה עושה הכל על פיו.",
+      "sources": [
+       {
+        "name": "גור אריה",
+        "ref": "Gur Aryeh on Bereishit 45:8:1",
+        "quote": "ומפני שהוא חבר לו עושה הכל על פיו"
+       }
+      ]
+     }
+    ],
+    "why": "זה קובע איך יוסף רואה את מעמדו כשהוא אומר לאחיו מה נעשה ממנו."
+   },
+   {
+    "title": "מה פירוש “פן תורש אתה וביתך וכל אשר לך”?",
+    "pasuk": {
+     "text": "פן תורש אתה וביתך וכל אשר לך",
+     "ref": "Genesis 45:11",
+     "label": "בראשית מה, יא"
+    },
+    "question": "יוסף אומר ליעקב לבוא “פן תורש”. מה פירוש המילה, ואיך אפשר לומר אותה על “כל אשר לך”, גם בהמות ועבדים, כשיוסף מאכיל את כל הארץ?",
+    "asked_by": [
+     {
+      "name": "מזרחי",
+      "ref": "Mizrachi, Genesis 45:11:1",
+      "era": "acharon",
+      "quote": "אך קשה שהמסכנות והעוני אינה נופלת רק על יעקב ובניו"
+     },
+     {
+      "name": "גור אריה",
+      "ref": "Gur Aryeh on Bereishit 45:11:1",
+      "era": "acharon",
+      "quote": "והקשה הרמב\"ן בשלמא לשון 'מוריש' יתפרש שפיר על האדם"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י מפרש “פן תורש” – שמא תתמסכן, מלשון “מוריש ומעשיר”; והמזרחי מוסיף שיעקב היה מפזר כל ממונו בלחם בשני הרעב.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 45:11:1",
+        "quote": "דלמא תתמסכן לשון מוריש ומעשיר"
+       },
+       {
+        "name": "מזרחי",
+        "ref": "Mizrachi, Genesis 45:11:1",
+        "quote": "כי בלי ספק הי' מפזר כל ממונו בלחם בז' שני הרעב"
+       }
+      ]
+     },
+     {
+      "text": "אבן עזרא מפרש “פן תורש” – כמו “תכרת”.",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Genesis 45:11:1",
+        "quote": "פן תורש. כמו תכרת"
+       }
+      ]
+     },
+     {
+      "text": "הגור אריה מיישב את “כל אשר לך”: הלשון שייכת על עבדים ושפחות ובהמות שאין להם מזונות כפי הצורך.",
+      "sources": [
+       {
+        "name": "גור אריה",
+        "ref": "Gur Aryeh on Bereishit 45:11:1",
+        "quote": "ויראה לי דשייך על עבדים ושפחות ובהמות"
+       }
+      ]
+     }
+    ],
+    "why": "רואים כאן באיזו חומרה הציג יוסף את הסכנה בישיבה בכנען."
+   },
+   {
+    "title": "“והנה עיניכם רואות… כי פי המדבר אליכם” – מה רואים כאן?",
+    "pasuk": {
+     "text": "כי פי המדבר אליכם",
+     "ref": "Genesis 45:12",
+     "label": "בראשית מה, יב"
+    },
+    "question": "יוסף אומר “עיניכם רואות… כי פי המדבר אליכם”. דיבור שומעים ולא רואים, אז מה רואות עיניהם? ואם ההוכחה היא שהוא מדבר בלשון הקודש, האם זו הוכחה, והרי רבים במצרים יכלו לדבר בה?",
+    "asked_by": [
+     {
+      "name": "גור אריה",
+      "ref": "Gur Aryeh on Bereishit 45:12:1",
+      "era": "acharon",
+      "quote": "דלא שייך ראיה בזה אלא שמיעה"
+     },
+     {
+      "name": "רמב\"ן",
+      "ref": "Ramban on Genesis 45:12:1",
+      "era": "rishon",
+      "quote": "כי איננה ראיה שידבר אדם אחד במצרים בלשון הקודש"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: ההוכחה היא שהוא מדבר אליהם בלשון הקודש ללא מליץ.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 45:12:1",
+        "quote": "כי פי המדבר אליכם בלשון הקדש"
+       }
+      ]
+     },
+     {
+      "text": "בכור שור: הם יכולים להכיר אותו מתוך דבריו, כי הם יודעים שלא מת אלא נמכר.",
+      "sources": [
+       {
+        "name": "בכור שור",
+        "ref": "Bekhor Shor, Genesis 45:12:1",
+        "quote": "ולידע שאני הוא מתוך דברי"
+       }
+      ]
+     },
+     {
+      "text": "בראשית רבתי: מה שרואות עיניהם הוא כבודו, וזה מתאים למה שפיו מדבר אליהם.",
+      "sources": [
+       {
+        "name": "בראשית רבתי",
+        "ref": "Bereshit Rabbati, Parashat Vayigash 28",
+        "quote": "אתם רואים את כבודי בעיניכם שכן הוא כמו שפי מדבר אליכם"
+       }
+      ]
+     },
+     {
+      "text": "הרמב\"ן, שמפקפק בהוכחה מן הלשון, אומר שיתכן שיוסף אמר כך לאמתלא ולפיוס.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 45:12:1",
+        "quote": "ויתכן שאמר להם כך לאמתלא ולפיוס"
+       }
+      ]
+     }
+    ],
+    "why": "זה קובע מה משכנע את האחים שהאיש שלפניהם הוא באמת יוסף."
+   },
+   {
+    "title": "למה “צוארי בנימן” בלשון רבים?",
+    "pasuk": {
+     "text": "ויפל על צוארי בנימן אחיו ויבך",
+     "ref": "Genesis 45:14",
+     "label": "בראשית מה, יד"
+    },
+    "question": "הפסוק אומר שיוסף נפל על “צוארי בנימן”. וכי שני צוארים היו לבנימין? ולמה בכיית יוסף צריכה להיות על דבר אחר ולא על פגישת אחים פשוטה?",
+    "asked_by": [
+     {
+      "name": "בראשית רבה",
+      "ref": "Bereshit Rabbah 93:12",
+      "era": "chazal",
+      "quote": "וכי שני צוארים היו לו לבנימין"
+     },
+     {
+      "name": "שפתי חכמים",
+      "ref": "Siftei Chakhamim, Genesis 45:14:2",
+      "era": "acharon",
+      "quote": "וא\"ת דלמא כפשוטו בשלמא מה שפירש לעיל גבי יוסף"
+     }
+    ],
+    "answers": [
+     {
+      "text": "בראשית רבה ורש\"י: יוסף ראה ברוח הקודש ששני בתי מקדשות עתידים להיות בחלקו של בנימין ועתידים לחרב, ובנימין בכה על משכן שילה שבחלקו של יוסף.",
+      "sources": [
+       {
+        "name": "בראשית רבה",
+        "ref": "Bereshit Rabbah 93:12",
+        "quote": "ששני בית המקדשות עתידין לבנות בחלקו של בנימין ועתידין לחרב"
+       },
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 45:14:1",
+        "quote": "על שני מקדשות שעתידין להיות בחלקו של בנימין וסופן לחרב"
+       }
+      ]
+     },
+     {
+      "text": "הגור אריה נותן טעם פשוט ללשון הרבים: הצואר מחבר את שני צדדי הגוף, ולכן קוראים לו בלשון רבים.",
+      "sources": [
+       {
+        "name": "גור אריה",
+        "ref": "Gur Aryeh on Bereishit 45:14:1",
+        "quote": "מפני שהוא חבור שני הצדדין"
+       }
+      ]
+     }
+    ],
+    "why": "הדרשה הופכת מפגש אחים להצצה אל מה שיאבדו צאצאיהם."
+   },
+   {
+    "title": "למה נתרצה פרעה לבוא אחי יוסף?",
+    "pasuk": {
+     "text": "וייטב בעיני פרעה ובעיני עבדיו",
+     "ref": "Genesis 45:16",
+     "label": "בראשית מה, טז"
+    },
+    "question": "השמועה הייתה רק “באו אחי יוסף”, ו“וייטב בעיני פרעה ובעיני עבדיו”. מה בבשורה הזאת ריצה אותם, ומה מוסיפה המילה “לאמר”?",
+    "asked_by": [
+     {
+      "name": "בכור שור",
+      "ref": "Bekhor Shor, Genesis 45:16:1",
+      "era": "rishon",
+      "quote": "והיה קשה להם שאדם שאינו מהוגן מושל עליהם"
+     },
+     {
+      "name": "אלשיך",
+      "ref": "Alshekh on Torah, Genesis 45:16:1",
+      "era": "acharon",
+      "quote": "אומרו לאמר הוא משולל הבנה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הרמב\"ן: היה זה להם לחרפה שימשול בהם איש נכרי, עבד מבית האסורים; ובבוא אחים נכבדים נודע שיוסף הגון להתייצב לפני מלכים.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 45:16:2",
+        "quote": "כי היה הדבר להם לחרפה שימשול בהם איש נכרי עבד מבית האסורים יצא למלוך"
+       }
+      ]
+     },
+     {
+      "text": "בכור שור: הם לא ידעו את משפחת יוסף וחששו שהיא גרועה; ובשמעם שהוא מגדולים מאברהם ומיצחק נתווסף כבודו.",
+      "sources": [
+       {
+        "name": "בכור שור",
+        "ref": "Bekhor Shor, Genesis 45:16:1",
+        "quote": "אבל אחר ששמעו שבאו אחיו והוא מגדולים מאברהם שהוא נשיא אלהים"
+       }
+      ]
+     },
+     {
+      "text": "ספורנו: פרעה חשב שמעתה יוסף ישגיח על הארץ בהשגחת אזרח ולא בהשגחת גר מנהיג.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 45:16:1",
+        "quote": "מכאן ואילך תהיה השגחת יוסף על הארץ לא כהשגחת גר מנהיג אבל בהשגחת אזרח"
+       }
+      ]
+     },
+     {
+      "text": "האלשיך: הקול אמר רק שבאו אחי יוסף; אילו שמעו מן המכירה לא היה ייטב בעיניהם.",
+      "sources": [
+       {
+        "name": "אלשיך",
+        "ref": "Alshekh on Torah, Genesis 45:16:1",
+        "quote": "ועל כן ויטב בעיני פרעה ובעיני עבדיו משא\"כ לו שמעו מהמכירה כי לא ייטב בעיניהם"
+       }
+      ]
+     },
+     {
+      "text": "בראשית רבה דורשת את הפסוק על שבחי השבטים: “ראוה בנות ויאשרוה”.",
+      "sources": [
+       {
+        "name": "בראשית רבה",
+        "ref": "Bereshit Rabbah 94:1",
+        "quote": "אלו השבטים שנאמר והקל נשמע בית פרעה"
+       }
+      ]
+     }
+    ],
+    "why": "רואים כאן שמעמד יוסף במצרים תלוי במשפחתו."
+   },
+   {
+    "title": "מה פירוש “טענו את בעירכם”?",
+    "pasuk": {
+     "text": "טענו את בעירכם ולכו באו ארצה כנען",
+     "ref": "Genesis 45:17",
+     "label": "בראשית מה, יז"
+    },
+    "question": "פרעה אומר “טענו את בעירכם”. אם הפירוש הוא להעמיס על הבהמות, למה צריך לומר זאת, והרי יוסף שלח עגלות שיכלו לשאת הרבה יותר? מה עוד יכול להיות פירושו?",
+    "asked_by": [
+     {
+      "name": "טור הארוך",
+      "ref": "Tur HaArokh, Genesis 45:17:1",
+      "era": "rishon",
+      "quote": "וכי לא עגלות שלח שיוכלו לטעון הרבה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רד\"ק, אבן עזרא ורש\"י מפרשים לשון טעינה: הרד\"ק – “ענין משא”, אבן עזרא – “משא”, ורש\"י – תבואה.",
+      "sources": [
+       {
+        "name": "רד\"ק",
+        "ref": "Radak on Genesis 45:17:1",
+        "quote": "טענו את בעירכם. ענין משא"
+       },
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Genesis 45:17:1",
+        "quote": "שימו משא ומטעני חרב"
+       },
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 45:17:1",
+        "quote": "טענו את בעירכם. תבואה"
+       }
+      ]
+     },
+     {
+      "text": "אביו של הרד\"ק, כפי שהרד\"ק מביא, מפרש לשון דקירה; וגם בעל העמק דבר מפרש שדוקרים את החמורים כדי למהר את הילוכם.",
+      "sources": [
+       {
+        "name": "רד\"ק",
+        "ref": "Radak on Genesis 45:17:1",
+        "quote": "ואדני אבי זקני זכרונו לברכה פירש ענין דקירה"
+       },
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Genesis 45:17:1",
+        "quote": "אלא מלשון דקירה כי דרך החמור לילך פסיעות מדודות"
+       }
+      ]
+     }
+    ],
+    "why": "זה קובע אם פרעה מורה להם לשאת תבואה או למהר."
+   },
+   {
+    "title": "למה פרעה בעצמו מזמין את אבי יוסף?",
+    "pasuk": {
+     "text": "וקחו את אביכם ואת בתיכם ובאו אלי",
+     "ref": "Genesis 45:18",
+     "label": "בראשית מה, יח"
+    },
+    "question": "יוסף כבר הזמין את אביו לבוא. למה מדבר פרעה עכשיו, ולמה דבריו אינם מסודרים, ומזכיר את האב והבתים לפני טוב ארץ מצרים?",
+    "asked_by": [
+     {
+      "name": "העמק דבר",
+      "ref": "Haamek Davar on Genesis 45:18:1",
+      "era": "acharon",
+      "quote": "מאמר פרעה אינו מסודר לכאורה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "המלבי\"ם: כפי נימוסי מצרים לא היה כח ביד המשנה לקבל זרים אל הארץ לישב בקביעות, וזה היה צריך רשות מן המלך, אך היה בכוחו לקבל אורחים לפי שעה.",
+      "sources": [
+       {
+        "name": "מלבי\"ם",
+        "ref": "Malbim on Genesis 45:17:3",
+        "quote": "המשנה לא היה כח בידו לקבל זרים אל הארץ שיהיה דינם כאזרחי הארץ לישב שם בקביעות"
+       }
+      ]
+     },
+     {
+      "text": "אור החיים: את העגלות אי אפשר לעשות כי אם ברשות פרעה, וזה היה מנימוסי מצרים.",
+      "sources": [
+       {
+        "name": "אור החיים",
+        "ref": "Or HaChaim on Genesis 45:17:1",
+        "quote": "אבל העגלות אינכם יכולין לעשות כי אם ברשות"
+       }
+      ]
+     },
+     {
+      "text": "העמק דבר: פרעה רצה שבני ישראל יבואו תחת רשותו וישתקעו במצרים, וסדר דבריו משקף את זה.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Genesis 45:18:1",
+        "quote": "פרעה רצה שיבואו בני ישראל תחת רשותו וישתקעו במצרים"
+       }
+      ]
+     }
+    ],
+    "why": "רואים שהירידה למצרים נשענה על הזמנת פרעה עצמו ולא רק על יוסף."
+   }
+  ],
+  "sources_consulted": [
+   "גור אריה",
+   "רש\"י",
+   "אבן עזרא",
+   "מזרחי",
+   "רמב\"ן",
+   "בכור שור",
+   "בראשית רבתי",
+   "בראשית רבה",
+   "שפתי חכמים",
+   "אלשיך",
+   "ספורנו",
+   "טור הארוך",
+   "רד\"ק",
+   "העמק דבר",
+   "מלבי\"ם",
+   "אור החיים"
+  ]
+ }
+}
