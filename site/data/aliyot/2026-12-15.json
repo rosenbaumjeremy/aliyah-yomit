@@ -1,0 +1,967 @@
+{
+ "date": "2026-12-15",
+ "reading": {
+  "en": "Vayigash",
+  "he": "ויגש",
+  "ref": "Genesis 44:18-47:27",
+  "slugs": [
+   "vayigash"
+  ]
+ },
+ "aliyah": 4,
+ "aliyah_name": {
+  "en": "Revi'i",
+  "he": "רביעי"
+ },
+ "range": "Genesis 45:19-45:27",
+ "hebrew_date": {
+  "hebrew": "ה׳ בְּטֵבֵת תשפ״ז",
+  "english": "5 Tevet 5787"
+ },
+ "english": {
+  "summary": "Pharaoh tells Joseph to send his brothers back for their father, with wagons for the children and wives, and says not to worry about their belongings. Joseph gives them wagons and provisions and clothing, and Benjamin receives three hundred silver and five changes of clothes. He sends his father ten donkeys and ten she-donkeys laden with the best of Egypt, and tells his brothers not to be quarrelsome on the way. They reach Jacob in Canaan and tell him Joseph is alive and ruler of Egypt; his heart goes numb because he does not believe them. When they recount Joseph’s words and he sees the wagons, the spirit of Jacob revives.",
+  "questions": [
+   {
+    "title": "Whose command is “do this”, if Pharaoh is the one speaking?",
+    "pasuk": {
+     "text": "ואתה צויתה זאת עשו",
+     "ref": "Genesis 45:19",
+     "label": "Genesis 45:19"
+    },
+    "question": "Pharaoh tells Joseph, “you are commanded: do this”. But “do this” is plainly said to the brothers, and Joseph is the one being commanded. What is Pharaoh saying, and why must Joseph tell them to take wagons?",
+    "asked_by": [
+     {
+      "name": "Mizrachi",
+      "ref": "Mizrachi, Genesis 45:19:1",
+      "era": "acharon",
+      "quote": "מפני שאין מאמר זאת עשו נופל ליוסף שהוא המצווה רק לאחי יוסף"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi explains that Joseph is to tell his brothers that this is with Pharaoh’s permission.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 45:19:2",
+        "quote": "כך אמור להם שברשותי הוא"
+       }
+      ]
+     },
+     {
+      "text": "Rashbam: no one could take a wagon out of the kingdom except by Pharaoh’s word.",
+      "sources": [
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Genesis 45:19:1",
+        "quote": "לא היה אדם יכול להוציא מן המלכות עגלה"
+       }
+      ]
+     },
+     {
+      "text": "Ramban: Joseph, who would not touch the king’s wealth, would not have sent anything unless commanded, so Pharaoh commands him.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 45:19:1",
+        "quote": "כי איננו שולח יד בהון המלך"
+       }
+      ]
+     }
+    ],
+    "why": "It shows that the wagons were Pharaoh’s own gift, not Joseph’s."
+   },
+   {
+    "title": "Why does Joseph favor Benjamin again, after favoritism sold him?",
+    "pasuk": {
+     "text": "ולבנימן נתן שלש מאות כסף",
+     "ref": "Genesis 45:22",
+     "label": "Genesis 45:22"
+    },
+    "question": "Joseph gave each brother a change of clothes but Benjamin three hundred silver and five changes. Why give money to a man who is not poor, and why repeat the very favoritism that led to Joseph’s sale?",
+    "asked_by": [
+     {
+      "name": "Chatam Sofer",
+      "ref": "Chatam Sofer on Torah, Vayigash 28",
+      "era": "acharon",
+      "quote": "אין דרך ליתן ממון לעשיר כי איננו צריך לו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rabbeinu Bahya: three hundred is ten times the thirty shekels of a slave’s price, a fine matching the brothers’ liability for the sale.",
+      "sources": [
+       {
+        "name": "Rabbeinu Bahya",
+        "ref": "Rabbeinu Bahya, Bereshit 45:22:1",
+        "quote": "כי עשרה פעמים שלשים שקלים שהם דמי עבד הם שלש מאות"
+       }
+      ]
+     },
+     {
+      "text": "Chatam Sofer himself: one who sells a slave to a non-Jew may be fined up to a hundred times, so the gift was a fine.",
+      "sources": [
+       {
+        "name": "Chatam Sofer",
+        "ref": "Chatam Sofer on Torah, Vayigash 28",
+        "quote": "ראוי לקונסן עד מאה בדמים"
+       }
+      ]
+     },
+     {
+      "text": "Bekhor Shor: the five changes match the five portions Benjamin’s share exceeded the others’ at the meal.",
+      "sources": [
+       {
+        "name": "Bekhor Shor",
+        "ref": "Bekhor Shor, Genesis 45:22:1",
+        "quote": "כמו ותרב משאת בנימין ממשאות כולם חמש ידות"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Sekhel Tov: in the name of R. Tuviah, Joseph foresaw by ruach hakodesh that Mordechai would descend from Benjamin.",
+      "sources": [
+       {
+        "name": "Midrash Sekhel Tov",
+        "ref": "Midrash Sekhel Tov, Bereshit 45:22:3",
+        "quote": "לפי שצפה ברוח הקודש שעתיד לצאת מבנימין מרדכי"
+       }
+      ]
+     }
+    ],
+    "why": "It asks whether Joseph truly repaired the brothers’ relationship or tested it again."
+   },
+   {
+    "title": "What does “kezot” mean in “he sent his father kezot”?",
+    "pasuk": {
+     "text": "ולאביו שלח כזאת",
+     "ref": "Genesis 45:23",
+     "label": "Genesis 45:23"
+    },
+    "question": "“And to his father he sent ‘kezot’: ten donkeys…”. What is the word “kezot” comparing to, and why is it there?",
+    "asked_by": [
+     {
+      "name": "Ramban",
+      "ref": "Ramban on Genesis 45:23:1",
+      "era": "rishon",
+      "quote": "ואיננו נכון שירמוז על החשבון"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: “kezot” means “according to this count”, and the count is the ten donkeys and what follows.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 45:23:1",
+        "quote": "ומהו החשבון עשרה חמרים"
+       }
+      ]
+     },
+     {
+      "text": "Ramban: Joseph sent him provisions for the journey just as he gave his brothers provisions for their way.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 45:23:1",
+        "quote": "כאשר נתן להם צידה לדרך בלכתם כן שלח לאביו"
+       }
+      ]
+     },
+     {
+      "text": "Rashbam: “kezot” simply means “likewise”.",
+      "sources": [
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Genesis 45:23:1",
+        "quote": "כזאת כמו כן"
+       }
+      ]
+     },
+     {
+      "text": "Sforno: like Benjamin’s gift, with ten donkeys and ten she-donkeys added.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 45:23:1",
+        "quote": "כמו מתנת בנימין"
+       }
+      ]
+     },
+     {
+      "text": "Ibn Ezra: the clothes were from the finest that were in Egypt.",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Genesis 45:23:1",
+        "quote": "מחליפות שמלות מהטובות שהיו במצרים"
+       }
+      ]
+     }
+    ],
+    "why": "The answer decides whether the verse hides a numeric hint or just describes the gift."
+   },
+   {
+    "title": "What are the brothers told not to do in “al tirgezu baderekh”?",
+    "pasuk": {
+     "text": "אל תרגזו בדרך",
+     "ref": "Genesis 45:24",
+     "label": "Genesis 45:24"
+    },
+    "question": "Joseph sends them off with “al tirgezu baderekh”. If he feared a quarrel, why use the word “rogez” rather than “al tarivu”, and why “on the way” only?",
+    "asked_by": [
+     {
+      "name": "Gur Aryeh",
+      "ref": "Gur Aryeh on Bereishit 45:24:1",
+      "era": "acharon",
+      "quote": "למה לו ליוסף לומר לשון"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi, peshat: they were ashamed, and Joseph worried they would quarrel about the sale.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 45:24:1",
+        "quote": "שמא יריבו בדרך על דבר מכירתו"
+       }
+      ]
+     },
+     {
+      "text": "Ibn Ezra: that no one grow angry at his brother over the sale.",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Genesis 45:24:1",
+        "quote": "שיכעום איש על אחיו בעבור מכירתו"
+       }
+      ]
+     },
+     {
+      "text": "Ramban: “rogez” is fear; with great wealth they might fear bandits on the road.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 45:24:1",
+        "quote": "יפחדו אולי בדרך בלכתם יבואו עליהם לסטים"
+       }
+      ]
+     },
+     {
+      "text": "Bereshit Rabbah: do not take long strides, and do not stop from words of Torah.",
+      "sources": [
+       {
+        "name": "Bereshit Rabbah",
+        "ref": "Bereshit Rabbah 94:2",
+        "quote": "אל תפסעו פסיעה גסה ואל תעמידו עצמכם מדברי תורה"
+       }
+      ]
+     },
+     {
+      "text": "Gur Aryeh: the point is danger, since angry quarreling on the road brings danger to the journey.",
+      "sources": [
+       {
+        "name": "Gur Aryeh",
+        "ref": "Gur Aryeh on Bereishit 45:24:1",
+        "quote": "כי הרגזנות בדרך מביא לידי סכנת הדרך"
+       }
+      ]
+     }
+    ],
+    "why": "The wording of one phrase leads Chazal, Rashi and Ramban to three different concerns."
+   },
+   {
+    "title": "What does “vayafag libo” mean?",
+    "pasuk": {
+     "text": "ויפג לבו כי לא האמין להם",
+     "ref": "Genesis 45:26",
+     "label": "Genesis 45:26"
+    },
+    "question": "“His heart went numb, for he did not believe them.” Does “vayafag” mean his heart turned away from believing, or that it stopped?",
+    "asked_by": [
+     {
+      "name": "Ramban",
+      "ref": "Ramban on Genesis 45:26:1",
+      "era": "rishon",
+      "quote": "ואיננו נכון כי לשון פוגה שביתה וביטול"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: his heart changed and went from believing.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 45:26:2",
+        "quote": "נחלף לבו והלך מלהאמין"
+       }
+      ]
+     },
+     {
+      "text": "Ramban: his heart was cancelled and his breathing stopped, like an old man fainting from sudden joy.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 45:26:1",
+        "quote": "שנתבטל לבו ופסקה נשימתו"
+       }
+      ]
+     },
+     {
+      "text": "Sforno: he fainted and his heartbeat fell short.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 45:26:1",
+        "quote": "נתעלף וחסרה קצת דפיקת לבו"
+       }
+      ]
+     },
+     {
+      "text": "Ibn Ezra: his heart stood still and was silent.",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Genesis 45:26:1",
+        "quote": "שעמד לבו ודמם"
+       }
+      ]
+     },
+     {
+      "text": "Chizkuni: “his heart rested”, he was not stirred by what they said.",
+      "sources": [
+       {
+        "name": "Chizkuni",
+        "ref": "Chizkuni, Genesis 45:26:1",
+        "quote": "וינח לבו כי לא נבהל עוד ולא נתעורר במה שאמרו לו"
+       }
+      ]
+     }
+    ],
+    "why": "It decides whether Jacob’s reaction was disbelief, a faint, or calm."
+   },
+   {
+    "title": "Why “they told him, saying”: how did they tell an old father this news?",
+    "pasuk": {
+     "text": "ויגדו לו לאמר",
+     "ref": "Genesis 45:26",
+     "label": "Genesis 45:26"
+    },
+    "question": "The verse says “vayagidu lo lemor”, “they told him, saying”. Why use “vayagidu”, a word of hardship, for good news, and why add “lemor”?",
+    "asked_by": [
+     {
+      "name": "Or HaChaim",
+      "ref": "Or HaChaim on Genesis 45:26:1",
+      "era": "acharon",
+      "quote": "טעם אמרו ויגידו שהלשון יגיד על הקושי"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Or HaChaim: it was hard for them, since their wrongdoing would be revealed, and the news brought the descent to Egypt.",
+      "sources": [
+       {
+        "name": "Or HaChaim",
+        "ref": "Or HaChaim on Genesis 45:26:1",
+        "quote": "כי סוף סוף תגלה רעתם אצלו אשר עשו"
+       }
+      ]
+     },
+     {
+      "text": "Or HaChaim: “lemor” means they were wise, announcing first that they had news so he would not be endangered.",
+      "sources": [
+       {
+        "name": "Or HaChaim",
+        "ref": "Or HaChaim on Genesis 45:26:2",
+        "quote": "נתחכמו לבשרו בדרך שלא יסתכן יעקב"
+       }
+      ]
+     },
+     {
+      "text": "Haamek Davar: even before telling him Joseph lived, they showed him signs pointing to it, acting as wise-hearted men.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Genesis 45:25:2",
+        "quote": "עוד קודם שהודיעוהו כי עוד יוסף חי הראו לו ענינים מורים"
+       }
+      ]
+     },
+     {
+      "text": "Ramban: they shouted Joseph’s words in his ears and brought the wagons before him.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 45:26:1",
+        "quote": "היו צועקים באזניו דברי יוסף ומביאים לפניו העגלות"
+       }
+      ]
+     },
+     {
+      "text": "Sforno: Joseph’s words about five more years of famine mixed some worry into the good news.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 45:27:1",
+        "quote": "כדי לערב בדבר הבשורה איזהו דאגה"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how the sons broke news that could have killed their father."
+   },
+   {
+    "title": "Why was it the sight of the wagons that revived Jacob?",
+    "pasuk": {
+     "text": "וירא את העגלות אשר שלח יוסף",
+     "ref": "Genesis 45:27",
+     "label": "Genesis 45:27"
+    },
+    "question": "Rashi says the wagons were a sign: the verse says “which Joseph sent”, not “which Pharaoh sent”. But why did that convince Jacob, and why are many wagons needed at all?",
+    "asked_by": [
+     {
+      "name": "Kli Yakar",
+      "ref": "Kli Yakar on Genesis 45:27:1",
+      "era": "acharon",
+      "quote": "ועוד עגלות למה לי די בעגלה אחת"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: Joseph gave them a sign, the portion of the eglah arufah he was studying when they parted.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 45:27:1",
+        "quote": "סימן מסר להם במה היה עוסק כשפירש ממנו בפרשת עגלה ערופה"
+       }
+      ]
+     },
+     {
+      "text": "Bereshit Rabbah: if Jacob does not believe, say that when we parted he was not studying the eglah arufah.",
+      "sources": [
+       {
+        "name": "Bereshit Rabbah",
+        "ref": "Bereshit Rabbah 94:3",
+        "quote": "לא בפרשת עגלה ערופה הייתי עוסק"
+       }
+      ]
+     },
+     {
+      "text": "Gur Aryeh: it recalls the escort Jacob gave Joseph; one who does not escort sheds blood, and one escorted is not harmed.",
+      "sources": [
+       {
+        "name": "Gur Aryeh",
+        "ref": "Gur Aryeh on Bereishit 45:27:1",
+        "quote": "מי שאין מלוה הוא שופך דם"
+       }
+      ]
+     },
+     {
+      "text": "Kli Yakar: “sent” means escorted; Joseph escorted those wagons, as Jacob once escorted him.",
+      "sources": [
+       {
+        "name": "Kli Yakar",
+        "ref": "Kli Yakar on Genesis 45:27:1",
+        "quote": "שיוסף עשה לויה לאותן עגלות אשר שלח"
+       }
+      ]
+     }
+    ],
+    "why": "It shows what finally convinced Jacob, a hidden sign between father and son."
+   }
+  ],
+  "sources_consulted": [
+   "Mizrachi",
+   "Rashi",
+   "Rashbam",
+   "Ramban",
+   "Chatam Sofer",
+   "Rabbeinu Bahya",
+   "Bekhor Shor",
+   "Midrash Sekhel Tov",
+   "Sforno",
+   "Ibn Ezra",
+   "Gur Aryeh",
+   "Bereshit Rabbah",
+   "Chizkuni",
+   "Or HaChaim",
+   "Haamek Davar",
+   "Kli Yakar"
+  ]
+ },
+ "hebrew": {
+  "summary": "פרעה אומר ליוסף לשלוח את אחיו להביא את אביהם, עם עגלות לטף ולנשים, ולא לחוס על כליהם. יוסף נותן להם עגלות, צידה ובגדים, ולבנימין שלש מאות כסף וחמש חליפות שמלות. לאביו הוא שולח עשרה חמורים ועשר אתונות נושאים מטוב מצרים, ואומר לאחיו שלא ירגזו בדרך. הם באים אל יעקב בארץ כנען ומגידים לו שיוסף חי ומושל בכל ארץ מצרים, ולבו פג כי לא האמין להם. כשהם מדברים אליו את כל דברי יוסף והוא רואה את העגלות, ותחי רוח יעקב.",
+  "questions": [
+   {
+    "title": "מי המצווה ב“זאת עשו”, אם פרעה הוא המדבר?",
+    "pasuk": {
+     "text": "ואתה צויתה זאת עשו",
+     "ref": "Genesis 45:19",
+     "label": "בראשית מה, יט"
+    },
+    "question": "פרעה אומר ליוסף “ואתה צויתה”, אך “זאת עשו” נאמר בעצם לאחים, ויוסף הוא המצווה. מה אומר פרעה, ומדוע צריך יוסף להגיד להם לקחת עגלות?",
+    "asked_by": [
+     {
+      "name": "מזרחי",
+      "ref": "Mizrachi, Genesis 45:19:1",
+      "era": "acharon",
+      "quote": "מפני שאין מאמר זאת עשו נופל ליוסף שהוא המצווה רק לאחי יוסף"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י מפרש שיוסף צריך לומר לאחים שהדבר ברשות פרעה.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 45:19:2",
+        "quote": "כך אמור להם שברשותי הוא"
+       }
+      ]
+     },
+     {
+      "text": "רשב\"ם: אי אפשר היה להוציא עגלה מן המלכות אלא על פי פרעה.",
+      "sources": [
+       {
+        "name": "רשב\"ם",
+        "ref": "Rashbam on Genesis 45:19:1",
+        "quote": "לא היה אדם יכול להוציא מן המלכות עגלה"
+       }
+      ]
+     },
+     {
+      "text": "רמב\"ן: יוסף אינו שולח יד בהון המלך, ולכן פרעה מצווה אותו במפורש.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 45:19:1",
+        "quote": "כי איננו שולח יד בהון המלך"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה שהעגלות היו מתנת פרעה עצמו ולא של יוסף."
+   },
+   {
+    "title": "מדוע יוסף מיחד שוב את בנימין, אחרי שהיחוס הוא שגרם למכירתו?",
+    "pasuk": {
+     "text": "ולבנימן נתן שלש מאות כסף",
+     "ref": "Genesis 45:22",
+     "label": "בראשית מה, כב"
+    },
+    "question": "יוסף נתן לכל אח חליפת שמלות ולבנימין שלש מאות כסף וחמש חליפות. מדוע לתת כסף למי שאינו עני, ומדוע לחזור על אותו יחס מיוחד שגרם למכירת יוסף?",
+    "asked_by": [
+     {
+      "name": "חתם סופר",
+      "ref": "Chatam Sofer on Torah, Vayigash 28",
+      "era": "acharon",
+      "quote": "אין דרך ליתן ממון לעשיר כי איננו צריך לו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רבנו בחיי: שלש מאות הן עשר פעמים שלשים שקל, דמי עבד, כנגד חיוב האחים במכירה.",
+      "sources": [
+       {
+        "name": "רבנו בחיי",
+        "ref": "Rabbeinu Bahya, Bereshit 45:22:1",
+        "quote": "כי עשרה פעמים שלשים שקלים שהם דמי עבד הם שלש מאות"
+       }
+      ]
+     },
+     {
+      "text": "החתם סופר עצמו: המוכר עבדו לגוי קונסים אותו, ולכן הנתינה לבנימין היא קנס לאחרים.",
+      "sources": [
+       {
+        "name": "חתם סופר",
+        "ref": "Chatam Sofer on Torah, Vayigash 28",
+        "quote": "ראוי לקונסן עד מאה בדמים"
+       }
+      ]
+     },
+     {
+      "text": "בכור שור: חמש החליפות כנגד חמש הידות שבהן עלתה משאת בנימין על משאות כולם.",
+      "sources": [
+       {
+        "name": "בכור שור",
+        "ref": "Bekhor Shor, Genesis 45:22:1",
+        "quote": "כמו ותרב משאת בנימין ממשאות כולם חמש ידות"
+       }
+      ]
+     },
+     {
+      "text": "מדרש שכל טוב, בשם ר' טוביה: יוסף צפה ברוח הקודש שמרדכי עתיד לצאת מבנימין.",
+      "sources": [
+       {
+        "name": "מדרש שכל טוב",
+        "ref": "Midrash Sekhel Tov, Bereshit 45:22:3",
+        "quote": "לפי שצפה ברוח הקודש שעתיד לצאת מבנימין מרדכי"
+       }
+      ]
+     }
+    ],
+    "why": "זה שואל אם יוסף באמת תיקן את יחסי האחים או בוחן אותם שוב."
+   },
+   {
+    "title": "מה פירוש “כזאת” ב“ולאביו שלח כזאת”?",
+    "pasuk": {
+     "text": "ולאביו שלח כזאת",
+     "ref": "Genesis 45:23",
+     "label": "בראשית מה, כג"
+    },
+    "question": "“ולאביו שלח כזאת: עשרה חמרים…”. למה הכתוב מתכוון במילה “כזאת”, ולמה היא כתובה?",
+    "asked_by": [
+     {
+      "name": "רמב\"ן",
+      "ref": "Ramban on Genesis 45:23:1",
+      "era": "rishon",
+      "quote": "ואיננו נכון שירמוז על החשבון"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: “כזאת” פירושו כחשבון הזה, והחשבון הוא עשרה החמורים וגו'.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 45:23:1",
+        "quote": "ומהו החשבון עשרה חמרים"
+       }
+      ]
+     },
+     {
+      "text": "רמב\"ן: כשם שיוסף נתן לאחים צידה לדרך, כך שלח לאביו צידה לדרכו.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 45:23:1",
+        "quote": "כאשר נתן להם צידה לדרך בלכתם כן שלח לאביו"
+       }
+      ]
+     },
+     {
+      "text": "רשב\"ם: “כזאת” פירושו כמו כן.",
+      "sources": [
+       {
+        "name": "רשב\"ם",
+        "ref": "Rashbam on Genesis 45:23:1",
+        "quote": "כזאת כמו כן"
+       }
+      ]
+     },
+     {
+      "text": "ספורנו: כמו מתנת בנימין, ועוד עשרה חמורים ועשר אתונות.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 45:23:1",
+        "quote": "כמו מתנת בנימין"
+       }
+      ]
+     },
+     {
+      "text": "אבן עזרא: מחליפות שמלות מן הטובות שהיו במצרים.",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Genesis 45:23:1",
+        "quote": "מחליפות שמלות מהטובות שהיו במצרים"
+       }
+      ]
+     }
+    ],
+    "why": "התשובה קובעת אם בפסוק יש רמז מספרי או רק תיאור המתנה."
+   },
+   {
+    "title": "על מה מזהיר יוסף ב“אל תרגזו בדרך”?",
+    "pasuk": {
+     "text": "אל תרגזו בדרך",
+     "ref": "Genesis 45:24",
+     "label": "בראשית מה, כד"
+    },
+    "question": "יוסף משלח אותם ב“אל תרגזו בדרך”. אם חשש ממריבה, מדוע נאמר “רוגז” ולא “אל תריבו”, ומדוע דווקא “בדרך”?",
+    "asked_by": [
+     {
+      "name": "גור אריה",
+      "ref": "Gur Aryeh on Bereishit 45:24:1",
+      "era": "acharon",
+      "quote": "למה לו ליוסף לומר לשון"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י, לפי הפשט: היו נכלמים ויוסף חשש שיריבו על המכירה.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 45:24:1",
+        "quote": "שמא יריבו בדרך על דבר מכירתו"
+       }
+      ]
+     },
+     {
+      "text": "אבן עזרא: שלא יכעס איש על אחיו בגלל המכירה.",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Genesis 45:24:1",
+        "quote": "שיכעום איש על אחיו בעבור מכירתו"
+       }
+      ]
+     },
+     {
+      "text": "רמב\"ן: “רוגז” הוא פחד, ובגלל הרכוש הרב הם עלולים לפחד מלסטים.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 45:24:1",
+        "quote": "יפחדו אולי בדרך בלכתם יבואו עליהם לסטים"
+       }
+      ]
+     },
+     {
+      "text": "בראשית רבה: אל תפסעו פסיעה גסה ואל תעמידו עצמכם מדברי תורה.",
+      "sources": [
+       {
+        "name": "בראשית רבה",
+        "ref": "Bereshit Rabbah 94:2",
+        "quote": "אל תפסעו פסיעה גסה ואל תעמידו עצמכם מדברי תורה"
+       }
+      ]
+     },
+     {
+      "text": "גור אריה: העיקר הוא הסכנה, כי הרגזנות בדרך מביאה לידי סכנת הדרך.",
+      "sources": [
+       {
+        "name": "גור אריה",
+        "ref": "Gur Aryeh on Bereishit 45:24:1",
+        "quote": "כי הרגזנות בדרך מביא לידי סכנת הדרך"
+       }
+      ]
+     }
+    ],
+    "why": "ניסוח אחד מביא את חז\"ל, רש\"י ורמב\"ן לשלוש דאגות שונות."
+   },
+   {
+    "title": "מה פירוש “ויפג לבו”?",
+    "pasuk": {
+     "text": "ויפג לבו כי לא האמין להם",
+     "ref": "Genesis 45:26",
+     "label": "בראשית מה, כו"
+    },
+    "question": "“ויפג לבו כי לא האמין להם”. האם “ויפג” פירושו שלבו נחלף והלך מלהאמין, או שלבו נעצר?",
+    "asked_by": [
+     {
+      "name": "רמב\"ן",
+      "ref": "Ramban on Genesis 45:26:1",
+      "era": "rishon",
+      "quote": "ואיננו נכון כי לשון פוגה שביתה וביטול"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: לבו נחלף והלך מלהאמין.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 45:26:2",
+        "quote": "נחלף לבו והלך מלהאמין"
+       }
+      ]
+     },
+     {
+      "text": "רמב\"ן: לבו נתבטל ונשימתו פסקה, כזקן המתעלף משמחה פתאומית.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 45:26:1",
+        "quote": "שנתבטל לבו ופסקה נשימתו"
+       }
+      ]
+     },
+     {
+      "text": "ספורנו: נתעלף וחסרה קצת דפיקת לבו.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 45:26:1",
+        "quote": "נתעלף וחסרה קצת דפיקת לבו"
+       }
+      ]
+     },
+     {
+      "text": "אבן עזרא: לבו עמד ודמם.",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Genesis 45:26:1",
+        "quote": "שעמד לבו ודמם"
+       }
+      ]
+     },
+     {
+      "text": "חזקוני: “וינח לבו”, לא נתעורר במה שאמרו לו.",
+      "sources": [
+       {
+        "name": "חזקוני",
+        "ref": "Chizkuni, Genesis 45:26:1",
+        "quote": "וינח לבו כי לא נבהל עוד ולא נתעורר במה שאמרו לו"
+       }
+      ]
+     }
+    ],
+    "why": "זה קובע אם תגובת יעקב הייתה אי־אמונה, עילפון או רוגע."
+   },
+   {
+    "title": "מדוע “ויגדו לו לאמר”: איך בישרו לאב הזקן?",
+    "pasuk": {
+     "text": "ויגדו לו לאמר",
+     "ref": "Genesis 45:26",
+     "label": "בראשית מה, כו"
+    },
+    "question": "הכתוב אומר “ויגדו לו לאמר”. מדוע “ויגידו”, לשון קושי, על בשורה טובה, ומדוע נוסף “לאמר”?",
+    "asked_by": [
+     {
+      "name": "אור החיים",
+      "ref": "Or HaChaim on Genesis 45:26:1",
+      "era": "acharon",
+      "quote": "טעם אמרו ויגידו שהלשון יגיד על הקושי"
+     }
+    ],
+    "answers": [
+     {
+      "text": "אור החיים: היה קשה להם, כי רעתם תתגלה, והבשורה גרמה לירידה למצרים.",
+      "sources": [
+       {
+        "name": "אור החיים",
+        "ref": "Or HaChaim on Genesis 45:26:1",
+        "quote": "כי סוף סוף תגלה רעתם אצלו אשר עשו"
+       }
+      ]
+     },
+     {
+      "text": "אור החיים: “לאמר” – התחכמו לבשרו כך שלא יסתכן יעקב.",
+      "sources": [
+       {
+        "name": "אור החיים",
+        "ref": "Or HaChaim on Genesis 45:26:2",
+        "quote": "נתחכמו לבשרו בדרך שלא יסתכן יעקב"
+       }
+      ]
+     },
+     {
+      "text": "העמק דבר: עוד קודם שהודיעוהו הראו לו אותות, ועשו כחכמי לב.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Genesis 45:25:2",
+        "quote": "עוד קודם שהודיעוהו כי עוד יוסף חי הראו לו ענינים מורים"
+       }
+      ]
+     },
+     {
+      "text": "רמב\"ן: צעקו באזניו את דברי יוסף והביאו לפניו את העגלות.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 45:26:1",
+        "quote": "היו צועקים באזניו דברי יוסף ומביאים לפניו העגלות"
+       }
+      ]
+     },
+     {
+      "text": "ספורנו: דברי יוסף על חמש השנים הנוספות ערבו דאגה בבשורה.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 45:27:1",
+        "quote": "כדי לערב בדבר הבשורה איזהו דאגה"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה כיצד הבנים בישרו בשורה שעלולה הייתה להמית את אביהם."
+   },
+   {
+    "title": "מדוע דווקא ראיית העגלות החיתה את יעקב?",
+    "pasuk": {
+     "text": "וירא את העגלות אשר שלח יוסף",
+     "ref": "Genesis 45:27",
+     "label": "בראשית מה, כז"
+    },
+    "question": "רש\"י אומר שהעגלות היו סימן, שכן כתוב “אשר שלח יוסף” ולא “אשר שלח פרעה”. אך מדוע זה שכנע את יעקב, ולמה צריך עגלות רבות?",
+    "asked_by": [
+     {
+      "name": "כלי יקר",
+      "ref": "Kli Yakar on Genesis 45:27:1",
+      "era": "acharon",
+      "quote": "ועוד עגלות למה לי די בעגלה אחת"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: יוסף מסר להם סימן, פרשת עגלה ערופה שבה עסקו כשנפרדו.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 45:27:1",
+        "quote": "סימן מסר להם במה היה עוסק כשפירש ממנו בפרשת עגלה ערופה"
+       }
+      ]
+     },
+     {
+      "text": "בראשית רבה: אם לא יאמין, יגידו לו שבשעה שנפרדו לא בפרשת עגלה ערופה היה עוסק.",
+      "sources": [
+       {
+        "name": "בראשית רבה",
+        "ref": "Bereshit Rabbah 94:3",
+        "quote": "לא בפרשת עגלה ערופה הייתי עוסק"
+       }
+      ]
+     },
+     {
+      "text": "גור אריה: זה מזכיר את הלויה שליווה יעקב את יוסף, שכן מי שאין מלווה הוא שופך דם.",
+      "sources": [
+       {
+        "name": "גור אריה",
+        "ref": "Gur Aryeh on Bereishit 45:27:1",
+        "quote": "מי שאין מלוה הוא שופך דם"
+       }
+      ]
+     },
+     {
+      "text": "כלי יקר: “שלח” פירושו ליווה, ויוסף ליווה את העגלות כפי שיעקב ליווה אותו.",
+      "sources": [
+       {
+        "name": "כלי יקר",
+        "ref": "Kli Yakar on Genesis 45:27:1",
+        "quote": "שיוסף עשה לויה לאותן עגלות אשר שלח"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה מה שכנע לבסוף את יעקב, סימן סודי בין אב לבן."
+   }
+  ],
+  "sources_consulted": [
+   "מזרחי",
+   "רש\"י",
+   "רשב\"ם",
+   "רמב\"ן",
+   "חתם סופר",
+   "רבנו בחיי",
+   "בכור שור",
+   "מדרש שכל טוב",
+   "ספורנו",
+   "אבן עזרא",
+   "גור אריה",
+   "בראשית רבה",
+   "חזקוני",
+   "אור החיים",
+   "העמק דבר",
+   "כלי יקר"
+  ]
+ }
+}
