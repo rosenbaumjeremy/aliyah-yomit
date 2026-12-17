@@ -1,0 +1,1139 @@
+{
+ "date": "2026-12-16",
+ "reading": {
+  "en": "Vayigash",
+  "he": "ויגש",
+  "ref": "Genesis 44:18-47:27",
+  "slugs": [
+   "vayigash"
+  ]
+ },
+ "aliyah": 5,
+ "aliyah_name": {
+  "en": "Chamishi",
+  "he": "חמישי"
+ },
+ "range": "Genesis 45:28-46:27",
+ "hebrew_date": {
+  "hebrew": "ו׳ בְּטֵבֵת תשפ״ז",
+  "english": "6 Tevet 5787"
+ },
+ "english": {
+  "summary": "Jacob hears that Joseph lives and says “rav”, it is enough, he will go and see him. He sets out, stops at Beer-sheba to offer sacrifices, and that night God calls to him in a vision, tells him not to fear going down to Egypt, promises to make him a great nation there, to go down with him and bring him up, and that Joseph will close his eyes. The family goes down in Pharaoh’s wagons, and the Torah lists the names of Jacob’s descendants who came to Egypt, counting seventy in all.",
+  "questions": [
+   {
+    "title": "What does Jacob mean by “rav”, and what does “od” add?",
+    "pasuk": {
+     "text": "רב עוד יוסף בני חי",
+     "ref": "Genesis 45:28",
+     "label": "Genesis 45:28"
+    },
+    "question": "Jacob says “rav, od Yosef beni chai”. The word rav has no object (enough of what? great what?) and “od” (“still”) seems to hang loose. What is he saying?",
+    "asked_by": [
+     {
+      "name": "Mizrachi",
+      "ref": "Mizrachi, Genesis 45:28:1",
+      "era": "acharon",
+      "quote": "כי בזולתן לא נדע הרבוי מאי זה מין הוא"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi explains it as “enough joy for me”: it is enough of joy that Joseph is still alive.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 45:28:1",
+        "quote": "רב לי עוד שמחה וחדוה הואיל ועוד יוסף בני חי"
+       }
+      ]
+     },
+     {
+      "text": "Chizkuni: “is he then a ruler?” — what matters is that he lives, whatever his power.",
+      "sources": [
+       {
+        "name": "Chizkuni",
+        "ref": "Chizkuni, Genesis 45:28:1",
+        "quote": "רב עוד לי אם הוא חי איני חושש בממשלתו"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Lekach Tov: rav is Joseph’s great strength, that after all his troubles he is still alive.",
+      "sources": [
+       {
+        "name": "Midrash Lekach Tov",
+        "ref": "Midrash Lekach Tov, Genesis 45:28:1",
+        "quote": "רב הוא כחו של יוסף שסבל כל הצרות הללו ועדיין הוא חי"
+       }
+      ]
+     },
+     {
+      "text": "Hadar Zekenim brings a reading that Jacob calls Esau “rav” (as in “the elder shall serve the younger”) and tells him not to rejoice, for Joseph is still alive.",
+      "sources": [
+       {
+        "name": "Hadar Zekenim",
+        "ref": "Hadar Zekenim on Torah, Genesis 45:28:1",
+        "quote": "עוד אמרו שאמר יעקב לעשו שנקרא רב"
+       }
+      ]
+     }
+    ],
+    "why": "It decides whether Jacob is celebrating Joseph’s power or only the fact that he lives."
+   },
+   {
+    "title": "Why does Jacob offer to “the God of his father Isaac” and not Abraham?",
+    "pasuk": {
+     "text": "ויזבח זבחים לאלהי אביו יצחק",
+     "ref": "Genesis 46:1",
+     "label": "Genesis 46:1"
+    },
+    "question": "Jacob stops at Beer-sheba and offers sacrifices to “the God of his father Isaac”. Why Isaac alone, when Abraham is also his forefather and the one who dug and planted at Beer-sheba?",
+    "asked_by": [
+     {
+      "name": "Alshich",
+      "ref": "Alshekh on Torah, Genesis 46:1:1-4",
+      "era": "acharon",
+      "quote": "למה לא אמר לאלהי אברהם גם הוא"
+     },
+     {
+      "name": "Ramban",
+      "ref": "Ramban on Genesis 46:1:1",
+      "era": "rishon",
+      "quote": "ואיננו מספיק שהראוי לומר לאלהי אבותיו"
+     },
+     {
+      "name": "Midrash Lekach Tov",
+      "ref": "Midrash Lekach Tov, Genesis 46:1:1",
+      "era": "chazal",
+      "quote": "מפני מה כתוב לאלהי אביו יצחק ולא אביו אברהם"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: a person owes more honor to his father than to his grandfather, so it is hung on Isaac.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 46:1:2",
+        "quote": "לפיכך תלה ביצחק ולא באברהם"
+       }
+      ]
+     },
+     {
+      "text": "Sforno and Radak: God had told Isaac not to go down to Egypt, and Jacob, about to leave the Land, seeks God’s will.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 46:1:1",
+        "quote": "שאמר ליצחק אל תרד מצרימה"
+       },
+       {
+        "name": "Radak",
+        "ref": "Radak on Genesis 46:1:1",
+        "quote": "שיצחק אביו היה רצונו לרדת מצרים מפני הרעב"
+       }
+      ]
+     },
+     {
+      "text": "Rashbam: because Isaac built an altar at Beer-sheba and offered sacrifices there, as his father had.",
+      "sources": [
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Genesis 46:1:1",
+        "quote": "שעשה שם יצחק מזבח בבאר שבע"
+       }
+      ]
+     },
+     {
+      "text": "Bekhor Shor: Jacob’s heart troubled him over what God said to Isaac, “do not go down to Egypt”, so he offered to Isaac’s God to gain favor.",
+      "sources": [
+       {
+        "name": "Bekhor Shor",
+        "ref": "Bekhor Shor, Genesis 46:1:1",
+        "quote": "לפי שהיה לבו נוקפו על מה שאמר הק' ליצחק אביו אל תרד מצרימה"
+       }
+      ]
+     }
+    ],
+    "why": "The choice of title shows what Jacob feared as he left the Land."
+   },
+   {
+    "title": "Why does God call him “Jacob, Jacob” and not Israel?",
+    "pasuk": {
+     "text": "ויאמר יעקב יעקב",
+     "ref": "Genesis 46:2",
+     "label": "Genesis 46:2"
+    },
+    "question": "Jacob’s name was changed to Israel, yet in this vision God calls him “Jacob, Jacob”, and twice. Why the old name, and why the double call?",
+    "asked_by": [
+     {
+      "name": "Ramban",
+      "ref": "Ramban on Genesis 46:2:1",
+      "era": "rishon",
+      "quote": "היה ראוי שיקראנו בשם הנכבד ההוא"
+     },
+     {
+      "name": "Alshich",
+      "ref": "Alshekh on Torah, Genesis 46:1:1-4",
+      "era": "acharon",
+      "quote": "למה כפל יעקב יעקב בזה מבמקום זולתו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Midrash Lekach Tov: the double call is a language of affection and of urging.",
+      "sources": [
+       {
+        "name": "Midrash Lekach Tov",
+        "ref": "Midrash Lekach Tov, Genesis 46:2:1",
+        "quote": "יעקב יעקב לשון חיבה לשון זירוז"
+       }
+      ]
+     },
+     {
+      "text": "Radak: no prophecy had rested on him for many years, so God called twice for him to realize that it was prophecy calling.",
+      "sources": [
+       {
+        "name": "Radak",
+        "ref": "Radak on Genesis 46:2:1",
+        "quote": "כפל לו הקריאה לפי שעמד כמה שנים שלא שרתה עליו רוח נבואה"
+       }
+      ]
+     },
+     {
+      "text": "Ramban: God used “Jacob” to hint that now he will not prevail “with God and with men” but will be in a house of slaves until he is brought up.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 46:2:1",
+        "quote": "קראו יעקב לרמוז כי עתה לא ישור עם אלהים ועם אנשים ויוכל"
+       }
+      ]
+     },
+     {
+      "text": "Haamek Davar: “Israel” is the high level proper to the people alone, while “Jacob” is the plain level, and now they are leaving the Land to remain on that plain level.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Genesis 46:2:2",
+        "quote": "אלא משום דישראל משמעו בחינה גבוהה השייך ביחוד לאומה הישראלית"
+       }
+      ]
+     }
+    ],
+    "why": "The name God uses frames the whole descent: affection, or a hint of exile."
+   },
+   {
+    "title": "What was Jacob afraid of in going down to Egypt?",
+    "pasuk": {
+     "text": "אל תירא מרדה מצרימה",
+     "ref": "Genesis 46:3",
+     "label": "Genesis 46:3"
+    },
+    "question": "God says “fear not to go down to Egypt”. What exactly was Jacob afraid of, and how does “for I will make you there into a great nation” remove the fear?",
+    "asked_by": [
+     {
+      "name": "Or HaChaim",
+      "ref": "Or HaChaim on Genesis 46:3:1",
+      "era": "acharon",
+      "quote": "צריך לדעת מה הוא המורא שהיה ליעקב בירידת מצרים"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: he was distressed that he had to go outside the Land.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 46:3:1",
+        "quote": "לפי שהיה מצר על שנזקק לצאת לחוצה לארץ"
+       }
+      ]
+     },
+     {
+      "text": "Chizkuni: he feared the decree of slavery told to Abraham was near; God answers that the blessing of becoming a great nation is near as well.",
+      "sources": [
+       {
+        "name": "Chizkuni",
+        "ref": "Chizkuni, Genesis 46:3:2",
+        "quote": "לפי שהיה יעקב מתיירא ואומר עכשיו שאני יורד למצרים קרבו הימים שנאמר לזקני גזירת שעבוד"
+       }
+      ]
+     },
+     {
+      "text": "Sforno: had his sons stayed in Canaan they would have intermarried and mixed with the Canaanites; in Egypt they will become a distinct nation.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 46:3:1",
+        "quote": "אם היו בניך יושבים פה היו מתחתנים בכנענים ומתערבים עמהם"
+       }
+      ]
+     },
+     {
+      "text": "Haamek Davar: Jacob refused to come before because he feared his descendants would sink into the mixture of Egyptian society, and God assures him this will not happen.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Genesis 46:3:1",
+        "quote": "אלא שסירב יעקב משום שהי' ירא שלא יהא נשקע זרעו בהתערבות האומה של מצרים"
+       }
+      ]
+     },
+     {
+      "text": "Or HaChaim: the fear was being buried in Egypt, hence the promise “I will bring you up”.",
+      "sources": [
+       {
+        "name": "Or HaChaim",
+        "ref": "Or HaChaim on Genesis 46:4:7",
+        "quote": "לבל יקבר בארץ מצרים שהוא המורא שהיה ירא"
+       }
+      ]
+     }
+    ],
+    "why": "The answer determines whether the descent is feared as exile, assimilation, or burial in a foreign land."
+   },
+   {
+    "title": "Why does God repeat “I” and “up” in “I will go down… I will bring you up”?",
+    "pasuk": {
+     "text": "אנכי ארד עמך מצרימה ואנכי אעלך גם עלה",
+     "ref": "Genesis 46:4",
+     "label": "Genesis 46:4"
+    },
+    "question": "“I will go down with you… and I will also surely bring you up.” Why the second “I”, and why “gam alo” (also, surely up)? And can the Shechinah descend to Egypt at all?",
+    "asked_by": [
+     {
+      "name": "Alshich",
+      "ref": "Alshekh on Torah, Genesis 46:1:1-4",
+      "era": "acharon",
+      "quote": "כי אומר ואנכי הוא מיותר והיה די כשיאמר ואעלך"
+     },
+     {
+      "name": "Or HaChaim",
+      "ref": "Or HaChaim on Genesis 46:4:1",
+      "era": "acharon",
+      "quote": "וקשה לדבריהם זכרונם לברכה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: God promised him that he would be buried in the Land.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 46:4:1",
+        "quote": "הבטיחו להיות נקבר בארץ"
+       }
+      ]
+     },
+     {
+      "text": "Da’at Zekenim: on the way down God counted Himself among them, completing the seventy, and on the way up too.",
+      "sources": [
+       {
+        "name": "Da'at Zekenim",
+        "ref": "Da'at Zekenim on Genesis 46:4:1",
+        "quote": "ירדו למצרים נמנה הקב\"ה עמהם בעצמו ובכבודו"
+       }
+      ]
+     },
+     {
+      "text": "Bereshit Rabbah: “I will bring you up” means you and all the righteous like you.",
+      "sources": [
+       {
+        "name": "Bereshit Rabbah",
+        "ref": "Bereshit Rabbah 94:6",
+        "quote": "אותך ואת כל הצדיקים כיוצא בך"
+       }
+      ]
+     },
+     {
+      "text": "Or HaChaim: “I will go down with you” hints that God, so to speak, shares the suffering with him.",
+      "sources": [
+       {
+        "name": "Or HaChaim",
+        "ref": "Or HaChaim on Genesis 46:4:2",
+        "quote": "כי כביכול יסבול עמו הצרה"
+       }
+      ]
+     },
+     {
+      "text": "Haamek Davar: two ascents: a physical one to the Land at the redemption, and a spiritual one at Sinai and in the Temple service.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Genesis 46:4:2",
+        "quote": "שתי עליות היינו עליה חושית שיעלו בשעת גאולה"
+       }
+      ]
+     }
+    ],
+    "why": "It is the promise that Jacob’s descent is not abandonment."
+   },
+   {
+    "title": "What is promised in “Joseph will place his hand on your eyes”?",
+    "pasuk": {
+     "text": "ויוסף ישית ידו על עיניך",
+     "ref": "Genesis 46:4",
+     "label": "Genesis 46:4"
+    },
+    "question": "God ends with “Joseph will place his hand on your eyes”. What does this promise: closing his eyes at death, Joseph’s care for his needs, or something more?",
+    "asked_by": [
+     {
+      "name": "Haamek Davar",
+      "ref": "Haamek Davar on Genesis 46:4:3",
+      "era": "acharon",
+      "quote": "לא נתבאר תכונת הבטחה זו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Ibn Ezra: at your death, as the living do for the dead.",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Genesis 46:4:2",
+        "quote": "במותך כן מנהג החיים עם המתים"
+       }
+      ]
+     },
+     {
+      "text": "Rashbam: Joseph will attend to your affairs and needs, as in “he lays his hand upon us both”.",
+      "sources": [
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Genesis 46:4:3",
+        "quote": "על ענייניך וצרכיך ישתדל לעשותם"
+       }
+      ]
+     },
+     {
+      "text": "Radak: God told him that Joseph would remain after him to support his sons and grandsons for all the years he lived after him.",
+      "sources": [
+       {
+        "name": "Radak",
+        "ref": "Radak on Genesis 46:4:3",
+        "quote": "שישאר יוסף אחריו לכלכל בניו ובני בניו"
+       }
+      ]
+     },
+     {
+      "text": "Or HaChaim: he was promising that Joseph would not die in his lifetime.",
+      "sources": [
+       {
+        "name": "Or HaChaim",
+        "ref": "Or HaChaim on Genesis 46:4:9",
+        "quote": "נתכוון להבטיחו שלא ימות בחייו"
+       }
+      ]
+     },
+     {
+      "text": "Haamek Davar: a wonderful promise about the survival of the nation in Egypt.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Genesis 46:4:3",
+        "quote": "יש בזה הבטחה נפלאה לעיקר קיום האומה במצרים"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how much hangs on a single phrase of the vision."
+   },
+   {
+    "title": "Why “who are coming to Egypt” in the present, when they have already come?",
+    "pasuk": {
+     "text": "ואלה שמות בני ישראל הבאים מצרימה",
+     "ref": "Genesis 46:8",
+     "label": "Genesis 46:8"
+    },
+    "question": "The Torah was written long after the family came to Egypt. Why does it say “ha-ba’im Mitzraymah”, the ones coming, and not “ha-ba’u”?",
+    "asked_by": [
+     {
+      "name": "Siftei Chakhamim",
+      "ref": "Siftei Chakhamim, Genesis 46:8:1",
+      "era": "acharon",
+      "quote": "הא משה רבינו כתב לנו את התורה ובימיו כבר באו אם כן הל\"ל באו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: the verse calls them “coming” for the moment it is describing; there is no need to wonder why it did not write “came”.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 46:8:1",
+        "quote": "על שם השעה קורא להם הכתוב באים"
+       }
+      ]
+     },
+     {
+      "text": "Mizrachi: Moses wrote it as if it were that very hour.",
+      "sources": [
+       {
+        "name": "Mizrachi",
+        "ref": "Mizrachi, Genesis 46:8:1",
+        "quote": "מפני שכתב הענין כאילו היה באותה שעה"
+       }
+      ]
+     },
+     {
+      "text": "Chizkuni: the Torah lists them again to tell the wonders of God, that seventy souls went down and quickly became more than 600,000.",
+      "sources": [
+       {
+        "name": "Chizkuni",
+        "ref": "Chizkuni, Genesis 46:8:1",
+        "quote": "חזר ומנאן לספר נפלאות הקב\"ה שבשבעים נפש ירדו למצרים"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how the Torah’s tense turns a family list into a present scene."
+   },
+   {
+    "title": "The sons of Leah are said to total thirty-three, but only thirty-two are named",
+    "pasuk": {
+     "text": "כל נפש בניו ובנותיו שלשים ושלש",
+     "ref": "Genesis 46:15",
+     "label": "Genesis 46:15"
+    },
+    "question": "The verse sums up Leah’s descendants as thirty-three, but when you count the names you get thirty-two. Who is the missing person?",
+    "asked_by": [
+     {
+      "name": "Rashi",
+      "ref": "Rashi on Genesis 46:15:2",
+      "era": "rishon",
+      "quote": "ובפרטן אי אתה מוצא אלא שלשים ושנים"
+     },
+     {
+      "name": "Ibn Ezra",
+      "ref": "Ibn Ezra on Genesis 46:27:1",
+      "era": "rishon",
+      "quote": "ובדרש כי יוכבד נולדה בין החומות גם זה תמה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: it is Yocheved, born between the walls as they entered the city; her birth was in Egypt, though her conception was not.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 46:15:2",
+        "quote": "אלא זו יוכבד שנולדה בין החומות בכניסתן לעיר"
+       }
+      ]
+     },
+     {
+      "text": "Bereshit Rabbah: it is Yocheved, who completed the number of Israel in Egypt.",
+      "sources": [
+       {
+        "name": "Bereshit Rabbah",
+        "ref": "Bereshit Rabbah 94:9",
+        "quote": "אלא זו יוכבד שהשלימה מנין של ישראל במצרים"
+       }
+      ]
+     },
+     {
+      "text": "Ibn Ezra: the right reading is that Jacob himself is included in the count and the count begins from him.",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Genesis 46:27:1",
+        "quote": "והנכון בעיני שיעקב בחשבון וממנו יחל"
+       }
+      ]
+     },
+     {
+      "text": "Rashbam: Leah’s children together with Jacob make thirty-three.",
+      "sources": [
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Genesis 46:15:1",
+        "quote": "של יעקב ולאה הכל ל\"ג עם יעקב"
+       }
+      ]
+     }
+    ],
+    "why": "Whether Yocheved was born at the border or Jacob is counted changes the whole count of seventy."
+   }
+  ],
+  "sources_consulted": [
+   "Mizrachi",
+   "Rashi",
+   "Chizkuni",
+   "Midrash Lekach Tov",
+   "Hadar Zekenim",
+   "Alshich",
+   "Ramban",
+   "Sforno",
+   "Radak",
+   "Rashbam",
+   "Bekhor Shor",
+   "Haamek Davar",
+   "Or HaChaim",
+   "Da'at Zekenim",
+   "Bereshit Rabbah",
+   "Ibn Ezra",
+   "Siftei Chakhamim"
+  ]
+ },
+ "hebrew": {
+  "summary": "יעקב שומע שיוסף חי ואומר “רב”, די לו, ילך ויראהו. הוא יוצא לדרך, עוצר בבאר שבע להקריב זבחים, ובלילה קורא לו ה' במראות הלילה, אומר לו לא לירא מירידה למצרים, מבטיחו שיעשהו שם לגוי גדול, שירד עמו ויעלהו, ושיוסף ישית ידו על עיניו. המשפחה יורדת בעגלות פרעה, והתורה מונה את שמות צאצאי יעקב הבאים מצרימה, שבעים נפש בסך הכל.",
+  "questions": [
+   {
+    "title": "מה כוונת יעקב ב“רב”, ומה מוסיף “עוד”?",
+    "pasuk": {
+     "text": "רב עוד יוסף בני חי",
+     "ref": "Genesis 45:28",
+     "label": "בראשית מה, כח"
+    },
+    "question": "יעקב אומר “רב עוד יוסף בני חי”. למילה “רב” אין משלים (די במה? גדול מה?), ו“עוד” נראה תלוי באוויר. מה הוא אומר?",
+    "asked_by": [
+     {
+      "name": "מזרחי",
+      "ref": "Mizrachi, Genesis 45:28:1",
+      "era": "acharon",
+      "quote": "כי בזולתן לא נדע הרבוי מאי זה מין הוא"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י מפרש “די לי שמחה וחדווה”: מספיק לי שיוסף עדיין חי.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 45:28:1",
+        "quote": "רב לי עוד שמחה וחדוה הואיל ועוד יוסף בני חי"
+       }
+      ]
+     },
+     {
+      "text": "חזקוני: “וכי הוא מושל?” — די לי שהוא חי, בין אם הוא מושל ובין אם לא.",
+      "sources": [
+       {
+        "name": "חזקוני",
+        "ref": "Chizkuni, Genesis 45:28:1",
+        "quote": "רב עוד לי אם הוא חי איני חושש בממשלתו"
+       }
+      ]
+     },
+     {
+      "text": "מדרש לקח טוב: “רב” הוא כוחו הגדול של יוסף, שלאחר כל הצרות הוא עדיין חי.",
+      "sources": [
+       {
+        "name": "מדרש לקח טוב",
+        "ref": "Midrash Lekach Tov, Genesis 45:28:1",
+        "quote": "רב הוא כחו של יוסף שסבל כל הצרות הללו ועדיין הוא חי"
+       }
+      ]
+     },
+     {
+      "text": "הדר זקנים מביא פירוש שיעקב קורא לעשו “רב” (כמו “ורב יעבד צעיר”) ואומר לו שלא ישמח, כי יוסף עודנו חי.",
+      "sources": [
+       {
+        "name": "הדר זקנים",
+        "ref": "Hadar Zekenim on Torah, Genesis 45:28:1",
+        "quote": "עוד אמרו שאמר יעקב לעשו שנקרא רב"
+       }
+      ]
+     }
+    ],
+    "why": "מכריע אם יעקב שמח בשלטונו של יוסף או רק בעצם היותו חי."
+   },
+   {
+    "title": "מדוע מקריב יעקב ל“אלהי אביו יצחק” ולא לאלהי אברהם?",
+    "pasuk": {
+     "text": "ויזבח זבחים לאלהי אביו יצחק",
+     "ref": "Genesis 46:1",
+     "label": "בראשית מו, א"
+    },
+    "question": "יעקב עוצר בבאר שבע ומקריב ל“אלהי אביו יצחק”. מדוע יצחק בלבד, והלא גם אברהם אבותיו ואף הוא שחפר ונטע בבאר שבע?",
+    "asked_by": [
+     {
+      "name": "אלשיך",
+      "ref": "Alshekh on Torah, Genesis 46:1:1-4",
+      "era": "acharon",
+      "quote": "למה לא אמר לאלהי אברהם גם הוא"
+     },
+     {
+      "name": "רמב\"ן",
+      "ref": "Ramban on Genesis 46:1:1",
+      "era": "rishon",
+      "quote": "ואיננו מספיק שהראוי לומר לאלהי אבותיו"
+     },
+     {
+      "name": "מדרש לקח טוב",
+      "ref": "Midrash Lekach Tov, Genesis 46:1:1",
+      "era": "chazal",
+      "quote": "מפני מה כתוב לאלהי אביו יצחק ולא אביו אברהם"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: אדם חייב בכבוד אביו יותר מכבוד זקנו, ולכן תלה ביצחק.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 46:1:2",
+        "quote": "לפיכך תלה ביצחק ולא באברהם"
+       }
+      ]
+     },
+     {
+      "text": "ספורנו ורד\"ק: הקב\"ה אמר ליצחק לא לרדת מצרימה, ויעקב, העומד לצאת מן הארץ, מבקש לדעת את רצון ה'.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 46:1:1",
+        "quote": "שאמר ליצחק אל תרד מצרימה"
+       },
+       {
+        "name": "רד\"ק",
+        "ref": "Radak on Genesis 46:1:1",
+        "quote": "שיצחק אביו היה רצונו לרדת מצרים מפני הרעב"
+       }
+      ]
+     },
+     {
+      "text": "רשב\"ם: כי יצחק בנה שם מזבח בבאר שבע והקריב שם זבחים כפי שעשה אביו.",
+      "sources": [
+       {
+        "name": "רשב\"ם",
+        "ref": "Rashbam on Genesis 46:1:1",
+        "quote": "שעשה שם יצחק מזבח בבאר שבע"
+       }
+      ]
+     },
+     {
+      "text": "בכור שור: לבו של יעקב נקף אותו על מה שאמר ה' ליצחק “אל תרד מצרימה”, ולכן הקריב לאלהי יצחק כדי להתרצות.",
+      "sources": [
+       {
+        "name": "בכור שור",
+        "ref": "Bekhor Shor, Genesis 46:1:1",
+        "quote": "לפי שהיה לבו נוקפו על מה שאמר הק' ליצחק אביו אל תרד מצרימה"
+       }
+      ]
+     }
+    ],
+    "why": "בחירת הכינוי מגלה ממה חשש יעקב בצאתו מהארץ."
+   },
+   {
+    "title": "מדוע קורא לו ה' “יעקב יעקב” ולא ישראל?",
+    "pasuk": {
+     "text": "ויאמר יעקב יעקב",
+     "ref": "Genesis 46:2",
+     "label": "בראשית מו, ב"
+    },
+    "question": "שמו של יעקב הוחלף בישראל, ובכל זאת בחזון קורא לו ה' “יעקב יעקב”, ופעמיים. מדוע השם הישן, ומדוע הכפילות?",
+    "asked_by": [
+     {
+      "name": "רמב\"ן",
+      "ref": "Ramban on Genesis 46:2:1",
+      "era": "rishon",
+      "quote": "היה ראוי שיקראנו בשם הנכבד ההוא"
+     },
+     {
+      "name": "אלשיך",
+      "ref": "Alshekh on Torah, Genesis 46:1:1-4",
+      "era": "acharon",
+      "quote": "למה כפל יעקב יעקב בזה מבמקום זולתו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "מדרש לקח טוב: כפל הקריאה הוא לשון חיבה ולשון זירוז.",
+      "sources": [
+       {
+        "name": "מדרש לקח טוב",
+        "ref": "Midrash Lekach Tov, Genesis 46:2:1",
+        "quote": "יעקב יעקב לשון חיבה לשון זירוז"
+       }
+      ]
+     },
+     {
+      "text": "רד\"ק: שנים רבות לא שרתה עליו רוח נבואה, ולכן קרא פעמיים כדי שיבין שרוח נבואה היא הקוראת לו.",
+      "sources": [
+       {
+        "name": "רד\"ק",
+        "ref": "Radak on Genesis 46:2:1",
+        "quote": "כפל לו הקריאה לפי שעמד כמה שנים שלא שרתה עליו רוח נבואה"
+       }
+      ]
+     },
+     {
+      "text": "רמב\"ן: ה' קרא “יעקב” כדי לרמוז שעתה לא “ישור עם אלהים ועם אנשים ויוכל”, אלא יהיה בבית עבדים עד שיעלנו.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 46:2:1",
+        "quote": "קראו יעקב לרמוז כי עתה לא ישור עם אלהים ועם אנשים ויוכל"
+       }
+      ]
+     },
+     {
+      "text": "העמק דבר: “ישראל” הוא דרגה גבוהה השייכת לאומה הישראלית בלבד, ו“יעקב” הוא הדרגה הפשוטה, ועתה הם יוצאים מהארץ ונשארים בדרגה הפשוטה.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Genesis 46:2:2",
+        "quote": "אלא משום דישראל משמעו בחינה גבוהה השייך ביחוד לאומה הישראלית"
+       }
+      ]
+     }
+    ],
+    "why": "השם שבו נוקט ה' מכוון את משמעות הירידה כולה: חיבה, או רמז לגלות."
+   },
+   {
+    "title": "ממה פחד יעקב בירידה למצרים?",
+    "pasuk": {
+     "text": "אל תירא מרדה מצרימה",
+     "ref": "Genesis 46:3",
+     "label": "בראשית מו, ג"
+    },
+    "question": "ה' אומר “אל תירא מרדה מצרימה”. ממה בדיוק פחד יעקב, ואיך “כי לגוי גדול אשימך שם” מסיר את הפחד?",
+    "asked_by": [
+     {
+      "name": "אור החיים",
+      "ref": "Or HaChaim on Genesis 46:3:1",
+      "era": "acharon",
+      "quote": "צריך לדעת מה הוא המורא שהיה ליעקב בירידת מצרים"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: היה מצטער על שנזקק לצאת לחוץ לארץ.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 46:3:1",
+        "quote": "לפי שהיה מצר על שנזקק לצאת לחוצה לארץ"
+       }
+      ]
+     },
+     {
+      "text": "חזקוני: חשש שקרבו ימי גזירת השעבוד שנאמרה לאברהם; ה' משיב שגם קרבה הברכה “לגוי גדול”.",
+      "sources": [
+       {
+        "name": "חזקוני",
+        "ref": "Chizkuni, Genesis 46:3:2",
+        "quote": "לפי שהיה יעקב מתיירא ואומר עכשיו שאני יורד למצרים קרבו הימים שנאמר לזקני גזירת שעבוד"
+       }
+      ]
+     },
+     {
+      "text": "ספורנו: אילו ישבו בניו בכנען היו מתחתנים בכנענים ומתערבים בהם; במצרים יהיו לגוי מובדל.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 46:3:1",
+        "quote": "אם היו בניך יושבים פה היו מתחתנים בכנענים ומתערבים עמהם"
+       }
+      ]
+     },
+     {
+      "text": "העמק דבר: יעקב סירב לבוא קודם מפני שפחד שזרעו יישקע בהתערבות האומה המצרית, וה' מבטיח שלא כך יהיה.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Genesis 46:3:1",
+        "quote": "אלא שסירב יעקב משום שהי' ירא שלא יהא נשקע זרעו בהתערבות האומה של מצרים"
+       }
+      ]
+     },
+     {
+      "text": "אור החיים: הפחד היה פן ייקבר במצרים, ולכן ההבטחה “אעלך”.",
+      "sources": [
+       {
+        "name": "אור החיים",
+        "ref": "Or HaChaim on Genesis 46:4:7",
+        "quote": "לבל יקבר בארץ מצרים שהוא המורא שהיה ירא"
+       }
+      ]
+     }
+    ],
+    "why": "התשובה קובעת אם הירידה נחשבת מפחידה בגלל גלות, התבוללות או קבורה בארץ נכריה."
+   },
+   {
+    "title": "מדוע מכפיל ה' “אנכי” ו“עלה” ב“אנכי ארד… אעלך גם עלה”?",
+    "pasuk": {
+     "text": "אנכי ארד עמך מצרימה ואנכי אעלך גם עלה",
+     "ref": "Genesis 46:4",
+     "label": "בראשית מו, ד"
+    },
+    "question": "“אנכי ארד עמך… ואנכי אעלך גם עלה.” מדוע “ואנכי” נוסף, ומה בא “גם עלה” להוסיף? והאם יכולה השכינה לרדת למצרים?",
+    "asked_by": [
+     {
+      "name": "אלשיך",
+      "ref": "Alshekh on Torah, Genesis 46:1:1-4",
+      "era": "acharon",
+      "quote": "כי אומר ואנכי הוא מיותר והיה די כשיאמר ואעלך"
+     },
+     {
+      "name": "אור החיים",
+      "ref": "Or HaChaim on Genesis 46:4:1",
+      "era": "acharon",
+      "quote": "וקשה לדבריהם זכרונם לברכה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: ה' הבטיחו שייקבר בארץ.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 46:4:1",
+        "quote": "הבטיחו להיות נקבר בארץ"
+       }
+      ]
+     },
+     {
+      "text": "דעת זקנים: בירידה נמנה הקב\"ה עמהם ומילא את השבעים, וכן בעלייה.",
+      "sources": [
+       {
+        "name": "דעת זקנים",
+        "ref": "Da'at Zekenim on Genesis 46:4:1",
+        "quote": "ירדו למצרים נמנה הקב\"ה עמהם בעצמו ובכבודו"
+       }
+      ]
+     },
+     {
+      "text": "בראשית רבה: “אעלך” – אותך ואת כל הצדיקים כמוך.",
+      "sources": [
+       {
+        "name": "בראשית רבה",
+        "ref": "Bereshit Rabbah 94:6",
+        "quote": "אותך ואת כל הצדיקים כיוצא בך"
+       }
+      ]
+     },
+     {
+      "text": "אור החיים: “ארד עמך” רומז שה', כביכול, סובל עמו את הצרה.",
+      "sources": [
+       {
+        "name": "אור החיים",
+        "ref": "Or HaChaim on Genesis 46:4:2",
+        "quote": "כי כביכול יסבול עמו הצרה"
+       }
+      ]
+     },
+     {
+      "text": "העמק דבר: שתי עליות: עלייה חושית לארץ בגאולה, ועלייה רוחנית במתן תורה ובעבודת הקרבנות.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Genesis 46:4:2",
+        "quote": "שתי עליות היינו עליה חושית שיעלו בשעת גאולה"
+       }
+      ]
+     }
+    ],
+    "why": "זו ההבטחה שהירידה אינה נטישה."
+   },
+   {
+    "title": "מה מובטח ב“ויוסף ישית ידו על עיניך”?",
+    "pasuk": {
+     "text": "ויוסף ישית ידו על עיניך",
+     "ref": "Genesis 46:4",
+     "label": "בראשית מו, ד"
+    },
+    "question": "ה' מסיים “ויוסף ישית ידו על עיניך”. מה מובטח כאן: עצימת עיניו במותו, דאגת יוסף לצרכיו, או דבר גדול יותר?",
+    "asked_by": [
+     {
+      "name": "העמק דבר",
+      "ref": "Haamek Davar on Genesis 46:4:3",
+      "era": "acharon",
+      "quote": "לא נתבאר תכונת הבטחה זו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "אבן עזרא: במותך, כמנהג החיים עם המתים.",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Genesis 46:4:2",
+        "quote": "במותך כן מנהג החיים עם המתים"
+       }
+      ]
+     },
+     {
+      "text": "רשב\"ם: יוסף ישתדל בענייניך וצרכיך, כמו “ישת ידו על שנינו”.",
+      "sources": [
+       {
+        "name": "רשב\"ם",
+        "ref": "Rashbam on Genesis 46:4:3",
+        "quote": "על ענייניך וצרכיך ישתדל לעשותם"
+       }
+      ]
+     },
+     {
+      "text": "רד\"ק: ה' בישרו שיוסף יישאר אחריו לכלכל את בניו ובני בניו כל השנים שחי אחריו.",
+      "sources": [
+       {
+        "name": "רד\"ק",
+        "ref": "Radak on Genesis 46:4:3",
+        "quote": "שישאר יוסף אחריו לכלכל בניו ובני בניו"
+       }
+      ]
+     },
+     {
+      "text": "אור החיים: הבטיחו שיוסף לא ימות בחייו.",
+      "sources": [
+       {
+        "name": "אור החיים",
+        "ref": "Or HaChaim on Genesis 46:4:9",
+        "quote": "נתכוון להבטיחו שלא ימות בחייו"
+       }
+      ]
+     },
+     {
+      "text": "העמק דבר: הבטחה נפלאה לעצם קיום האומה במצרים.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Genesis 46:4:3",
+        "quote": "יש בזה הבטחה נפלאה לעיקר קיום האומה במצרים"
+       }
+      ]
+     }
+    ],
+    "why": "מראה כמה תלוי בביטוי אחד בחזון."
+   },
+   {
+    "title": "מדוע “הבאים” בלשון הווה, והלא כבר באו?",
+    "pasuk": {
+     "text": "ואלה שמות בני ישראל הבאים מצרימה",
+     "ref": "Genesis 46:8",
+     "label": "בראשית מו, ח"
+    },
+    "question": "התורה נכתבה זמן רב אחרי ירידת המשפחה למצרים. מדוע “הבאים מצרימה” ולא “הבאו”?",
+    "asked_by": [
+     {
+      "name": "שפתי חכמים",
+      "ref": "Siftei Chakhamim, Genesis 46:8:1",
+      "era": "acharon",
+      "quote": "הא משה רבינו כתב לנו את התורה ובימיו כבר באו אם כן הל\"ל באו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: הכתוב קורא להם “באים” על שם השעה, ואין לתמוה למה לא כתב “באו”.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 46:8:1",
+        "quote": "על שם השעה קורא להם הכתוב באים"
+       }
+      ]
+     },
+     {
+      "text": "מזרחי: משה כתב את הענין כאילו היה באותה שעה.",
+      "sources": [
+       {
+        "name": "מזרחי",
+        "ref": "Mizrachi, Genesis 46:8:1",
+        "quote": "מפני שכתב הענין כאילו היה באותה שעה"
+       }
+      ]
+     },
+     {
+      "text": "חזקוני: חזר ומנאן כדי לספר נפלאות הקב\"ה, שבשבעים נפש ירדו ובזמן מועט נעשו יותר מששים רבוא.",
+      "sources": [
+       {
+        "name": "חזקוני",
+        "ref": "Chizkuni, Genesis 46:8:1",
+        "quote": "חזר ומנאן לספר נפלאות הקב\"ה שבשבעים נפש ירדו למצרים"
+       }
+      ]
+     }
+    ],
+    "why": "מראה כיצד לשון ההווה הופכת רשימת משפחה לסצנה חיה."
+   },
+   {
+    "title": "בני לאה נאמרו כשלושים ושלוש, אך נמנו רק שלושים ושניים",
+    "pasuk": {
+     "text": "כל נפש בניו ובנותיו שלשים ושלש",
+     "ref": "Genesis 46:15",
+     "label": "בראשית מו, טו"
+    },
+    "question": "הפסוק מסכם את צאצאי לאה בשלושים ושלוש, אך בספירת השמות מוצאים שלושים ושניים. מי החסר?",
+    "asked_by": [
+     {
+      "name": "רש\"י",
+      "ref": "Rashi on Genesis 46:15:2",
+      "era": "rishon",
+      "quote": "ובפרטן אי אתה מוצא אלא שלשים ושנים"
+     },
+     {
+      "name": "אבן עזרא",
+      "ref": "Ibn Ezra on Genesis 46:27:1",
+      "era": "rishon",
+      "quote": "ובדרש כי יוכבד נולדה בין החומות גם זה תמה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: זו יוכבד שנולדה בין החומות בכניסתם לעיר; לידתה במצרים ואין הורתה במצרים.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 46:15:2",
+        "quote": "אלא זו יוכבד שנולדה בין החומות בכניסתן לעיר"
+       }
+      ]
+     },
+     {
+      "text": "בראשית רבה: זו יוכבד שהשלימה את מנין ישראל במצרים.",
+      "sources": [
+       {
+        "name": "בראשית רבה",
+        "ref": "Bereshit Rabbah 94:9",
+        "quote": "אלא זו יוכבד שהשלימה מנין של ישראל במצרים"
+       }
+      ]
+     },
+     {
+      "text": "אבן עזרא: הנכון שיעקב נכלל בחשבון והחשבון מתחיל ממנו.",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Genesis 46:27:1",
+        "quote": "והנכון בעיני שיעקב בחשבון וממנו יחל"
+       }
+      ]
+     },
+     {
+      "text": "רשב\"ם: צאצאי לאה יחד עם יעקב הם שלושים ושלוש.",
+      "sources": [
+       {
+        "name": "רשב\"ם",
+        "ref": "Rashbam on Genesis 46:15:1",
+        "quote": "של יעקב ולאה הכל ל\"ג עם יעקב"
+       }
+      ]
+     }
+    ],
+    "why": "אם יוכבד נולדה בשער או שיעקב נכלל משנה את כל חשבון השבעים."
+   }
+  ],
+  "sources_consulted": [
+   "מזרחי",
+   "רש\"י",
+   "חזקוני",
+   "מדרש לקח טוב",
+   "הדר זקנים",
+   "אלשיך",
+   "רמב\"ן",
+   "ספורנו",
+   "רד\"ק",
+   "רשב\"ם",
+   "בכור שור",
+   "העמק דבר",
+   "אור החיים",
+   "דעת זקנים",
+   "בראשית רבה",
+   "אבן עזרא",
+   "שפתי חכמים"
+  ]
+ }
+}
