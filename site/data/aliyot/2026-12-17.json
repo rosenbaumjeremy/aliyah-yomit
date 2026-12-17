@@ -1,0 +1,919 @@
+{
+ "date": "2026-12-17",
+ "reading": {
+  "en": "Vayigash",
+  "he": "ויגש",
+  "ref": "Genesis 44:18-47:27",
+  "slugs": [
+   "vayigash"
+  ]
+ },
+ "aliyah": 6,
+ "aliyah_name": {
+  "en": "Shishi",
+  "he": "שישי"
+ },
+ "range": "Genesis 46:28-47:10",
+ "hebrew_date": {
+  "hebrew": "ז׳ בְּטֵבֵת תשפ״ז",
+  "english": "7 Tevet 5787"
+ },
+ "english": {
+  "summary": "Judah is sent ahead to Joseph to prepare the way to Goshen, and Joseph harnesses his chariot and goes up to meet his father Israel. He appears to him, falls on his neck and weeps at length. Israel says he can die now that he has seen Joseph alive. Joseph tells his brothers to say before Pharaoh that they are men of livestock, so that they may settle in Goshen, since every shepherd is an abomination to Egypt. He presents five of his brothers and then his father to Pharaoh. Pharaoh asks how many are the years of Jacob's life, and Jacob answers that the years of his sojourn are one hundred and thirty, few and hard. Jacob blesses Pharaoh and leaves his presence.",
+  "questions": [
+   {
+    "title": "Why does the verse say Joseph harnessed his own chariot?",
+    "pasuk": {
+     "text": "ויאסר יוסף מרכבתו",
+     "ref": "Genesis 46:29",
+     "label": "Genesis 46:29"
+    },
+    "question": "If Joseph was viceroy, why does the Torah say that he himself harnessed the chariot, when a ruler would have servants do it? The verse seems to say something extra.",
+    "asked_by": [
+     {
+      "name": "Mizrachi",
+      "ref": "Mizrachi, Genesis 46:29:1",
+      "era": "acharon",
+      "quote": "דאם כן ויאסר למה לי וכי תעלה על דעתך שהלך ברגליו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: Joseph harnessed the horses himself, hurrying to honour his father.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 46:29:1",
+        "quote": "הוא עצמו אסר את הסוסים למרכבה להזדרז לכבוד אביו"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Lekach Tov: he did it himself because love spoils the rank of greatness.",
+      "sources": [
+       {
+        "name": "Midrash Lekach Tov",
+        "ref": "Midrash Lekach Tov, Genesis 46:29:1",
+        "quote": "לפי שהאהבה מקלקלת השורה של גדולה"
+       }
+      ]
+     },
+     {
+      "text": "Ibn Ezra: the verb means he gave the order, as in \"Solomon built the house\".",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Genesis 46:29:1",
+        "quote": "על ידי צווי כמו ויבן שלמה את הבית"
+       }
+      ]
+     }
+    ],
+    "why": "It shows whether Joseph's love for his father overrode his royal dignity, or whether the verse is only idiom."
+   },
+   {
+    "title": "Why did Jacob not fall on Joseph's neck?",
+    "pasuk": {
+     "text": "ויפל על צואריו ויבך על צואריו עוד",
+     "ref": "Genesis 46:29",
+     "label": "Genesis 46:29"
+    },
+    "question": "After twenty-odd years, Joseph weeps on his father's neck, but the verse does not say Jacob wept on Joseph's neck. Why did Jacob not embrace and kiss his son?",
+    "asked_by": [
+     {
+      "name": "Rashi",
+      "ref": "Rashi on Genesis 46:29:3",
+      "era": "rishon",
+      "quote": "אבל יעקב לא נפל על צוארי יוסף ולא נשקו"
+     },
+     {
+      "name": "Ramban",
+      "ref": "Ramban on Genesis 46:29:1",
+      "era": "rishon",
+      "quote": "אבל יעקב לא נפל על צוואר יוסף בנו ולא נשקו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi, quoting the Sages: Jacob was reciting the Shema.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 46:29:3",
+        "quote": "ואמרו רבותינו שהיה קורא את שמע"
+       }
+      ]
+     },
+     {
+      "text": "Radak brings the same teaching, that Jacob was reading the Shema at that moment, so he did not weep on Joseph's neck.",
+      "sources": [
+       {
+        "name": "Radak",
+        "ref": "Radak on Genesis 46:29:3",
+        "quote": "יעקב היה קורא שמע באותה שעה"
+       }
+      ]
+     },
+     {
+      "text": "Rabbeinu Bahya, reporting the Ramban's view: the whole verse is about Jacob, who did fall on Joseph's neck and weep.",
+      "sources": [
+       {
+        "name": "Rabbeinu Bahya",
+        "ref": "Rabbeinu Bahya, Bereshit 46:29:2",
+        "quote": "יעקב נפל על צוארו של יוסף ובכה על צואריו עוד"
+       }
+      ]
+     }
+    ],
+    "why": "It decides whether the reunion shows restraint for the sake of Heaven, or whether the verse speaks only of Jacob's tears."
+   },
+   {
+    "title": "If it was time for Shema, why did Joseph not read it?",
+    "pasuk": {
+     "text": "ויבך על צואריו עוד",
+     "ref": "Genesis 46:29",
+     "label": "Genesis 46:29"
+    },
+    "question": "The Sages say Jacob was reading the Shema. But it was the hour of Shema for everyone. Why does the verse tell us only about Jacob, and not that Joseph also read it?",
+    "asked_by": [
+     {
+      "name": "Gur Aryeh",
+      "ref": "Gur Aryeh on Bereishit 46:29:3",
+      "era": "acharon",
+      "quote": "למה יוסף לא קרא קריאת שמע כיון ששעת קריאת שמע היה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Gur Aryeh: Joseph did read the Shema, but in the middle of a paragraph one may stop out of awe, and here it was awe of his father, so Joseph stopped and Jacob did not.",
+      "sources": [
+       {
+        "name": "Gur Aryeh",
+        "ref": "Gur Aryeh on Bereishit 46:29:3",
+        "quote": "ויש לתרץ כי יוסף קרא קריאת שמע"
+       },
+       {
+        "name": "Gur Aryeh",
+        "ref": "Gur Aryeh on Bereishit 46:29:3",
+        "quote": "באמצע הפרק מפסיק לשאול מפני היראה"
+       }
+      ]
+     }
+    ],
+    "why": "It shows that the same hour of Shema could end differently for a father and for a son."
+   },
+   {
+    "title": "Why have the brothers call themselves shepherds, if shepherds are an abomination to Egypt?",
+    "pasuk": {
+     "text": "בעבור תשבו בארץ גשן כי תועבת מצרים כל רעה צאן",
+     "ref": "Genesis 46:34",
+     "label": "Genesis 46:34"
+    },
+    "question": "Joseph tells his brothers to say they are keepers of livestock, \"so that you may dwell in Goshen\", and the reason given is that every shepherd is an abomination to Egypt. How can he make his own family loathsome in Pharaoh's eyes, and how is the Egyptians' own love of sheep an abomination?",
+    "asked_by": [
+     {
+      "name": "HaKtav VeHaKabalah",
+      "ref": "HaKtav VeHaKabalah, Genesis 46:34:1",
+      "era": "acharon",
+      "quote": "יקשה איך יכנה את אחיו בשם המשוקץ והמתועב"
+     },
+     {
+      "name": "Hadar Zekenim",
+      "ref": "Hadar Zekenim on Torah, Genesis 46:34:1",
+      "era": "rishon",
+      "quote": "אכן קשה דהא צאן היו תועבה שלהם"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: the brothers should say they know no other trade, so Pharaoh keeps them at a distance in Goshen; and shepherds are an abomination because sheep are a god to the Egyptians.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 46:34:1",
+        "quote": "ירחיקכם מעליו ויושיבכם שם"
+       },
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 46:34:2",
+        "quote": "לפי שהם להם אלהות"
+       }
+      ]
+     },
+     {
+      "text": "Radak: Goshen was pasture land, and this way Pharaoh would not take them into the king's service.",
+      "sources": [
+       {
+        "name": "Radak",
+        "ref": "Radak on Genesis 46:34:1",
+        "quote": "כדי שלא יקח אתכם לעבודת המלך"
+       }
+      ]
+     },
+     {
+      "text": "Chizkuni: Joseph feared they would become officers in Pharaoh's house and push him down from his greatness, since they had sold him over the striped coat.",
+      "sources": [
+       {
+        "name": "Chizkuni",
+        "ref": "Chizkuni, Genesis 46:34:1",
+        "quote": "יוסף היה דואג אם יהיו שרים בבית פרעה שיורידוהו מגדולתו"
+       }
+      ]
+     },
+     {
+      "text": "Bekhor Shor: in the plain sense Egypt despised them, but he prefers that shepherds were held in esteem in Egypt because they raised the Egyptians' idols, so they would love them and settle them in good Goshen.",
+      "sources": [
+       {
+        "name": "Bekhor Shor",
+        "ref": "Bekhor Shor, Genesis 46:34:1",
+        "quote": "חשובים בארץ מצרים כל רועה צאן"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Sekhel Tov: the Egyptians make a temple for sheep and bow to them, whereas shepherds beat, shear and milk them.",
+      "sources": [
+       {
+        "name": "Midrash Sekhel Tov",
+        "ref": "Midrash Sekhel Tov, Bereshit 46:34:5",
+        "quote": "מצרים עושין היכל לכשבים"
+       }
+      ]
+     }
+    ],
+    "why": "It shows that Joseph arranged the family's separate settlement in Goshen by a plan, and that the sources disagree on whether the plan relied on disgust or on respect."
+   },
+   {
+    "title": "Why does Jacob bless Pharaoh, and why does the verse say it twice?",
+    "pasuk": {
+     "text": "ויברך יעקב את פרעה",
+     "ref": "Genesis 47:7",
+     "label": "Genesis 47:7"
+    },
+    "question": "A visiting elder blesses the king, once on entering and again on leaving. Is this an ordinary greeting, which a subject should not give a king, or a true blessing? And why does the Torah record it?",
+    "asked_by": [
+     {
+      "name": "Ramban",
+      "ref": "Ramban on Genesis 47:7:1",
+      "era": "rishon",
+      "quote": "שאין מדרך מוסר המלוכה שישאל אדם בשלום המלך"
+     },
+     {
+      "name": "Radak",
+      "ref": "Radak on Genesis 47:7:1",
+      "era": "rishon",
+      "quote": "ואיני מוצא טעם לסיפור הזה למה נכתב"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: it is a greeting, as all who appear before kings from time to time do.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 47:7:1",
+        "quote": "היא שאילת שלום כדרך כל הנראים לפני המלכים לפרקים"
+       }
+      ]
+     },
+     {
+      "text": "Ramban: it cannot be a greeting, since a subject does not greet the king, so it was a real blessing.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 47:7:1",
+        "quote": "אבל היה ברכה ממש"
+       }
+      ]
+     },
+     {
+      "text": "Rashi on the second blessing: he blessed that the Nile would rise at his feet.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 47:10:1",
+        "quote": "שיעלה נילוס לרגליו"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Lekach Tov: a blessing at the start and at the end, to teach the proper manner of entering the presence of royalty.",
+      "sources": [
+       {
+        "name": "Midrash Lekach Tov",
+        "ref": "Midrash Lekach Tov, Genesis 47:10:1",
+        "quote": "להודיעך דרך ארץ היאך אדם יכנס לראות פני המלכות"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how a righteous elder behaves before a king, and which of the sources hears the verse as courtesy and which as a prayer."
+   },
+   {
+    "title": "Why does Pharaoh ask Jacob how old he is?",
+    "pasuk": {
+     "text": "ויאמר פרעה אל יעקב כמה ימי שני חייך",
+     "ref": "Genesis 47:8",
+     "label": "Genesis 47:8"
+    },
+    "question": "Pharaoh has just received a blessing. Why does he ask, of all things, how many are the years of Jacob's life, and what exactly is he asking?",
+    "asked_by": [
+     {
+      "name": "Tur HaArokh",
+      "ref": "Tur HaArokh, Genesis 47:8:1",
+      "era": "rishon",
+      "quote": "תימה למה שאל לשני חייו"
+     },
+     {
+      "name": "Midrash Lekach Tov",
+      "ref": "Midrash Lekach Tov, Genesis 47:8:1",
+      "era": "chazal",
+      "quote": "מה ראה פרעה לשאול ליעקב כמה ימי שני חייך"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Midrash Lekach Tov: Jacob's face looked like Abraham's, and Pharaoh thought he was Abraham.",
+      "sources": [
+       {
+        "name": "Midrash Lekach Tov",
+        "ref": "Midrash Lekach Tov, Genesis 47:8:1",
+        "quote": "היה איקונין של יעקב אבינו דומה לאברהם אבינו"
+       }
+      ]
+     },
+     {
+      "text": "Bekhor Shor: Jacob looked so old that Pharaoh assumed he had many years.",
+      "sources": [
+       {
+        "name": "Bekhor Shor",
+        "ref": "Bekhor Shor, Genesis 47:8:1",
+        "quote": "לפי שראה אותו זקן חשב כי רוב שנים היו לו"
+       }
+      ]
+     },
+     {
+      "text": "Sforno: it was unusual in Egypt for a person to live so long.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 47:8:1",
+        "quote": "לא היה דבר מצוי במצרים שיאריך אדם ימים"
+       }
+      ]
+     },
+     {
+      "text": "Kli Yakar: Pharaoh had been told the Nile rose at Jacob's feet and wanted to know how long the benefit would last, seeing he was frail.",
+      "sources": [
+       {
+        "name": "Kli Yakar",
+        "ref": "Kli Yakar on Genesis 47:8:1",
+        "quote": "שכאשר בא יעקב היה הנילוס עולה לרגליו"
+       }
+      ]
+     },
+     {
+      "text": "Haamek Davar: \"years of life\" means years of success, so Pharaoh was asking how many years of success he had.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Genesis 47:8:1",
+        "quote": "כמה ימי שני הצלחתך"
+       }
+      ]
+     }
+    ],
+    "why": "It shows that Pharaoh's question, and Jacob's reply to it, depend on what \"years of life\" means."
+   },
+   {
+    "title": "Why does Jacob complain to Pharaoh that his years were few and hard?",
+    "pasuk": {
+     "text": "מעט ורעים היו ימי שני חיי",
+     "ref": "Genesis 47:9",
+     "label": "Genesis 47:9"
+    },
+    "question": "Is it proper for the patriarch to complain to the king? And what is the point of adding that he did not reach the years of his fathers?",
+    "asked_by": [
+     {
+      "name": "Ramban",
+      "ref": "Ramban on Genesis 47:9:1",
+      "era": "rishon",
+      "quote": "מה מוסר הוא שיתאונן אל המלך"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashbam: Jacob looked far too old, so he answered that the years were few, but hard, which is why he looks so old to Pharaoh.",
+      "sources": [
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Genesis 47:9:1",
+        "quote": "לכך אני נראה בעיניך זקן יותר מדאי"
+       }
+      ]
+     },
+     {
+      "text": "Radak: he had been in distress all the days of his life, and the troubles had let him feel that he was weak and would not live much longer.",
+      "sources": [
+       {
+        "name": "Radak",
+        "ref": "Radak on Genesis 47:9:1",
+        "quote": "כי בצרה הייתי כל הימים שחייתי עד הנה"
+       }
+      ]
+     },
+     {
+      "text": "Rabbeinu Bahya: Jacob said \"years of my sojourn\", because the righteous consider themselves strangers in this world.",
+      "sources": [
+       {
+        "name": "Rabbeinu Bahya",
+        "ref": "Rabbeinu Bahya, Bereshit 47:8:1",
+        "quote": "כן דרך הצדיקים שחושבין עצמן גרים בעולם הזה"
+       }
+      ]
+     },
+     {
+      "text": "Chizkuni, from a midrash: God took thirty-three years from his life, according to the words he had spoken, for complaining after being saved.",
+      "sources": [
+       {
+        "name": "Chizkuni",
+        "ref": "Chizkuni, Genesis 47:8:1",
+        "quote": "אתה אמרת מעט ורעים היו ימי חייך"
+       }
+      ]
+     }
+    ],
+    "why": "It sets the verse's tone of complaint against the claim that Jacob spoke of exile and of being a stranger."
+   }
+  ],
+  "sources_consulted": [
+   "Mizrachi",
+   "Rashi",
+   "Midrash Lekach Tov",
+   "Ibn Ezra",
+   "Ramban",
+   "Radak",
+   "Rabbeinu Bahya",
+   "Gur Aryeh",
+   "HaKtav VeHaKabalah",
+   "Hadar Zekenim",
+   "Chizkuni",
+   "Bekhor Shor",
+   "Midrash Sekhel Tov",
+   "Tur HaArokh",
+   "Sforno",
+   "Kli Yakar",
+   "Haamek Davar",
+   "Rashbam"
+  ]
+ },
+ "hebrew": {
+  "summary": "יהודה נשלח לפני יעקב אל יוסף להורות לפניו גשנה, ויוסף אוסר את מרכבתו ועולה לקראת ישראל אביו. הוא נראה אליו, נופל על צווארו ובוכה עוד. ישראל אומר שיוכל למות עתה אחרי שראה את יוסף חי. יוסף מורה לאחיו לומר לפני פרעה שהם אנשי מקנה, כדי שישבו בארץ גשן, כי תועבת מצרים כל רועה צאן. הוא מציג לפני פרעה חמישה מאחיו ואחר כך את אביו. פרעה שואל את יעקב כמה ימי שני חייו, ויעקב משיב שימי שני מגוריו שלושים ומאת שנה, מעט ורעים. יעקב מברך את פרעה ויוצא מלפניו.",
+  "questions": [
+   {
+    "title": "למה כתוב שיוסף אסר את מרכבתו בעצמו?",
+    "pasuk": {
+     "text": "ויאסר יוסף מרכבתו",
+     "ref": "Genesis 46:29",
+     "label": "בראשית מו, כט"
+    },
+    "question": "יוסף היה משנה למלך, ולמה מדגיש הכתוב שהוא עצמו אסר את המרכבה, והרי שרים אוסרים על ידי משרתים? נראה שהכתוב אומר דבר מיותר.",
+    "asked_by": [
+     {
+      "name": "המזרחי",
+      "ref": "Mizrachi, Genesis 46:29:1",
+      "era": "acharon",
+      "quote": "דאם כן ויאסר למה לי וכי תעלה על דעתך שהלך ברגליו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: הוא עצמו אסר את הסוסים למרכבה, כדי להזדרז לכבוד אביו.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 46:29:1",
+        "quote": "הוא עצמו אסר את הסוסים למרכבה להזדרז לכבוד אביו"
+       }
+      ]
+     },
+     {
+      "text": "מדרש לקח טוב: עשה זאת בעצמו, כי האהבה מקלקלת את שורת הגדולה.",
+      "sources": [
+       {
+        "name": "מדרש לקח טוב",
+        "ref": "Midrash Lekach Tov, Genesis 46:29:1",
+        "quote": "לפי שהאהבה מקלקלת השורה של גדולה"
+       }
+      ]
+     },
+     {
+      "text": "אבן עזרא: פירושו שציווה לאסור, כמו \"ויבן שלמה את הבית\".",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Genesis 46:29:1",
+        "quote": "על ידי צווי כמו ויבן שלמה את הבית"
+       }
+      ]
+     }
+    ],
+    "why": "מכאן רואים אם אהבתו לאביו גברה על כבוד מלכותו, או שהלשון היא דרך דיבור בלבד."
+   },
+   {
+    "title": "למה לא נפל יעקב על צווארי יוסף?",
+    "pasuk": {
+     "text": "ויפל על צואריו ויבך על צואריו עוד",
+     "ref": "Genesis 46:29",
+     "label": "בראשית מו, כט"
+    },
+    "question": "אחרי עשרים ושתים שנה יוסף בוכה על צוואר אביו, אבל הכתוב אינו אומר שיעקב בכה על צוארי יוסף. מדוע לא חיבק ונשק את בנו?",
+    "asked_by": [
+     {
+      "name": "רש\"י",
+      "ref": "Rashi on Genesis 46:29:3",
+      "era": "rishon",
+      "quote": "אבל יעקב לא נפל על צוארי יוסף ולא נשקו"
+     },
+     {
+      "name": "רמב\"ן",
+      "ref": "Ramban on Genesis 46:29:1",
+      "era": "rishon",
+      "quote": "אבל יעקב לא נפל על צוואר יוסף בנו ולא נשקו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י, בשם רבותינו: יעקב היה קורא את שמע.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 46:29:3",
+        "quote": "ואמרו רבותינו שהיה קורא את שמע"
+       }
+      ]
+     },
+     {
+      "text": "רד\"ק מביא את אותו דרש, שיעקב היה קורא שמע באותה שעה, ולכן לא בכה על צוארי יוסף.",
+      "sources": [
+       {
+        "name": "רד\"ק",
+        "ref": "Radak on Genesis 46:29:3",
+        "quote": "יעקב היה קורא שמע באותה שעה"
+       }
+      ]
+     },
+     {
+      "text": "רבינו בחיי, בשם הרמב\"ן: כל הפסוק מדבר ביעקב, שנפל על צוארו של יוסף ובכה.",
+      "sources": [
+       {
+        "name": "רבינו בחיי",
+        "ref": "Rabbeinu Bahya, Bereshit 46:29:2",
+        "quote": "יעקב נפל על צוארו של יוסף ובכה על צואריו עוד"
+       }
+      ]
+     }
+    ],
+    "why": "מכאן נקבע אם הפגישה מלמדת על כיבוש הרגש לשם שמים, או שהפסוק מדבר רק על בכי יעקב."
+   },
+   {
+    "title": "אם הגיעה שעת קריאת שמע, למה יוסף לא קרא?",
+    "pasuk": {
+     "text": "ויבך על צואריו עוד",
+     "ref": "Genesis 46:29",
+     "label": "בראשית מו, כט"
+    },
+    "question": "חז\"ל אומרים שיעקב היה קורא שמע, אבל שעת קריאת שמע היתה לכולם. מדוע הכתוב מספר רק על יעקב, ולא שגם יוסף קרא?",
+    "asked_by": [
+     {
+      "name": "גור אריה",
+      "ref": "Gur Aryeh on Bereishit 46:29:3",
+      "era": "acharon",
+      "quote": "למה יוסף לא קרא קריאת שמע כיון ששעת קריאת שמע היה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "גור אריה: גם יוסף קרא קריאת שמע, אלא שבאמצע הפרק מפסיקים מפני היראה, והיא יראת אביו, ולכן יוסף הפסיק ויעקב לא הפסיק.",
+      "sources": [
+       {
+        "name": "גור אריה",
+        "ref": "Gur Aryeh on Bereishit 46:29:3",
+        "quote": "ויש לתרץ כי יוסף קרא קריאת שמע"
+       },
+       {
+        "name": "גור אריה",
+        "ref": "Gur Aryeh on Bereishit 46:29:3",
+        "quote": "באמצע הפרק מפסיק לשאול מפני היראה"
+       }
+      ]
+     }
+    ],
+    "why": "מכאן שאותה שעת קריאת שמע יכלה להסתיים אחרת אצל אב ואצל בן."
+   },
+   {
+    "title": "למה יאמרו האחים שהם רועי צאן אם רועה צאן תועבת מצרים?",
+    "pasuk": {
+     "text": "בעבור תשבו בארץ גשן כי תועבת מצרים כל רעה צאן",
+     "ref": "Genesis 46:34",
+     "label": "בראשית מו, לד"
+    },
+    "question": "יוסף מורה לאחים לומר שהם אנשי מקנה \"בעבור תשבו בארץ גשן\", וטעם הדבר \"כי תועבת מצרים כל רועה צאן\". איך מביא יוסף את משפחתו להיות מאוסה בעיני פרעה, ואיך הצאן שהמצרים אוהבים הם תועבה להם?",
+    "asked_by": [
+     {
+      "name": "הכתב והקבלה",
+      "ref": "HaKtav VeHaKabalah, Genesis 46:34:1",
+      "era": "acharon",
+      "quote": "יקשה איך יכנה את אחיו בשם המשוקץ והמתועב"
+     },
+     {
+      "name": "הדר זקנים",
+      "ref": "Hadar Zekenim on Torah, Genesis 46:34:1",
+      "era": "rishon",
+      "quote": "אכן קשה דהא צאן היו תועבה שלהם"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: יאמרו שאינם בקיאים במלאכה אחרת, וירחיקם פרעה וישיבם בגשן; ורועי צאן תועבה, כי הצאן הם אלהות למצרים.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 46:34:1",
+        "quote": "ירחיקכם מעליו ויושיבכם שם"
+       },
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 46:34:2",
+        "quote": "לפי שהם להם אלהות"
+       }
+      ]
+     },
+     {
+      "text": "רד\"ק: גשן היתה ארץ מקנה, ובכך לא יקח אותם פרעה לעבודת המלך.",
+      "sources": [
+       {
+        "name": "רד\"ק",
+        "ref": "Radak on Genesis 46:34:1",
+        "quote": "כדי שלא יקח אתכם לעבודת המלך"
+       }
+      ]
+     },
+     {
+      "text": "חזקוני: יוסף חשש שיהיו האחים שרים בבית פרעה ויורידוהו מגדולתו, כי בשביל כתונת הפסים מכרוהו.",
+      "sources": [
+       {
+        "name": "חזקוני",
+        "ref": "Chizkuni, Genesis 46:34:1",
+        "quote": "יוסף היה דואג אם יהיו שרים בבית פרעה שיורידוהו מגדולתו"
+       }
+      ]
+     },
+     {
+      "text": "בכור שור: לפי הפשט מאוסים היו, אך הוא מעדיף שרועי הצאן חשובים במצרים כי מגדלים את אלילי המצרים, ולכן יאהבו אותם וישיבו אותם בגשן הטובה.",
+      "sources": [
+       {
+        "name": "בכור שור",
+        "ref": "Bekhor Shor, Genesis 46:34:1",
+        "quote": "חשובים בארץ מצרים כל רועה צאן"
+       }
+      ]
+     },
+     {
+      "text": "מדרש שכל טוב: המצרים עושים היכל לכשבים ומשתחווים להם, ואילו הרועים מכים אותם, גוזזים וחולבים.",
+      "sources": [
+       {
+        "name": "מדרש שכל טוב",
+        "ref": "Midrash Sekhel Tov, Bereshit 46:34:5",
+        "quote": "מצרים עושין היכל לכשבים"
+       }
+      ]
+     }
+    ],
+    "why": "מכאן שיוסף תכנן את ישיבת המשפחה בגשן, והמפרשים חלוקים אם התכנית נשענה על גועל או על כבוד."
+   },
+   {
+    "title": "למה מברך יעקב את פרעה, ולמה הכתוב אומר זאת פעמיים?",
+    "pasuk": {
+     "text": "ויברך יעקב את פרעה",
+     "ref": "Genesis 47:7",
+     "label": "בראשית מז, ז"
+    },
+    "question": "זקן אורח מברך את המלך, פעם בכניסה ופעם ביציאה. האם זו שאילת שלום רגילה, שאין ראוי שנתין ינהג בה במלך, או ברכה ממש? ולמה התורה מספרת זאת?",
+    "asked_by": [
+     {
+      "name": "רמב\"ן",
+      "ref": "Ramban on Genesis 47:7:1",
+      "era": "rishon",
+      "quote": "שאין מדרך מוסר המלוכה שישאל אדם בשלום המלך"
+     },
+     {
+      "name": "רד\"ק",
+      "ref": "Radak on Genesis 47:7:1",
+      "era": "rishon",
+      "quote": "ואיני מוצא טעם לסיפור הזה למה נכתב"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: זו שאילת שלום, כדרך כל הנראים לפני המלכים לפרקים.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 47:7:1",
+        "quote": "היא שאילת שלום כדרך כל הנראים לפני המלכים לפרקים"
+       }
+      ]
+     },
+     {
+      "text": "רמב\"ן: אין זו שאילת שלום, כי אין נתין שואל בשלום המלך, ולכן זו ברכה ממש.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 47:7:1",
+        "quote": "אבל היה ברכה ממש"
+       }
+      ]
+     },
+     {
+      "text": "רש\"י על הברכה השנייה: ברך אותו שיעלה נילוס לרגליו.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 47:10:1",
+        "quote": "שיעלה נילוס לרגליו"
+       }
+      ]
+     },
+     {
+      "text": "מדרש לקח טוב: ברכה בתחילה וברכה בסוף, כדי להודיע דרך ארץ איך נכנסים לפני המלכות.",
+      "sources": [
+       {
+        "name": "מדרש לקח טוב",
+        "ref": "Midrash Lekach Tov, Genesis 47:10:1",
+        "quote": "להודיעך דרך ארץ היאך אדם יכנס לראות פני המלכות"
+       }
+      ]
+     }
+    ],
+    "why": "מכאן רואים איך נוהג זקן צדיק לפני מלך, ומי מן המקורות שומע את הפסוק כנימוס ומי כתפילה."
+   },
+   {
+    "title": "למה שואל פרעה את יעקב כמה שנים הוא?",
+    "pasuk": {
+     "text": "ויאמר פרעה אל יעקב כמה ימי שני חייך",
+     "ref": "Genesis 47:8",
+     "label": "בראשית מז, ח"
+    },
+    "question": "פרעה קיבל זה עתה ברכה. למה שואל דווקא כמה ימי שני חייו של יעקב, ומה בדיוק הוא שואל?",
+    "asked_by": [
+     {
+      "name": "טור האר\"ך",
+      "ref": "Tur HaArokh, Genesis 47:8:1",
+      "era": "rishon",
+      "quote": "תימה למה שאל לשני חייו"
+     },
+     {
+      "name": "מדרש לקח טוב",
+      "ref": "Midrash Lekach Tov, Genesis 47:8:1",
+      "era": "chazal",
+      "quote": "מה ראה פרעה לשאול ליעקב כמה ימי שני חייך"
+     }
+    ],
+    "answers": [
+     {
+      "text": "מדרש לקח טוב: דמות פניו של יעקב דומה לאברהם, ופרעה חשב שהוא אברהם.",
+      "sources": [
+       {
+        "name": "מדרש לקח טוב",
+        "ref": "Midrash Lekach Tov, Genesis 47:8:1",
+        "quote": "היה איקונין של יעקב אבינו דומה לאברהם אבינו"
+       }
+      ]
+     },
+     {
+      "text": "בכור שור: יעקב נראה זקן מאוד, ופרעה חשב שהיו לו שנים רבות.",
+      "sources": [
+       {
+        "name": "בכור שור",
+        "ref": "Bekhor Shor, Genesis 47:8:1",
+        "quote": "לפי שראה אותו זקן חשב כי רוב שנים היו לו"
+       }
+      ]
+     },
+     {
+      "text": "ספורנו: לא היה דבר מצוי במצרים שיאריך אדם ימים כל כך.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 47:8:1",
+        "quote": "לא היה דבר מצוי במצרים שיאריך אדם ימים"
+       }
+      ]
+     },
+     {
+      "text": "כלי יקר: הוגד לפרעה שהנילוס עלה לרגלי יעקב, והוא ביקש לדעת כמה זמן תימשך הטובה, כשראה אותו חלוש.",
+      "sources": [
+       {
+        "name": "כלי יקר",
+        "ref": "Kli Yakar on Genesis 47:8:1",
+        "quote": "שכאשר בא יעקב היה הנילוס עולה לרגליו"
+       }
+      ]
+     },
+     {
+      "text": "העמק דבר: \"שני חיים\" פירושו שנות הצלחה, ולכן שאל כמה שנות הצלחה היו לו.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Genesis 47:8:1",
+        "quote": "כמה ימי שני הצלחתך"
+       }
+      ]
+     }
+    ],
+    "why": "מכאן ששאלת פרעה, ותשובת יעקב, תלויות במשמעות \"שני חיים\"."
+   },
+   {
+    "title": "למה מתלונן יעקב לפני פרעה שימי חייו מעט ורעים?",
+    "pasuk": {
+     "text": "מעט ורעים היו ימי שני חיי",
+     "ref": "Genesis 47:9",
+     "label": "בראשית מז, ט"
+    },
+    "question": "האם ראוי שהאבות יתלוננו לפני המלך? ומה טעם להוסיף שלא הגיע לימי שני חיי אבותיו?",
+    "asked_by": [
+     {
+      "name": "רמב\"ן",
+      "ref": "Ramban on Genesis 47:9:1",
+      "era": "rishon",
+      "quote": "מה מוסר הוא שיתאונן אל המלך"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רשב\"ם: יעקב נראה זקן יותר מדאי, והשיב שהימים מעט אבל רעים, ולכן הוא נראה בעיני פרעה זקן.",
+      "sources": [
+       {
+        "name": "רשב\"ם",
+        "ref": "Rashbam on Genesis 47:9:1",
+        "quote": "לכך אני נראה בעיניך זקן יותר מדאי"
+       }
+      ]
+     },
+     {
+      "text": "רד\"ק: בצרה היה כל ימי חייו, והצרות גרמו לו להרגיש חולשה ולדעת שלא יחיה עוד אלא מעט.",
+      "sources": [
+       {
+        "name": "רד\"ק",
+        "ref": "Radak on Genesis 47:9:1",
+        "quote": "כי בצרה הייתי כל הימים שחייתי עד הנה"
+       }
+      ]
+     },
+     {
+      "text": "רבינו בחיי: אמר \"שני מגורי\", כי דרך הצדיקים שחושבים עצמם גרים בעולם הזה.",
+      "sources": [
+       {
+        "name": "רבינו בחיי",
+        "ref": "Rabbeinu Bahya, Bereshit 47:8:1",
+        "quote": "כן דרך הצדיקים שחושבין עצמן גרים בעולם הזה"
+       }
+      ]
+     },
+     {
+      "text": "חזקוני, בשם מדרש: הקב\"ה נטל משנותיו שלושים ושלוש שנה לפי דבריו, כי התלונן אחרי שניצל.",
+      "sources": [
+       {
+        "name": "חזקוני",
+        "ref": "Chizkuni, Genesis 47:8:1",
+        "quote": "אתה אמרת מעט ורעים היו ימי חייך"
+       }
+      ]
+     }
+    ],
+    "why": "הפסוק מעמיד את נימת התלונה מול הטענה שיעקב דיבר על גלות ועל היותו גר."
+   }
+  ],
+  "sources_consulted": [
+   "המזרחי",
+   "רש\"י",
+   "מדרש לקח טוב",
+   "אבן עזרא",
+   "רמב\"ן",
+   "רד\"ק",
+   "רבינו בחיי",
+   "גור אריה",
+   "הכתב והקבלה",
+   "הדר זקנים",
+   "חזקוני",
+   "בכור שור",
+   "מדרש שכל טוב",
+   "טור האר\"ך",
+   "ספורנו",
+   "כלי יקר",
+   "העמק דבר",
+   "רשב\"ם"
+  ]
+ }
+}
