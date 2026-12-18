@@ -1,0 +1,890 @@
+{
+ "date": "2026-12-18",
+ "reading": {
+  "en": "Vayigash",
+  "he": "ויגש",
+  "ref": "Genesis 44:18-47:27",
+  "slugs": [
+   "vayigash"
+  ]
+ },
+ "aliyah": 7,
+ "aliyah_name": {
+  "en": "Shevi'i",
+  "he": "שביעי"
+ },
+ "range": "Genesis 47:11-47:27",
+ "maftir": "Genesis 47:25-47:27",
+ "hebrew_date": {
+  "hebrew": "ח׳ בְּטֵבֵת תשפ״ז",
+  "english": "8 Tevet 5787"
+ },
+ "english": {
+  "summary": "Joseph settles his father and brothers in the land of Rameses, in the best of the land as Pharaoh ordered, and supplies them with bread while there is no bread anywhere in the land. As the famine grows heavier, Joseph gathers all the money of Egypt and Canaan into Pharaoh's house, then takes the people's livestock, and in the next year their land and themselves, in exchange for seed and food. He moves the people from city to city, leaves the priests' land alone because they have a fixed allowance, and sets a fifth of the harvest for Pharaoh. The people say that Joseph saved their lives. Israel settles in Goshen, becomes established there, and is fruitful and multiplies greatly.",
+  "questions": [
+   {
+    "title": "Why is the settlement called \"the land of Rameses\" when Israel lived in Goshen?",
+    "pasuk": {
+     "text": "ויתן להם אחזה בארץ מצרים במיטב הארץ בארץ רעמסס",
+     "ref": "Genesis 47:11",
+     "label": "Genesis 47:11"
+    },
+    "question": "Joseph had told his family to settle in Goshen, yet here the verse says Pharaoh's order was carried out in \"the land of Rameses\". Is this the same place, or a different, better one?",
+    "asked_by": [
+     {
+      "name": "Rashi",
+      "ref": "Rashi on Genesis 47:11:1",
+      "era": "rishon",
+      "quote": "רעמסס מארץ גשן היא"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: Rameses is simply part of the land of Goshen; he repeats at the end of the aliyah that Israel dwelt in Goshen, which belongs to the land of Egypt.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 47:11:1",
+        "quote": "רעמסס מארץ גשן היא"
+       },
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 47:27:1",
+        "quote": "בארץ גשן שהיא מארץ מצרים"
+       }
+      ]
+     },
+     {
+      "text": "Haamek Davar: Goshen alone was only pasture land, so Joseph gave them fields and vineyards in the land of Rameses, which borders Goshen.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Genesis 47:11:1",
+        "quote": "נתן להם נחלת שדה וכרמים בארץ רעמסס הסמוכה לגושן"
+       }
+      ]
+     },
+     {
+      "text": "Ramban: Joseph settled them in the best of the land and gave them a holding, so that they would not be like strangers in the country.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 47:11:1",
+        "quote": "שהושיב אותם במיטב הארץ ובאחוזה שנתן להם כי לא רצה שיהיו כגרים בארץ"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how Israel's first home in Egypt is described and where they held land."
+   },
+   {
+    "title": "Why does the bread Joseph gave his family go \"according to the little ones\"?",
+    "pasuk": {
+     "text": "ויכלכל יוסף את אביו ואת אחיו ואת כל בית אביו לחם לפי הטף",
+     "ref": "Genesis 47:12",
+     "label": "Genesis 47:12"
+    },
+    "question": "Joseph was the ruler of Egypt and could have given his family as much as they wanted. Why does the verse measure their food \"according to the little ones\"?",
+    "asked_by": [
+     {
+      "name": "Sforno",
+      "ref": "Sforno on Genesis 47:12:1",
+      "era": "acharon",
+      "quote": "אף על פי שהיה בידו להרבות להם מזון נתן להם במדה מספקת"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: the bread was given according to what each household needed.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 47:12:1",
+        "quote": "לפי הצריך לכל בני ביתם"
+       }
+      ]
+     },
+     {
+      "text": "Sforno: Joseph gave only a sufficient measure, following the teaching that when the community is in distress one should not go home to eat and drink in comfort.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 47:12:1",
+        "quote": "בזמן שהצבור שרוי בצער אל יאמר אדם אלך לביתי ואכל ואשתה"
+       }
+      ]
+     },
+     {
+      "text": "Haamek Davar: the word taf includes infants, the elderly and the sick; Joseph supplied even the finer bread, without bran, that they need.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Genesis 47:12:1",
+        "quote": "שיוסף הספיק אפי׳ לחם הנדרש לטפלים בלי סובין"
+       }
+      ]
+     }
+    ],
+    "why": "It shows the kind of care Joseph gave his family during the famine."
+   },
+   {
+    "title": "Why does the Torah tell the whole story of how Egypt's money passed to Pharaoh?",
+    "pasuk": {
+     "text": "ויבא יוסף את הכסף ביתה פרעה",
+     "ref": "Genesis 47:14",
+     "label": "Genesis 47:14"
+    },
+    "question": "This is a very long account of economics, and not of the Patriarchs. What does the Torah want us to learn from it?",
+    "asked_by": [
+     {
+      "name": "Ramban",
+      "ref": "Ramban on Genesis 47:14:1",
+      "era": "rishon",
+      "quote": "ספר הכתוב זה וגמר הענין בכל הפרשה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "To show Joseph's trustworthiness: he brought all the money to Pharaoh's house and kept nothing for himself, with no hidden treasures in Egypt.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 47:14:1",
+        "quote": "ולא עשה לעצמו אוצרות כסף ומטמוני מסתרים בארץ מצרים"
+       },
+       {
+        "name": "Rabbeinu Bahya",
+        "ref": "Rabbeinu Bahya, Bereshit 47:14:1-2",
+        "quote": "והכתוב מפרסם בכאן מעלת יוסף ונאמנותו הגדולה"
+       },
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 47:14:1",
+        "quote": "שלא הורה לעצמו התר בכל עמלו לקחת דבר לעצמו"
+       },
+       {
+        "name": "Bereshit Rabbah",
+        "ref": "Bereshit Rabbah 86:3",
+        "quote": "כל העבדים חשודים על הגזל"
+       }
+      ]
+     },
+     {
+      "text": "Haamek Davar (on verse 21): the whole account is written to show how carefully Joseph made sure that Israel would dwell apart.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Genesis 47:21:1",
+        "quote": "לבאר כמה השתדל יוסף בשימת עינו להיות ישראל יושבים בדד"
+       }
+      ]
+     }
+    ],
+    "why": "It tells us why a story about Egyptian land law sits inside the Torah."
+   },
+   {
+    "title": "The famine was to last five more years, so why do they come back in \"the second year\"?",
+    "pasuk": {
+     "text": "ויבאו אליו בשנה השנית",
+     "ref": "Genesis 47:18",
+     "label": "Genesis 47:18"
+    },
+    "question": "Joseph said that five more years of famine were coming, and there would be no sowing or harvest. If this is only the second year, how can the people say that all their money and livestock are gone? And if the famine stopped, was Joseph's interpretation not fulfilled?",
+    "asked_by": [
+     {
+      "name": "Ramban",
+      "ref": "Ramban on Genesis 47:18:1",
+      "era": "rishon",
+      "quote": "ואם כן לא נתקיימו דברי יוסף כפתרונו"
+     },
+     {
+      "name": "Midrash Lekach Tov",
+      "ref": "Midrash Lekach Tov, Genesis 47:18:1",
+      "era": "chazal",
+      "quote": "והרי למעלה מהענין כתוב כי זה שנתים הרעב"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: when Jacob came to Egypt, blessing came with him, the people began to sow and the famine ended.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 47:19:1",
+        "quote": "מכיון שבא יעקב למצרים באה ברכה לרגליו והתחיל לזרוע וכלה הרעב"
+       },
+       {
+        "name": "Midrash Lekach Tov",
+        "ref": "Midrash Lekach Tov, Genesis 47:18:1",
+        "quote": "ומשבאו נפסק הרעב והתחילו לזרוע"
+       }
+      ]
+     },
+     {
+      "text": "Ramban (the plain reading): Joseph gathered the money over five years, so the money lasted for five years.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 47:18:1",
+        "quote": "אבל על דרך הפשט ליקט יוסף את כל הכסף הנמצא בארץ מצרים ובארץ כנען בחמש שנים"
+       }
+      ]
+     },
+     {
+      "text": "Shadal: \"the second year\" is the year after the sixth, the seventh, when there was no sowing or harvest, as Ramban and Radak say.",
+      "sources": [
+       {
+        "name": "Shadal",
+        "ref": "Shadal on Genesis 47:18:2",
+        "quote": "היא השנה שלאחריה והיא השביעית"
+       }
+      ]
+     }
+    ],
+    "why": "It decides whether Joseph's interpretation held for all seven years or Jacob's blessing changed it."
+   },
+   {
+    "title": "What do the people mean by \"we will not hide from my lord\"?",
+    "pasuk": {
+     "text": "לא נכחד מאדני כי אם תם הכסף",
+     "ref": "Genesis 47:18",
+     "label": "Genesis 47:18"
+    },
+    "question": "How could they hide anything, when everything would come out in the end? What do they mean by the phrase, and why mention the livestock \"belonging to my lord\"?",
+    "asked_by": [
+     {
+      "name": "Or HaChaim",
+      "ref": "Or HaChaim on Genesis 47:18:1",
+      "era": "acharon",
+      "quote": "קשה מה כוונתם באמרם לא נכחד"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Ralbag: they are saying that they really have nothing movable left to buy food with, and the proof is that they handed over the livestock once the money was gone.",
+      "sources": [
+       {
+        "name": "Ralbag",
+        "ref": "Ralbag Beur HaMilot on Torah, Genesis 47:18:1",
+        "quote": "כי באמת לא נשאר מהם דבר מטלטל יקנו בו שבר"
+       }
+      ]
+     },
+     {
+      "text": "Malbim: they do not hide that their bodies and their land are still theirs, and so he may take those too.",
+      "sources": [
+       {
+        "name": "Malbim",
+        "ref": "Malbim on Genesis 47:18:1",
+        "quote": "לא נכחד מאדני שעדיין נמצא גויתנו ואדמתנו שהם שלנו"
+       }
+      ]
+     }
+    ],
+    "why": "It explains the plea that leads to the Egyptians becoming Pharaoh's servants."
+   },
+   {
+    "title": "Why did Joseph move the people from city to city?",
+    "pasuk": {
+     "text": "ואת העם העביר אתו לערים מקצה גבול מצרים ועד קצהו",
+     "ref": "Genesis 47:21",
+     "label": "Genesis 47:21"
+    },
+    "question": "Moving a whole country's population looks like a heavy, pointless step. What was it meant to achieve?",
+    "asked_by": [
+     {
+      "name": "Mizrachi",
+      "ref": "Mizrachi, Genesis 47:21:1",
+      "era": "acharon",
+      "quote": "ואין טעם לפזור הזה"
+     },
+     {
+      "name": "Kli Yakar",
+      "ref": "Kli Yakar on Genesis 47:21:1",
+      "era": "acharon",
+      "quote": "ורחוק הוא שבעבור תועלת קטן זה יבלבל יוסף כל הארץ"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: so that no one could say that his brothers were exiles, and as a reminder that the people no longer held land; Midrash Sekhel Tov adds that Joseph repaid them in kind.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 47:21:1",
+        "quote": "לזכרון שאין להם עוד חלק בארץ … להסיר חרפה מעל אחיו"
+       },
+       {
+        "name": "Midrash Sekhel Tov",
+        "ref": "Midrash Sekhel Tov, Bereshit 47:21:1",
+        "quote": "שלא יחרפו את אחיו של יוסף לומר להם גולים ומטולטלים אתם"
+       }
+      ]
+     },
+     {
+      "text": "Bekhor Shor, Chizkuni and Radak: so that they could not later return to their own fields and claim them as inherited from their fathers.",
+      "sources": [
+       {
+        "name": "Bekhor Shor",
+        "ref": "Bekhor Shor, Genesis 47:21:1",
+        "quote": "שלא יחזרו ויחזיקו בארץ לאחר זמן"
+       },
+       {
+        "name": "Chizkuni",
+        "ref": "Chizkuni, Genesis 47:21:1",
+        "quote": "שלא יאחזו עוד בקרקע לפי שקנה אדמתם"
+       },
+       {
+        "name": "Radak",
+        "ref": "Radak on Genesis 47:21:1",
+        "quote": "כדי שלא תהיה נחלתם בחזקתם הראשונה"
+       }
+      ]
+     },
+     {
+      "text": "Kli Yakar: so that everyone would be a stranger in a land that is not his own, and feel the pain of the stranger.",
+      "sources": [
+       {
+        "name": "Kli Yakar",
+        "ref": "Kli Yakar on Genesis 47:21:1",
+        "quote": "כדי שיהיו כולם גרים בארץ לא להם"
+       }
+      ]
+     },
+     {
+      "text": "Haamek Davar: to clear the land of Goshen, so that Israel could dwell alone.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Genesis 47:21:1",
+        "quote": "טעמו של יוסף שהי׳ כדי לפנות ארץ גשן"
+       }
+      ]
+     },
+     {
+      "text": "Malbim: since they no longer owned land, it was proper for them to live in the cities rather than in the villages.",
+      "sources": [
+       {
+        "name": "Malbim",
+        "ref": "Malbim on Genesis 47:21:1",
+        "quote": "העביר אותם מן הכפרים אל הערים אחר שאין להם אדמה ראוי שישבו בערים"
+       }
+      ]
+     }
+    ],
+    "why": "Five reasons are on the table, and each says something different about Joseph's aim."
+   },
+   {
+    "title": "Why did Joseph not buy the priests' land?",
+    "pasuk": {
+     "text": "רק אדמת הכהנים לא קנה",
+     "ref": "Genesis 47:22",
+     "label": "Genesis 47:22"
+    },
+    "question": "The verse says the priests had a fixed allowance from Pharaoh, but why did they get this favor, and who are these priests?",
+    "asked_by": [
+     {
+      "name": "Rosh",
+      "ref": "Rosh on Torah, Genesis 47:22:1",
+      "era": "rishon",
+      "quote": "מפני מה נתן להם חק שלא מכרו אדמתם"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rosh and Midrash Aggadah: because the priests ruled in Joseph's favor when he was accused over Potiphar's wife, they were given this freedom.",
+      "sources": [
+       {
+        "name": "Rosh",
+        "ref": "Rosh on Torah, Genesis 47:22:1",
+        "quote": "דיוסף סיבב להם אותו חירות"
+       },
+       {
+        "name": "Midrash Aggadah",
+        "ref": "Midrash Aggadah, Genesis 47:26:1",
+        "quote": "מפני שדנו ליוסף באותו מעשה של אשת פוטיפר"
+       }
+      ]
+     },
+     {
+      "text": "Hadar Zekenim brings another view, that they were relatives of Joseph's wife, whose father was Potiphera, priest of On.",
+      "sources": [
+       {
+        "name": "Hadar Zekenim",
+        "ref": "Hadar Zekenim on Torah, Genesis 47:22:1",
+        "quote": "לפי שהיו קרובי אשתו ואשתו היתה בת פוטיפרע כהן און"
+       }
+      ]
+     },
+     {
+      "text": "Chizkuni: the word means ministers (like the priest of Midian), and he did not buy their land, so as not to provoke the king.",
+      "sources": [
+       {
+        "name": "Chizkuni",
+        "ref": "Chizkuni, Genesis 47:22:1",
+        "quote": "לא קנה פן יתגרו במלך"
+       }
+      ]
+     }
+    ],
+    "why": "It shows whether Joseph's act was repayment, family ties or politics."
+   }
+  ],
+  "sources_consulted": [
+   "Rashi",
+   "Haamek Davar",
+   "Ramban",
+   "Sforno",
+   "Rabbeinu Bahya",
+   "Bereshit Rabbah",
+   "Midrash Lekach Tov",
+   "Shadal",
+   "Or HaChaim",
+   "Ralbag",
+   "Malbim",
+   "Mizrachi",
+   "Kli Yakar",
+   "Midrash Sekhel Tov",
+   "Bekhor Shor",
+   "Chizkuni",
+   "Radak",
+   "Rosh",
+   "Midrash Aggadah",
+   "Hadar Zekenim"
+  ]
+ },
+ "hebrew": {
+  "summary": "יוסף מושיב את אביו ואת אחיו בארץ רעמסס, במיטב הארץ כפי שציווה פרעה, ומכלכל אותם בלחם בעוד שאין לחם בכל הארץ. כשהרעב כבד, יוסף מלקט את כל הכסף של מצרים וכנען לבית פרעה, אחר כך את מקנה העם, ובשנה הבאה את אדמתם ואת גופם תמורת זרע ואוכל. הוא מעביר את העם מעיר לעיר, אינו קונה את אדמת הכהנים שיש להם חוק מאת פרעה, וקובע חומש מהתבואה לפרעה. העם אומרים שיוסף החיה אותם. ישראל יושבים בארץ גושן, נאחזים בה, ופרים ורבים מאוד.",
+  "questions": [
+   {
+    "title": "מדוע נקראת הארץ \"ארץ רעמסס\" אם ישראל ישבו בגושן?",
+    "pasuk": {
+     "text": "ויתן להם אחזה בארץ מצרים במיטב הארץ בארץ רעמסס",
+     "ref": "Genesis 47:11",
+     "label": "בראשית מז, יא"
+    },
+    "question": "יוסף אמר לבני משפחתו לשבת בגושן, ואילו כאן נאמר שנתן להם אחוזה ב\"ארץ רעמסס\". האם זה אותו מקום, או מקום אחר וטוב יותר?",
+    "asked_by": [
+     {
+      "name": "רש\"י",
+      "ref": "Rashi on Genesis 47:11:1",
+      "era": "rishon",
+      "quote": "רעמסס מארץ גשן היא"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: רעמסס היא חלק מארץ גושן, ובסוף העלייה הוא חוזר ומדגיש שישראל ישבו בארץ גושן שהיא מארץ מצרים.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 47:11:1",
+        "quote": "רעמסס מארץ גשן היא"
+       },
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 47:27:1",
+        "quote": "בארץ גשן שהיא מארץ מצרים"
+       }
+      ]
+     },
+     {
+      "text": "העמק דבר: גושן לבדה הייתה רק ארץ מרעה, ולכן נתן להם יוסף שדות וכרמים בארץ רעמסס הסמוכה לגושן.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Genesis 47:11:1",
+        "quote": "נתן להם נחלת שדה וכרמים בארץ רעמסס הסמוכה לגושן"
+       }
+      ]
+     },
+     {
+      "text": "רמב\"ן: יוסף הושיב אותם במיטב הארץ ונתן להם אחוזה, כדי שלא יהיו כגרים בארץ.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 47:11:1",
+        "quote": "שהושיב אותם במיטב הארץ ובאחוזה שנתן להם כי לא רצה שיהיו כגרים בארץ"
+       }
+      ]
+     }
+    ],
+    "why": "זה קובע היכן ישבו ישראל במצרים והיכן הייתה להם אחוזה."
+   },
+   {
+    "title": "מדוע ניתן הלחם \"לפי הטף\"?",
+    "pasuk": {
+     "text": "ויכלכל יוסף את אביו ואת אחיו ואת כל בית אביו לחם לפי הטף",
+     "ref": "Genesis 47:12",
+     "label": "בראשית מז, יב"
+    },
+    "question": "יוסף היה השליט במצרים ויכול היה לתת לבני ביתו ככל שרצו. מדוע הכתוב מודד את לחמם \"לפי הטף\"?",
+    "asked_by": [
+     {
+      "name": "ספורנו",
+      "ref": "Sforno on Genesis 47:12:1",
+      "era": "acharon",
+      "quote": "אף על פי שהיה בידו להרבות להם מזון נתן להם במדה מספקת"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: הלחם ניתן לפי הצורך של כל בני הבית.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 47:12:1",
+        "quote": "לפי הצריך לכל בני ביתם"
+       }
+      ]
+     },
+     {
+      "text": "ספורנו: יוסף נתן רק מידה מספקת, על פי דברי חז\"ל שבזמן שהציבור שרוי בצער אל יאמר אדם אלך לביתי ואוכל.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 47:12:1",
+        "quote": "בזמן שהצבור שרוי בצער אל יאמר אדם אלך לביתי ואכל ואשתה"
+       }
+      ]
+     },
+     {
+      "text": "העמק דבר: \"טף\" כולל גם יונקים, זקנים וחולים, ויוסף סיפק להם אפילו לחם נקי בלי סובין.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Genesis 47:12:1",
+        "quote": "שיוסף הספיק אפי׳ לחם הנדרש לטפלים בלי סובין"
+       }
+      ]
+     }
+    ],
+    "why": "זה מלמד על אופן ההשגחה של יוסף על משפחתו בימי הרעב."
+   },
+   {
+    "title": "מדוע התורה מספרת בהרחבה כיצד כסף מצרים עבר לפרעה?",
+    "pasuk": {
+     "text": "ויבא יוסף את הכסף ביתה פרעה",
+     "ref": "Genesis 47:14",
+     "label": "בראשית מז, יד"
+    },
+    "question": "זהו סיפור כלכלי ארוך, שאינו עוסק באבות. מה רוצה התורה ללמד אותנו ממנו?",
+    "asked_by": [
+     {
+      "name": "רמב\"ן",
+      "ref": "Ramban on Genesis 47:14:1",
+      "era": "rishon",
+      "quote": "ספר הכתוב זה וגמר הענין בכל הפרשה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "כדי להודיע את נאמנותו של יוסף: הוא הביא את כל הכסף לבית פרעה ולא לקח דבר לעצמו, ולא עשה לעצמו אוצרות נסתרים במצרים.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 47:14:1",
+        "quote": "ולא עשה לעצמו אוצרות כסף ומטמוני מסתרים בארץ מצרים"
+       },
+       {
+        "name": "רבנו בחיי",
+        "ref": "Rabbeinu Bahya, Bereshit 47:14:1-2",
+        "quote": "והכתוב מפרסם בכאן מעלת יוסף ונאמנותו הגדולה"
+       },
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 47:14:1",
+        "quote": "שלא הורה לעצמו התר בכל עמלו לקחת דבר לעצמו"
+       },
+       {
+        "name": "בראשית רבה",
+        "ref": "Bereshit Rabbah 86:3",
+        "quote": "כל העבדים חשודים על הגזל"
+       }
+      ]
+     },
+     {
+      "text": "העמק דבר (על פסוק כא): כל הסיפור נכתב כדי להראות כמה השתדל יוסף שישראל יהיו יושבים בדד.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Genesis 47:21:1",
+        "quote": "לבאר כמה השתדל יוסף בשימת עינו להיות ישראל יושבים בדד"
+       }
+      ]
+     }
+    ],
+    "why": "זה מסביר מדוע דיני הקרקעות של מצרים נכתבו בתורה."
+   },
+   {
+    "title": "הרעב היה אמור להימשך עוד חמש שנים, ומדוע הם באים \"בשנה השנית\"?",
+    "pasuk": {
+     "text": "ויבאו אליו בשנה השנית",
+     "ref": "Genesis 47:18",
+     "label": "בראשית מז, יח"
+    },
+    "question": "יוסף אמר שעוד חמש שנות רעב באות. אם זו רק השנה השנייה, כיצד כבר תם כל הכסף והמקנה? ואם הרעב פסק, האם פתרון יוסף לא התקיים?",
+    "asked_by": [
+     {
+      "name": "רמב\"ן",
+      "ref": "Ramban on Genesis 47:18:1",
+      "era": "rishon",
+      "quote": "ואם כן לא נתקיימו דברי יוסף כפתרונו"
+     },
+     {
+      "name": "מדרש לקח טוב",
+      "ref": "Midrash Lekach Tov, Genesis 47:18:1",
+      "era": "chazal",
+      "quote": "והרי למעלה מהענין כתוב כי זה שנתים הרעב"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: כשבא יעקב למצרים באה ברכה לרגליו, התחילו לזרוע והרעב כלה.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 47:19:1",
+        "quote": "מכיון שבא יעקב למצרים באה ברכה לרגליו והתחיל לזרוע וכלה הרעב"
+       },
+       {
+        "name": "מדרש לקח טוב",
+        "ref": "Midrash Lekach Tov, Genesis 47:18:1",
+        "quote": "ומשבאו נפסק הרעב והתחילו לזרוע"
+       }
+      ]
+     },
+     {
+      "text": "רמב\"ן (על דרך הפשט): יוסף ליקט את הכסף במשך חמש שנים, והכסף הספיק להם חמש שנים.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 47:18:1",
+        "quote": "אבל על דרך הפשט ליקט יוסף את כל הכסף הנמצא בארץ מצרים ובארץ כנען בחמש שנים"
+       }
+      ]
+     },
+     {
+      "text": "שד\"ל: \"השנה השנית\" היא השנה שאחרי השנה השישית, והיא השביעית, כדברי הרמב\"ן והרד\"ק.",
+      "sources": [
+       {
+        "name": "שד\"ל",
+        "ref": "Shadal on Genesis 47:18:2",
+        "quote": "היא השנה שלאחריה והיא השביעית"
+       }
+      ]
+     }
+    ],
+    "why": "זה קובע אם פתרון יוסף התקיים בכל שבע השנים או שברכת יעקב שינתה אותו."
+   },
+   {
+    "title": "מה כוונת העם באמרם \"לא נכחד מאדני\"?",
+    "pasuk": {
+     "text": "לא נכחד מאדני כי אם תם הכסף",
+     "ref": "Genesis 47:18",
+     "label": "בראשית מז, יח"
+    },
+    "question": "כיצד יכלו להסתיר דבר, כשהכול עומד להתברר? מה כוונתם במילים אלה ולמה הם מזכירים את המקנה \"אל אדוני\"?",
+    "asked_by": [
+     {
+      "name": "אור החיים",
+      "ref": "Or HaChaim on Genesis 47:18:1",
+      "era": "acharon",
+      "quote": "קשה מה כוונתם באמרם לא נכחד"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רלב\"ג: הם אומרים שבאמת לא נשאר להם דבר מטלטל לקנות בו שבר, וההוכחה היא שמסרו את המקנה כשתם הכסף.",
+      "sources": [
+       {
+        "name": "רלב\"ג",
+        "ref": "Ralbag Beur HaMilot on Torah, Genesis 47:18:1",
+        "quote": "כי באמת לא נשאר מהם דבר מטלטל יקנו בו שבר"
+       }
+      ]
+     },
+     {
+      "text": "מלבי\"ם: הם אומרים שלא יסתירו שעדיין נמצאים גופם ואדמתם שהם שלהם, ולכן יקנה גם אותם.",
+      "sources": [
+       {
+        "name": "מלבי\"ם",
+        "ref": "Malbim on Genesis 47:18:1",
+        "quote": "לא נכחד מאדני שעדיין נמצא גויתנו ואדמתנו שהם שלנו"
+       }
+      ]
+     }
+    ],
+    "why": "זה מסביר את הבקשה שהובילה לכך שהמצרים נעשו עבדי פרעה."
+   },
+   {
+    "title": "מדוע העביר יוסף את העם מעיר לעיר?",
+    "pasuk": {
+     "text": "ואת העם העביר אתו לערים מקצה גבול מצרים ועד קצהו",
+     "ref": "Genesis 47:21",
+     "label": "בראשית מז, כא"
+    },
+    "question": "העברת אוכלוסיית ארץ שלמה נראית כצעד כבד וחסר תועלת. מה רצה יוסף להשיג בכך?",
+    "asked_by": [
+     {
+      "name": "מזרחי",
+      "ref": "Mizrachi, Genesis 47:21:1",
+      "era": "acharon",
+      "quote": "ואין טעם לפזור הזה"
+     },
+     {
+      "name": "כלי יקר",
+      "ref": "Kli Yakar on Genesis 47:21:1",
+      "era": "acharon",
+      "quote": "ורחוק הוא שבעבור תועלת קטן זה יבלבל יוסף כל הארץ"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: כדי שלא יקראו לאחיו גולים, ולזכרון שאין להם עוד חלק בארץ; ובמדרש שכל טוב נוסף שיוסף השיב להם מידה כנגד מידה.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 47:21:1",
+        "quote": "לזכרון שאין להם עוד חלק בארץ … להסיר חרפה מעל אחיו"
+       },
+       {
+        "name": "מדרש שכל טוב",
+        "ref": "Midrash Sekhel Tov, Bereshit 47:21:1",
+        "quote": "שלא יחרפו את אחיו של יוסף לומר להם גולים ומטולטלים אתם"
+       }
+      ]
+     },
+     {
+      "text": "בכור שור, חזקוני ורד\"ק: כדי שלא יחזרו אחר כך לשדותיהם ויטענו שהם ירושת אבותיהם.",
+      "sources": [
+       {
+        "name": "בכור שור",
+        "ref": "Bekhor Shor, Genesis 47:21:1",
+        "quote": "שלא יחזרו ויחזיקו בארץ לאחר זמן"
+       },
+       {
+        "name": "חזקוני",
+        "ref": "Chizkuni, Genesis 47:21:1",
+        "quote": "שלא יאחזו עוד בקרקע לפי שקנה אדמתם"
+       },
+       {
+        "name": "רד\"ק",
+        "ref": "Radak on Genesis 47:21:1",
+        "quote": "כדי שלא תהיה נחלתם בחזקתם הראשונה"
+       }
+      ]
+     },
+     {
+      "text": "כלי יקר: כדי שכולם יהיו גרים בארץ שאינה שלהם וירגישו בצערו של הגר.",
+      "sources": [
+       {
+        "name": "כלי יקר",
+        "ref": "Kli Yakar on Genesis 47:21:1",
+        "quote": "כדי שיהיו כולם גרים בארץ לא להם"
+       }
+      ]
+     },
+     {
+      "text": "העמק דבר: כדי לפנות את ארץ גושן, שישראל יישבו בדד.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Genesis 47:21:1",
+        "quote": "טעמו של יוסף שהי׳ כדי לפנות ארץ גשן"
+       }
+      ]
+     },
+     {
+      "text": "מלבי\"ם: מאחר שאין להם עוד אדמה, ראוי שישבו בערים ולא בכפרים.",
+      "sources": [
+       {
+        "name": "מלבי\"ם",
+        "ref": "Malbim on Genesis 47:21:1",
+        "quote": "העביר אותם מן הכפרים אל הערים אחר שאין להם אדמה ראוי שישבו בערים"
+       }
+      ]
+     }
+    ],
+    "why": "חמש סיבות עומדות על השולחן, וכל אחת מלמדת על כוונה אחרת של יוסף."
+   },
+   {
+    "title": "מדוע לא קנה יוסף את אדמת הכהנים?",
+    "pasuk": {
+     "text": "רק אדמת הכהנים לא קנה",
+     "ref": "Genesis 47:22",
+     "label": "בראשית מז, כב"
+    },
+    "question": "הכתוב אומר שלכהנים היה חוק מאת פרעה, אך מדוע זכו להטבה זו, ומי הם אותם כהנים?",
+    "asked_by": [
+     {
+      "name": "רא\"ש",
+      "ref": "Rosh on Torah, Genesis 47:22:1",
+      "era": "rishon",
+      "quote": "מפני מה נתן להם חק שלא מכרו אדמתם"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רא\"ש ומדרש אגדה: משום שהכהנים דנו את יוסף לזכות במעשה אשת פוטיפר, הם זכו לחירות זו.",
+      "sources": [
+       {
+        "name": "רא\"ש",
+        "ref": "Rosh on Torah, Genesis 47:22:1",
+        "quote": "דיוסף סיבב להם אותו חירות"
+       },
+       {
+        "name": "מדרש אגדה",
+        "ref": "Midrash Aggadah, Genesis 47:26:1",
+        "quote": "מפני שדנו ליוסף באותו מעשה של אשת פוטיפר"
+       }
+      ]
+     },
+     {
+      "text": "הדר זקנים מביא דעה נוספת, שהם היו קרובי אשתו של יוסף, שאביה פוטיפרע כהן און.",
+      "sources": [
+       {
+        "name": "הדר זקנים",
+        "ref": "Hadar Zekenim on Torah, Genesis 47:22:1",
+        "quote": "לפי שהיו קרובי אשתו ואשתו היתה בת פוטיפרע כהן און"
+       }
+      ]
+     },
+     {
+      "text": "חזקוני: הכוונה לשרים (כמו כהן מדין), ויוסף לא קנה את אדמתם כדי שלא יתגרו במלך.",
+      "sources": [
+       {
+        "name": "חזקוני",
+        "ref": "Chizkuni, Genesis 47:22:1",
+        "quote": "לא קנה פן יתגרו במלך"
+       }
+      ]
+     }
+    ],
+    "why": "זה מלמד אם מעשה יוסף היה גמול, קרבת משפחה או שיקול מדיני."
+   }
+  ],
+  "sources_consulted": [
+   "רש\"י",
+   "העמק דבר",
+   "רמב\"ן",
+   "ספורנו",
+   "רבנו בחיי",
+   "בראשית רבה",
+   "מדרש לקח טוב",
+   "שד\"ל",
+   "אור החיים",
+   "רלב\"ג",
+   "מלבי\"ם",
+   "מזרחי",
+   "כלי יקר",
+   "מדרש שכל טוב",
+   "בכור שור",
+   "חזקוני",
+   "רד\"ק",
+   "רא\"ש",
+   "מדרש אגדה",
+   "הדר זקנים"
+  ]
+ }
+}
