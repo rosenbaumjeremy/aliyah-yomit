@@ -1,0 +1,1097 @@
+{
+ "date": "2026-12-19",
+ "reading": {
+  "en": "Vayechi",
+  "he": "ויחי",
+  "ref": "Genesis 47:28-50:26",
+  "slugs": [
+   "vayechi"
+  ]
+ },
+ "aliyah": 1,
+ "aliyah_name": {
+  "en": "Rishon",
+  "he": "ראשון"
+ },
+ "range": "Genesis 47:28-48:9",
+ "hebrew_date": {
+  "hebrew": "ט׳ בְּטֵבֵת תשפ״ז",
+  "english": "9 Tevet 5787"
+ },
+ "english": {
+  "summary": "Jacob has lived seventeen years in Egypt and is 147 years old when his death approaches. He calls Joseph and has him swear to carry him out of Egypt and bury him with his ancestors, and Israel bows at the head of the bed. Some time later Joseph is told that his father is ill, and he brings Manasseh and Ephraim. Jacob sits up, recalls God's blessing at Luz, and takes Ephraim and Manasseh as his own, like Reuben and Simeon. He mentions Rachel's death on the road to Ephrath, then notices the boys and asks who they are, and Joseph answers that they are the sons God gave him.",
+  "questions": [
+   {
+    "title": "Why is the parasha of Vayechi 'closed' with no break after the previous one?",
+    "pasuk": {
+     "text": "ויחי יעקב בארץ מצרים שבע עשרה שנה",
+     "ref": "Genesis 47:28",
+     "label": "Genesis 47:28"
+    },
+    "question": "This parasha begins right after the end of Vayigash with no space, unlike other parashiyot. Why is it closed? Da'at Zekenim also objects to Rashi's first reason, since Joseph was ruler after Jacob died.",
+    "asked_by": [
+     {
+      "name": "Rashi",
+      "ref": "Rashi on Genesis 47:28:1",
+      "era": "rishon",
+      "quote": "למה פרשה זו סתומה"
+     },
+     {
+      "name": "Bereshit Rabbah",
+      "ref": "Bereshit Rabbah 96:1",
+      "era": "chazal",
+      "quote": "למה פרשה זו סתומה מכל הפרשיות של תורה"
+     },
+     {
+      "name": "Da'at Zekenim",
+      "ref": "Da'at Zekenim on Genesis 47:28:1",
+      "era": "rishon",
+      "quote": "ותימה שהרי יוסף מלך אחר פטירתו של יעקב"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: when Jacob died, the eyes and hearts of Israel were closed by the distress of the enslavement; or Jacob wanted to reveal the end of the exile to his sons and it was closed off from him.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 47:28:1",
+        "quote": "כיון שנפטר יעקב אבינו נסתמו עיניהם ולבם של ישראל מצרת השעבוד"
+       },
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 47:28:1",
+        "quote": "שביקש לגלות את הקץ לבניו ונסתם ממנו"
+       }
+      ]
+     },
+     {
+      "text": "Da'at Zekenim: the bondage began, in a small way, as soon as Jacob died.",
+      "sources": [
+       {
+        "name": "Da'at Zekenim",
+        "ref": "Da'at Zekenim on Genesis 47:28:1",
+        "quote": "מיד שנפטר יעקב התחילו לשעבד בהם מעט"
+       }
+      ]
+     },
+     {
+      "text": "Rashbam: the communities did not want to end the parasha of Vayigash with the verse about the land becoming Pharaoh's, so they ended it with 'Israel dwelt'; in his view Vayechi really begins there.",
+      "sources": [
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Genesis 47:29:1",
+        "quote": "שלא רצו הקהילות לסיים פרשת ויגש"
+       },
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Genesis 47:29:1",
+        "quote": "וסיימוה בוישב ישראל"
+       }
+      ]
+     },
+     {
+      "text": "Chizkuni: it is closed because the matter connects to what came before; Jacob's years had begun to be counted and the count was not yet complete.",
+      "sources": [
+       {
+        "name": "Chizkuni",
+        "ref": "Chizkuni, Genesis 47:28:1",
+        "quote": "סתומה היא על שהענין מחובר למעלה"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how the sages read even the layout of the Torah as a clue to what Jacob's death meant for Israel."
+   },
+   {
+    "title": "Why did Jacob summon only Joseph, and not Reuben or Judah or all his sons?",
+    "pasuk": {
+     "text": "ויקרא לבנו ליוסף",
+     "ref": "Genesis 47:29",
+     "label": "Genesis 47:29"
+    },
+    "question": "When the time of his death approached, Jacob called Joseph alone to swear to bury him in Canaan. Why not Reuben the firstborn, Judah the king, or all the brothers together?",
+    "asked_by": [
+     {
+      "name": "Bereshit Rabbah",
+      "ref": "Bereshit Rabbah 96:5",
+      "era": "chazal",
+      "quote": "למה לא קרא לא לראובן ולא ליהודה"
+     },
+     {
+      "name": "Abarbanel",
+      "ref": "Abarbanel on Torah, Genesis 47:28",
+      "era": "acharon",
+      "quote": "למה צוה יעקב את יוסף בפרט על קבורתו"
+     },
+     {
+      "name": "Alshich",
+      "ref": "Alshekh on Torah, Genesis 47:29:1-7",
+      "era": "acharon",
+      "quote": "ויקרא לבנו ליוסף למה לא צוה את כולם"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi (and Bereshit Rabbah): he called the one who had the power to carry it out.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 47:29:2",
+        "quote": "למי שהיה יכלת בידו לעשות"
+       },
+       {
+        "name": "Bereshit Rabbah",
+        "ref": "Bereshit Rabbah 96:5",
+        "quote": "בשביל שהיה ספק בידו לעשות"
+       }
+      ]
+     },
+     {
+      "text": "Chizkuni: God had told Jacob that Joseph would close his eyes, and it was because of Joseph that Jacob came to Egypt, so it was proper that he take on bringing him up.",
+      "sources": [
+       {
+        "name": "Chizkuni",
+        "ref": "Chizkuni, Genesis 47:29:1",
+        "quote": "ויוסף ישית ידו על עיניך קראו עתה"
+       },
+       {
+        "name": "Chizkuni",
+        "ref": "Chizkuni, Genesis 47:29:1",
+        "quote": "כי בגללו בא יעקב שמה דין הוא שיתעסק להעלותו"
+       }
+      ]
+     }
+    ],
+    "why": "It shows that the burial in Canaan was a task for the one with the power to carry it out, not a matter of rank."
+   },
+   {
+    "title": "What is wrong with burial in Egypt that Jacob begged not to be buried there?",
+    "pasuk": {
+     "text": "אל נא תקברני במצרים",
+     "ref": "Genesis 47:29",
+     "label": "Genesis 47:29"
+    },
+    "question": "Jacob had lived in Egypt for seventeen years under Pharaoh's protection, yet he begs Joseph not to bury him there. What exactly was the problem with Egyptian soil?",
+    "asked_by": [
+     {
+      "name": "Bereshit Rabbah",
+      "ref": "Bereshit Rabbah 96:5",
+      "era": "chazal",
+      "quote": "אל נא תקברני במצרים למה"
+     },
+     {
+      "name": "Abarbanel",
+      "ref": "Abarbanel on Torah, Genesis 47:28",
+      "era": "acharon",
+      "quote": "ומה ענין אל נא תקברני"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: its dust will turn to lice that will swarm under his body; those buried outside the Land revive only after a painful rolling through tunnels; and the Egyptians might make him an idol.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 47:29:5",
+        "quote": "סופה להיות עפרה כנים ומרחשין תחת גופי"
+       },
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 47:29:5",
+        "quote": "ושלא יעשוני מצרים עבודה זרה"
+       }
+      ]
+     },
+     {
+      "text": "Bereshit Rabbah gives the same two reasons: Egypt is destined to be struck with lice, and he did not want the Egyptians to make him an idol.",
+      "sources": [
+       {
+        "name": "Bereshit Rabbah",
+        "ref": "Bereshit Rabbah 96:5",
+        "quote": "ללקות בכנים ויהיו מרחשות בתוך גופי"
+       },
+       {
+        "name": "Bereshit Rabbah",
+        "ref": "Bereshit Rabbah 96:5",
+        "quote": "שלא יעשו אותו עבודת כוכבים"
+       }
+      ]
+     },
+     {
+      "text": "Sforno: even a temporary burial in a coffin was ruled out, because the Egyptians would say that this was enough and would not let Joseph take him to the cave.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 47:29:1",
+        "quote": "אפילו בארון כענין"
+       },
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 47:29:1",
+        "quote": "לא יניחוך להוליכני למערה"
+       }
+      ]
+     }
+    ],
+    "why": "It explains why Jacob insisted on burial in the Land of Israel even at the cost of Joseph's effort and Pharaoh's permission."
+   },
+   {
+    "title": "Why make Joseph swear when he had already said, 'I will do as you have spoken'?",
+    "pasuk": {
+     "text": "ויאמר השבעה לי וישבע לו",
+     "ref": "Genesis 47:31",
+     "label": "Genesis 47:31"
+    },
+    "question": "Joseph had already promised, 'I will do as you have spoken.' Why did Jacob still demand an oath, and why does the Torah say 'swear to me' again?",
+    "asked_by": [
+     {
+      "name": "Alshich",
+      "ref": "Alshekh on Torah, Genesis 47:29:1-7",
+      "era": "acharon",
+      "quote": "וא\"כ למה אמר שנית השבעה לי"
+     },
+     {
+      "name": "Ramban",
+      "ref": "Ramban on Genesis 47:31:1",
+      "era": "rishon",
+      "quote": "לא היה יעקב חושד בבנו הצדיק האהוב לו שימרה על מצות אביו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Ramban: Jacob did not suspect Joseph; the oath was to strengthen the matter in Pharaoh's eyes, so that Pharaoh would not refuse permission, and Joseph would have to work harder because of it.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 47:31:1",
+        "quote": "אבל עשה כן לחזק הענין בעיני פרעה"
+       },
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 47:31:1",
+        "quote": "וגם יוסף יצטרך יותר להשתדל בענין מפני השבועה"
+       }
+      ]
+     },
+     {
+      "text": "Sforno: so that Joseph would have grounds to answer the Egyptians if they wished to object.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 47:31:1",
+        "quote": "למען יהיה לך פתחון פה נגדם אם ירצו למחות"
+       }
+      ]
+     }
+    ],
+    "why": "It shows the oath as a practical tool for dealing with Pharaoh, not a sign of distrust between father and son."
+   },
+   {
+    "title": "Why does Jacob suddenly mention Rachel's burial on the road?",
+    "pasuk": {
+     "text": "ואני בבאי מפדן מתה עלי רחל",
+     "ref": "Genesis 48:7",
+     "label": "Genesis 48:7"
+    },
+    "question": "In the middle of giving Ephraim and Manasseh the status of tribes, Jacob says that Rachel died on the road and he buried her there. How does this connect, and why now and not when he asked Joseph to bury him?",
+    "asked_by": [
+     {
+      "name": "Abarbanel",
+      "ref": "Abarbanel on Torah, Genesis 47:28",
+      "era": "acharon",
+      "quote": "היה ראוי שיאמר זה למעלה באותה פעם שצוהו על הקבורה"
+     },
+     {
+      "name": "Ramban",
+      "ref": "Ramban on Genesis 48:7:1",
+      "era": "rishon",
+      "quote": "ולא ידעתי מהו וכי בחוצה לארץ נקברה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: although I trouble you to carry me to Canaan, I did not do this for your mother; I buried her there by divine word, so she could help her children when they would be exiled.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 48:7:1",
+        "quote": "שאני מטריח עליך להוליכני להקבר בארץ כנען ולא כך עשיתי לאמך"
+       },
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 48:7:3",
+        "quote": "שתהא לעזרה לבניה כשיגלה אותם נבוזראדן"
+       }
+      ]
+     },
+     {
+      "text": "Rashbam: she died while there was still far to go, there was no time to bring her to Machpelah, and he said this so that Joseph would not blame him.",
+      "sources": [
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Genesis 48:7:1",
+        "quote": "לא היה פנאי לקוברה אצל לאה במערת המכפלה"
+       }
+      ]
+     },
+     {
+      "text": "Sforno: the verse is meant to rule out the thought that the promise of 'a community of peoples' meant Jacob would have more sons, and that sin prevented it.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 48:7:1",
+        "quote": "שמא תאמר כשאמר אלי האל יתברך ונתתיך לקהל עמים היתה הכוונה שאוליד עוד בנים"
+       }
+      ]
+     }
+    ],
+    "why": "It shows Jacob taking Joseph's possible grievance seriously even as he gives his two sons their place."
+   },
+   {
+    "title": "What does it mean that Ephraim and Manasseh are 'like Reuben and Simeon'?",
+    "pasuk": {
+     "text": "אפרים ומנשה כראובן ושמעון יהיו לי",
+     "ref": "Genesis 48:5",
+     "label": "Genesis 48:5"
+    },
+    "question": "Jacob declares Joseph's two sons his own, equal to Reuben and Simeon. Is this a gift of honor, as in being called tribes, or of inheritance, a double portion in the Land?",
+    "asked_by": [
+     {
+      "name": "Abarbanel",
+      "ref": "Abarbanel on Torah, Genesis 47:28",
+      "era": "acharon",
+      "quote": "מה היתה המתנה הזאת שנתן יעקב ליוסף בנו להקרא שני בניו שבטים כראובן ושמעון"
+     },
+     {
+      "name": "Ramban",
+      "ref": "Ramban on Genesis 48:6:1",
+      "era": "rishon",
+      "quote": "אין הבכורה ליוסף אלא לענין הכבוד בלבד"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: they are counted among his sons, to take a portion in the Land, each one corresponding to one of the brothers.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 48:5:2",
+        "quote": "בחשבון שאר בני הם ליטול חלק בארץ איש כנגדו"
+       }
+      ]
+     },
+     {
+      "text": "Rashbam: since God gave Jacob the land of Canaan, it is in his power to make Joseph the firstborn who takes the share of two tribes.",
+      "sources": [
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Genesis 48:5:1",
+        "quote": "הרי ברשותי לעשותך בכור ליטול פי שני שבטים"
+       }
+      ]
+     },
+     {
+      "text": "Bekhor Shor: to take two portions in the Land, so the sons of Rachel got nearly a sixth of it.",
+      "sources": [
+       {
+        "name": "Bekhor Shor",
+        "ref": "Bekhor Shor, Genesis 48:5:1",
+        "quote": "ליטול שני חלקים בארץ"
+       }
+      ]
+     },
+     {
+      "text": "Ramban: Joseph was the firstborn for inheritance, and if the land was divided among the tribes, Ephraim and Manasseh received equally with Reuben and Simeon; the bekhorah is not just the title of 'tribes'.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 48:6:1",
+        "quote": "שהיה בכור לנחלה ואם חלקו ישראל הארץ לשבטים"
+       }
+      ]
+     }
+    ],
+    "why": "It decides whether Joseph's firstborn rights were honor only or a real share of the Land."
+   },
+   {
+    "title": "Why does the verse say 'Israel saw Joseph's sons' and then ask 'Who are these?'",
+    "pasuk": {
+     "text": "וירא ישראל את בני יוסף ויאמר מי אלה",
+     "ref": "Genesis 48:8",
+     "label": "Genesis 48:8"
+    },
+    "question": "If Israel saw them, why does he ask who they are? Does he not recognize his own grandchildren, or is something else going on?",
+    "asked_by": [
+     {
+      "name": "Ibn Ezra",
+      "ref": "Ibn Ezra on Genesis 48:8:1",
+      "era": "rishon",
+      "quote": "איך יאמר לא יוכל לראות"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: he wanted to bless them and the Shechinah departed, because Jeroboam and Ahab were destined to come from Ephraim and Jehu and his sons from Manasseh.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 48:8:1",
+        "quote": "בקש לברכם ונסתלקה שכינה ממנו לפי שעתיד ירבעם ואחאב לצאת מאפרים"
+       }
+      ]
+     },
+     {
+      "text": "Ibn Ezra: the verse means that he saw clearly enough to recognize them.",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Genesis 48:8:1",
+        "quote": "רק טעמו לראות היטיב שיכירם"
+       }
+      ]
+     },
+     {
+      "text": "Sforno: he saw that they were people, but he did not recognize who they were.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 48:8:1",
+        "quote": "ראה שהם בני אדם אבל לא הכיר מי הם"
+       }
+      ]
+     },
+     {
+      "text": "Chizkuni: on the plain meaning, his eyes were heavy with age, so he was seeing and not seeing; he recognized Joseph by his voice.",
+      "sources": [
+       {
+        "name": "Chizkuni",
+        "ref": "Chizkuni, Genesis 48:8:1",
+        "quote": "רואה ואינו רואה"
+       }
+      ]
+     }
+    ],
+    "why": "It gives two very different readings of the scene, one based on his eyesight and one on prophecy."
+   },
+   {
+    "title": "Why does Joseph say God gave him the sons 'in this', when Jacob knows they were born in Egypt?",
+    "pasuk": {
+     "text": "בני הם אשר נתן לי אלהים בזה",
+     "ref": "Genesis 48:9",
+     "label": "Genesis 48:9"
+    },
+    "question": "Jacob had just said that the boys were born in Egypt, so why does Joseph need to say that God gave them to him 'in this'? What does the word 'bazeh' mean here?",
+    "asked_by": [
+     {
+      "name": "Ramban",
+      "ref": "Ramban on Genesis 48:9:1",
+      "era": "rishon",
+      "quote": "לא היה יוסף צריך להודיע לאביו כי במצרים נולדו לו"
+     },
+     {
+      "name": "Abarbanel",
+      "ref": "Abarbanel on Torah, Genesis 47:28",
+      "era": "acharon",
+      "quote": "מה צורך שיאמר יוסף לאביו שאותם הבנים נתן לי אלדים"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Ramban: 'bazeh' means 'in this matter that you said', that God gave them to him before Jacob came to Egypt.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 48:9:1",
+        "quote": "בענין הזה שאמרת שנתנם לי השם קודם בואך אלי מצרימה"
+       }
+      ]
+     },
+     {
+      "text": "Rashi: he showed him the betrothal document and the ketubah, and Joseph prayed and the holy spirit rested on him.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 48:9:1",
+        "quote": "הראה לו שטר ארוסין ושטר כתובה"
+       }
+      ]
+     },
+     {
+      "text": "Kli Yakar: 'bazeh' means 'here in Egypt'; Joseph answers that they deserve the blessing from his side, even though their mother was the daughter of the priest of On and Jeroboam and Ahab would descend from them.",
+      "sources": [
+       {
+        "name": "Kli Yakar",
+        "ref": "Kli Yakar on Genesis 48:9:1",
+        "quote": "ואמם מצרית בת פוטי פרע כהן און"
+       }
+      ]
+     },
+     {
+      "text": "Chizkuni: they are those born to him in this place before Jacob came, whom Jacob would count as tribes.",
+      "sources": [
+       {
+        "name": "Chizkuni",
+        "ref": "Chizkuni, Genesis 48:9:1",
+        "quote": "הם אותן שנולדו לי במקום הזה קודם שבאת"
+       }
+      ]
+     }
+    ],
+    "why": "It shows that one small word can carry Joseph's whole answer about where his sons came from and why they merit blessing."
+   }
+  ],
+  "sources_consulted": [
+   "Rashi",
+   "Bereshit Rabbah",
+   "Da'at Zekenim",
+   "Rashbam",
+   "Chizkuni",
+   "Abarbanel",
+   "Alshich",
+   "Sforno",
+   "Ramban",
+   "Bekhor Shor",
+   "Ibn Ezra",
+   "Kli Yakar"
+  ]
+ },
+ "hebrew": {
+  "summary": "יעקב חי במצרים שבע עשרה שנה והוא בן מאה וארבעים ושבע כשקרבו ימיו למות. הוא קורא ליוסף ומשביע אותו להוציאו ממצרים ולקברו עם אבותיו, וישראל משתחווה על ראש המיטה. כעבור זמן מה מגידים ליוסף שאביו חולה, והוא לוקח עמו את מנשה ואת אפרים. יעקב מתחזק וישב על המיטה, מספר על ברכת אל שדי בלוז, ולוקח את אפרים ומנשה לעצמו, כראובן ושמעון. הוא מזכיר את מות רחל בדרך אפרתה, ואחר כך רואה את הבנים ושואל מי הם, ויוסף משיב שהם בניו אשר נתן לו אלוקים.",
+  "questions": [
+   {
+    "title": "מדוע פרשת ויחי 'סתומה', בלי רווח אחרי הפרשה הקודמת?",
+    "pasuk": {
+     "text": "ויחי יעקב בארץ מצרים שבע עשרה שנה",
+     "ref": "Genesis 47:28",
+     "label": "בראשית מז, כח"
+    },
+    "question": "פרשה זו מתחילה מיד אחרי סוף ויגש בלי רווח, בניגוד לשאר הפרשיות. מדוע היא סתומה? ובדעת זקנים מקשים על הטעם הראשון של רש\"י, שהרי יוסף מלך אחרי פטירת יעקב.",
+    "asked_by": [
+     {
+      "name": "רש\"י",
+      "ref": "Rashi on Genesis 47:28:1",
+      "era": "rishon",
+      "quote": "למה פרשה זו סתומה"
+     },
+     {
+      "name": "בראשית רבה",
+      "ref": "Bereshit Rabbah 96:1",
+      "era": "chazal",
+      "quote": "למה פרשה זו סתומה מכל הפרשיות של תורה"
+     },
+     {
+      "name": "דעת זקנים",
+      "ref": "Da'at Zekenim on Genesis 47:28:1",
+      "era": "rishon",
+      "quote": "ותימה שהרי יוסף מלך אחר פטירתו של יעקב"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: כשנפטר יעקב נסתמו עיניהם ולבם של ישראל מצרת השעבוד; ולפי דבר אחר, יעקב ביקש לגלות לבניו את הקץ ונסתם ממנו.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 47:28:1",
+        "quote": "כיון שנפטר יעקב אבינו נסתמו עיניהם ולבם של ישראל מצרת השעבוד"
+       },
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 47:28:1",
+        "quote": "שביקש לגלות את הקץ לבניו ונסתם ממנו"
+       }
+      ]
+     },
+     {
+      "text": "דעת זקנים: מיד כשנפטר יעקב התחילו לשעבד אותם מעט.",
+      "sources": [
+       {
+        "name": "דעת זקנים",
+        "ref": "Da'at Zekenim on Genesis 47:28:1",
+        "quote": "מיד שנפטר יעקב התחילו לשעבד בהם מעט"
+       }
+      ]
+     },
+     {
+      "text": "רשב\"ם: הקהילות לא רצו לסיים את פרשת ויגש בפסוק שהארץ הייתה לפרעה, ולכן סיימוה ב'וישב ישראל'; לדעתו עיקר פרשה זו מתחיל שם.",
+      "sources": [
+       {
+        "name": "רשב\"ם",
+        "ref": "Rashbam on Genesis 47:29:1",
+        "quote": "שלא רצו הקהילות לסיים פרשת ויגש"
+       },
+       {
+        "name": "רשב\"ם",
+        "ref": "Rashbam on Genesis 47:29:1",
+        "quote": "וסיימוה בוישב ישראל"
+       }
+      ]
+     },
+     {
+      "text": "חזקוני: היא סתומה מפני שהעניין מחובר למעלה, שהתחיל למנות את שנות יעקב ועדיין לא השלים את החשבון.",
+      "sources": [
+       {
+        "name": "חזקוני",
+        "ref": "Chizkuni, Genesis 47:28:1",
+        "quote": "סתומה היא על שהענין מחובר למעלה"
+       }
+      ]
+     }
+    ],
+    "why": "היא מראה כיצד חז\"ל קראו אפילו את חלוקת הפרשיות כרמז למשמעות פטירת יעקב עבור ישראל."
+   },
+   {
+    "title": "מדוע קרא יעקב רק ליוסף, ולא לראובן או ליהודה או לכל בניו?",
+    "pasuk": {
+     "text": "ויקרא לבנו ליוסף",
+     "ref": "Genesis 47:29",
+     "label": "בראשית מז, כט"
+    },
+    "question": "כשקרבו ימי יעקב למות הוא קרא ליוסף לבדו כדי שישבע לקברו בכנען. מדוע לא קרא לראובן הבכור, ליהודה המלך, או לכל האחים יחד?",
+    "asked_by": [
+     {
+      "name": "בראשית רבה",
+      "ref": "Bereshit Rabbah 96:5",
+      "era": "chazal",
+      "quote": "למה לא קרא לא לראובן ולא ליהודה"
+     },
+     {
+      "name": "אברבנאל",
+      "ref": "Abarbanel on Torah, Genesis 47:28",
+      "era": "acharon",
+      "quote": "למה צוה יעקב את יוסף בפרט על קבורתו"
+     },
+     {
+      "name": "אלשיך",
+      "ref": "Alshekh on Torah, Genesis 47:29:1-7",
+      "era": "acharon",
+      "quote": "ויקרא לבנו ליוסף למה לא צוה את כולם"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י (ובבראשית רבה): הוא קרא למי שהייתה בידו היכולת לעשות זאת.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 47:29:2",
+        "quote": "למי שהיה יכלת בידו לעשות"
+       },
+       {
+        "name": "בראשית רבה",
+        "ref": "Bereshit Rabbah 96:5",
+        "quote": "בשביל שהיה ספק בידו לעשות"
+       }
+      ]
+     },
+     {
+      "text": "חזקוני: הקב\"ה אמר ליעקב שיוסף ישית ידו על עיניו, ובגללו בא יעקב למצרים, ולכן ראוי שיתעסק בהעלאתו.",
+      "sources": [
+       {
+        "name": "חזקוני",
+        "ref": "Chizkuni, Genesis 47:29:1",
+        "quote": "ויוסף ישית ידו על עיניך קראו עתה"
+       },
+       {
+        "name": "חזקוני",
+        "ref": "Chizkuni, Genesis 47:29:1",
+        "quote": "כי בגללו בא יעקב שמה דין הוא שיתעסק להעלותו"
+       }
+      ]
+     }
+    ],
+    "why": "היא מראה שהקבורה בכנען הייתה משימה למי שיש בידו היכולת, ולא עניין של מעמד."
+   },
+   {
+    "title": "מה פסול בקבורה במצרים, שיעקב התחנן שלא ייקבר שם?",
+    "pasuk": {
+     "text": "אל נא תקברני במצרים",
+     "ref": "Genesis 47:29",
+     "label": "בראשית מז, כט"
+    },
+    "question": "יעקב חי במצרים שבע עשרה שנה בחסות פרעה, ובכל זאת הוא מבקש מיוסף שלא יקברו שם. מה בדיוק היה הפסול באדמת מצרים?",
+    "asked_by": [
+     {
+      "name": "בראשית רבה",
+      "ref": "Bereshit Rabbah 96:5",
+      "era": "chazal",
+      "quote": "אל נא תקברני במצרים למה"
+     },
+     {
+      "name": "אברבנאל",
+      "ref": "Abarbanel on Torah, Genesis 47:28",
+      "era": "acharon",
+      "quote": "ומה ענין אל נא תקברני"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: סופה להיות עפרה כנים ומרחשים תחת גופו; מתי חוץ לארץ חיים רק בצער גלגול מחילות; ושלא יעשו אותו המצרים עבודה זרה.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 47:29:5",
+        "quote": "סופה להיות עפרה כנים ומרחשין תחת גופי"
+       },
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 47:29:5",
+        "quote": "ושלא יעשוני מצרים עבודה זרה"
+       }
+      ]
+     },
+     {
+      "text": "בראשית רבה מביא את אותם שני טעמים: מצרים עתידה ללקות בכנים, והוא לא רצה שיעשו אותו המצרים עבודה זרה.",
+      "sources": [
+       {
+        "name": "בראשית רבה",
+        "ref": "Bereshit Rabbah 96:5",
+        "quote": "ללקות בכנים ויהיו מרחשות בתוך גופי"
+       },
+       {
+        "name": "בראשית רבה",
+        "ref": "Bereshit Rabbah 96:5",
+        "quote": "שלא יעשו אותו עבודת כוכבים"
+       }
+      ]
+     },
+     {
+      "text": "ספורנו: אפילו בארון, לשעה, אסור, כי לא יניחו ליוסף להוליכו למערה, שיאמרו שדי בכך.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 47:29:1",
+        "quote": "אפילו בארון כענין"
+       },
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 47:29:1",
+        "quote": "לא יניחוך להוליכני למערה"
+       }
+      ]
+     }
+    ],
+    "why": "היא מסבירה מדוע התעקש יעקב על קבורה בארץ ישראל גם במחיר טרחה מצד יוסף ורשות מפרעה."
+   },
+   {
+    "title": "מדוע השביע יעקב את יוסף אחרי שכבר אמר לו 'אנכי אעשה כדברך'?",
+    "pasuk": {
+     "text": "ויאמר השבעה לי וישבע לו",
+     "ref": "Genesis 47:31",
+     "label": "בראשית מז, לא"
+    },
+    "question": "יוסף כבר הבטיח 'אנכי אעשה כדברך'. מדוע בכל זאת דרש יעקב שבועה, ומדוע נאמר שוב 'השבעה לי'?",
+    "asked_by": [
+     {
+      "name": "אלשיך",
+      "ref": "Alshekh on Torah, Genesis 47:29:1-7",
+      "era": "acharon",
+      "quote": "וא\"כ למה אמר שנית השבעה לי"
+     },
+     {
+      "name": "רמב\"ן",
+      "ref": "Ramban on Genesis 47:31:1",
+      "era": "rishon",
+      "quote": "לא היה יעקב חושד בבנו הצדיק האהוב לו שימרה על מצות אביו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רמב\"ן: יעקב לא חשד ביוסף; השבועה באה לחזק את הענין בעיני פרעה, שלא ימנע ממנו רשות, ויוסף יצטרך להשתדל יותר מפני השבועה.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 47:31:1",
+        "quote": "אבל עשה כן לחזק הענין בעיני פרעה"
+       },
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 47:31:1",
+        "quote": "וגם יוסף יצטרך יותר להשתדל בענין מפני השבועה"
+       }
+      ]
+     },
+     {
+      "text": "ספורנו: כדי שיהיה ליוסף פתחון פה נגד המצרים אם ירצו למחות.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 47:31:1",
+        "quote": "למען יהיה לך פתחון פה נגדם אם ירצו למחות"
+       }
+      ]
+     }
+    ],
+    "why": "היא מראה שהשבועה הייתה כלי מעשי מול פרעה, ולא ביטוי לחוסר אמון בין אב לבן."
+   },
+   {
+    "title": "מדוע מזכיר יעקב פתאום את קבורת רחל בדרך?",
+    "pasuk": {
+     "text": "ואני בבאי מפדן מתה עלי רחל",
+     "ref": "Genesis 48:7",
+     "label": "בראשית מח, ז"
+    },
+    "question": "באמצע מתן מעמד שבטים לאפרים ולמנשה, יעקב אומר שרחל מתה בדרך והוא קבר אותה שם. מה הקשר, ולמה עכשיו ולא כשביקש מיוסף לקברו?",
+    "asked_by": [
+     {
+      "name": "אברבנאל",
+      "ref": "Abarbanel on Torah, Genesis 47:28",
+      "era": "acharon",
+      "quote": "היה ראוי שיאמר זה למעלה באותה פעם שצוהו על הקבורה"
+     },
+     {
+      "name": "רמב\"ן",
+      "ref": "Ramban on Genesis 48:7:1",
+      "era": "rishon",
+      "quote": "ולא ידעתי מהו וכי בחוצה לארץ נקברה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: אף על פי שאני מטריח אותך להוליכני לכנען, לא כך עשיתי לאמך; על פי הדיבור קברתיה שם, שתהא לעזרה לבניה כשיגלו.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 48:7:1",
+        "quote": "שאני מטריח עליך להוליכני להקבר בארץ כנען ולא כך עשיתי לאמך"
+       },
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 48:7:3",
+        "quote": "שתהא לעזרה לבניה כשיגלה אותם נבוזראדן"
+       }
+      ]
+     },
+     {
+      "text": "רשב\"ם: היא מתה בעוד הרבה דרך עד היישוב, לא היה פנאי לקוברה במערת המכפלה, והוא אמר זאת כדי שיוסף לא יפשיע בו.",
+      "sources": [
+       {
+        "name": "רשב\"ם",
+        "ref": "Rashbam on Genesis 48:7:1",
+        "quote": "לא היה פנאי לקוברה אצל לאה במערת המכפלה"
+       }
+      ]
+     },
+     {
+      "text": "ספורנו: הפסוק בא לשלול את המחשבה שההבטחה 'לקהל עמים' הייתה שיוליד עוד בנים, אלא שהחטא גרם.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 48:7:1",
+        "quote": "שמא תאמר כשאמר אלי האל יתברך ונתתיך לקהל עמים היתה הכוונה שאוליד עוד בנים"
+       }
+      ]
+     }
+    ],
+    "why": "היא מראה שיעקב מתחשב בטרוניה אפשרית של יוסף גם בשעה שהוא נותן לשני בניו את מקומם."
+   },
+   {
+    "title": "מה פירוש 'אפרים ומנשה כראובן ושמעון'?",
+    "pasuk": {
+     "text": "אפרים ומנשה כראובן ושמעון יהיו לי",
+     "ref": "Genesis 48:5",
+     "label": "בראשית מח, ה"
+    },
+    "question": "יעקב מכריז שני בני יוסף כשלו, כראובן ושמעון. האם זו מתנה של כבוד, שייקראו שבטים, או של נחלה, חלק כפול בארץ?",
+    "asked_by": [
+     {
+      "name": "אברבנאל",
+      "ref": "Abarbanel on Torah, Genesis 47:28",
+      "era": "acharon",
+      "quote": "מה היתה המתנה הזאת שנתן יעקב ליוסף בנו להקרא שני בניו שבטים כראובן ושמעון"
+     },
+     {
+      "name": "רמב\"ן",
+      "ref": "Ramban on Genesis 48:6:1",
+      "era": "rishon",
+      "quote": "אין הבכורה ליוסף אלא לענין הכבוד בלבד"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: הם בחשבון שאר בניו, ליטול חלק בארץ, איש כנגדו.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 48:5:2",
+        "quote": "בחשבון שאר בני הם ליטול חלק בארץ איש כנגדו"
+       }
+      ]
+     },
+     {
+      "text": "רשב\"ם: מאחר שנתן לו הקב\"ה את ארץ כנען, ברשותו לעשות את יוסף בכור שנוטל חלק שני שבטים.",
+      "sources": [
+       {
+        "name": "רשב\"ם",
+        "ref": "Rashbam on Genesis 48:5:1",
+        "quote": "הרי ברשותי לעשותך בכור ליטול פי שני שבטים"
+       }
+      ]
+     },
+     {
+      "text": "בכור שור: ליטול שני חלקים בארץ, ולכן לבני רחל כמעט שישית מארץ ישראל.",
+      "sources": [
+       {
+        "name": "בכור שור",
+        "ref": "Bekhor Shor, Genesis 48:5:1",
+        "quote": "ליטול שני חלקים בארץ"
+       }
+      ]
+     },
+     {
+      "text": "רמב\"ן: יוסף היה בכור לנחלה, ואם חילקו את הארץ לשבטים, נתנו לאפרים ולמנשה כראובן ושמעון בשווה; הבכורה אינה רק שם 'שבטים'.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 48:6:1",
+        "quote": "שהיה בכור לנחלה ואם חלקו ישראל הארץ לשבטים"
+       }
+      ]
+     }
+    ],
+    "why": "היא קובעת אם זכות הבכורה של יוסף הייתה כבוד בלבד או חלק ממשי בארץ."
+   },
+   {
+    "title": "מדוע נאמר 'וירא ישראל את בני יוסף' ואחר כך 'מי אלה'?",
+    "pasuk": {
+     "text": "וירא ישראל את בני יוסף ויאמר מי אלה",
+     "ref": "Genesis 48:8",
+     "label": "בראשית מח, ח"
+    },
+    "question": "אם ישראל ראה אותם, מדוע הוא שואל מי הם? האם אינו מכיר את נכדיו, או שמא יש כאן עניין אחר?",
+    "asked_by": [
+     {
+      "name": "אבן עזרא",
+      "ref": "Ibn Ezra on Genesis 48:8:1",
+      "era": "rishon",
+      "quote": "איך יאמר לא יוכל לראות"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: ביקש לברכם ונסתלקה ממנו השכינה, מפני שעתידים לצאת מאפרים ירבעם ואחאב וממנשה יהוא ובניו.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 48:8:1",
+        "quote": "בקש לברכם ונסתלקה שכינה ממנו לפי שעתיד ירבעם ואחאב לצאת מאפרים"
+       }
+      ]
+     },
+     {
+      "text": "אבן עזרא: הפירוש הוא שיראה היטב כדי שיכירם.",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Genesis 48:8:1",
+        "quote": "רק טעמו לראות היטיב שיכירם"
+       }
+      ]
+     },
+     {
+      "text": "ספורנו: ראה שהם בני אדם, אבל לא הכיר מי הם.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 48:8:1",
+        "quote": "ראה שהם בני אדם אבל לא הכיר מי הם"
+       }
+      ]
+     },
+     {
+      "text": "חזקוני: לפי הפשט, עיניו כבדו מזקן, והוא רואה ואינו רואה; את יוסף הכיר לקולו.",
+      "sources": [
+       {
+        "name": "חזקוני",
+        "ref": "Chizkuni, Genesis 48:8:1",
+        "quote": "רואה ואינו רואה"
+       }
+      ]
+     }
+    ],
+    "why": "היא נותנת שתי קריאות שונות מאוד של המעמד, אחת לפי ראייתו ואחת לפי הנבואה."
+   },
+   {
+    "title": "מדוע אומר יוסף שאלוקים נתן לו את בניו 'בזה', והרי יעקב יודע שנולדו במצרים?",
+    "pasuk": {
+     "text": "בני הם אשר נתן לי אלהים בזה",
+     "ref": "Genesis 48:9",
+     "label": "בראשית מח, ט"
+    },
+    "question": "יעקב כבר אמר שהבנים נולדו במצרים, ומה צורך שיוסף יאמר שאלוקים נתן לו אותם 'בזה'? מה פירוש המילה 'בזה' כאן?",
+    "asked_by": [
+     {
+      "name": "רמב\"ן",
+      "ref": "Ramban on Genesis 48:9:1",
+      "era": "rishon",
+      "quote": "לא היה יוסף צריך להודיע לאביו כי במצרים נולדו לו"
+     },
+     {
+      "name": "אברבנאל",
+      "ref": "Abarbanel on Torah, Genesis 47:28",
+      "era": "acharon",
+      "quote": "מה צורך שיאמר יוסף לאביו שאותם הבנים נתן לי אלדים"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רמב\"ן: 'בזה' פירושו 'בענין הזה שאמרת', שהקב\"ה נתנם לו קודם בוא יעקב למצרים.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 48:9:1",
+        "quote": "בענין הזה שאמרת שנתנם לי השם קודם בואך אלי מצרימה"
+       }
+      ]
+     },
+     {
+      "text": "רש\"י: הראה לו שטר ארוסין ושטר כתובה, וביקש יוסף רחמים ונחה עליו רוח הקודש.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 48:9:1",
+        "quote": "הראה לו שטר ארוסין ושטר כתובה"
+       }
+      ]
+     },
+     {
+      "text": "כלי יקר: 'בזה' פירושו 'פה במצרים'; יוסף משיב שמצדו ראויים הם לברכה, אף שאמם בת כהן און ויצאו מהם ירבעם ואחאב.",
+      "sources": [
+       {
+        "name": "כלי יקר",
+        "ref": "Kli Yakar on Genesis 48:9:1",
+        "quote": "ואמם מצרית בת פוטי פרע כהן און"
+       }
+      ]
+     },
+     {
+      "text": "חזקוני: הם אלו שנולדו לו במקום הזה קודם שבא יעקב, שהוא עתיד למנותם שבטים.",
+      "sources": [
+       {
+        "name": "חזקוני",
+        "ref": "Chizkuni, Genesis 48:9:1",
+        "quote": "הם אותן שנולדו לי במקום הזה קודם שבאת"
+       }
+      ]
+     }
+    ],
+    "why": "היא מראה שמילה אחת קטנה יכולה לשאת את כל תשובת יוסף על מקור בניו ועל זכותם לברכה."
+   }
+  ],
+  "sources_consulted": [
+   "רש\"י",
+   "בראשית רבה",
+   "דעת זקנים",
+   "רשב\"ם",
+   "חזקוני",
+   "אברבנאל",
+   "אלשיך",
+   "ספורנו",
+   "רמב\"ן",
+   "בכור שור",
+   "אבן עזרא",
+   "כלי יקר"
+  ]
+ }
+}
