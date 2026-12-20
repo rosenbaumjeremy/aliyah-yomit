@@ -1,0 +1,1159 @@
+{
+ "date": "2026-12-20",
+ "reading": {
+  "en": "Vayechi",
+  "he": "ויחי",
+  "ref": "Genesis 47:28-50:26",
+  "slugs": [
+   "vayechi"
+  ]
+ },
+ "aliyah": 2,
+ "aliyah_name": {
+  "en": "Sheni",
+  "he": "שני"
+ },
+ "range": "Genesis 48:10-48:16",
+ "hebrew_date": {
+  "hebrew": "י׳ בְּטֵבֵת תשפ״ז",
+  "english": "10 Tevet 5787"
+ },
+ "english": {
+  "summary": "Jacob, whose eyes are dim with age, has Joseph bring his two sons close and kisses and embraces them. He says he never expected to see Joseph again, and now God has let him see Joseph's children too. Joseph removes the boys from his father's knees and bows low. Joseph places Ephraim at Jacob's left and Manasseh at his right, but Jacob crosses his hands and lays his right on the younger Ephraim. He then blesses Joseph, invoking the God of his fathers, the God who has shepherded him, and the Angel who redeemed him, and asks that the boys be blessed, that his name and his fathers' names be called in them, and that they multiply like fish. Today is also the Tenth of Tevet.",
+  "questions": [
+   {
+    "title": "Why does the Torah tell us here that Israel's eyes were dim?",
+    "pasuk": {
+     "text": "ועיני ישראל כבדו מזקן",
+     "ref": "Genesis 48:10",
+     "label": "Genesis 48:10"
+    },
+    "question": "Why is Israel's old age and failing sight mentioned at this point, between Joseph bringing the boys near and Jacob kissing them? What does it have to do with the verses around it?",
+    "asked_by": [
+     {
+      "name": "Or HaChaim",
+      "ref": "Or HaChaim on Genesis 48:10:1",
+      "era": "acharon",
+      "quote": "צריך לדעת למה כתיב הודעה זו במקום זה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Shadal: it explains the earlier verse, where Jacob saw Joseph's sons and asked who they were. Unlike Isaac, whose blindness set the whole story in motion, Jacob's dim eyes caused nothing except that question.",
+      "sources": [
+       {
+        "name": "Shadal",
+        "ref": "Shadal on Genesis 48:10:1",
+        "quote": "זהו פירוש למה שאמר למעלה שראה את בני יוסף ולא הכירם ואמר מי אלה"
+       }
+      ]
+     },
+     {
+      "text": "Or HaChaim: because his eyes were dim, he hugged and kissed them in the wrong places, which is why the verse says 'to them' and not 'them'.",
+      "sources": [
+       {
+        "name": "Or HaChaim",
+        "ref": "Or HaChaim on Genesis 48:10:1",
+        "quote": "לצד שכבדו עיניו מזוקן היה מחבק שלא במקום החבוק ומנשק שלא במקום הנשוק"
+       }
+      ]
+     },
+     {
+      "text": "Torah Temimah: the rabbinic reading is that his eyes grew heavy from long toil in Torah, since it is hard to say that the patriarch suffered the pain of physical old age.",
+      "sources": [
+       {
+        "name": "Torah Temimah",
+        "ref": "Torah Temimah on Torah, Genesis 48:10:1",
+        "quote": "ומפרש כבדו מזקן מרוב עמל בתורה"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Lekach Tov: it teaches that troubles dim the eyes.",
+      "sources": [
+       {
+        "name": "Midrash Lekach Tov",
+        "ref": "Midrash Lekach Tov, Genesis 48:10:1",
+        "quote": "מלמד שהצרות מכהין את העינים"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how the text uses a detail about Jacob's body to explain how he later acts."
+   },
+   {
+    "title": "What does Jacob mean by 'I did not pallalti to see your face'?",
+    "pasuk": {
+     "text": "ראה פניך לא פללתי",
+     "ref": "Genesis 48:11",
+     "label": "Genesis 48:11"
+    },
+    "question": "Jacob says he never 'pillalti' to see Joseph again. Is this a thought, a judgment or a prayer? And if he thought Joseph was torn apart, why would he even say he did not think of seeing him?",
+    "asked_by": [
+     {
+      "name": "Siftei Chakhamim",
+      "ref": "Siftei Chakhamim, Genesis 48:11:1",
+      "era": "acharon",
+      "quote": "דקשה לרש\"י פשיטא כיון דסבר שטרוף טורף איך יחשוב מחשבה לראות אותו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: his heart did not allow him to think a thought that he would see Joseph's face again.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 48:11:1",
+        "quote": "לא מלאני לבי לחשוב מחשבה שאראה פניך עוד"
+       }
+      ]
+     },
+     {
+      "text": "Siftei Chakhamim, on Rashi: no other thought rose in his mind, such as that Joseph might not have been devoured and he would see him alive.",
+      "sources": [
+       {
+        "name": "Siftei Chakhamim",
+        "ref": "Siftei Chakhamim, Genesis 48:11:1",
+        "quote": "לא עלתה על דעתי מחשבה אחרת"
+       }
+      ]
+     },
+     {
+      "text": "Ibn Ezra: 'I did not judge in my heart', from the root of 'pelilim' (judges).",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Genesis 48:11:1",
+        "quote": "לא דנתי בלבי. מגזרת פלילים"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Lekach Tov: 'I did not pray to see your face', because he had given up on Joseph and said 'Joseph is surely torn'.",
+      "sources": [
+       {
+        "name": "Midrash Lekach Tov",
+        "ref": "Midrash Lekach Tov, Genesis 48:11:1",
+        "quote": "לא הייתי מתפלל לראות פניך. לפי שנתייאשתי ממך"
+       }
+      ]
+     }
+    ],
+    "why": "The word choice decides whether Jacob is confessing despair or expressing wonder at God's kindness."
+   },
+   {
+    "title": "Why does Joseph remove the boys from Jacob's knees before the blessing?",
+    "pasuk": {
+     "text": "ויוצא יוסף אתם מעם ברכיו",
+     "ref": "Genesis 48:12",
+     "label": "Genesis 48:12"
+    },
+    "question": "The verse says Joseph took them from Jacob's knees only now, after the kissing and embracing. Why does it come out of order, and why did he do it?",
+    "asked_by": [
+     {
+      "name": "Ibn Ezra",
+      "ref": "Ibn Ezra on Genesis 48:12:1",
+      "era": "rishon",
+      "quote": "מאוחר צריך להיות"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: after Jacob kissed them, Joseph took them out so as to seat one on the right and one on the left, so that Jacob could rest his hands on them and bless them.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 48:12:1",
+        "quote": "לאחר שנשקם הוציאם יוסף מעם ברכיו כדי לישבם זה לימין וזה לשמאל"
+       }
+      ]
+     },
+     {
+      "text": "Radak: Joseph brought them near out of order, then remembered that they should be before him in order when he blesses them, so he removed them and brought them again.",
+      "sources": [
+       {
+        "name": "Radak",
+        "ref": "Radak on Genesis 48:12:1",
+        "quote": "כי שלא כסדר הגישם אליו ונזכר כי כסדר היו ראויים להיות לפניו כשיברכם"
+       }
+      ]
+     },
+     {
+      "text": "Bekhor Shor: the verse is out of order; Joseph removed them after Jacob blessed them, and bowed as he left; the Torah now explains how he brought them and how he blessed them.",
+      "sources": [
+       {
+        "name": "Bekhor Shor",
+        "ref": "Bekhor Shor, Genesis 48:12:1",
+        "quote": "מעם ברכיו של יעקב לאחר שברכם וישתחו אפים ארצה כשנפטר מלפניו"
+       }
+      ]
+     }
+    ],
+    "why": "It decides whether the verses follow time order or describe in retrospect."
+   },
+   {
+    "title": "How can 'ki' (because) in 'for Manasseh was the firstborn' explain the crossed hands?",
+    "pasuk": {
+     "text": "כי מנשה הבכור",
+     "ref": "Genesis 48:14",
+     "label": "Genesis 48:14"
+    },
+    "question": "The verse says Jacob crossed his hands 'ki Manasseh the firstborn'. But if he knew Manasseh was firstborn, being firstborn is the reason to place the right hand on him, not the opposite. How is 'ki' to be understood?",
+    "asked_by": [
+     {
+      "name": "Siftei Chakhamim",
+      "ref": "Siftei Chakhamim, Genesis 48:14:1",
+      "era": "acharon",
+      "quote": "דק\"ל דכל כי שבמקרא הוא נתינת טעם"
+     },
+     {
+      "name": "Mizrachi",
+      "ref": "Mizrachi, Genesis 48:14:1",
+      "era": "acharon",
+      "quote": "והוצרך לפרש כי מנשה הבכור אע\"פ שמנשה הבכור"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: he knew Manasseh was the firstborn and still did not place his right hand on him; 'ki' means 'although'.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 48:14:1",
+        "quote": "יודע היה כי מנשה הבכור ואע\"פ כן לא שת ימינו עליו"
+       }
+      ]
+     },
+     {
+      "text": "Ibn Ezra: 'although Manasseh was the firstborn', as in 'ki it is a stiff-necked people'.",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Genesis 48:14:2",
+        "quote": "אף על פי שמנשה הוא הבכור וכן כי עם קשה עורף"
+       }
+      ]
+     },
+     {
+      "text": "Siftei Chakhamim, citing the Maharshal: 'ki' keeps its ordinary meaning of 'because'. Because Manasseh was the firstborn, Jacob did not want to shame him by asking Joseph to swap them.",
+      "sources": [
+       {
+        "name": "Siftei Chakhamim",
+        "ref": "Siftei Chakhamim, Genesis 48:14:1",
+        "quote": "בשביל שהי' מנשה הבכור לא היה רוצה לבייש אותו"
+       }
+      ]
+     }
+    ],
+    "why": "The meaning of one small word decides whether Jacob acted from prophecy or from kindness to Manasseh."
+   },
+   {
+    "title": "Why did Joseph say nothing until after the blessing?",
+    "pasuk": {
+     "text": "שכל את ידיו",
+     "ref": "Genesis 48:14",
+     "label": "Genesis 48:14"
+    },
+    "question": "Joseph saw his father cross his hands, yet only objected after the blessing ended. Why did he not stop him first, or ask what he meant?",
+    "asked_by": [
+     {
+      "name": "Kli Yakar",
+      "ref": "Kli Yakar on Genesis 48:14:1",
+      "era": "acharon",
+      "quote": "יש מקשים למה שתק יוסף עד אחר שברך אותם"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Kli Yakar: perhaps Joseph thought the left hand is more important than the right, because the heart, source of intellect, is on the left side.",
+      "sources": [
+       {
+        "name": "Kli Yakar",
+        "ref": "Kli Yakar on Genesis 48:14:1",
+        "quote": "אולי לפי שיוסף חשב שהשמאל חשוב מן הימין"
+       }
+      ]
+     },
+     {
+      "text": "Kli Yakar, second reading: Joseph thought Jacob assumed Joseph had taken the firstborn in his right hand, so he crossed his hands to put the firstborn at his own right; so Joseph objected only when he realised otherwise.",
+      "sources": [
+       {
+        "name": "Kli Yakar",
+        "ref": "Kli Yakar on Genesis 48:14:2",
+        "quote": "יעקב סבר יוסף לקח הבכור בידי ימין שלו"
+       }
+      ]
+     },
+     {
+      "text": "Chatam Sofer: for the patriarchs, who are the divine chariot, the right hand is always the important one; once Jacob blessed with 'the Angel' and 'who shepherds me', the Presence was upon him and his right hand was of weight, so Joseph objected.",
+      "sources": [
+       {
+        "name": "Chatam Sofer",
+        "ref": "Chatam Sofer on Torah, Vayechi 27",
+        "quote": "אבל באבות שהם המרכבה הימין תמיד היא חשובה"
+       }
+      ]
+     }
+    ],
+    "why": "It shows that Joseph's objection came from his own reading of the hands."
+   },
+   {
+    "title": "How did blind Jacob know which boy was the firstborn?",
+    "pasuk": {
+     "text": "וישלח ישראל את ימינו וישת על ראש אפרים",
+     "ref": "Genesis 48:14",
+     "label": "Genesis 48:14"
+    },
+    "question": "Jacob could not see. How did he know which boy stood where, and who was firstborn, in order to cross his hands deliberately?",
+    "asked_by": [
+     {
+      "name": "Or HaChaim",
+      "ref": "Or HaChaim on Genesis 48:14:2",
+      "era": "acharon",
+      "quote": "לא יוכל הכר מי הוא הבכור ומי הוא הצעיר"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Sforno: he understood by touching his hands, without seeing.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 48:14:1",
+        "quote": "השכיל והבין במשוש ידיו בלא ראות"
+       }
+      ]
+     },
+     {
+      "text": "Rashbam: Jacob knew Joseph had brought them so that Manasseh stood at Jacob's right and Ephraim at his left, and he wished to put his right hand on the younger.",
+      "sources": [
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Genesis 48:14:2",
+        "quote": "יודע היה יעקב שיוסף בנו הביאם שיהא מנשה לימינו של יעקב ואפרים לשמאלו"
+       }
+      ]
+     },
+     {
+      "text": "Radak: he saw through prophecy that Manasseh would be smaller in blessing.",
+      "sources": [
+       {
+        "name": "Radak",
+        "ref": "Radak on Genesis 48:14:1",
+        "quote": "וראה בנבואה כי הוא יהיה קטן בברכה"
+       }
+      ]
+     },
+     {
+      "text": "Rabbeinu Bahya: he knew by the holy spirit that Ephraim's stature is greater than Manasseh's.",
+      "sources": [
+       {
+        "name": "Rabbeinu Bahya",
+        "ref": "Rabbeinu Bahya, Bereshit 48:13:1-3",
+        "quote": "לפי שהיה יודע ברוח הקדש כי מעלתו של אפרים גדולה משל מנשה"
+       }
+      ]
+     }
+    ],
+    "why": "It marks the difference between ordinary guesswork and prophecy in Jacob's act."
+   },
+   {
+    "title": "Where is the blessing of Joseph, when only the boys are blessed?",
+    "pasuk": {
+     "text": "ויברך את יוסף ויאמר",
+     "ref": "Genesis 48:15",
+     "label": "Genesis 48:15"
+    },
+    "question": "The verse says Jacob blessed Joseph, but the blessing that follows is addressed to the boys. Where is Joseph's blessing?",
+    "asked_by": [
+     {
+      "name": "Or HaChaim",
+      "ref": "Or HaChaim on Genesis 48:15:1",
+      "era": "acharon",
+      "quote": "לא ראינו ברכה ליוסף כאן"
+     },
+     {
+      "name": "Rabbeinu Bahya",
+      "ref": "Rabbeinu Bahya, Bereshit 48:15:1-4",
+      "era": "rishon",
+      "quote": "פתח בברכת יוסף ולא ברך כי אם הנערים"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Ramban: he blessed Joseph through his love for him by blessing his sons.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 48:15:1",
+        "quote": "כי לברך את יוסף באהבתו אותו ברך את בניו"
+       }
+      ]
+     },
+     {
+      "text": "Rashbam and Chizkuni: the blessing of the sons is the blessing of the father.",
+      "sources": [
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Genesis 48:15:1",
+        "quote": "ברכת הבנים היא ברכת האב"
+       },
+       {
+        "name": "Chizkuni",
+        "ref": "Chizkuni, Genesis 48:15:1",
+        "quote": "ויברך את יוסף היא ברכת הבנים היא ברכת האב"
+       }
+      ]
+     },
+     {
+      "text": "Radak: when he blessed his sons, he blessed him.",
+      "sources": [
+       {
+        "name": "Radak",
+        "ref": "Radak on Genesis 48:15:1",
+        "quote": "כי כשברך את בניו הרי ברך אותו"
+       }
+      ]
+     },
+     {
+      "text": "Or HaChaim: rejects that, and says the word 'vayevarech' indicates that he blessed Joseph that he be always blessed.",
+      "sources": [
+       {
+        "name": "Or HaChaim",
+        "ref": "Or HaChaim on Genesis 48:15:1",
+        "quote": "ברך ליוסף שיהיה תמיד מבורך"
+       }
+      ]
+     }
+    ],
+    "why": "It shows whether Joseph's own blessing is hidden in the blessing of the boys."
+   },
+   {
+    "title": "Why does Jacob ask the angel, and not God, to bless the boys?",
+    "pasuk": {
+     "text": "המלאך הגאל אתי מכל רע יברך את הנערים",
+     "ref": "Genesis 48:16",
+     "label": "Genesis 48:16"
+    },
+    "question": "Jacob begins with 'the God' twice, then asks that 'the Angel' bless the boys. Why an angel, and why not ask God directly?",
+    "asked_by": [
+     {
+      "name": "Shadal",
+      "ref": "Shadal on Genesis 48:15:2",
+      "era": "acharon",
+      "quote": "מה צורך שיהיה המלאך הוא המברך ולמה לא שאל שיברכם האל"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Sforno: he asked that the angel bless the boys if they are not worthy of God's blessing without an intermediary.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 48:16:1",
+        "quote": "אם אינם ראויים לברכתך בלתי אמצעי"
+       }
+      ]
+     },
+     {
+      "text": "Radak: God's works are done through intermediaries, and angels are God's messengers.",
+      "sources": [
+       {
+        "name": "Radak",
+        "ref": "Radak on Genesis 48:15:2",
+        "quote": "מעשה האל הוא על ידי אמצעים והמלאכים הם שלוחים מהאל"
+       }
+      ]
+     },
+     {
+      "text": "Chizkuni: the verse opens with God and ends with the angel, because the meaning is: God before whom my fathers walked, through the angel who redeems me, will bless the boys.",
+      "sources": [
+       {
+        "name": "Chizkuni",
+        "ref": "Chizkuni, Genesis 48:16:1",
+        "quote": "אשר התהלכו אבותי לפניו על ידי המלאך הגאל אתי הוא יברך את הנערים"
+       }
+      ]
+     },
+     {
+      "text": "Or HaChaim: 'angel' is the word of God that He commands for His beloved ones, so that God's word would help them and bless them.",
+      "sources": [
+       {
+        "name": "Or HaChaim",
+        "ref": "Or HaChaim on Genesis 48:16:1",
+        "quote": "שיהיה מימרא דה' בסעדם ויברך אותם"
+       }
+      ]
+     }
+    ],
+    "why": "It touches how blessing and divine providence reach a person."
+   },
+   {
+    "title": "Why are Joseph's sons blessed to multiply like fish 'within the land'?",
+    "pasuk": {
+     "text": "וידגו לרב בקרב הארץ",
+     "ref": "Genesis 48:16",
+     "label": "Genesis 48:16"
+    },
+    "question": "Why does Jacob bless them with the word of fish, and why 'in the midst of the land' and not just 'on the land'?",
+    "asked_by": [
+     {
+      "name": "Kli Yakar",
+      "ref": "Kli Yakar on Genesis 48:16:2",
+      "era": "acharon",
+      "quote": "היה לו לומר בארץ מהו בקרב הארץ"
+     },
+     {
+      "name": "Midrash Sekhel Tov",
+      "ref": "Midrash Sekhel Tov, Bereshit 48:16:3",
+      "era": "chazal",
+      "quote": "למה הוציא הברכה בלשון דג"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: like these fish that are fruitful and multiply, and the evil eye has no power over them.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 48:16:3",
+        "quote": "כדגים הללו שפרים ורבים ואין עין הרע שולטת בהם"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Sekhel Tov: the blessing was given in the language of fish to save them from the evil eye.",
+      "sources": [
+       {
+        "name": "Midrash Sekhel Tov",
+        "ref": "Midrash Sekhel Tov, Bereshit 48:16:3",
+        "quote": "כדי להצילם מעין הרע"
+       }
+      ]
+     },
+     {
+      "text": "Kli Yakar: in Egypt they were swallowed into the ground to avoid the Egyptians' evil eye and later came back up, so they multiplied literally within the land.",
+      "sources": [
+       {
+        "name": "Kli Yakar",
+        "ref": "Kli Yakar on Genesis 48:16:2",
+        "quote": "שהיו המצרים חורשים על גבם ונעשה להם נס ונבלעו בקרקע"
+       }
+      ]
+     },
+     {
+      "text": "Or HaChaim: 'within' hints that they would be hidden inside.",
+      "sources": [
+       {
+        "name": "Or HaChaim",
+        "ref": "Or HaChaim on Genesis 48:16:6",
+        "quote": "רמז שיהיו נחבאים בפנים"
+       }
+      ]
+     },
+     {
+      "text": "HaKtav VeHaKabalah: 'vayidgu' is a stronger expression than 'yirbu kadagim'.",
+      "sources": [
+       {
+        "name": "HaKtav VeHaKabalah",
+        "ref": "HaKtav VeHaKabalah, Genesis 48:16:2",
+        "quote": "בלשון זה יש חזוק יותר מלשון ירבו כדגים"
+       }
+      ]
+     }
+    ],
+    "why": "The images of fish teach how the blessing shields from the evil eye."
+   }
+  ],
+  "sources_consulted": [
+   "Or HaChaim",
+   "Shadal",
+   "Torah Temimah",
+   "Midrash Lekach Tov",
+   "Siftei Chakhamim",
+   "Rashi",
+   "Ibn Ezra",
+   "Radak",
+   "Bekhor Shor",
+   "Mizrachi",
+   "Kli Yakar",
+   "Chatam Sofer",
+   "Sforno",
+   "Rashbam",
+   "Rabbeinu Bahya",
+   "Ramban",
+   "Chizkuni",
+   "Midrash Sekhel Tov",
+   "HaKtav VeHaKabalah"
+  ]
+ },
+ "hebrew": {
+  "summary": "יעקב, שעיניו כבדו מזקן, מגיש אליו את שני בני יוסף ומנשק ומחבק אותם. הוא אומר ליוסף שלא פילל לראות את פניו, והנה הראה אותו אלהים גם את זרעו. יוסף מוציא את הנערים מעם ברכיו ומשתחווה ארצה. יוסף מעמיד את אפרים משמאל יעקב ואת מנשה מימינו, אך יעקב משכל את ידיו ושם את ימינו על אפרים הצעיר. אחר כך הוא מברך את יוסף, מזכיר את האלהים אשר התהלכו אבותיו לפניו, את האלהים הרועה אותו ואת המלאך הגואל אותו, ומבקש שיבורכו הנערים, שייקרא בהם שמו ושם אבותיו, וישגשגו כדגים. היום הוא גם עשרה בטבת.",
+  "questions": [
+   {
+    "title": "למה מספרת התורה כאן שעיני ישראל כבדו?",
+    "pasuk": {
+     "text": "ועיני ישראל כבדו מזקן",
+     "ref": "Genesis 48:10",
+     "label": "בראשית מח, י"
+    },
+    "question": "מדוע נאמר כאן שעיני ישראל כבדו מזקן, בין הגשת הנערים אל יעקב לבין נשיקתו אותם, ומה הקשר בינו לפסוקים שסביבו?",
+    "asked_by": [
+     {
+      "name": "אור החיים",
+      "ref": "Or HaChaim on Genesis 48:10:1",
+      "era": "acharon",
+      "quote": "צריך לדעת למה כתיב הודעה זו במקום זה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "שד\"ל: זה פירוש לדברי הפסוק הקודם, שבו ראה יעקב את בני יוסף ושאל מי אלה. בניגוד ליצחק, שכהיית עיניו גרמה לכל המאורע, כבדות עיני יעקב לא גרמה דבר פרט לשאלה זו.",
+      "sources": [
+       {
+        "name": "שד\"ל",
+        "ref": "Shadal on Genesis 48:10:1",
+        "quote": "זהו פירוש למה שאמר למעלה שראה את בני יוסף ולא הכירם ואמר מי אלה"
+       }
+      ]
+     },
+     {
+      "text": "אור החיים: מפני שכבדו עיניו, חיבק ונישק שלא במקום החיבוק והנישוק, ולכן נאמר 'להם' ולא 'אותם'.",
+      "sources": [
+       {
+        "name": "אור החיים",
+        "ref": "Or HaChaim on Genesis 48:10:1",
+        "quote": "לצד שכבדו עיניו מזוקן היה מחבק שלא במקום החבוק ומנשק שלא במקום הנשוק"
+       }
+      ]
+     },
+     {
+      "text": "תורה תמימה: הדרשה מפרשת 'כבדו מזקן' מרוב עמל בתורה, כי קשה לפרש שסבל מצער הזקנה הגשמית.",
+      "sources": [
+       {
+        "name": "תורה תמימה",
+        "ref": "Torah Temimah on Torah, Genesis 48:10:1",
+        "quote": "ומפרש כבדו מזקן מרוב עמל בתורה"
+       }
+      ]
+     },
+     {
+      "text": "מדרש לקח טוב: מלמד שהצרות מכהות את העיניים.",
+      "sources": [
+       {
+        "name": "מדרש לקח טוב",
+        "ref": "Midrash Lekach Tov, Genesis 48:10:1",
+        "quote": "מלמד שהצרות מכהין את העינים"
+       }
+      ]
+     }
+    ],
+    "why": "הפרט על גופו של יעקב מסביר את מעשיו בהמשך."
+   },
+   {
+    "title": "מה פירוש 'לא פללתי' בדברי יעקב ליוסף?",
+    "pasuk": {
+     "text": "ראה פניך לא פללתי",
+     "ref": "Genesis 48:11",
+     "label": "בראשית מח, יא"
+    },
+    "question": "יעקב אומר 'ראה פניך לא פללתי'. האם הכוונה למחשבה, לדין או לתפילה? ואם סבר שיוסף נטרף, מה החידוש בכך שלא חשב לראותו?",
+    "asked_by": [
+     {
+      "name": "שפתי חכמים",
+      "ref": "Siftei Chakhamim, Genesis 48:11:1",
+      "era": "acharon",
+      "quote": "דקשה לרש\"י פשיטא כיון דסבר שטרוף טורף איך יחשוב מחשבה לראות אותו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: לא מילאני לבי לחשוב מחשבה שאראה פניך עוד.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 48:11:1",
+        "quote": "לא מלאני לבי לחשוב מחשבה שאראה פניך עוד"
+       }
+      ]
+     },
+     {
+      "text": "שפתי חכמים על רש\"י: לא עלתה על דעתו מחשבה אחרת, שמא לא נטרף ויראה אותו חי.",
+      "sources": [
+       {
+        "name": "שפתי חכמים",
+        "ref": "Siftei Chakhamim, Genesis 48:11:1",
+        "quote": "לא עלתה על דעתי מחשבה אחרת"
+       }
+      ]
+     },
+     {
+      "text": "אבן עזרא: לא דנתי בלבי, מגזרת 'פלילים'.",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Genesis 48:11:1",
+        "quote": "לא דנתי בלבי. מגזרת פלילים"
+       }
+      ]
+     },
+     {
+      "text": "מדרש לקח טוב: לא הייתי מתפלל לראות פניך, כי נתייאש ממנו ואמר 'טרוף טורף יוסף'.",
+      "sources": [
+       {
+        "name": "מדרש לקח טוב",
+        "ref": "Midrash Lekach Tov, Genesis 48:11:1",
+        "quote": "לא הייתי מתפלל לראות פניך. לפי שנתייאשתי ממך"
+       }
+      ]
+     }
+    ],
+    "why": "בחירת המילה קובעת אם יעקב מתוודה על ייאוש או מתפלא על חסד ה'."
+   },
+   {
+    "title": "למה מוציא יוסף את הנערים מעם ברכי יעקב?",
+    "pasuk": {
+     "text": "ויוצא יוסף אתם מעם ברכיו",
+     "ref": "Genesis 48:12",
+     "label": "בראשית מח, יב"
+    },
+    "question": "הפסוק מספר שיוסף הוציא את הנערים מעם ברכיו של יעקב רק עכשיו, אחרי הנשיקה והחיבוק. למה הסדר הפוך, ולמה עשה זאת?",
+    "asked_by": [
+     {
+      "name": "אבן עזרא",
+      "ref": "Ibn Ezra on Genesis 48:12:1",
+      "era": "rishon",
+      "quote": "מאוחר צריך להיות"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: אחרי שנשקם הוציאם יוסף כדי לישבם זה לימין וזה לשמאל, שיסמוך יעקב ידיו עליהם ויברכם.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 48:12:1",
+        "quote": "לאחר שנשקם הוציאם יוסף מעם ברכיו כדי לישבם זה לימין וזה לשמאל"
+       }
+      ]
+     },
+     {
+      "text": "רד\"ק: הגישם שלא כסדר, ונזכר שבשעת הברכה צריכים להיות לפניו כסדר, ולכן הוציאם והגישם שוב.",
+      "sources": [
+       {
+        "name": "רד\"ק",
+        "ref": "Radak on Genesis 48:12:1",
+        "quote": "כי שלא כסדר הגישם אליו ונזכר כי כסדר היו ראויים להיות לפניו כשיברכם"
+       }
+      ]
+     },
+     {
+      "text": "בכור שור: הסדר הפוך. הוציאם מעם ברכיו לאחר שברכם והשתחווה כשנפטר מלפניו, ועתה מפרש כיצד הגישם וכיצד ברכם.",
+      "sources": [
+       {
+        "name": "בכור שור",
+        "ref": "Bekhor Shor, Genesis 48:12:1",
+        "quote": "מעם ברכיו של יעקב לאחר שברכם וישתחו אפים ארצה כשנפטר מלפניו"
+       }
+      ]
+     }
+    ],
+    "why": "זה קובע אם הפסוקים מסודרים לפי הזמן או מתארים בדיעבד."
+   },
+   {
+    "title": "מה פירוש 'כי' ב'כי מנשה הבכור'?",
+    "pasuk": {
+     "text": "כי מנשה הבכור",
+     "ref": "Genesis 48:14",
+     "label": "בראשית מח, יד"
+    },
+    "question": "הפסוק אומר שיעקב שִׂכֵּל את ידיו 'כי מנשה הבכור', אך הבכורה היא סיבה להניח את היד הימנית על מנשה ולא להפך. כיצד מפרשים את ה'כי'?",
+    "asked_by": [
+     {
+      "name": "שפתי חכמים",
+      "ref": "Siftei Chakhamim, Genesis 48:14:1",
+      "era": "acharon",
+      "quote": "דק\"ל דכל כי שבמקרא הוא נתינת טעם"
+     },
+     {
+      "name": "מזרחי",
+      "ref": "Mizrachi, Genesis 48:14:1",
+      "era": "acharon",
+      "quote": "והוצרך לפרש כי מנשה הבכור אע\"פ שמנשה הבכור"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: יודע היה שמנשה הבכור ואף על פי כן לא שת ימינו עליו; 'כי' כמו 'אף על פי'.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 48:14:1",
+        "quote": "יודע היה כי מנשה הבכור ואע\"פ כן לא שת ימינו עליו"
+       }
+      ]
+     },
+     {
+      "text": "אבן עזרא: אף על פי שמנשה הוא הבכור, כמו 'כי עם קשה עורף'.",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Genesis 48:14:2",
+        "quote": "אף על פי שמנשה הוא הבכור וכן כי עם קשה עורף"
+       }
+      ]
+     },
+     {
+      "text": "שפתי חכמים בשם המהרש\"ל: 'כי' כפשוטו, כי בשביל שמנשה הבכור לא רצה יעקב לבייש אותו.",
+      "sources": [
+       {
+        "name": "שפתי חכמים",
+        "ref": "Siftei Chakhamim, Genesis 48:14:1",
+        "quote": "בשביל שהי' מנשה הבכור לא היה רוצה לבייש אותו"
+       }
+      ]
+     }
+    ],
+    "why": "משמעות מילה קטנה קובעת אם יעקב פעל מתוך נבואה או מתוך רחמים על מנשה."
+   },
+   {
+    "title": "למה שתק יוסף עד אחרי הברכה?",
+    "pasuk": {
+     "text": "שכל את ידיו",
+     "ref": "Genesis 48:14",
+     "label": "בראשית מח, יד"
+    },
+    "question": "יוסף ראה את אביו מצליב ידיו, ורק אחרי הברכה מחה. למה לא עצר אותו קודם או שאל מה כוונתו?",
+    "asked_by": [
+     {
+      "name": "כלי יקר",
+      "ref": "Kli Yakar on Genesis 48:14:1",
+      "era": "acharon",
+      "quote": "יש מקשים למה שתק יוסף עד אחר שברך אותם"
+     }
+    ],
+    "answers": [
+     {
+      "text": "כלי יקר: אולי חשב יוסף שהשמאל חשובה מן הימין, כי הלב מקור השכל מונח בצד שמאל.",
+      "sources": [
+       {
+        "name": "כלי יקר",
+        "ref": "Kli Yakar on Genesis 48:14:1",
+        "quote": "אולי לפי שיוסף חשב שהשמאל חשוב מן הימין"
+       }
+      ]
+     },
+     {
+      "text": "כלי יקר, פירוש שני: חשב יוסף שיעקב סבר שיוסף לקח את הבכור בימינו, ולכן שִׂכֵּל ידיו כדי שהבכור יהיה בימין יעקב.",
+      "sources": [
+       {
+        "name": "כלי יקר",
+        "ref": "Kli Yakar on Genesis 48:14:2",
+        "quote": "יעקב סבר יוסף לקח הבכור בידי ימין שלו"
+       }
+      ]
+     },
+     {
+      "text": "חתם סופר: באבות שהם המרכבה הימין תמיד חשובה; ומשברך יעקב והזכיר המלאך הגואל, השכינה עליו וימינו חשובה, ולכן הרע ליוסף.",
+      "sources": [
+       {
+        "name": "חתם סופר",
+        "ref": "Chatam Sofer on Torah, Vayechi 27",
+        "quote": "אבל באבות שהם המרכבה הימין תמיד היא חשובה"
+       }
+      ]
+     }
+    ],
+    "why": "מראה שהתנגדות יוסף נבעה מפרשנותו את משמעות הידיים."
+   },
+   {
+    "title": "איך ידע יעקב העיוור מי הבכור?",
+    "pasuk": {
+     "text": "וישלח ישראל את ימינו וישת על ראש אפרים",
+     "ref": "Genesis 48:14",
+     "label": "בראשית מח, יד"
+    },
+    "question": "יעקב לא ראה. כיצד ידע איזה נער עומד היכן ומי הבכור, כדי לשכל את ידיו בכוונה?",
+    "asked_by": [
+     {
+      "name": "אור החיים",
+      "ref": "Or HaChaim on Genesis 48:14:2",
+      "era": "acharon",
+      "quote": "לא יוכל הכר מי הוא הבכור ומי הוא הצעיר"
+     }
+    ],
+    "answers": [
+     {
+      "text": "ספורנו: השכיל והבין במשוש ידיו בלא ראות.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 48:14:1",
+        "quote": "השכיל והבין במשוש ידיו בלא ראות"
+       }
+      ]
+     },
+     {
+      "text": "רשב\"ם: ידע יעקב שיוסף הביאם כך שמנשה לימינו ואפרים לשמאלו, והוא רצה לתת ימינו על ראש הצעיר.",
+      "sources": [
+       {
+        "name": "רשב\"ם",
+        "ref": "Rashbam on Genesis 48:14:2",
+        "quote": "יודע היה יעקב שיוסף בנו הביאם שיהא מנשה לימינו של יעקב ואפרים לשמאלו"
+       }
+      ]
+     },
+     {
+      "text": "רד\"ק: ראה בנבואה שמנשה יהיה קטן בברכה.",
+      "sources": [
+       {
+        "name": "רד\"ק",
+        "ref": "Radak on Genesis 48:14:1",
+        "quote": "וראה בנבואה כי הוא יהיה קטן בברכה"
+       }
+      ]
+     },
+     {
+      "text": "רבנו בחיי: ידע ברוח הקודש שמעלת אפרים גדולה משל מנשה.",
+      "sources": [
+       {
+        "name": "רבנו בחיי",
+        "ref": "Rabbeinu Bahya, Bereshit 48:13:1-3",
+        "quote": "לפי שהיה יודע ברוח הקדש כי מעלתו של אפרים גדולה משל מנשה"
+       }
+      ]
+     }
+    ],
+    "why": "מבחין בין ניחוש רגיל לנבואה במעשה יעקב."
+   },
+   {
+    "title": "איפה ברכת יוסף, והרי מברכים רק את הנערים?",
+    "pasuk": {
+     "text": "ויברך את יוסף ויאמר",
+     "ref": "Genesis 48:15",
+     "label": "בראשית מח, טו"
+    },
+    "question": "הפסוק אומר שיעקב ברך את יוסף, אך הברכה שבאה אחריו עוסקת בנערים. היכן ברכת יוסף?",
+    "asked_by": [
+     {
+      "name": "אור החיים",
+      "ref": "Or HaChaim on Genesis 48:15:1",
+      "era": "acharon",
+      "quote": "לא ראינו ברכה ליוסף כאן"
+     },
+     {
+      "name": "רבנו בחיי",
+      "ref": "Rabbeinu Bahya, Bereshit 48:15:1-4",
+      "era": "rishon",
+      "quote": "פתח בברכת יוסף ולא ברך כי אם הנערים"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רמב\"ן: לברך את יוסף באהבתו אותו ברך את בניו.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 48:15:1",
+        "quote": "כי לברך את יוסף באהבתו אותו ברך את בניו"
+       }
+      ]
+     },
+     {
+      "text": "רשב\"ם וחזקוני: ברכת הבנים היא ברכת האב.",
+      "sources": [
+       {
+        "name": "רשב\"ם",
+        "ref": "Rashbam on Genesis 48:15:1",
+        "quote": "ברכת הבנים היא ברכת האב"
+       },
+       {
+        "name": "חזקוני",
+        "ref": "Chizkuni, Genesis 48:15:1",
+        "quote": "ויברך את יוסף היא ברכת הבנים היא ברכת האב"
+       }
+      ]
+     },
+     {
+      "text": "רד\"ק: כשברך את בניו, הרי ברך אותו.",
+      "sources": [
+       {
+        "name": "רד\"ק",
+        "ref": "Radak on Genesis 48:15:1",
+        "quote": "כי כשברך את בניו הרי ברך אותו"
+       }
+      ]
+     },
+     {
+      "text": "אור החיים: אינו מסכים, ופירש שנאמר 'ויברך' לברך את יוסף שיהיה תמיד מבורך.",
+      "sources": [
+       {
+        "name": "אור החיים",
+        "ref": "Or HaChaim on Genesis 48:15:1",
+        "quote": "ברך ליוסף שיהיה תמיד מבורך"
+       }
+      ]
+     }
+    ],
+    "why": "מראה אם ברכת יוסף עצמו כלולה בברכת הנערים."
+   },
+   {
+    "title": "למה מבקש יעקב שהמלאך יברך ולא ה'?",
+    "pasuk": {
+     "text": "המלאך הגאל אתי מכל רע יברך את הנערים",
+     "ref": "Genesis 48:16",
+     "label": "בראשית מח, טז"
+    },
+    "question": "יעקב פותח ב'האלהים' פעמיים, ואז מבקש שהמלאך יברך את הנערים. למה מלאך, ולמה לא ביקש מה' ישירות?",
+    "asked_by": [
+     {
+      "name": "שד\"ל",
+      "ref": "Shadal on Genesis 48:15:2",
+      "era": "acharon",
+      "quote": "מה צורך שיהיה המלאך הוא המברך ולמה לא שאל שיברכם האל"
+     }
+    ],
+    "answers": [
+     {
+      "text": "ספורנו: ביקש שהמלאך יברך אם אינם ראויים לברכתך בלתי אמצעי.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 48:16:1",
+        "quote": "אם אינם ראויים לברכתך בלתי אמצעי"
+       }
+      ]
+     },
+     {
+      "text": "רד\"ק: מעשה האל על ידי אמצעים, והמלאכים שלוחים מהאל.",
+      "sources": [
+       {
+        "name": "רד\"ק",
+        "ref": "Radak on Genesis 48:15:2",
+        "quote": "מעשה האל הוא על ידי אמצעים והמלאכים הם שלוחים מהאל"
+       }
+      ]
+     },
+     {
+      "text": "חזקוני: הפסוק פותח בה' ומסיים במלאך, כי הכוונה: הקב\"ה אשר התהלכו אבותי לפניו, על ידי המלאך הגואל אותי, הוא יברך.",
+      "sources": [
+       {
+        "name": "חזקוני",
+        "ref": "Chizkuni, Genesis 48:16:1",
+        "quote": "אשר התהלכו אבותי לפניו על ידי המלאך הגאל אתי הוא יברך את הנערים"
+       }
+      ]
+     },
+     {
+      "text": "אור החיים: 'מלאך' הוא מאמר ה' שיצווה לידידיו, שיהיה מימרא דה' בסעדם ויברך אותם.",
+      "sources": [
+       {
+        "name": "אור החיים",
+        "ref": "Or HaChaim on Genesis 48:16:1",
+        "quote": "שיהיה מימרא דה' בסעדם ויברך אותם"
+       }
+      ]
+     }
+    ],
+    "why": "נוגע לדרך שבה מגיעות ברכה והשגחה לאדם."
+   },
+   {
+    "title": "למה מברך יעקב 'וידגו לרב בקרב הארץ'?",
+    "pasuk": {
+     "text": "וידגו לרב בקרב הארץ",
+     "ref": "Genesis 48:16",
+     "label": "בראשית מח, טז"
+    },
+    "question": "למה בירך בלשון דגים, ולמה 'בקרב הארץ' ולא 'בארץ'?",
+    "asked_by": [
+     {
+      "name": "כלי יקר",
+      "ref": "Kli Yakar on Genesis 48:16:2",
+      "era": "acharon",
+      "quote": "היה לו לומר בארץ מהו בקרב הארץ"
+     },
+     {
+      "name": "מדרש שכל טוב",
+      "ref": "Midrash Sekhel Tov, Bereshit 48:16:3",
+      "era": "chazal",
+      "quote": "למה הוציא הברכה בלשון דג"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: כדגים הללו שפרים ורבים ואין עין הרע שולטת בהם.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 48:16:3",
+        "quote": "כדגים הללו שפרים ורבים ואין עין הרע שולטת בהם"
+       }
+      ]
+     },
+     {
+      "text": "מדרש שכל טוב: הוציא הברכה בלשון דג כדי להצילם מעין הרע.",
+      "sources": [
+       {
+        "name": "מדרש שכל טוב",
+        "ref": "Midrash Sekhel Tov, Bereshit 48:16:3",
+        "quote": "כדי להצילם מעין הרע"
+       }
+      ]
+     },
+     {
+      "text": "כלי יקר: במצרים נבלעו בקרקע כדי שלא תשלוט בהם עין הרע של המצרים, ולכן פרו ורבו ממש בקרב הארץ.",
+      "sources": [
+       {
+        "name": "כלי יקר",
+        "ref": "Kli Yakar on Genesis 48:16:2",
+        "quote": "שהיו המצרים חורשים על גבם ונעשה להם נס ונבלעו בקרקע"
+       }
+      ]
+     },
+     {
+      "text": "אור החיים: 'בקרב' רומז שיהיו נחבאים בפנים.",
+      "sources": [
+       {
+        "name": "אור החיים",
+        "ref": "Or HaChaim on Genesis 48:16:6",
+        "quote": "רמז שיהיו נחבאים בפנים"
+       }
+      ]
+     },
+     {
+      "text": "הכתב והקבלה: 'וידגו' חזק יותר מלשון 'ירבו כדגים'.",
+      "sources": [
+       {
+        "name": "הכתב והקבלה",
+        "ref": "HaKtav VeHaKabalah, Genesis 48:16:2",
+        "quote": "בלשון זה יש חזוק יותר מלשון ירבו כדגים"
+       }
+      ]
+     }
+    ],
+    "why": "דימוי הדגים מלמד איך הברכה מגינה מעין הרע."
+   }
+  ],
+  "sources_consulted": [
+   "אור החיים",
+   "שד\"ל",
+   "תורה תמימה",
+   "מדרש לקח טוב",
+   "שפתי חכמים",
+   "רש\"י",
+   "אבן עזרא",
+   "רד\"ק",
+   "בכור שור",
+   "מזרחי",
+   "כלי יקר",
+   "חתם סופר",
+   "ספורנו",
+   "רשב\"ם",
+   "רבנו בחיי",
+   "רמב\"ן",
+   "חזקוני",
+   "מדרש שכל טוב",
+   "הכתב והקבלה"
+  ]
+ }
+}
