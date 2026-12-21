@@ -1,0 +1,1329 @@
+{
+ "date": "2026-12-21",
+ "reading": {
+  "en": "Vayechi",
+  "he": "ויחי",
+  "ref": "Genesis 47:28-50:26",
+  "slugs": [
+   "vayechi"
+  ]
+ },
+ "aliyah": 3,
+ "aliyah_name": {
+  "en": "Shlishi",
+  "he": "שלישי"
+ },
+ "range": "Genesis 48:17-48:22",
+ "hebrew_date": {
+  "hebrew": "י״א בְּטֵבֵת תשפ״ז",
+  "english": "11 Tevet 5787"
+ },
+ "english": {
+  "summary": "Joseph sees that Jacob has placed his right hand on Ephraim's head and tries to move it to Manasseh, the firstborn. Jacob refuses, saying he knows, and that Manasseh too will be great but his younger brother will be greater. He blesses them that day, saying that Israel will bless by them, 'God make you like Ephraim and Manasseh', and puts Ephraim before Manasseh. Then Jacob tells Joseph that he is about to die, that God will bring them back to the land of their fathers, and that he gives Joseph one portion more than his brothers, which he took from the Amorites with his sword and bow.",
+  "questions": [
+   {
+    "title": "Why did it displease Joseph that his father put his right hand on Ephraim?",
+    "pasuk": {
+     "text": "וירא יוסף כי ישית אביו יד ימינו על ראש אפרים וירע בעיניו",
+     "ref": "Genesis 48:17",
+     "label": "Genesis 48:17"
+    },
+    "question": "Joseph was upset by the crossing of Jacob's hands. Was it love for his firstborn, or a worry about the blessing itself?",
+    "asked_by": [
+     {
+      "name": "Ramban",
+      "ref": "Ramban on Genesis 48:17:1",
+      "era": "rishon",
+      "quote": "אולי יוסף היה אוהב את מנשה יותר בעבור היותו בכור"
+     },
+     {
+      "name": "Haamek Davar",
+      "ref": "Haamek Davar on Genesis 48:17:2",
+      "era": "acharon",
+      "quote": "מה הועיל במה שרצה להסיר יד אביו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Ramban's own view: Joseph thought his father had erred, and a blessing given without understanding would not take effect; he calmed down when Jacob said 'I know, my son, I know.'",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 48:17:1",
+        "quote": "והנכון בעיני כי חשב שטעה אביו בהם"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Tanchuma: the holy spirit left Jacob at this moment, which fits a worry that the blessing lacked it.",
+      "sources": [
+       {
+        "name": "Midrash Tanchuma",
+        "ref": "Midrash Tanchuma, Vayechi 6:8",
+        "quote": "שני פעמים נסתלקה רוח הקודש מיעקב באותה שעה"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Sekhel Tov: the concern was the family's honor, since the act cast a slur on his sons and impaired the birthright.",
+      "sources": [
+       {
+        "name": "Midrash Sekhel Tov",
+        "ref": "Midrash Sekhel Tov, Bereshit 48:17:1",
+        "quote": "מפני שהיה הדבר לעז על בניו ופגם את בכורתו"
+       }
+      ]
+     },
+     {
+      "text": "Hadar Zekenim: Joseph feared his father would think he had arranged the boys wrongly, as if he were a fool.",
+      "sources": [
+       {
+        "name": "Hadar Zekenim",
+        "ref": "Hadar Zekenim on Torah, Genesis 48:17:1",
+        "quote": "אבי מחזיקני כשוטה שסבור בדעתו שלא סדרתים כהוגן"
+       }
+      ]
+     }
+    ],
+    "why": "It shows that even Joseph needed Jacob to explain that the blessing was deliberate."
+   },
+   {
+    "title": "How can Joseph 'support' his father's hand and also 'remove' it?",
+    "pasuk": {
+     "text": "ויתמך יד אביו להסיר אתה מעל ראש אפרים",
+     "ref": "Genesis 48:17",
+     "label": "Genesis 48:17"
+    },
+    "question": "The verb 'support' implies steadying, and 'remove' implies lifting away. The two seem to contradict each other.",
+    "asked_by": [
+     {
+      "name": "Mizrachi",
+      "ref": "Mizrachi, Genesis 48:17:1",
+      "era": "rishon",
+      "quote": "והסמיכה עם ההרמה שהיא ההסרה הם שני הפכים"
+     },
+     {
+      "name": "Gur Aryeh",
+      "ref": "Gur Aryeh on Bereishit 48:17:1",
+      "era": "acharon",
+      "quote": "וכאשר יתמוך יד אביו בזה לא יסיר אותה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: he lifted it from his son's head and then held it in his own hand.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 48:17:1",
+        "quote": "הרימה מעל ראש בנו ותמכה בידו"
+       }
+      ]
+     },
+     {
+      "text": "HaKtav VeHaKabalah: verbs of motion in Hebrew can mean a thing and its opposite, so one verb covers moving away from Ephraim and toward Manasseh.",
+      "sources": [
+       {
+        "name": "HaKtav VeHaKabalah",
+        "ref": "HaKtav VeHaKabalah, Genesis 48:17:1",
+        "quote": "כל הפעלים המורים על התנועה הוראתם דבר והפוכו"
+       }
+      ]
+     },
+     {
+      "text": "Haamek Davar: he could not bring himself to lift the hand by force, so he supported his father's weak old hand and tried to move it gently.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Genesis 48:17:3",
+        "quote": "לא מצא לב להרים היד בפועל ממש אלא תמך יד אביו הכהה מזוקן וחולשה"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Sekhel Tov: he put his own hand under the right hand to help it move from Ephraim to Manasseh.",
+      "sources": [
+       {
+        "name": "Midrash Sekhel Tov",
+        "ref": "Midrash Sekhel Tov, Bereshit 48:17:2",
+        "quote": "הימנית שם ידו למטה הימנה וסועדה"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how carefully Joseph acted toward a father he honored."
+   },
+   {
+    "title": "What does Jacob's doubled 'I know, my son, I know' answer?",
+    "pasuk": {
+     "text": "וימאן אביו ויאמר ידעתי בני ידעתי",
+     "ref": "Genesis 48:19",
+     "label": "Genesis 48:19"
+    },
+    "question": "Why repeat 'I know', and what is the extra 'also' in 'he too shall become a people'?",
+    "asked_by": [
+     {
+      "name": "Gur Aryeh",
+      "ref": "Gur Aryeh on Bereishit 48:19:1",
+      "era": "acharon",
+      "quote": "לפי שיוסף היה סובר כי לא ידע זה יעקב"
+     },
+     {
+      "name": "Mizrachi",
+      "ref": "Mizrachi, Genesis 48:19:1",
+      "era": "rishon",
+      "quote": "שמחשבת יוסף היתה שלא ידע"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Midrash Lekach Tov: as I knew about the sale without being told, I know Manasseh is the firstborn.",
+      "sources": [
+       {
+        "name": "Midrash Lekach Tov",
+        "ref": "Midrash Lekach Tov, Genesis 48:19:1",
+        "quote": "כשם שידעתי במכירתך אע\"פ שלא הגדת לי"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Sekhel Tov: Jacob denies disgracing Manasseh and says he acts by the holy spirit.",
+      "sources": [
+       {
+        "name": "Midrash Sekhel Tov",
+        "ref": "Midrash Sekhel Tov, Bereshit 48:19:2",
+        "quote": "חס ושלום אלא רואה אני ברוח הקודש"
+       }
+      ]
+     }
+    ],
+    "why": "It settles whether the crossed hands were a mistake or a deliberate act."
+   },
+   {
+    "title": "How can Ephraim's offspring be 'the fullness of the nations'?",
+    "pasuk": {
+     "text": "וזרעו יהיה מלא הגוים",
+     "ref": "Genesis 48:19",
+     "label": "Genesis 48:19"
+    },
+    "question": "The phrase sounds like a promise of dispersion among the nations. In what sense is that a blessing?",
+    "asked_by": [
+     {
+      "name": "Siftei Chakhamim",
+      "ref": "Siftei Chakhamim, Genesis 48:19:2",
+      "era": "acharon",
+      "quote": "ואדרבא זה קללה הוא"
+     },
+     {
+      "name": "Gur Aryeh",
+      "ref": "Gur Aryeh on Bereishit 48:19:2",
+      "era": "acharon",
+      "quote": "איך יהיה זרעו מלא הגוים"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: the whole world will be filled with his fame when Joshua stops the sun at Gibeon and the moon in the Valley of Ayalon.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 48:19:4",
+        "quote": "כל העולם יתמלא בצאת שמעו ושמו כשיעמיד חמה בגבעון וירח בעמק אילון"
+       }
+      ]
+     },
+     {
+      "text": "Ibn Ezra: many nations will come from him.",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Genesis 48:19:1",
+        "quote": "גוים רבים יצאו ממנו"
+       }
+      ]
+     },
+     {
+      "text": "Radak: it means his exile among the nations, where they will fill the lands of the nations.",
+      "sources": [
+       {
+        "name": "Radak",
+        "ref": "Radak on Genesis 48:19:3",
+        "quote": "בגלותו ביניהם שימלאו ארצות הגוים מהם"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Sekhel Tov: 'fills' means two nations, set against Manasseh and Benjamin.",
+      "sources": [
+       {
+        "name": "Midrash Sekhel Tov",
+        "ref": "Midrash Sekhel Tov, Bereshit 48:19:7",
+        "quote": "ממלא שני גוים שיהיו כנגד מנשה בן יוסף וכנגד שבט בנימין"
+       }
+      ]
+     },
+     {
+      "text": "HaKtav VeHaKabalah: 'fills' is like 'cuts off', meaning Joshua's destruction of the Canaanite nations.",
+      "sources": [
+       {
+        "name": "HaKtav VeHaKabalah",
+        "ref": "HaKtav VeHaKabalah, Genesis 48:19:1",
+        "quote": "מכלה ומכרית הגוים יושבי ארץ כנען"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how the same words are read as renown, numbers, exile or conquest."
+   },
+   {
+    "title": "In what way does the younger brother become greater than the elder?",
+    "pasuk": {
+     "text": "ואולם אחיו הקטן יגדל ממנו",
+     "ref": "Genesis 48:19",
+     "label": "Genesis 48:19"
+    },
+    "question": "If Ephraim was more numerous at the Exodus but Manasseh more numerous at the entry to the land, what is Ephraim's greatness?",
+    "asked_by": [
+     {
+      "name": "Radak",
+      "ref": "Radak on Genesis 48:19:2",
+      "era": "rishon",
+      "quote": "בבואי הארץ היה מנשה יותר"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Radak: 'greater' means in standing, since Joshua came from Ephraim, who saved and led Israel as a prophet.",
+      "sources": [
+       {
+        "name": "Radak",
+        "ref": "Radak on Genesis 48:19:2",
+        "quote": "כי יהושע בן נון היה מאפרים שהיה מושיע ישראל ונביאן"
+       }
+      ]
+     },
+     {
+      "text": "Rashi: because Joshua will come from him, who will give Israel the land and teach them Torah.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 48:19:3",
+        "quote": "שינחיל את הארץ וילמד תורה לישראל"
+       }
+      ]
+     },
+     {
+      "text": "Malbim: Ephraim's greatness is in quality and Manasseh's in quantity.",
+      "sources": [
+       {
+        "name": "Malbim",
+        "ref": "Malbim on Genesis 48:19:1",
+        "quote": "באר לו שיש הבדל בין אפרים ומנשה"
+       }
+      ]
+     },
+     {
+      "text": "Shadal: it also came true in numbers, as the census in the wilderness shows.",
+      "sources": [
+       {
+        "name": "Shadal",
+        "ref": "Shadal on Genesis 48:19:2",
+        "quote": "היו בני אפרים 40500 ובני מנשה 32200"
+       }
+      ]
+     }
+    ],
+    "why": "It shows that Jacob's 'greater' is a claim about kind of greatness, not only size."
+   },
+   {
+    "title": "Why does the Torah say Jacob blessed them 'on that day'?",
+    "pasuk": {
+     "text": "ויברכם ביום ההוא לאמר",
+     "ref": "Genesis 48:20",
+     "label": "Genesis 48:20"
+    },
+    "question": "Jacob had already blessed them in the previous verses. Why does a further blessing appear 'on that day'?",
+    "asked_by": [
+     {
+      "name": "Shadal",
+      "ref": "Shadal on Genesis 48:20:2",
+      "era": "acharon",
+      "quote": "ביום ההוא נראה כמיותר"
+     },
+     {
+      "name": "Ramban",
+      "ref": "Ramban on Genesis 48:20:1",
+      "era": "rishon",
+      "quote": "טעם ביום ההוא"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Ramban: because Joseph pressed him to put Manasseh first, Jacob refused and said outright, in Joseph's presence, 'like Ephraim and Manasseh'.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 48:20:1",
+        "quote": "בעבור שיוסף יפצר בו לשום מנשה ראשון"
+       }
+      ]
+     },
+     {
+      "text": "Shadal: when Joseph tried to remove the hand, Jacob had to explain his intention in words, and placed Ephraim first.",
+      "sources": [
+       {
+        "name": "Shadal",
+        "ref": "Shadal on Genesis 48:20:2",
+        "quote": "באותה שעה שבקש יוסף להסיר ידו מעל ראש אפרים הוצרך לפרש כוונתו"
+       }
+      ]
+     },
+     {
+      "text": "Haamek Davar: the earlier blessing applies to Joshua and Gideon; this one is about Ephraim and Manasseh themselves being remembered for blessing.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Genesis 48:20:1",
+        "quote": "הקודמת חלה על יהושע וגדעון בעת שהנהיגו את דורם"
+       }
+      ]
+     }
+    ],
+    "why": "It shows that this blessing was a separate act, given on the spot in response to Joseph."
+   },
+   {
+    "title": "Who is 'you' and who is 'Israel' in 'By you shall Israel bless'?",
+    "pasuk": {
+     "text": "בך יברך ישראל לאמר ישמך אלהים כאפרים וכמנשה",
+     "ref": "Genesis 48:20",
+     "label": "Genesis 48:20"
+    },
+    "question": "'Israel' is plural, and 'may God make you' is singular. How do the two fit together?",
+    "asked_by": [
+     {
+      "name": "Siftei Chakhamim",
+      "ref": "Siftei Chakhamim, Genesis 48:20:1",
+      "era": "acharon",
+      "quote": "ואיך אמר ישימך שהוא"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Ramban: Jacob speaks to Joseph, saying that through his descendants Israel will bless, each saying to the one blessed 'may God make you like Ephraim and Manasseh'.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 48:20:2",
+        "quote": "כי בזרעך יברך עם ישראל ויאמר למתברך"
+       }
+      ]
+     },
+     {
+      "text": "Rashbam: each man will bless his own son.",
+      "sources": [
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Genesis 48:20:1",
+        "quote": "איש איש את בנו"
+       }
+      ]
+     },
+     {
+      "text": "Gur Aryeh: this is not a commandment; the boys will simply be so esteemed that one blessing a son will use this form.",
+      "sources": [
+       {
+        "name": "Gur Aryeh",
+        "ref": "Gur Aryeh on Bereishit 48:20:1",
+        "quote": "שאין זה מצות עשה"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Lekach Tov: this is the blessing at a circumcision, 'may he be a brother to seven and also to eight', recalling Ephraim and Manasseh.",
+      "sources": [
+       {
+        "name": "Midrash Lekach Tov",
+        "ref": "Midrash Lekach Tov, Genesis 48:20:2",
+        "quote": "אלו אפרים ומנשה שהקריבו קרבן נשיאים בשביעי ובשמיני"
+       }
+      ]
+     }
+    ],
+    "why": "It shows where a familiar blessing comes from and what it asks for."
+   },
+   {
+    "title": "What does 'he put Ephraim before Manasseh' add to the crossed hands?",
+    "pasuk": {
+     "text": "וישם את אפרים לפני מנשה",
+     "ref": "Genesis 48:20",
+     "label": "Genesis 48:20"
+    },
+    "question": "Jacob already placed his right hand on Ephraim. Why does the verse say again that he put Ephraim first?",
+    "asked_by": [
+     {
+      "name": "Haamek Davar",
+      "ref": "Haamek Davar on Genesis 48:20:4",
+      "era": "acharon",
+      "quote": "הוסיף המקרא ללמדנו עוד מלשון יעקב אבינו"
+     },
+     {
+      "name": "Mizrachi",
+      "ref": "Mizrachi, Genesis 48:20:2",
+      "era": "rishon",
+      "quote": "הוסיף מלת בברכתו להודיע שהשימה הזאת אינה מקומית"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Mizrachi: the placing is one of rank in his blessing, not of place, since both stood in front of him.",
+      "sources": [
+       {
+        "name": "Mizrachi",
+        "ref": "Mizrachi, Genesis 48:20:2",
+        "quote": "שהשימה הזאת שימת מעלה"
+       }
+      ]
+     },
+     {
+      "text": "Radak: the main part of the blessing was given to Ephraim, since he put him first.",
+      "sources": [
+       {
+        "name": "Radak",
+        "ref": "Radak on Genesis 48:20:2",
+        "quote": "שם עיקר הברכה אפרים שהקדימו לפני מנשה"
+       }
+      ]
+     },
+     {
+      "text": "Or HaChaim: by this saying Jacob fixed a higher place for the younger one before Manasseh.",
+      "sources": [
+       {
+        "name": "Or HaChaim",
+        "ref": "Or HaChaim on Genesis 48:20:2",
+        "quote": "קבע מקום למעלה לצעיר קודם למנשה"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Aggadah: Ephraim is placed first everywhere, except in the counting of the tribes.",
+      "sources": [
+       {
+        "name": "Midrash Aggadah",
+        "ref": "Midrash Aggadah, Genesis 48:20:1",
+        "quote": "בכל מקום נקדם אפרים לפני מנשה חוץ ממנין השבטים"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how a spoken order, not only a gesture, set the brothers' standing."
+   },
+   {
+    "title": "What is the 'one portion' Jacob gave Joseph above his brothers?",
+    "pasuk": {
+     "text": "ואני נתתי לך שכם אחד על אחיך",
+     "ref": "Genesis 48:22",
+     "label": "Genesis 48:22"
+    },
+    "question": "Is it the city of Shechem, a double share, or something else? And why single out Joseph when favoring one son had already caused such harm?",
+    "asked_by": [
+     {
+      "name": "Hadar Zekenim",
+      "ref": "Hadar Zekenim on Torah, Genesis 48:22:1",
+      "era": "rishon",
+      "quote": "ובשביל שני סלעים מילת שהוסיף יעקב יותר לאחיו נתגלגל הדבר"
+     },
+     {
+      "name": "Shadal",
+      "ref": "Shadal on Genesis 48:22:4",
+      "era": "acharon",
+      "quote": "ולפי זה אין טעם למלת אחד"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: Shechem itself, one portion more than his brothers, where Joseph would be buried.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 48:22:2",
+        "quote": "שכם ממש היא תהיה לך חלק אחד יתירה על אחיך"
+       }
+      ]
+     },
+     {
+      "text": "Rashi's other reading: it is the birthright, so his sons take two shares.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 48:22:3",
+        "quote": "שכם אחד הוא הבכורה שיטלו בניו שני חלקים"
+       }
+      ]
+     },
+     {
+      "text": "Ibn Ezra: 'shechem' means a portion, from the same root as 'serve him with one shoulder'.",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Genesis 48:22:2",
+        "quote": "והנכון בעיני שפי' שכם אחד חלק אחד"
+       }
+      ]
+     },
+     {
+      "text": "Rashbam: one more portion than his brothers, because Ephraim and Manasseh count like Reuben and Simeon.",
+      "sources": [
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Genesis 48:22:1",
+        "quote": "נתתי לך חלק אחד יותר על אחיך שמנשה ואפרים כראובן ושמעון"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how the verse's word choice determines what Joseph received."
+   },
+   {
+    "title": "When did Jacob take the land with sword and bow?",
+    "pasuk": {
+     "text": "אשר לקחתי מיד האמרי בחרבי ובקשתי",
+     "ref": "Genesis 48:22",
+     "label": "Genesis 48:22"
+    },
+    "question": "The Torah records no such war by Jacob, and Joshua later says Israel did not win the land by its own sword and bow.",
+    "asked_by": [
+     {
+      "name": "Rashbam",
+      "ref": "Rashbam on Genesis 48:22:2",
+      "era": "rishon",
+      "quote": "ואף על פי שכתוב ביהושע לא בחרבך ולא בקשתך"
+     },
+     {
+      "name": "Radak",
+      "ref": "Radak on Genesis 48:22:3",
+      "era": "rishon",
+      "quote": "והנה אמר יהושע לישראל"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: after Simeon and Levi killed the men of Shechem, the neighbors gathered, and Jacob girded for war against them.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 48:22:3",
+        "quote": "וחגר יעקב כלי מלחמה כנגדן"
+       }
+      ]
+     },
+     {
+      "text": "Rashi's other reading: it is his wisdom and prayer.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 48:22:5",
+        "quote": "היא חכמתו ותפלתו"
+       }
+      ]
+     },
+     {
+      "text": "Sforno: with his wisdom and understanding, which are the sword and bow of the righteous.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 48:22:2",
+        "quote": "בחכמתי ובינתי שהם חרבם וקשתם של צדיקים"
+       }
+      ]
+     },
+     {
+      "text": "Rashbam: the war of Joshua, and the 'not by your sword' verse speaks of the two Amorite kings, whom Jacob's merit defeated.",
+      "sources": [
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Genesis 48:22:2",
+        "quote": "זכותו של יעקב גרם להם"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how the pasuk is read as a past event, a prayer, or a prophecy."
+   }
+  ],
+  "sources_consulted": [
+   "Ramban",
+   "Haamek Davar",
+   "Midrash Tanchuma",
+   "Midrash Sekhel Tov",
+   "Hadar Zekenim",
+   "Mizrachi",
+   "Gur Aryeh",
+   "Rashi",
+   "HaKtav VeHaKabalah",
+   "Midrash Lekach Tov",
+   "Siftei Chakhamim",
+   "Ibn Ezra",
+   "Radak",
+   "Malbim",
+   "Shadal",
+   "Rashbam",
+   "Or HaChaim",
+   "Midrash Aggadah",
+   "Sforno"
+  ]
+ },
+ "hebrew": {
+  "summary": "יוסף רואה שיעקב שת את ימינו על ראש אפרים ומבקש להסירה אל מנשה הבכור. יעקב מסרב ואומר שהוא יודע: גם מנשה יהיה לעם, אך אחיו הקטן יגדל ממנו. הוא מברך אותם ביום ההוא: בך יברך ישראל, ישימך אלהים כאפרים וכמנשה, וישם את אפרים לפני מנשה. אחר כך אומר יעקב ליוסף שהוא מת, שאלהים יהיה עמם וישיבם לארץ אבותיהם, ושהוא נותן לו שכם אחד על אחיו אשר לקח מיד האמורי בחרבו ובקשתו.",
+  "questions": [
+   {
+    "title": "מדוע רע היה בעיני יוסף שאביו שת את ימינו על ראש אפרים?",
+    "pasuk": {
+     "text": "וירא יוסף כי ישית אביו יד ימינו על ראש אפרים וירע בעיניו",
+     "ref": "Genesis 48:17",
+     "label": "בראשית מח, יז"
+    },
+    "question": "יוסף נצטער מהנחת ידי יעקב. האם מפני אהבת הבכור, או מחשש לעצם הברכה?",
+    "asked_by": [
+     {
+      "name": "רמב\"ן",
+      "ref": "Ramban on Genesis 48:17:1",
+      "era": "rishon",
+      "quote": "אולי יוסף היה אוהב את מנשה יותר בעבור היותו בכור"
+     },
+     {
+      "name": "העמק דבר",
+      "ref": "Haamek Davar on Genesis 48:17:2",
+      "era": "acharon",
+      "quote": "מה הועיל במה שרצה להסיר יד אביו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רמב\"ן עצמו: יוסף חשב שאביו טעה, וברכה בלי דעת לא תחול; ונתפייס כשאמר לו 'ידעתי בני ידעתי'.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 48:17:1",
+        "quote": "והנכון בעיני כי חשב שטעה אביו בהם"
+       }
+      ]
+     },
+     {
+      "text": "מדרש תנחומא: באותה שעה נסתלקה רוח הקודש מיעקב, וכך מתיישב החשש שהברכה בלי רוח הקודש.",
+      "sources": [
+       {
+        "name": "מדרש תנחומא",
+        "ref": "Midrash Tanchuma, Vayechi 6:8",
+        "quote": "שני פעמים נסתלקה רוח הקודש מיעקב באותה שעה"
+       }
+      ]
+     },
+     {
+      "text": "מדרש שכל טוב: הדאגה היתה לכבוד בניו, שהדבר הוציא לעז עליהם ופגם בבכורה.",
+      "sources": [
+       {
+        "name": "מדרש שכל טוב",
+        "ref": "Midrash Sekhel Tov, Bereshit 48:17:1",
+        "quote": "מפני שהיה הדבר לעז על בניו ופגם את בכורתו"
+       }
+      ]
+     },
+     {
+      "text": "הדר זקנים: יוסף חשש שאביו יחשוב שסידר את הבנים שלא כהוגן, כשוטה.",
+      "sources": [
+       {
+        "name": "הדר זקנים",
+        "ref": "Hadar Zekenim on Torah, Genesis 48:17:1",
+        "quote": "אבי מחזיקני כשוטה שסבור בדעתו שלא סדרתים כהוגן"
+       }
+      ]
+     }
+    ],
+    "why": "מכאן שגם יוסף היה צריך שיעקב יסביר שהברכה מכוונת."
+   },
+   {
+    "title": "איך יוסף 'תומך' ביד אביו וגם 'מסיר' אותה?",
+    "pasuk": {
+     "text": "ויתמך יד אביו להסיר אתה מעל ראש אפרים",
+     "ref": "Genesis 48:17",
+     "label": "בראשית מח, יז"
+    },
+    "question": "הלשון 'ויתמוך' מורה על סמיכה והלשון 'להסיר' על הרמה; נראה שהם סותרים.",
+    "asked_by": [
+     {
+      "name": "מזרחי",
+      "ref": "Mizrachi, Genesis 48:17:1",
+      "era": "rishon",
+      "quote": "והסמיכה עם ההרמה שהיא ההסרה הם שני הפכים"
+     },
+     {
+      "name": "גור אריה",
+      "ref": "Gur Aryeh on Bereishit 48:17:1",
+      "era": "acharon",
+      "quote": "וכאשר יתמוך יד אביו בזה לא יסיר אותה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: הרימה מעל ראש בנו ותמכה בידו.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 48:17:1",
+        "quote": "הרימה מעל ראש בנו ותמכה בידו"
+       }
+      ]
+     },
+     {
+      "text": "הכתב והקבלה: פעלי תנועה מורים דבר והפוכו, ולכן 'להסיר' משמעו מאפרים ואל מנשה.",
+      "sources": [
+       {
+        "name": "הכתב והקבלה",
+        "ref": "HaKtav VeHaKabalah, Genesis 48:17:1",
+        "quote": "כל הפעלים המורים על התנועה הוראתם דבר והפוכו"
+       }
+      ]
+     },
+     {
+      "text": "העמק דבר: לא מצא לב להרים את היד בפועל, אלא תמך יד אביו הכהה מזקנה וחשב להזיזה לאט.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Genesis 48:17:3",
+        "quote": "לא מצא לב להרים היד בפועל ממש אלא תמך יד אביו הכהה מזוקן וחולשה"
+       }
+      ]
+     },
+     {
+      "text": "מדרש שכל טוב: שם ידו תחת ימין אביו וסעד אותה להעבירה מאפרים למנשה.",
+      "sources": [
+       {
+        "name": "מדרש שכל טוב",
+        "ref": "Midrash Sekhel Tov, Bereshit 48:17:2",
+        "quote": "הימנית שם ידו למטה הימנה וסועדה"
+       }
+      ]
+     }
+    ],
+    "why": "מכאן כמה זהיר היה יוסף בכבוד אביו."
+   },
+   {
+    "title": "על מה משיב יעקב בכפל 'ידעתי בני ידעתי'?",
+    "pasuk": {
+     "text": "וימאן אביו ויאמר ידעתי בני ידעתי",
+     "ref": "Genesis 48:19",
+     "label": "בראשית מח, יט"
+    },
+    "question": "מדוע כפל 'ידעתי', ומה בא ללמד ה'גם' ב'גם הוא יהיה לעם'?",
+    "asked_by": [
+     {
+      "name": "גור אריה",
+      "ref": "Gur Aryeh on Bereishit 48:19:1",
+      "era": "acharon",
+      "quote": "לפי שיוסף היה סובר כי לא ידע זה יעקב"
+     },
+     {
+      "name": "מזרחי",
+      "ref": "Mizrachi, Genesis 48:19:1",
+      "era": "rishon",
+      "quote": "שמחשבת יוסף היתה שלא ידע"
+     }
+    ],
+    "answers": [
+     {
+      "text": "מדרש לקח טוב: כשם שידעתי במכירתך אף שלא הגדת לי, כך אני יודע שמנשה הבכור.",
+      "sources": [
+       {
+        "name": "מדרש לקח טוב",
+        "ref": "Midrash Lekach Tov, Genesis 48:19:1",
+        "quote": "כשם שידעתי במכירתך אע\"פ שלא הגדת לי"
+       }
+      ]
+     },
+     {
+      "text": "מדרש שכל טוב: יעקב שולל שהוא פוגם במנשה ואומר שהוא רואה ברוח הקודש.",
+      "sources": [
+       {
+        "name": "מדרש שכל טוב",
+        "ref": "Midrash Sekhel Tov, Bereshit 48:19:2",
+        "quote": "חס ושלום אלא רואה אני ברוח הקודש"
+       }
+      ]
+     }
+    ],
+    "why": "זה מכריע אם הנחת הידות היתה טעות או מכוונת."
+   },
+   {
+    "title": "איך יהיה זרע אפרים 'מלא הגוים'?",
+    "pasuk": {
+     "text": "וזרעו יהיה מלא הגוים",
+     "ref": "Genesis 48:19",
+     "label": "בראשית מח, יט"
+    },
+    "question": "הלשון נשמע כפיזור בין הגוים. באיזה אופן זו ברכה?",
+    "asked_by": [
+     {
+      "name": "שפתי חכמים",
+      "ref": "Siftei Chakhamim, Genesis 48:19:2",
+      "era": "acharon",
+      "quote": "ואדרבא זה קללה הוא"
+     },
+     {
+      "name": "גור אריה",
+      "ref": "Gur Aryeh on Bereishit 48:19:2",
+      "era": "acharon",
+      "quote": "איך יהיה זרעו מלא הגוים"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: כל העולם יתמלא בצאת שמעו כשיעמיד חמה בגבעון וירח בעמק אילון.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 48:19:4",
+        "quote": "כל העולם יתמלא בצאת שמעו ושמו כשיעמיד חמה בגבעון וירח בעמק אילון"
+       }
+      ]
+     },
+     {
+      "text": "אבן עזרא: גוים רבים יצאו ממנו.",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Genesis 48:19:1",
+        "quote": "גוים רבים יצאו ממנו"
+       }
+      ]
+     },
+     {
+      "text": "רד\"ק: בגלותו ביניהם, שימלאו ארצות הגוים מהם.",
+      "sources": [
+       {
+        "name": "רד\"ק",
+        "ref": "Radak on Genesis 48:19:3",
+        "quote": "בגלותו ביניהם שימלאו ארצות הגוים מהם"
+       }
+      ]
+     },
+     {
+      "text": "מדרש שכל טוב: 'מלא' הוא שני גוים, כנגד מנשה ובנימין.",
+      "sources": [
+       {
+        "name": "מדרש שכל טוב",
+        "ref": "Midrash Sekhel Tov, Bereshit 48:19:7",
+        "quote": "ממלא שני גוים שיהיו כנגד מנשה בן יוסף וכנגד שבט בנימין"
+       }
+      ]
+     },
+     {
+      "text": "הכתב והקבלה: 'מלא' מלשון כריתה, כשיהושע מכלה ומכרית את גויי כנען.",
+      "sources": [
+       {
+        "name": "הכתב והקבלה",
+        "ref": "HaKtav VeHaKabalah, Genesis 48:19:1",
+        "quote": "מכלה ומכרית הגוים יושבי ארץ כנען"
+       }
+      ]
+     }
+    ],
+    "why": "מכאן שאותן מילים נדרשות כשם, כרבוי, כגלות או ככיבוש."
+   },
+   {
+    "title": "באיזה אופן הקטן גדול מהבכור?",
+    "pasuk": {
+     "text": "ואולם אחיו הקטן יגדל ממנו",
+     "ref": "Genesis 48:19",
+     "label": "בראשית מח, יט"
+    },
+    "question": "אם אפרים היה רב יותר ביציאה ממצרים ומנשה רב יותר בכניסה לארץ, במה גדולת אפרים?",
+    "asked_by": [
+     {
+      "name": "רד\"ק",
+      "ref": "Radak on Genesis 48:19:2",
+      "era": "rishon",
+      "quote": "בבואי הארץ היה מנשה יותר"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רד\"ק: 'יגדל' בגדולה ורוממות, כי יהושע מאפרים היה מושיע ישראל ונביאם.",
+      "sources": [
+       {
+        "name": "רד\"ק",
+        "ref": "Radak on Genesis 48:19:2",
+        "quote": "כי יהושע בן נון היה מאפרים שהיה מושיע ישראל ונביאן"
+       }
+      ]
+     },
+     {
+      "text": "רש\"י: כי יהושע עתיד לצאת ממנו, שינחיל את הארץ וילמד תורה לישראל.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 48:19:3",
+        "quote": "שינחיל את הארץ וילמד תורה לישראל"
+       }
+      ]
+     },
+     {
+      "text": "מלבי\"ם: גדולת אפרים באיכות וגדולת מנשה בכמות.",
+      "sources": [
+       {
+        "name": "מלבי\"ם",
+        "ref": "Malbim on Genesis 48:19:1",
+        "quote": "באר לו שיש הבדל בין אפרים ומנשה"
+       }
+      ]
+     },
+     {
+      "text": "שד\"ל: כך היה גם במספר, כמנין במדבר.",
+      "sources": [
+       {
+        "name": "שד\"ל",
+        "ref": "Shadal on Genesis 48:19:2",
+        "quote": "היו בני אפרים 40500 ובני מנשה 32200"
+       }
+      ]
+     }
+    ],
+    "why": "מכאן שה'גדול' של יעקב הוא סוג גדולה ולא רק גודל."
+   },
+   {
+    "title": "מדוע נאמר 'ביום ההוא'?",
+    "pasuk": {
+     "text": "ויברכם ביום ההוא לאמר",
+     "ref": "Genesis 48:20",
+     "label": "בראשית מח, כ"
+    },
+    "question": "יעקב כבר בירך אותם. מה בא ללמד 'ביום ההוא' על ברכה נוספת?",
+    "asked_by": [
+     {
+      "name": "שד\"ל",
+      "ref": "Shadal on Genesis 48:20:2",
+      "era": "acharon",
+      "quote": "ביום ההוא נראה כמיותר"
+     },
+     {
+      "name": "רמב\"ן",
+      "ref": "Ramban on Genesis 48:20:1",
+      "era": "rishon",
+      "quote": "טעם ביום ההוא"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רמב\"ן: מפני שיוסף הפציר בו, יעקב לא רצה להסיר ידו, וחזר ואמר בפירוש 'כאפרים וכמנשה'.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 48:20:1",
+        "quote": "בעבור שיוסף יפצר בו לשום מנשה ראשון"
+       }
+      ]
+     },
+     {
+      "text": "שד\"ל: כשביקש יוסף להסיר היד, הוצרך יעקב לפרש כוונתו ולהקדים את אפרים.",
+      "sources": [
+       {
+        "name": "שד\"ל",
+        "ref": "Shadal on Genesis 48:20:2",
+        "quote": "באותה שעה שבקש יוסף להסיר ידו מעל ראש אפרים הוצרך לפרש כוונתו"
+       }
+      ]
+     },
+     {
+      "text": "העמק דבר: הברכה הקודמת חלה על יהושע וגדעון, וזו על אפרים ומנשה עצמם.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Genesis 48:20:1",
+        "quote": "הקודמת חלה על יהושע וגדעון בעת שהנהיגו את דורם"
+       }
+      ]
+     }
+    ],
+    "why": "מכאן שהברכה הזו היתה מעשה נפרד, מיד בתגובה ליוסף."
+   },
+   {
+    "title": "מי הוא 'בך' ומי 'ישראל' ב'בך יברך ישראל'?",
+    "pasuk": {
+     "text": "בך יברך ישראל לאמר ישמך אלהים כאפרים וכמנשה",
+     "ref": "Genesis 48:20",
+     "label": "בראשית מח, כ"
+    },
+    "question": "'ישראל' הוא כלל, ו'ישמך' הוא יחיד. איך מתיישבים?",
+    "asked_by": [
+     {
+      "name": "שפתי חכמים",
+      "ref": "Siftei Chakhamim, Genesis 48:20:1",
+      "era": "acharon",
+      "quote": "ואיך אמר ישימך שהוא"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רמב\"ן: אל יוסף ידבר, כי בזרעך יברך עם ישראל ויאמר למתברך.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 48:20:2",
+        "quote": "כי בזרעך יברך עם ישראל ויאמר למתברך"
+       }
+      ]
+     },
+     {
+      "text": "רשב\"ם: איש איש את בנו.",
+      "sources": [
+       {
+        "name": "רשב\"ם",
+        "ref": "Rashbam on Genesis 48:20:1",
+        "quote": "איש איש את בנו"
+       }
+      ]
+     },
+     {
+      "text": "גור אריה: אין זו מצוה, אלא יהיו חשובים עד שמי שבא לברך את בנו יברך כך.",
+      "sources": [
+       {
+        "name": "גור אריה",
+        "ref": "Gur Aryeh on Bereishit 48:20:1",
+        "quote": "שאין זה מצות עשה"
+       }
+      ]
+     },
+     {
+      "text": "מדרש לקח טוב: הוא נוסח המילה, 'אח לשבעה וגם לשמונה', כנגד אפרים ומנשה.",
+      "sources": [
+       {
+        "name": "מדרש לקח טוב",
+        "ref": "Midrash Lekach Tov, Genesis 48:20:2",
+        "quote": "אלו אפרים ומנשה שהקריבו קרבן נשיאים בשביעי ובשמיני"
+       }
+      ]
+     }
+    ],
+    "why": "מכאן מקור הברכה המוכרת ומה היא מבקשת."
+   },
+   {
+    "title": "מה מוסיף 'וישם את אפרים לפני מנשה' על הנחת הידים?",
+    "pasuk": {
+     "text": "וישם את אפרים לפני מנשה",
+     "ref": "Genesis 48:20",
+     "label": "בראשית מח, כ"
+    },
+    "question": "יעקב כבר שם את ימינו על אפרים. למה חוזר הכתוב ואומר ששם אותו לפני מנשה?",
+    "asked_by": [
+     {
+      "name": "העמק דבר",
+      "ref": "Haamek Davar on Genesis 48:20:4",
+      "era": "acharon",
+      "quote": "הוסיף המקרא ללמדנו עוד מלשון יעקב אבינו"
+     },
+     {
+      "name": "מזרחי",
+      "ref": "Mizrachi, Genesis 48:20:2",
+      "era": "rishon",
+      "quote": "הוסיף מלת בברכתו להודיע שהשימה הזאת אינה מקומית"
+     }
+    ],
+    "answers": [
+     {
+      "text": "מזרחי: זו שימה של מעלה בברכתו ולא של מקום.",
+      "sources": [
+       {
+        "name": "מזרחי",
+        "ref": "Mizrachi, Genesis 48:20:2",
+        "quote": "שהשימה הזאת שימת מעלה"
+       }
+      ]
+     },
+     {
+      "text": "רד\"ק: עיקר הברכה לאפרים, שהקדימו לפני מנשה.",
+      "sources": [
+       {
+        "name": "רד\"ק",
+        "ref": "Radak on Genesis 48:20:2",
+        "quote": "שם עיקר הברכה אפרים שהקדימו לפני מנשה"
+       }
+      ]
+     },
+     {
+      "text": "אור החיים: בדיבור זה קבע מקום למעלה לצעיר קודם למנשה.",
+      "sources": [
+       {
+        "name": "אור החיים",
+        "ref": "Or HaChaim on Genesis 48:20:2",
+        "quote": "קבע מקום למעלה לצעיר קודם למנשה"
+       }
+      ]
+     },
+     {
+      "text": "מדרש אגדה: בכל מקום אפרים לפני מנשה, חוץ ממנין השבטים.",
+      "sources": [
+       {
+        "name": "מדרש אגדה",
+        "ref": "Midrash Aggadah, Genesis 48:20:1",
+        "quote": "בכל מקום נקדם אפרים לפני מנשה חוץ ממנין השבטים"
+       }
+      ]
+     }
+    ],
+    "why": "מכאן שסדר הדברים, ולא רק המחווה, קבע את מעמד האחים."
+   },
+   {
+    "title": "מהו ה'שכם אחד' שנתן יעקב ליוסף על אחיו?",
+    "pasuk": {
+     "text": "ואני נתתי לך שכם אחד על אחיך",
+     "ref": "Genesis 48:22",
+     "label": "בראשית מח, כב"
+    },
+    "question": "האם זו העיר שכם, חלק כפול, או משהו אחר? ומדוע להבליט את יוסף אחרי שהעדפה כבר גרמה נזק?",
+    "asked_by": [
+     {
+      "name": "הדר זקנים",
+      "ref": "Hadar Zekenim on Torah, Genesis 48:22:1",
+      "era": "rishon",
+      "quote": "ובשביל שני סלעים מילת שהוסיף יעקב יותר לאחיו נתגלגל הדבר"
+     },
+     {
+      "name": "שד\"ל",
+      "ref": "Shadal on Genesis 48:22:4",
+      "era": "acharon",
+      "quote": "ולפי זה אין טעם למלת אחד"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: שכם ממש, חלק אחד יתר על אחיך, שבה יקבר יוסף.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 48:22:2",
+        "quote": "שכם ממש היא תהיה לך חלק אחד יתירה על אחיך"
+       }
+      ]
+     },
+     {
+      "text": "רש\"י דבר אחר: זו הבכורה, שיטלו בניו שני חלקים.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 48:22:3",
+        "quote": "שכם אחד הוא הבכורה שיטלו בניו שני חלקים"
+       }
+      ]
+     },
+     {
+      "text": "אבן עזרא: 'שכם' הוא חלק, כמו 'ולעבדו שכם אחד'.",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Genesis 48:22:2",
+        "quote": "והנכון בעיני שפי' שכם אחד חלק אחד"
+       }
+      ]
+     },
+     {
+      "text": "רשב\"ם: חלק אחד יותר על אחיך, כי אפרים ומנשה כראובן ושמעון.",
+      "sources": [
+       {
+        "name": "רשב\"ם",
+        "ref": "Rashbam on Genesis 48:22:1",
+        "quote": "נתתי לך חלק אחד יותר על אחיך שמנשה ואפרים כראובן ושמעון"
+       }
+      ]
+     }
+    ],
+    "why": "מכאן שבחירת המילה קובעת מה קיבל יוסף."
+   },
+   {
+    "title": "מתי לקח יעקב את הארץ בחרבו ובקשתו?",
+    "pasuk": {
+     "text": "אשר לקחתי מיד האמרי בחרבי ובקשתי",
+     "ref": "Genesis 48:22",
+     "label": "בראשית מח, כב"
+    },
+    "question": "התורה לא מספרת על מלחמה כזו של יעקב, ויהושע אומר שישראל לא כבשו בחרבם ובקשתם.",
+    "asked_by": [
+     {
+      "name": "רשב\"ם",
+      "ref": "Rashbam on Genesis 48:22:2",
+      "era": "rishon",
+      "quote": "ואף על פי שכתוב ביהושע לא בחרבך ולא בקשתך"
+     },
+     {
+      "name": "רד\"ק",
+      "ref": "Radak on Genesis 48:22:3",
+      "era": "rishon",
+      "quote": "והנה אמר יהושע לישראל"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: אחרי שהרגו שמעון ולוי את אנשי שכם נתכנסו סביבותיהם וחגר יעקב כלי מלחמה.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 48:22:3",
+        "quote": "וחגר יעקב כלי מלחמה כנגדן"
+       }
+      ]
+     },
+     {
+      "text": "רש\"י דבר אחר: חכמתו ותפילתו.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 48:22:5",
+        "quote": "היא חכמתו ותפלתו"
+       }
+      ]
+     },
+     {
+      "text": "ספורנו: בחכמתי ובינתי, שהם חרבם וקשתם של צדיקים.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 48:22:2",
+        "quote": "בחכמתי ובינתי שהם חרבם וקשתם של צדיקים"
+       }
+      ]
+     },
+     {
+      "text": "רשב\"ם: במלחמת יהושע, ו'לא בחרבך' נאמר על שני מלכי האמורי, וזכות יעקב גרמה להם.",
+      "sources": [
+       {
+        "name": "רשב\"ם",
+        "ref": "Rashbam on Genesis 48:22:2",
+        "quote": "זכותו של יעקב גרם להם"
+       }
+      ]
+     }
+    ],
+    "why": "מכאן שהפסוק נדרש כמאורע עבר, תפילה או נבואה."
+   }
+  ],
+  "sources_consulted": [
+   "רמב\"ן",
+   "העמק דבר",
+   "מדרש תנחומא",
+   "מדרש שכל טוב",
+   "הדר זקנים",
+   "מזרחי",
+   "גור אריה",
+   "רש\"י",
+   "הכתב והקבלה",
+   "מדרש לקח טוב",
+   "שפתי חכמים",
+   "אבן עזרא",
+   "רד\"ק",
+   "מלבי\"ם",
+   "שד\"ל",
+   "רשב\"ם",
+   "אור החיים",
+   "מדרש אגדה",
+   "ספורנו"
+  ]
+ }
+}
