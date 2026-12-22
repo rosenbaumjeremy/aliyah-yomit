@@ -1,0 +1,777 @@
+{
+ "date": "2026-12-22",
+ "reading": {
+  "en": "Vayechi",
+  "he": "ויחי",
+  "ref": "Genesis 47:28-50:26",
+  "slugs": [
+   "vayechi"
+  ]
+ },
+ "aliyah": 4,
+ "aliyah_name": {
+  "en": "Revi'i",
+  "he": "רביעי"
+ },
+ "range": "Genesis 49:1-49:18",
+ "hebrew_date": {
+  "hebrew": "י״ב בְּטֵבֵת תשפ״ז",
+  "english": "12 Tevet 5787"
+ },
+ "english": {
+  "summary": "In the fourth aliyah of Vayechi, Jacob gathers his sons and says he will tell them what will befall them at the end of days. He speaks to Reuben, who loses the birthright because of his act, and then to Simeon and Levi, whose anger he condemns and whose tribes will be scattered. To Judah he promises kingship and the scepter, with a lion's strength. Then come the blessings of Zebulun, who dwells by the sea, Issachar, the strong-boned donkey who bends to the burden, and Dan, who will judge his people and is compared to a serpent. The aliyah ends with Jacob's cry 'for Your salvation I wait, O God'.",
+  "questions": [
+   {
+    "title": "Why does Jacob call his sons to tell them what will happen at the end of days, then speak of something else, and why does he summon them twice?",
+    "pasuk": {
+     "text": "האספו ואגידה לכם את אשר יקרא אתכם באחרית הימים",
+     "ref": "Genesis 49:1",
+     "label": "Genesis 49:1"
+    },
+    "question": "Jacob promises to reveal what will befall them at the end of days, yet gathers them twice and then speaks about each tribe's own character and lot.",
+    "asked_by": [
+     {
+      "name": "Abarbanel",
+      "ref": "Abarbanel on Torah, Genesis 49:1",
+      "quote": "למה זה צוה שתי פעמים על קבוצם והאספם יחד",
+      "era": "acharon"
+     },
+     {
+      "name": "Alshekh",
+      "ref": "Alshekh on Torah, Genesis 49:1:1-2",
+      "quote": "ראוי לשים לב אל כפל אסיפה וקבוץ",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Jacob wanted to reveal the end of days, but the Shekhinah left him, so he began saying other things.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 49:1:1",
+        "quote": "בקש לגלות את הקץ ונסתלקה ממנו שכינה"
+       }
+      ]
+     },
+     {
+      "text": "The two verbs differ: gathering inward suits a secret, while mass assembly in a public place does not, so he first sought to reveal the end and then could not.",
+      "sources": [
+       {
+        "name": "Kli Yakar",
+        "ref": "Kli Yakar on Genesis 49:1:1",
+        "quote": "אבל לשון קבוץ מורה על אנשים מפזרים שיתקבצו למקום אחד"
+       }
+      ]
+     },
+     {
+      "text": "These are predictions about the future, not blessings.",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Genesis 49:1:1",
+        "quote": "דבר הנביא לעתיד"
+       }
+      ]
+     },
+     {
+      "text": "The phrase 'end of days' does not necessarily mean the days of Mashiach; it can mean the end of the period in which the wilderness generation stands.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Genesis 49:1:2",
+        "quote": "אין משמעות באחרית הימים בכ״מ על ימות המשיח"
+       }
+      ]
+     }
+    ],
+    "why": "It shows why the tribal sayings read as rebuke and destiny rather than simple blessing."
+   },
+   {
+    "title": "Why does Jacob tell Reuben that he is the firstborn when everyone knows it, and then take it all away?",
+    "pasuk": {
+     "text": "ראובן בכורי אתה כחי וראשית אוני יתר שאת ויתר עז",
+     "ref": "Genesis 49:3",
+     "label": "Genesis 49:3"
+    },
+    "question": "Jacob opens by praising Reuben as firstborn, strength and first fruit of vigor, with extra rank and honor, before announcing that he will not excel.",
+    "asked_by": [
+     {
+      "name": "Or HaChaim",
+      "ref": "Or HaChaim on Genesis 49:3:1",
+      "quote": "מה חדוש מודיע יעקב לראובן כי הוא הבכור",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "He was first drop of seed, never having seen an emission, and he was meant for priesthood and kingship, so Jacob asks who caused him to lose it all.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 49:3:1",
+        "quote": "היא טפה ראשונה, שלא ראה קרי מימיו"
+       },
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 49:3:4",
+        "quote": "ומי גרם לך להפסיד כל אלה"
+       }
+      ]
+     },
+     {
+      "text": "He was fit for three privileges, the birthright, the priesthood and the kingship, and through his sin they were lost: the birthright to Joseph, priesthood to Levi, kingship to Judah.",
+      "sources": [
+       {
+        "name": "Rabbeinu Bahya",
+        "ref": "Rabbeinu Bahya, Bereshit 49:3:1",
+        "quote": "היה ראוי לטול שלש מעלות"
+       }
+      ]
+     },
+     {
+      "text": "Jacob first stresses that Reuben came from his first drop, to remove any suspicion that Jacob himself caused Reuben's sin.",
+      "sources": [
+       {
+        "name": "Or HaChaim",
+        "ref": "Or HaChaim on Genesis 49:3:16",
+        "quote": "בא להסיר חשד ממנו"
+       }
+      ]
+     }
+    ],
+    "why": "It shows that the loss of the birthright is a result of Reuben's own act, not Jacob's favoritism."
+   },
+   {
+    "title": "To which event does Jacob refer when he says 'let my soul not enter their council'?",
+    "pasuk": {
+     "text": "בסודם אל תבא נפשי בקהלם אל תחד כבודי",
+     "ref": "Genesis 49:6",
+     "label": "Genesis 49:6"
+    },
+    "question": "Jacob distances himself from the council and assembly of Simeon and Levi, but the verse does not say which event he means: Shechem, the sale of Joseph, or something later.",
+    "asked_by": [
+     {
+      "name": "Or HaChaim",
+      "ref": "Or HaChaim on Genesis 49:6:1",
+      "quote": "צריך לדעת כונת הכתוב",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The council is the act of Zimri from Simeon's tribe, and the assembly is Korah, of Levi's tribe, who gathered the congregation against Moses.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 49:6:1",
+        "quote": "זה מעשה זמרי, כשנתקבצו שבטו של שמעון"
+       },
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 49:6:2",
+        "quote": "כשיקהיל קרח, שהוא משבטו של לוי"
+       }
+      ]
+     },
+     {
+      "text": "It refers to the affair of Shechem, when they took counsel and gathered.",
+      "sources": [
+       {
+        "name": "Radak",
+        "ref": "Radak on Genesis 49:6:1",
+        "quote": "כשנתיעצו ונקהלו במעשה שכם"
+       }
+      ]
+     },
+     {
+      "text": "By the plain meaning, the whole verse speaks of the matter of Joseph.",
+      "sources": [
+       {
+        "name": "Or HaChaim",
+        "ref": "Or HaChaim on Genesis 49:6:2",
+        "quote": "כל הכתוב ידבר במעשה יוסף"
+       }
+      ]
+     }
+    ],
+    "why": "It decides whether Jacob rebukes a past act or foresees later sins."
+   },
+   {
+    "title": "Does the promise 'the scepter shall not depart from Judah' hold, when Israel and its king went into exile?",
+    "pasuk": {
+     "text": "לא יסור שבט מיהודה ומחקק מבין רגליו עד כי יבא שילה",
+     "ref": "Genesis 49:10",
+     "label": "Genesis 49:10"
+    },
+    "question": "Judah is promised that the scepter will not depart until Shiloh comes, yet Israel was exiled with its king and had no ruler for many years, and the identity of Shiloh is unclear.",
+    "asked_by": [
+     {
+      "name": "Ramban",
+      "ref": "Ramban on Genesis 49:10:1",
+      "quote": "אין ענינו שלא יסור לעולם, כי כתוב",
+      "era": "rishon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "The verse means the scepter will not pass from Judah to one of his brothers; Shiloh is Mashiach, and David is the 'scepter' while his son holds the gathering of the nations.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 49:10:1",
+        "quote": "שלא יסור שבט מיהודה אל אחד מאחיו"
+       }
+      ]
+     },
+     {
+      "text": "After David this refers to the exilarchs of Babylon, who rule the people with a rod, and Shiloh is King Mashiach whose kingdom it is.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 49:10:1",
+        "quote": "אלו ראשי גליות שבבבל"
+       },
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 49:10:3",
+        "quote": "מלך המשיח שהמלוכה שלו"
+       }
+      ]
+     },
+     {
+      "text": "Shiloh is Rehoboam, who came to Shechem near Shiloh to renew the kingship, and then the ten tribes left Judah.",
+      "sources": [
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Genesis 49:10:1",
+        "quote": "עד כי יבא מלך יהודה הוא רחבעם בן שלמה"
+       }
+      ]
+     },
+     {
+      "text": "Until David the scepter of greatness does not depart from Judah.",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Genesis 49:10:1",
+        "quote": "עד שבא דוד שהוא תחלת מלכות יהודה"
+       }
+      ]
+     }
+    ],
+    "why": "It affects how Jewish leadership through exile and the Messiah are read into the verse."
+   },
+   {
+    "title": "Why is Zebulun mentioned before Issachar, though Issachar was born first?",
+    "pasuk": {
+     "text": "זבולן לחוף ימים ישכן",
+     "ref": "Genesis 49:13",
+     "label": "Genesis 49:13"
+    },
+    "question": "The blessings follow the order of birth, but Zebulun is given before Issachar.",
+    "asked_by": [
+     {
+      "name": "Radak",
+      "ref": "Radak on Genesis 49:13:1",
+      "quote": "ועתה הקדים זבולן ליששכר ויששכר נולד קדם זבולן",
+      "era": "rishon"
+     },
+     {
+      "name": "Bereshit Rabbah",
+      "ref": "Bereshit Rabbah 99:9",
+      "quote": "הרי זבולון קדם ליששכר",
+      "era": "chazal"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Zebulun trades and supports Issachar, who studies Torah, so he is mentioned first.",
+      "sources": [
+       {
+        "name": "Bereshit Rabbah",
+        "ref": "Bereshit Rabbah 99:9",
+        "quote": "שהיה זבולון עוסק בפרקמטיא ויששכר עוסק בתורה"
+       },
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 49:13:1",
+        "quote": "והקדים זבולן העוסק בפרקמטיא ליששכר העוסק בתורה"
+       }
+      ]
+     },
+     {
+      "text": "Issachar's inheritance fell between Zebulun and Dan, so Zebulun is mentioned first.",
+      "sources": [
+       {
+        "name": "Chizkuni",
+        "ref": "Chizkuni, Genesis 49:13:1",
+        "quote": "לפי שנחלת יששכר נפלה בין זבולן ובין דן"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how Chazal tie the order of tribes to the partnership of Torah and commerce."
+   },
+   {
+    "title": "Does 'Dan shall judge his people' refer to Samson, who fell into the hands of the Philistines?",
+    "pasuk": {
+     "text": "דן ידין עמו כאחד שבטי ישראל",
+     "ref": "Genesis 49:16",
+     "label": "Genesis 49:16"
+    },
+    "question": "If Dan refers to Samson, why would Jacob prophesy about a man whose eyes were put out and who died with the Philistines, and why does verse 18 cry 'for Your salvation I wait'?",
+    "asked_by": [
+     {
+      "name": "Rashbam",
+      "ref": "Rashbam on Genesis 49:16:1",
+      "quote": "וכי יעקב בא להתנבאות על אדם שנפל ביד פלשתים",
+      "era": "rishon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "It is a prophecy about Samson, and the cry at the end was Jacob foreseeing that the Philistines would put out his eyes.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 49:16:2",
+        "quote": "ועל שמשון נבא נבואה זו"
+       },
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 49:18:1",
+        "quote": "נתנבא שינקרו פלשתים את עיניו"
+       }
+      ]
+     },
+     {
+      "text": "Jacob prays for the salvation of God rather than that of a serpent-judge, since Samson was the only judge who fell into his enemies' hands.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 49:18:1",
+        "quote": "לא לישועת נחש ושפיפון"
+       }
+      ]
+     },
+     {
+      "text": "The verse speaks of the tribe of Dan, which marched last behind the camps and fought those who pursued Israel.",
+      "sources": [
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Genesis 49:16:1",
+        "quote": "על שבטו של דן נתנבא שהוא מאסף לכל המחנות"
+       }
+      ]
+     },
+     {
+      "text": "This is Samson, who was from the tribe of Dan and judged Israel as a judge, not a king.",
+      "sources": [
+       {
+        "name": "Rabbeinu Bahya",
+        "ref": "Rabbeinu Bahya, Bereshit 49:16:1-2",
+        "quote": "זה שמשון שהיה משבט דן והיה שופט ישראל"
+       }
+      ]
+     }
+    ],
+    "why": "It decides whether the last tribal saying of the aliyah is a prophecy about one judge or about the whole tribe."
+   }
+  ],
+  "sources_consulted": [
+   "Abarbanel",
+   "Alshekh",
+   "Rashi",
+   "Kli Yakar",
+   "Ibn Ezra",
+   "Haamek Davar",
+   "Or HaChaim",
+   "Rabbeinu Bahya",
+   "Radak",
+   "Ramban",
+   "Rashbam",
+   "Bereshit Rabbah",
+   "Sforno",
+   "Chizkuni"
+  ]
+ },
+ "hebrew": {
+  "summary": "בעלייה הרביעית של פרשת ויחי קורא יעקב לבניו ואומר שיגיד להם את אשר יקרא אותם באחרית הימים. הוא פונה לראובן, שמאבד את הבכורה בגלל מעשהו, ואחר כך לשמעון וללוי, שאת אפם הוא מגנה ושבטיהם יתפזרו. ליהודה הוא מבטיח מלכות ושבט, בעוצמת אריה. אחר כך באות ברכות זבולן היושב לחוף ימים, יששכר חמור גרם הנוטה שכמו לסבול, ודן שידין עמו ומדומה לנחש. העלייה מסתיימת בקריאת יעקב 'לישועתך קויתי ה''.",
+  "questions": [
+   {
+    "title": "למה קורא יעקב לבניו כדי לספר להם מה יקרה באחרית הימים, ואחר כך מדבר על דבר אחר, ולמה הוא מזמן אותם פעמיים?",
+    "pasuk": {
+     "text": "האספו ואגידה לכם את אשר יקרא אתכם באחרית הימים",
+     "ref": "Genesis 49:1",
+     "label": "בראשית מט, א"
+    },
+    "question": "יעקב מבטיח לגלות מה יקרה להם באחרית הימים, אך מזמין אותם פעמיים ואחר כך מדבר על טבעו וגורלו של כל שבט.",
+    "asked_by": [
+     {
+      "name": "אברבנאל",
+      "ref": "Abarbanel on Torah, Genesis 49:1",
+      "quote": "למה זה צוה שתי פעמים על קבוצם והאספם יחד",
+      "era": "acharon"
+     },
+     {
+      "name": "אלשיך",
+      "ref": "Alshekh on Torah, Genesis 49:1:1-2",
+      "quote": "ראוי לשים לב אל כפל אסיפה וקבוץ",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "יעקב ביקש לגלות את הקץ, אך נסתלקה ממנו שכינה והתחיל לומר דברים אחרים.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 49:1:1",
+        "quote": "בקש לגלות את הקץ ונסתלקה ממנו שכינה"
+       }
+      ]
+     },
+     {
+      "text": "שני הלשונות שונים: אסיפה היא לתוך הבית לסוד, וקבוץ הוא של רבים במקום פתוח, ולכן ביקש לגלות את הקץ ולא יכול.",
+      "sources": [
+       {
+        "name": "כלי יקר",
+        "ref": "Kli Yakar on Genesis 49:1:1",
+        "quote": "אבל לשון קבוץ מורה על אנשים מפזרים שיתקבצו למקום אחד"
+       }
+      ]
+     },
+     {
+      "text": "אלו אינם ברכות אלא דברי נבואה על העתיד.",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Genesis 49:1:1",
+        "quote": "דבר הנביא לעתיד"
+       }
+      ]
+     },
+     {
+      "text": "אין 'אחרית הימים' מורה בהכרח על ימות המשיח, אלא על סוף התקופה שהמדבר עומד בה.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Genesis 49:1:2",
+        "quote": "אין משמעות באחרית הימים בכ״מ על ימות המשיח"
+       }
+      ]
+     }
+    ],
+    "why": "זה מסביר מדוע דברי יעקב לשבטים נקראים תוכחה וייעוד ולא ברכה פשוטה."
+   },
+   {
+    "title": "מה החידוש בכך שיעקב מודיע לראובן שהוא הבכור, ואחר כך נוטל ממנו הכול?",
+    "pasuk": {
+     "text": "ראובן בכורי אתה כחי וראשית אוני יתר שאת ויתר עז",
+     "ref": "Genesis 49:3",
+     "label": "בראשית מט, ג"
+    },
+    "question": "יעקב פותח בשבח ראובן כבכור, ככוחו וכראשית אונו, ביתר שאת ויתר עז, ורק אחר כך מכריז שלא יתייתר.",
+    "asked_by": [
+     {
+      "name": "אור החיים",
+      "ref": "Or HaChaim on Genesis 49:3:1",
+      "quote": "מה חדוש מודיע יעקב לראובן כי הוא הבכור",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הוא היה טיפה ראשונה, ושלא ראה קרי מימיו, וראוי היה לכהונה ולמלכות, ויעקב שואל מי גרם לו להפסיד את כל אלה.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 49:3:1",
+        "quote": "היא טפה ראשונה, שלא ראה קרי מימיו"
+       },
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 49:3:4",
+        "quote": "ומי גרם לך להפסיד כל אלה"
+       }
+      ]
+     },
+     {
+      "text": "ראוי היה לשלוש מעלות, הבכורה, הכהונה והמלכות, ובחטאו אבדו: הבכורה ליוסף, הכהונה ללוי והמלכות ליהודה.",
+      "sources": [
+       {
+        "name": "רבינו בחיי",
+        "ref": "Rabbeinu Bahya, Bereshit 49:3:1",
+        "quote": "היה ראוי לטול שלש מעלות"
+       }
+      ]
+     },
+     {
+      "text": "יעקב מדגיש תחילה שראובן בא מטיפה ראשונה כדי להסיר חשד שהוא עצמו גרם לחטאו של ראובן.",
+      "sources": [
+       {
+        "name": "אור החיים",
+        "ref": "Or HaChaim on Genesis 49:3:16",
+        "quote": "בא להסיר חשד ממנו"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה שאבדן הבכורה נבע ממעשה ראובן עצמו ולא מהעדפת יעקב."
+   },
+   {
+    "title": "לאיזה מעשה מתכוון יעקב באמרו 'בסודם אל תבא נפשי'?",
+    "pasuk": {
+     "text": "בסודם אל תבא נפשי בקהלם אל תחד כבודי",
+     "ref": "Genesis 49:6",
+     "label": "בראשית מט, ו"
+    },
+    "question": "יעקב מתרחק מסוד וקהל של שמעון ולוי, אך הפסוק אינו אומר לאיזה מעשה הוא מתכוון: שכם, מכירת יוסף או מאורע מאוחר.",
+    "asked_by": [
+     {
+      "name": "אור החיים",
+      "ref": "Or HaChaim on Genesis 49:6:1",
+      "quote": "צריך לדעת כונת הכתוב",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "'בסודם' הוא מעשה זמרי משבט שמעון, ו'בקהלם' הוא קרח משבט לוי שהקהיל את העדה על משה.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 49:6:1",
+        "quote": "זה מעשה זמרי, כשנתקבצו שבטו של שמעון"
+       },
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 49:6:2",
+        "quote": "כשיקהיל קרח, שהוא משבטו של לוי"
+       }
+      ]
+     },
+     {
+      "text": "הכוונה למעשה שכם, כשנתיעצו ונקהלו.",
+      "sources": [
+       {
+        "name": "רד\"ק",
+        "ref": "Radak on Genesis 49:6:1",
+        "quote": "כשנתיעצו ונקהלו במעשה שכם"
+       }
+      ]
+     },
+     {
+      "text": "לפי הפשט כל הפסוק מדבר במעשה יוסף.",
+      "sources": [
+       {
+        "name": "אור החיים",
+        "ref": "Or HaChaim on Genesis 49:6:2",
+        "quote": "כל הכתוב ידבר במעשה יוסף"
+       }
+      ]
+     }
+    ],
+    "why": "זה קובע אם יעקב מוכיח על מעשה שעבר או רואה חטאים עתידיים."
+   },
+   {
+    "title": "האם מתקיים ההבטחה 'לא יסור שבט מיהודה', והרי ישראל ומלכם גלו?",
+    "pasuk": {
+     "text": "לא יסור שבט מיהודה ומחקק מבין רגליו עד כי יבא שילה",
+     "ref": "Genesis 49:10",
+     "label": "בראשית מט, י"
+    },
+    "question": "ליהודה מובטח שהשבט לא יסור עד בוא שילה, אך ישראל גלו עם מלכם ולא היה להם מלך שנים רבות, ומיהו שילה אינו ברור.",
+    "asked_by": [
+     {
+      "name": "רמב\"ן",
+      "ref": "Ramban on Genesis 49:10:1",
+      "quote": "אין ענינו שלא יסור לעולם, כי כתוב",
+      "era": "rishon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הכוונה שהשבט לא יעבור מיהודה לאחד מאחיו; שילה הוא המשיח, ו'השבט' הוא דוד.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 49:10:1",
+        "quote": "שלא יסור שבט מיהודה אל אחד מאחיו"
+       }
+      ]
+     },
+     {
+      "text": "מדוד ואילך אלו ראשי גליות שבבבל, ושילה הוא מלך המשיח שהמלוכה שלו.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 49:10:1",
+        "quote": "אלו ראשי גליות שבבבל"
+       },
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 49:10:3",
+        "quote": "מלך המשיח שהמלוכה שלו"
+       }
+      ]
+     },
+     {
+      "text": "שילה הוא רחבעם שבא לשכם הסמוכה לשילה לחדש את המלוכה, ואז נפרדו עשרת השבטים מיהודה.",
+      "sources": [
+       {
+        "name": "רשב\"ם",
+        "ref": "Rashbam on Genesis 49:10:1",
+        "quote": "עד כי יבא מלך יהודה הוא רחבעם בן שלמה"
+       }
+      ]
+     },
+     {
+      "text": "לא יסור שבט גדולה מיהודה עד שבא דוד.",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Genesis 49:10:1",
+        "quote": "עד שבא דוד שהוא תחלת מלכות יהודה"
+       }
+      ]
+     }
+    ],
+    "why": "זה משפיע על האופן שבו קוראים בפסוק את ההנהגה בגלות ואת המשיח."
+   },
+   {
+    "title": "מדוע מוזכר זבולן לפני יששכר, אף שיששכר נולד קודם?",
+    "pasuk": {
+     "text": "זבולן לחוף ימים ישכן",
+     "ref": "Genesis 49:13",
+     "label": "בראשית מט, יג"
+    },
+    "question": "ברכות השבטים הן לפי סדר הלידה, אך זבולן מופיע לפני יששכר.",
+    "asked_by": [
+     {
+      "name": "רד\"ק",
+      "ref": "Radak on Genesis 49:13:1",
+      "quote": "ועתה הקדים זבולן ליששכר ויששכר נולד קדם זבולן",
+      "era": "rishon"
+     },
+     {
+      "name": "בראשית רבה",
+      "ref": "Bereshit Rabbah 99:9",
+      "quote": "הרי זבולון קדם ליששכר",
+      "era": "chazal"
+     }
+    ],
+    "answers": [
+     {
+      "text": "זבולן עוסק בפרקמטיא ומפרנס את יששכר העוסק בתורה, ולכן הוא קודם.",
+      "sources": [
+       {
+        "name": "בראשית רבה",
+        "ref": "Bereshit Rabbah 99:9",
+        "quote": "שהיה זבולון עוסק בפרקמטיא ויששכר עוסק בתורה"
+       },
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 49:13:1",
+        "quote": "והקדים זבולן העוסק בפרקמטיא ליששכר העוסק בתורה"
+       }
+      ]
+     },
+     {
+      "text": "נחלת יששכר נפלה בין זבולן ובין דן, ולכן זבולן קודם.",
+      "sources": [
+       {
+        "name": "חזקוני",
+        "ref": "Chizkuni, Genesis 49:13:1",
+        "quote": "לפי שנחלת יששכר נפלה בין זבולן ובין דן"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה כיצד חז\"ל קושרים את סדר השבטים לשותפות בין תורה לפרנסה."
+   },
+   {
+    "title": "האם 'דן ידין עמו' מדבר על שמשון, שנפל בידי הפלשתים?",
+    "pasuk": {
+     "text": "דן ידין עמו כאחד שבטי ישראל",
+     "ref": "Genesis 49:16",
+     "label": "בראשית מט, טז"
+    },
+    "question": "אם הכוונה לשמשון, מדוע יתנבא יעקב על אדם שנעקרו עיניו ומת עם הפלשתים, ומדוע נאמר 'לישועתך קויתי'?",
+    "asked_by": [
+     {
+      "name": "רשב\"ם",
+      "ref": "Rashbam on Genesis 49:16:1",
+      "quote": "וכי יעקב בא להתנבאות על אדם שנפל ביד פלשתים",
+      "era": "rishon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "זו נבואה על שמשון, והקריאה בסוף היא ראיית יעקב שהפלשתים ינקרו את עיניו.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 49:16:2",
+        "quote": "ועל שמשון נבא נבואה זו"
+       },
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 49:18:1",
+        "quote": "נתנבא שינקרו פלשתים את עיניו"
+       }
+      ]
+     },
+     {
+      "text": "יעקב מתפלל לישועת ה' ולא לישועת נחש ושפיפון, שכן שמשון היה השופט היחיד שנפל ביד אויביו.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 49:18:1",
+        "quote": "לא לישועת נחש ושפיפון"
+       }
+      ]
+     },
+     {
+      "text": "הפסוק מדבר על שבט דן, שהיה מאסף לכל המחנות ולוחם ברודפים.",
+      "sources": [
+       {
+        "name": "רשב\"ם",
+        "ref": "Rashbam on Genesis 49:16:1",
+        "quote": "על שבטו של דן נתנבא שהוא מאסף לכל המחנות"
+       }
+      ]
+     },
+     {
+      "text": "זה שמשון שהיה משבט דן והיה שופט ישראל, ולכן נאמר 'ידין'.",
+      "sources": [
+       {
+        "name": "רבינו בחיי",
+        "ref": "Rabbeinu Bahya, Bereshit 49:16:1-2",
+        "quote": "זה שמשון שהיה משבט דן והיה שופט ישראל"
+       }
+      ]
+     }
+    ],
+    "why": "זה קובע אם דברי יעקב על דן הם נבואה על שופט אחד או על השבט כולו."
+   }
+  ],
+  "sources_consulted": [
+   "אברבנאל",
+   "אלשיך",
+   "רש\"י",
+   "כלי יקר",
+   "אבן עזרא",
+   "העמק דבר",
+   "אור החיים",
+   "רבינו בחיי",
+   "רד\"ק",
+   "רמב\"ן",
+   "רשב\"ם",
+   "בראשית רבה",
+   "ספורנו",
+   "חזקוני"
+  ]
+ }
+}
