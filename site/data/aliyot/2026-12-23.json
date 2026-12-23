@@ -1,0 +1,955 @@
+{
+ "date": "2026-12-23",
+ "reading": {
+  "en": "Vayechi",
+  "he": "ויחי",
+  "ref": "Genesis 47:28-50:26",
+  "slugs": [
+   "vayechi"
+  ]
+ },
+ "aliyah": 5,
+ "aliyah_name": {
+  "en": "Chamishi",
+  "he": "חמישי"
+ },
+ "range": "Genesis 49:19-49:26",
+ "hebrew_date": {
+  "hebrew": "י״ג בְּטֵבֵת תשפ״ז",
+  "english": "13 Tevet 5787"
+ },
+ "english": {
+  "summary": "Yaakov continues his blessings. Gad will be raided by troops but will strike back at their heels. Asher's bread will be rich and he will provide royal delicacies. Naftali is a doe let loose who gives goodly words. Yaakov then turns to Yosef, a fruitful vine by a spring whose branches climb the wall. Archers embittered and hated him, yet his bow stayed firm and his arms were made agile by the Mighty One of Yaakov, the Shepherd, the Stone of Israel. The God of his father will help and bless him with blessings of heaven, the deep, breasts and womb, and his father's blessings will rest on the head of the one set apart from his brothers.",
+  "questions": [
+   {
+    "title": "Does Gad beat the raiders who attack him, or lead Israel's army and come home last?",
+    "pasuk": {
+     "text": "גד גדוד יגודנו והוא יגד",
+     "ref": "Genesis 49:19",
+     "label": "Genesis 49:19"
+    },
+    "question": "\"Gad, a troop shall troop upon him, but he shall troop upon their heel.\" Is the troop a foreign raiding party that Gad finally routs, or Israel's own army that Gad accompanies?",
+    "asked_by": [
+     {
+      "name": "Ramban",
+      "ref": "Ramban on Genesis 49:19:1",
+      "era": "rishon",
+      "quote": "יתנבא כי גדוד יגוד ממנו, ואותו הגדוד יגוד עקב על עקבו,"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Radak: a troop will come against him, and in the end he overcomes it, as recounted in Divrei HaYamim.",
+      "sources": [
+       {
+        "name": "Radak",
+        "ref": "Radak on Genesis 49:19:1",
+        "quote": "גדוד יבא עליו שיגודנו, והוא יגד עקב בסוף,"
+       }
+      ]
+     },
+     {
+      "text": "Rashbam and Lekach Tov: the troop is Israel's army in Yehoshua's war across the Jordan; Gad went out first and returned last, guarding the other tribes.",
+      "sources": [
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Genesis 49:19:1",
+        "quote": "גדוד ישראל יגודו אחריו, כשיהיו הולכים למלחמת"
+       },
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Genesis 49:19:1",
+        "quote": "ובחזרתן הם אחרונים לשמור את השבטים מן המלחמה,"
+       },
+       {
+        "name": "Midrash Lekach Tov",
+        "ref": "Midrash Lekach Tov, Genesis 49:19:1",
+        "quote": "אלו שעברו את הירדן בימי יהושע. שנאמר בארבעים"
+       }
+      ]
+     },
+     {
+      "text": "Kli Yakar: Yaakov speaks of the end of the battle, when the enemy turns and flees and Gad strikes their heels.",
+      "sources": [
+       {
+        "name": "Kli Yakar",
+        "ref": "Kli Yakar on Genesis 49:19:1",
+        "quote": "ויעקב מדבר בסוף המלחמה שאויביו יתנו לו ערף ויברחו, והרי עקבו של"
+       }
+      ]
+     }
+    ],
+    "why": "Shows whether Gad's strength is in defence or in leading Israel."
+   },
+   {
+    "title": "Why does the verse say \"me'Asher\" with an extra mem instead of \"Asher\"?",
+    "pasuk": {
+     "text": "מאשר שמנה לחמו",
+     "ref": "Genesis 49:20",
+     "label": "Genesis 49:20"
+    },
+    "question": "\"Me'Asher shemenah lachmo.\" Why is the verse not simply \"Asher, his bread is rich\"?",
+    "asked_by": [
+     {
+      "name": "Rabbeinu Bahya",
+      "ref": "Rabbeinu Bahya, Bereshit 49:20:1-2",
+      "era": "rishon",
+      "quote": "והיה הכתוב ראוי לומר: ״אשר שמנה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Ibn Ezra: the sense is \"from the land where bread and oil come\".",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Genesis 49:20:1",
+        "quote": "שמארץ אשר יבא לחם ושמן, ופה"
+       }
+      ]
+     },
+     {
+      "text": "Lekach Tov: Asher was supplying anointing oil, since Mount Carmel was in his portion; hence \"me'Asher\" and not all of Asher.",
+      "sources": [
+       {
+        "name": "Midrash Lekach Tov",
+        "ref": "Midrash Lekach Tov, Genesis 49:20:1",
+        "quote": "שהיו מספיקין שמן המשחה. שהכרמל בחלק אשר היה. ולכן כתוב מאשר ולא"
+       }
+      ]
+     },
+     {
+      "text": "Haamek Davar: \"me'Asher\" hints that it was not only the land's nature but Asher's own effort that made his bread rich.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Genesis 49:20:1",
+        "quote": "ואמר מאשר ולא אשר. לרמז שלא רק טבע חלק ארצו גרם לזה אלא שהוא"
+       }
+      ]
+     }
+    ],
+    "why": "Teaches whether Asher's wealth came from the land or from his own work."
+   },
+   {
+    "title": "Why does \"ha-noten\" (masculine) follow \"ayalah\" (feminine) in Naftali's blessing?",
+    "pasuk": {
+     "text": "נפתלי אילה שלחה הנתן",
+     "ref": "Genesis 49:21",
+     "label": "Genesis 49:21"
+    },
+    "question": "\"Naftali is a doe let loose, the one who gives goodly words.\" The doe is feminine, yet \"ha-noten\" is masculine. Who gives the words?",
+    "asked_by": [
+     {
+      "name": "Siftei Chakhamim",
+      "ref": "Siftei Chakhamim, Genesis 49:21:1",
+      "era": "acharon",
+      "quote": "כתיב אילה שלוחה שהוא ל' נקבה ואח\"כ כתיב הנותן שהוא ל'"
+     },
+     {
+      "name": "Haamek Davar",
+      "ref": "Haamek Davar on Genesis 49:21:1",
+      "era": "acharon",
+      "quote": "היה ראוי לכתוב הנותנת."
+     }
+    ],
+    "answers": [
+     {
+      "text": "Shadal: \"ha-noten\" refers to Naftali, not to the doe, which is feminine.",
+      "sources": [
+       {
+        "name": "Shadal",
+        "ref": "Shadal on Genesis 49:21:2",
+        "quote": "שב על נפתלי, לא על אילה שהיא"
+       }
+      ]
+     },
+     {
+      "text": "Haamek Davar: \"ha-noten\" refers to both the doe and Naftali, who had the power of speech.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Genesis 49:21:1",
+        "quote": "אלא הנותן קאי גם על אילה גם על נפתלי"
+       }
+      ]
+     },
+     {
+      "text": "Siftei Chakhamim and Radak: the verse points to Devorah and Barak of Naftali, through whom the salvation and song came.",
+      "sources": [
+       {
+        "name": "Siftei Chakhamim",
+        "ref": "Siftei Chakhamim, Genesis 49:21:1",
+        "quote": "ועל זה פירש דבורה וברק:"
+       },
+       {
+        "name": "Radak",
+        "ref": "Radak on Genesis 49:21:1",
+        "quote": "נתנבא על התשועה שתבוא על ישראל על יד איש משבט נפתלי"
+       }
+      ]
+     }
+    ],
+    "why": "Shows how the verse's grammar points to its meaning."
+   },
+   {
+    "title": "Why does Yaakov say \"ben porat\" twice about Yosef?",
+    "pasuk": {
+     "text": "בן פרת יוסף בן",
+     "ref": "Genesis 49:22",
+     "label": "Genesis 49:22"
+    },
+    "question": "\"Ben porat Yosef, ben porat alei ayin.\" Why is the phrase doubled, and what does it mean?",
+    "asked_by": [
+     {
+      "name": "Rabbeinu Bahya",
+      "ref": "Rabbeinu Bahya, Bereshit 49:22:1-4",
+      "era": "rishon",
+      "quote": "שהצרך לכפל שני פעמים ״בן"
+     },
+     {
+      "name": "Ramban",
+      "ref": "Ramban on Genesis 49:22:1",
+      "era": "rishon",
+      "quote": "ורחוק הוא מאד לסמכו אל הלשון ההוא, שלשונות כאלה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rabbeinu Bahya: the repetition hints at the two tribes that came from Yosef, Ephraim and Menashe.",
+      "sources": [
+       {
+        "name": "Rabbeinu Bahya",
+        "ref": "Rabbeinu Bahya, Bereshit 49:22:1-4",
+        "quote": "וזהו רמז לשני שבטים היוצאים ממנו, אפרים ומנשה."
+       }
+      ]
+     },
+     {
+      "text": "Rashbam and Ibn Ezra: it is the way of the Biblical style to repeat half the opening phrase, as in \"ki hineh oyvecha\".",
+      "sources": [
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Genesis 49:22:1",
+        "quote": "הרי פסוק זה דוגמת לחצאים בראש"
+       },
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Genesis 49:22:1",
+        "quote": "כדרך אנשי לשון הקדש,"
+       }
+      ]
+     },
+     {
+      "text": "Or HaChaim: Yosef was fit to bear fruit for two reasons, his name and his refusing to chase what his eyes saw.",
+      "sources": [
+       {
+        "name": "Or HaChaim",
+        "ref": "Or HaChaim on Genesis 49:22:1",
+        "quote": "טעם הכפל הוא לומר כי לשני צדדין ראוי הוא"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Aggadah: it teaches that the evil eye has no power over his descendants.",
+      "sources": [
+       {
+        "name": "Midrash Aggadah",
+        "ref": "Midrash Aggadah, Genesis 49:22:1",
+        "quote": "מלמד שאין עין הרע שולטת בזרעו, מפני שהחביא"
+       }
+      ]
+     }
+    ],
+    "why": "Connects Yosef's blessing to his two tribes and his purity."
+   },
+   {
+    "title": "Who are the \"ba'alei chitzim\" who hated Yosef: his brothers or others?",
+    "pasuk": {
+     "text": "וישטמהו בעלי חצים",
+     "ref": "Genesis 49:23",
+     "label": "Genesis 49:23"
+    },
+    "question": "\"Vayemarruhu varovu vayistemuhu ba'alei chitzim.\" Would Yaakov speak badly of his own sons while blessing them, and who then embittered Yosef?",
+    "asked_by": [
+     {
+      "name": "Radak",
+      "ref": "Radak on Genesis 49:23:1",
+      "era": "rishon",
+      "quote": "כי לא יתכן שדבר יעקב אבינו בגנות בניו בשעה"
+     },
+     {
+      "name": "Siftei Chakhamim",
+      "ref": "Siftei Chakhamim, Genesis 49:23:2",
+      "era": "acharon",
+      "quote": "דאין לומר דקאי על אחיו לחוד דהוה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: his brothers embittered him, and so did Potiphar and his wife, who imprisoned him.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 49:23:1",
+        "quote": "וימררוהו אחיו, וימררוהו פוטיפר ואשתו, לאסרו;"
+       }
+      ]
+     },
+     {
+      "text": "Radak: this speaks of Potiphar, his wife and his household, not of the brothers.",
+      "sources": [
+       {
+        "name": "Radak",
+        "ref": "Radak on Genesis 49:23:1",
+        "quote": "אמר זה על פוטיפר ואשתו,"
+       }
+      ]
+     },
+     {
+      "text": "Sforno: it means slanderers, such as the chief cupbearer who called him a Hebrew slave.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 49:23:1",
+        "quote": "בעלי לשון הרע,"
+       }
+      ]
+     },
+     {
+      "text": "Sekhel Tov: they were the magicians and sages of Egypt who spoke against him to Pharaoh.",
+      "sources": [
+       {
+        "name": "Midrash Sekhel Tov",
+        "ref": "Midrash Sekhel Tov, Bereshit 49:23:3",
+        "quote": "אלו חרטומי מצרים"
+       }
+      ]
+     }
+    ],
+    "why": "Decides whether Yaakov's blessing recalls the brothers' sin or only Egypt's."
+   },
+   {
+    "title": "What is \"Even Yisrael,\" and who is the \"Avir Yaakov\" from whom Yosef's strength came?",
+    "pasuk": {
+     "text": "מידי אביר יעקב",
+     "ref": "Genesis 49:24",
+     "label": "Genesis 49:24"
+    },
+    "question": "\"Mi-yedei avir Yaakov misham ro'eh even Yisrael.\" What do \"avir Yaakov,\" \"misham\" and \"even Yisrael\" mean?",
+    "asked_by": [
+     {
+      "name": "Rashbam",
+      "ref": "Rashbam on Genesis 49:24:7",
+      "era": "rishon",
+      "quote": "מי גרם לך זאת?"
+     },
+     {
+      "name": "Ibn Ezra",
+      "ref": "Ibn Ezra on Genesis 49:24:5",
+      "era": "rishon",
+      "quote": "וכזה לא מצאנוהו בכל המקרא,"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Ramban: Yosef's success came from God, the Avir Yaakov, and from there he merited to shepherd the Even Yisrael, the foundation of Israel.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Genesis 49:24:1",
+        "quote": "זאת היתה לו מאת הקב\"ה שהוא אביר יעקב, ומשם זכה להיות רעה אבן ישראל, עקרן של"
+       }
+      ]
+     },
+     {
+      "text": "Rashbam: \"even\" is related to \"av\" and means a family; Yosef sustained his father and brothers.",
+      "sources": [
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Genesis 49:24:9",
+        "quote": "אבן לשון אב ומשפחה."
+       }
+      ]
+     },
+     {
+      "text": "Sforno: Israel are like a stone that endures long among the nations.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 49:24:5",
+        "quote": "הוא רועה ישראל המתקימים לבין האמות כמו אבן יקרה"
+       }
+      ]
+     },
+     {
+      "text": "Radak: Israel is called a stone as one strong body.",
+      "sources": [
+       {
+        "name": "Radak",
+        "ref": "Radak on Genesis 49:24:4",
+        "quote": "ולפי שהאבן עצם חזקה וגוף אחד"
+       }
+      ]
+     }
+    ],
+    "why": "Reveals who Yosef's strength is credited to."
+   },
+   {
+    "title": "Why does Yaakov bless Yosef with \"breasts and womb\"?",
+    "pasuk": {
+     "text": "ברכת שדים ורחם",
+     "ref": "Genesis 49:25",
+     "label": "Genesis 49:25"
+    },
+    "question": "\"Birchot shadayim varacham.\" Breasts and womb belong to women, so what do they mean in a blessing to a man?",
+    "asked_by": [
+     {
+      "name": "Shadal",
+      "ref": "Shadal on Genesis 49:25:5",
+      "era": "acharon",
+      "quote": "אמנם השדים והרחם כלם באשה לא באיש,"
+     },
+     {
+      "name": "Siftei Chakhamim",
+      "ref": "Siftei Chakhamim, Genesis 49:25:1",
+      "era": "acharon",
+      "quote": "דעתו לפרש היאך הוא מלת"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: the blessing of father and mother, that seed be fit and wombs not miscarry; \"shadayim\" is from \"yoreh\", for seed shoots like an arrow.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 49:25:3",
+        "quote": "ברכתא דאבא ודאמא,"
+       },
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 49:25:4",
+        "quote": "שהזרע יורה כחץ:"
+       }
+      ]
+     },
+     {
+      "text": "Radak: heaven giving rain is like breasts, and earth bearing produce is like the womb.",
+      "sources": [
+       {
+        "name": "Radak",
+        "ref": "Radak on Genesis 49:25:4",
+        "quote": "השמים בתתם המטר הם כמו השדים שנותנין החלב, והארץ בהוציאה"
+       }
+      ]
+     },
+     {
+      "text": "Lekach Tov: \"shadayim\" is food and \"rechem\" is children.",
+      "sources": [
+       {
+        "name": "Midrash Lekach Tov",
+        "ref": "Midrash Lekach Tov, Genesis 49:25:5",
+        "quote": "שדים אלו מזונות. ורחם אלו בנים."
+       }
+      ]
+     },
+     {
+      "text": "Rashbam: breasts will not dry up and babies will not die of lack of milk.",
+      "sources": [
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Genesis 49:25:3",
+        "quote": "שלא יהא השדים צומקים ולא"
+       }
+      ]
+     }
+    ],
+    "why": "Shows the blessing covers food and children."
+   }
+  ],
+  "sources_consulted": [
+   "Ramban",
+   "Radak",
+   "Rashbam",
+   "Midrash Lekach Tov",
+   "Kli Yakar",
+   "Rabbeinu Bahya",
+   "Ibn Ezra",
+   "Haamek Davar",
+   "Siftei Chakhamim",
+   "Shadal",
+   "Or HaChaim",
+   "Midrash Aggadah",
+   "Rashi",
+   "Sforno",
+   "Midrash Sekhel Tov"
+  ]
+ },
+ "hebrew": {
+  "summary": "יעקב ממשיך לברך את בניו. גד יבואו עליו גדודים אך הוא יגוד עקב. לחמו של אשר שמן והוא יתן מעדני מלך. נפתלי הוא אילה שלוחה הנותן אמרי שפר. אחר כך פונה יעקב ליוסף, בן פורת על עין שבנותיו צעדו על שור. בעלי חצים מררוהו ושטמוהו, אך קשתו ישבה באיתן ונתחזקו זרועות ידיו מידי אביר יעקב, משם רועה אבן ישראל. אל אביו יעזור לו ושדי יברך אותו בברכות שמים, תהום, שדים ורחם, וברכות אביו יהיו לראש יוסף ולקדקד נזיר אחיו.",
+  "questions": [
+   {
+    "title": "האם גד מנצח את הגדוד הבא עליו, או שהוא חלוץ ישראל והאחרון בשובם?",
+    "pasuk": {
+     "text": "גד גדוד יגודנו והוא יגד",
+     "ref": "Genesis 49:19",
+     "label": "בראשית מט, יט"
+    },
+    "question": "\"גד גדוד יגודנו והוא יגד עקב\": האם הגדוד הוא כוח אויב שגד מנצח לבסוף, או חיל ישראל שגד מלווה?",
+    "asked_by": [
+     {
+      "name": "רמב\"ן",
+      "ref": "Ramban on Genesis 49:19:1",
+      "era": "rishon",
+      "quote": "יתנבא כי גדוד יגוד ממנו, ואותו הגדוד יגוד עקב על עקבו,"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רד\"ק: גדוד יבוא עליו, ובסוף הוא מתגבר, כמסופר בדברי הימים.",
+      "sources": [
+       {
+        "name": "רד\"ק",
+        "ref": "Radak on Genesis 49:19:1",
+        "quote": "גדוד יבא עליו שיגודנו, והוא יגד עקב בסוף,"
+       }
+      ]
+     },
+     {
+      "text": "רשב\"ם ולקח טוב: הגדוד הוא חיל ישראל במלחמת יהושע בעבר הירדן; גד יצא ראשון וחזר אחרון לשמור על השבטים.",
+      "sources": [
+       {
+        "name": "רשב\"ם",
+        "ref": "Rashbam on Genesis 49:19:1",
+        "quote": "גדוד ישראל יגודו אחריו, כשיהיו הולכים למלחמת"
+       },
+       {
+        "name": "רשב\"ם",
+        "ref": "Rashbam on Genesis 49:19:1",
+        "quote": "ובחזרתן הם אחרונים לשמור את השבטים מן המלחמה,"
+       },
+       {
+        "name": "מדרש לקח טוב",
+        "ref": "Midrash Lekach Tov, Genesis 49:19:1",
+        "quote": "אלו שעברו את הירדן בימי יהושע. שנאמר בארבעים"
+       }
+      ]
+     },
+     {
+      "text": "כלי יקר: יעקב מדבר בסוף המלחמה, כשהאויב בורח וגד מכה בעקביו.",
+      "sources": [
+       {
+        "name": "כלי יקר",
+        "ref": "Kli Yakar on Genesis 49:19:1",
+        "quote": "ויעקב מדבר בסוף המלחמה שאויביו יתנו לו ערף ויברחו, והרי עקבו של"
+       }
+      ]
+     }
+    ],
+    "why": "מראה אם כוחו של גד בהגנה או בהובלת ישראל."
+   },
+   {
+    "title": "מדוע נאמר \"מאשר\" במ\"ם ולא \"אשר\"?",
+    "pasuk": {
+     "text": "מאשר שמנה לחמו",
+     "ref": "Genesis 49:20",
+     "label": "בראשית מט, כ"
+    },
+    "question": "\"מאשר שמנה לחמו\": מדוע לא נאמר \"אשר שמנה לחמו\"?",
+    "asked_by": [
+     {
+      "name": "רבנו בחיי",
+      "ref": "Rabbeinu Bahya, Bereshit 49:20:1-2",
+      "era": "rishon",
+      "quote": "והיה הכתוב ראוי לומר: ״אשר שמנה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "אבן עזרא: הכוונה \"מארץ אשר יבוא לחם ושמן\".",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Genesis 49:20:1",
+        "quote": "שמארץ אשר יבא לחם ושמן, ופה"
+       }
+      ]
+     },
+     {
+      "text": "לקח טוב: אשר סיפק שמן המשחה כי הכרמל בחלקו, ולכן נאמר \"מאשר\" ולא כל אשר.",
+      "sources": [
+       {
+        "name": "מדרש לקח טוב",
+        "ref": "Midrash Lekach Tov, Genesis 49:20:1",
+        "quote": "שהיו מספיקין שמן המשחה. שהכרמל בחלק אשר היה. ולכן כתוב מאשר ולא"
+       }
+      ]
+     },
+     {
+      "text": "העמק דבר: \"מאשר\" רומז שלא רק טבע הארץ גרם לכך אלא גם עבודתו של אשר עצמו.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Genesis 49:20:1",
+        "quote": "ואמר מאשר ולא אשר. לרמז שלא רק טבע חלק ארצו גרם לזה אלא שהוא"
+       }
+      ]
+     }
+    ],
+    "why": "מלמד אם עושרו של אשר מן הארץ או ממעשיו."
+   },
+   {
+    "title": "מדוע \"הנותן\" בלשון זכר אחרי \"אילה\" בלשון נקבה בברכת נפתלי?",
+    "pasuk": {
+     "text": "נפתלי אילה שלחה הנתן",
+     "ref": "Genesis 49:21",
+     "label": "בראשית מט, כא"
+    },
+    "question": "\"נפתלי אילה שלחה הנתן אמרי שפר\": האילה נקבה אך \"הנתן\" לשון זכר. מי נותן את האמרים?",
+    "asked_by": [
+     {
+      "name": "שפתי חכמים",
+      "ref": "Siftei Chakhamim, Genesis 49:21:1",
+      "era": "acharon",
+      "quote": "כתיב אילה שלוחה שהוא ל' נקבה ואח\"כ כתיב הנותן שהוא ל'"
+     },
+     {
+      "name": "העמק דבר",
+      "ref": "Haamek Davar on Genesis 49:21:1",
+      "era": "acharon",
+      "quote": "היה ראוי לכתוב הנותנת."
+     }
+    ],
+    "answers": [
+     {
+      "text": "שד\"ל: \"הנותן\" שב על נפתלי ולא על האילה שהיא נקבה.",
+      "sources": [
+       {
+        "name": "שד\"ל",
+        "ref": "Shadal on Genesis 49:21:2",
+        "quote": "שב על נפתלי, לא על אילה שהיא"
+       }
+      ]
+     },
+     {
+      "text": "העמק דבר: \"הנותן\" קאי גם על האילה וגם על נפתלי שהיה בכוחו לתת אמרי שפר.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Genesis 49:21:1",
+        "quote": "אלא הנותן קאי גם על אילה גם על נפתלי"
+       }
+      ]
+     },
+     {
+      "text": "שפתי חכמים ורד\"ק: הכוונה לדבורה וברק, שעל ידם באה התשועה והשירה.",
+      "sources": [
+       {
+        "name": "שפתי חכמים",
+        "ref": "Siftei Chakhamim, Genesis 49:21:1",
+        "quote": "ועל זה פירש דבורה וברק:"
+       },
+       {
+        "name": "רד\"ק",
+        "ref": "Radak on Genesis 49:21:1",
+        "quote": "נתנבא על התשועה שתבוא על ישראל על יד איש משבט נפתלי"
+       }
+      ]
+     }
+    ],
+    "why": "מראה כיצד הדקדוק מכוון לפשט הפסוק."
+   },
+   {
+    "title": "מדוע יעקב אומר \"בן פורת\" פעמיים על יוסף?",
+    "pasuk": {
+     "text": "בן פרת יוסף בן",
+     "ref": "Genesis 49:22",
+     "label": "בראשית מט, כב"
+    },
+    "question": "\"בן פרת יוסף בן פרת עלי עין\": מדוע הכפל, ומה פירושו?",
+    "asked_by": [
+     {
+      "name": "רבנו בחיי",
+      "ref": "Rabbeinu Bahya, Bereshit 49:22:1-4",
+      "era": "rishon",
+      "quote": "שהצרך לכפל שני פעמים ״בן"
+     },
+     {
+      "name": "רמב\"ן",
+      "ref": "Ramban on Genesis 49:22:1",
+      "era": "rishon",
+      "quote": "ורחוק הוא מאד לסמכו אל הלשון ההוא, שלשונות כאלה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רבנו בחיי: הכפל רומז לשני השבטים שיצאו מיוסף, אפרים ומנשה.",
+      "sources": [
+       {
+        "name": "רבנו בחיי",
+        "ref": "Rabbeinu Bahya, Bereshit 49:22:1-4",
+        "quote": "וזהו רמז לשני שבטים היוצאים ממנו, אפרים ומנשה."
+       }
+      ]
+     },
+     {
+      "text": "רשב\"ם ואבן עזרא: דרך המקרא לכפול חצי ראש הפסוק, כמו \"כי הנה אויביך\".",
+      "sources": [
+       {
+        "name": "רשב\"ם",
+        "ref": "Rashbam on Genesis 49:22:1",
+        "quote": "הרי פסוק זה דוגמת לחצאים בראש"
+       },
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Genesis 49:22:1",
+        "quote": "כדרך אנשי לשון הקדש,"
+       }
+      ]
+     },
+     {
+      "text": "אור החיים: יוסף ראוי לפרות משני צדדים: משום שהוא יוסף, ומשום שלא זנה אחרי עיניו.",
+      "sources": [
+       {
+        "name": "אור החיים",
+        "ref": "Or HaChaim on Genesis 49:22:1",
+        "quote": "טעם הכפל הוא לומר כי לשני צדדין ראוי הוא"
+       }
+      ]
+     },
+     {
+      "text": "מדרש אגדה: מלמד שאין עין הרע שולטת בזרעו.",
+      "sources": [
+       {
+        "name": "מדרש אגדה",
+        "ref": "Midrash Aggadah, Genesis 49:22:1",
+        "quote": "מלמד שאין עין הרע שולטת בזרעו, מפני שהחביא"
+       }
+      ]
+     }
+    ],
+    "why": "מקשר את ברכת יוסף לשני שבטיו ולטהרתו."
+   },
+   {
+    "title": "מיהם \"בעלי חצים\" ששטמו את יוסף: אחיו או אחרים?",
+    "pasuk": {
+     "text": "וישטמהו בעלי חצים",
+     "ref": "Genesis 49:23",
+     "label": "בראשית מט, כג"
+    },
+    "question": "\"וימררהו ורבו וישטמהו בעלי חצים\": האם יעקב יגנה את בניו בשעת ברכתם, ומי אפוא מרר את יוסף?",
+    "asked_by": [
+     {
+      "name": "רד\"ק",
+      "ref": "Radak on Genesis 49:23:1",
+      "era": "rishon",
+      "quote": "כי לא יתכן שדבר יעקב אבינו בגנות בניו בשעה"
+     },
+     {
+      "name": "שפתי חכמים",
+      "ref": "Siftei Chakhamim, Genesis 49:23:2",
+      "era": "acharon",
+      "quote": "דאין לומר דקאי על אחיו לחוד דהוה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: אחיו מררוהו, וגם פוטיפר ואשתו, שאסרוהו.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 49:23:1",
+        "quote": "וימררוהו אחיו, וימררוהו פוטיפר ואשתו, לאסרו;"
+       }
+      ]
+     },
+     {
+      "text": "רד\"ק: הכוונה לפוטיפר, אשתו ואנשי ביתו ולא לאחים.",
+      "sources": [
+       {
+        "name": "רד\"ק",
+        "ref": "Radak on Genesis 49:23:1",
+        "quote": "אמר זה על פוטיפר ואשתו,"
+       }
+      ]
+     },
+     {
+      "text": "ספורנו: הכוונה לבעלי לשון הרע, כשר המשקים שקרא לו נער עברי עבד.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 49:23:1",
+        "quote": "בעלי לשון הרע,"
+       }
+      ]
+     },
+     {
+      "text": "שכל טוב: אלו חרטומי מצרים וחכמיה שדיברו עליו לפני פרעה.",
+      "sources": [
+       {
+        "name": "מדרש שכל טוב",
+        "ref": "Midrash Sekhel Tov, Bereshit 49:23:3",
+        "quote": "אלו חרטומי מצרים"
+       }
+      ]
+     }
+    ],
+    "why": "מכריע אם ברכת יעקב מזכירה את חטא האחים או רק את מצרים."
+   },
+   {
+    "title": "מהי \"אבן ישראל\", ומיהו \"אביר יעקב\" שממנו בא כוחו של יוסף?",
+    "pasuk": {
+     "text": "מידי אביר יעקב",
+     "ref": "Genesis 49:24",
+     "label": "בראשית מט, כד"
+    },
+    "question": "\"מידי אביר יעקב משם רעה אבן ישראל\": מה פירוש \"אביר יעקב\", \"משם\" ו\"אבן ישראל\"?",
+    "asked_by": [
+     {
+      "name": "רשב\"ם",
+      "ref": "Rashbam on Genesis 49:24:7",
+      "era": "rishon",
+      "quote": "מי גרם לך זאת?"
+     },
+     {
+      "name": "אבן עזרא",
+      "ref": "Ibn Ezra on Genesis 49:24:5",
+      "era": "rishon",
+      "quote": "וכזה לא מצאנוהו בכל המקרא,"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רמב\"ן: זאת באה לו מהקב\"ה אביר יעקב, ומשם זכה להיות רועה אבן ישראל, עיקרן של ישראל.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Genesis 49:24:1",
+        "quote": "זאת היתה לו מאת הקב\"ה שהוא אביר יעקב, ומשם זכה להיות רעה אבן ישראל, עקרן של"
+       }
+      ]
+     },
+     {
+      "text": "רשב\"ם: \"אבן\" לשון אב ומשפחה; יוסף כלכל את אביו ואחיו.",
+      "sources": [
+       {
+        "name": "רשב\"ם",
+        "ref": "Rashbam on Genesis 49:24:9",
+        "quote": "אבן לשון אב ומשפחה."
+       }
+      ]
+     },
+     {
+      "text": "ספורנו: ישראל כאבן המתקיימת לאורך ימים בין האומות.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 49:24:5",
+        "quote": "הוא רועה ישראל המתקימים לבין האמות כמו אבן יקרה"
+       }
+      ]
+     },
+     {
+      "text": "רד\"ק: ישראל נקראים אבן כגוף אחד חזק.",
+      "sources": [
+       {
+        "name": "רד\"ק",
+        "ref": "Radak on Genesis 49:24:4",
+        "quote": "ולפי שהאבן עצם חזקה וגוף אחד"
+       }
+      ]
+     }
+    ],
+    "why": "מגלה למי מייחס יעקב את כוחו של יוסף."
+   },
+   {
+    "title": "מדוע מברך יעקב את יוסף ב\"שדים ורחם\"?",
+    "pasuk": {
+     "text": "ברכת שדים ורחם",
+     "ref": "Genesis 49:25",
+     "label": "בראשית מט, כה"
+    },
+    "question": "\"ברכת שדים ורחם\": שדים ורחם שייכים לנשים, ומה פירושם בברכה לגבר?",
+    "asked_by": [
+     {
+      "name": "שד\"ל",
+      "ref": "Shadal on Genesis 49:25:5",
+      "era": "acharon",
+      "quote": "אמנם השדים והרחם כלם באשה לא באיש,"
+     },
+     {
+      "name": "שפתי חכמים",
+      "ref": "Siftei Chakhamim, Genesis 49:25:1",
+      "era": "acharon",
+      "quote": "דעתו לפרש היאך הוא מלת"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: ברכת אב ואם, שהזרע יהיה ראוי והרחם לא תשכל; \"שדים\" מלשון ירייה כי הזרע יורה כחץ.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 49:25:3",
+        "quote": "ברכתא דאבא ודאמא,"
+       },
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 49:25:4",
+        "quote": "שהזרע יורה כחץ:"
+       }
+      ]
+     },
+     {
+      "text": "רד\"ק: השמים הנותנים מטר כשדים, והארץ המוציאה פירות כרחם.",
+      "sources": [
+       {
+        "name": "רד\"ק",
+        "ref": "Radak on Genesis 49:25:4",
+        "quote": "השמים בתתם המטר הם כמו השדים שנותנין החלב, והארץ בהוציאה"
+       }
+      ]
+     },
+     {
+      "text": "לקח טוב: שדים אלו מזונות ורחם אלו בנים.",
+      "sources": [
+       {
+        "name": "מדרש לקח טוב",
+        "ref": "Midrash Lekach Tov, Genesis 49:25:5",
+        "quote": "שדים אלו מזונות. ורחם אלו בנים."
+       }
+      ]
+     },
+     {
+      "text": "רשב\"ם: השדים לא יצמקו והילדים לא ימותו מחוסר חלב.",
+      "sources": [
+       {
+        "name": "רשב\"ם",
+        "ref": "Rashbam on Genesis 49:25:3",
+        "quote": "שלא יהא השדים צומקים ולא"
+       }
+      ]
+     }
+    ],
+    "why": "מראה שהברכה כוללת מזון ובנים."
+   }
+  ],
+  "sources_consulted": [
+   "רמב\"ן",
+   "רד\"ק",
+   "רשב\"ם",
+   "מדרש לקח טוב",
+   "כלי יקר",
+   "רבנו בחיי",
+   "אבן עזרא",
+   "העמק דבר",
+   "שפתי חכמים",
+   "שד\"ל",
+   "אור החיים",
+   "מדרש אגדה",
+   "רש\"י",
+   "ספורנו",
+   "מדרש שכל טוב"
+  ]
+ }
+}
