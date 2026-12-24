@@ -1,0 +1,1031 @@
+{
+ "date": "2026-12-24",
+ "reading": {
+  "en": "Vayechi",
+  "he": "ויחי",
+  "ref": "Genesis 47:28-50:26",
+  "slugs": [
+   "vayechi"
+  ]
+ },
+ "aliyah": 6,
+ "aliyah_name": {
+  "en": "Shishi",
+  "he": "שישי"
+ },
+ "range": "Genesis 49:27-50:20",
+ "hebrew_date": {
+  "hebrew": "י״ד בְּטֵבֵת תשפ״ז",
+  "english": "14 Tevet 5787"
+ },
+ "english": {
+  "summary": "Jacob finishes blessing his sons with Benjamin, the wolf who devours in the morning and divides spoil in the evening, then commands them to bury him in the cave of Machpelah with Abraham, Sarah, Isaac, Rebekah and Leah. He dies, and Joseph weeps over him and has him embalmed. Egypt mourns seventy days, Pharaoh permits Joseph to go up, and a great procession buries Jacob at Machpelah after a seven-day mourning at Goren HaAtad. On the return the brothers fear Joseph will take revenge now that their father is dead, and send word of a command from Jacob to forgive them; Joseph weeps and tells them not to fear, for God intended it for good, to keep many people alive.",
+  "questions": [
+   {
+    "title": "Why did the Egyptians weep seventy days for a Hebrew shepherd?",
+    "pasuk": {
+     "text": "ויבכו אתו מצרים שבעים יום",
+     "ref": "Genesis 50:3",
+     "label": "Genesis 50:3"
+    },
+    "question": "Forty days were for the embalming, and Egypt wept for him seventy days. Why would Egyptians, who found the Hebrews repugnant, mourn at all, and why is Joseph's rank not enough of a reason?",
+    "asked_by": [
+     {
+      "name": "Mizrachi",
+      "ref": "Mizrachi, Genesis 50:3:3",
+      "era": "acharon",
+      "quote": "למה בכו אותו והלא העבריים מאוסים היו בעיני המצריים"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: a blessing came to Egypt with his arrival, so they wept for him.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 50:3:2",
+        "quote": "לפי שבאה להם ברכה לרגלו"
+       }
+      ]
+     },
+     {
+      "text": "Sforno: they wept for what he was, Israel, who deserved leadership and royal honor.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 50:3:1",
+        "quote": "מצד מה שהוא ישראל שהיה ראוי לשררה ולכבוד מלכות"
+       }
+      ]
+     },
+     {
+      "text": "Shadal: they wept in honor of Joseph.",
+      "sources": [
+       {
+        "name": "Shadal",
+        "ref": "Shadal on Genesis 50:3:1",
+        "quote": "לכבודו של יוסף"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Lekach Tov: seventy days correspond to the seventy souls who came down to Egypt.",
+      "sources": [
+       {
+        "name": "Midrash Lekach Tov",
+        "ref": "Midrash Lekach Tov, Genesis 50:3:1",
+        "quote": "כנגד שבעים נפש שבאו למצרים"
+       }
+      ]
+     }
+    ],
+    "why": "It asks whether Egypt's grief was gratitude, respect for Joseph, or recognition of Jacob himself."
+   },
+   {
+    "title": "Why does Joseph, the viceroy, ask Pharaoh's household rather than Pharaoh himself?",
+    "pasuk": {
+     "text": "וידבר יוסף אל בית פרעה לאמר",
+     "ref": "Genesis 50:4",
+     "label": "Genesis 50:4"
+    },
+    "question": "Joseph needed Pharaoh's permission to leave Egypt, yet the verse says he spoke to Pharaoh's household and asked them to speak in Pharaoh's ears.",
+    "asked_by": [
+     {
+      "name": "Shadal",
+      "ref": "Shadal on Genesis 50:4:1",
+      "era": "acharon",
+      "quote": "ולא דבר לפרעה עצמו כי אין לבוא אל שער המלך בלבוש שק ואבל"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Sforno: one may not come to the king's gate in sackcloth, so he could not appear himself.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 50:4:1",
+        "quote": "אין לבא אל שער המלך בלבוש שק"
+       }
+      ]
+     },
+     {
+      "text": "Haamek Davar: until his father was buried he was an onen, and an onen is not fit to appear before the king.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Genesis 50:4:1",
+        "quote": "כל זמן שלא נקבר אביו הרי הוא בכלל אונן ואינו ראוי להתראות את המלך"
+       }
+      ]
+     },
+     {
+      "text": "Chizkuni: Joseph feared it would be hard in Pharaoh's eyes that the one who ran the country would leave it, and Pharaoh feared Joseph would remain in Canaan.",
+      "sources": [
+       {
+        "name": "Chizkuni",
+        "ref": "Chizkuni, Genesis 50:4:1",
+        "quote": "חשב שיקשה בעיני פרעה איך יעזוב הוא את הארץ"
+       }
+      ]
+     }
+    ],
+    "why": "Two different readings: a rule of mourning, or political caution."
+   },
+   {
+    "title": "Why does Joseph add \"and I will return\" when asking to bury his father?",
+    "pasuk": {
+     "text": "אבי השביעני לאמר הנה אנכי מת",
+     "ref": "Genesis 50:5",
+     "label": "Genesis 50:5"
+    },
+    "question": "Joseph says \"let me go up and bury my father, and I will return.\" Why the extra \"now\" and \"and I will return\", and how can an oath bind a son who is not his own master?",
+    "asked_by": [
+     {
+      "name": "Chatam Sofer",
+      "ref": "Chatam Sofer on Torah, Vayechi 51",
+      "era": "acharon",
+      "quote": "לשון ועתה וגם ואשובה מיותר והנה לכאורה השבועה עצמה נראה כמורד"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Chatam Sofer: Jacob's words would not return empty, so a spirit might carry Joseph there and he might not be able to return; therefore he asks, with the king's consent, to go and then return.",
+      "sources": [
+       {
+        "name": "Chatam Sofer",
+        "ref": "Chatam Sofer on Torah, Vayechi 51",
+        "quote": "ורוח מאת ד יבוא וישאני לשם ואז לא אדע אם בידי לשוב"
+       }
+      ]
+     },
+     {
+      "text": "Rashbam: \"and I will return\" tells Pharaoh not to worry that Joseph is leaving his land for good.",
+      "sources": [
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Genesis 50:5:1",
+        "quote": "אל ידאג שאני מניח את ארצו לגמרי"
+       }
+      ]
+     },
+     {
+      "text": "Haamek Davar: Joseph did not say he swore to his father, but that his father made him swear, so Pharaoh would not ask how he swore without permission.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Genesis 50:5:1",
+        "quote": "לא אמר נשבעתי לאבי שלא ישאל פרעה היאך נשבע בלי רשות"
+       }
+      ]
+     },
+     {
+      "text": "Or HaChaim: Joseph meant to deny Pharaoh's claim that he should have consulted him first; Jacob gave him no time to consult.",
+      "sources": [
+       {
+        "name": "Or HaChaim",
+        "ref": "Or HaChaim on Genesis 50:5:2",
+        "quote": "למה לא נמלך עמו קדם השבועה"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how Joseph framed an oath he could not break to a king who held power over him."
+   },
+   {
+    "title": "Why is the place called \"Goren HaAtad\", the threshing floor of thorns?",
+    "pasuk": {
+     "text": "ויבאו עד גרן האטד",
+     "ref": "Genesis 50:10",
+     "label": "Genesis 50:10"
+    },
+    "question": "If every threshing floor is fenced with thorns, why is this one named \"the threshing floor of the thorn\" more than any other, and why does the verse repeat the name when the Canaanites speak?",
+    "asked_by": [
+     {
+      "name": "Kli Yakar",
+      "ref": "Kli Yakar on Genesis 50:10:1",
+      "era": "acharon",
+      "quote": "ואם דרכו של כל גרן להיות מוקף קוצים למה נקרא זה גרן האטד יותר משאר הגרנות"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: the kings of Canaan and the princes of Ishmael came to make war, saw Joseph's crown hung on Jacob's coffin, and hung their own crowns on it, surrounding it like a threshing floor fenced with thorns.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 50:10:1",
+        "quote": "וכיון שראו כתרו של יוסף תלוי בארונו של יעקב עמדו כלן ותלו בו כתריהם"
+       }
+      ]
+     },
+     {
+      "text": "Bereshit Rabbah: nowhere in Scripture is there a place named Atad; the Canaanites were fit to be threshed like thorns, and were saved by the kindness they did Jacob.",
+      "sources": [
+       {
+        "name": "Bereshit Rabbah",
+        "ref": "Bereshit Rabbah 100:6",
+        "quote": "חזרנו על כל המקרא ולא מצאנו מקום ששמו אטד"
+       }
+      ]
+     },
+     {
+      "text": "Kli Yakar: a threshing floor fenced with thorns on every side appeared suddenly to the Egyptians, a sign that with Jacob gone the famine would return.",
+      "sources": [
+       {
+        "name": "Kli Yakar",
+        "ref": "Kli Yakar on Genesis 50:10:2",
+        "quote": "פתאום נזדמן להם גרן אחד שהיה מוקף קוצים מכל צד"
+       }
+      ]
+     },
+     {
+      "text": "Shadal: it was simply the name of that place; atad is a kind of thorn.",
+      "sources": [
+       {
+        "name": "Shadal",
+        "ref": "Shadal on Genesis 50:10:1",
+        "quote": "כך היה נקרא המקום ההוא ואטד מין ממיני הקוצים"
+       }
+      ]
+     }
+    ],
+    "why": "A name that seems to need no explanation becomes either a miracle, a midrash about Canaan, or a plain place name."
+   },
+   {
+    "title": "Why do the Canaanites call the mourning for Jacob \"a heavy mourning of Egypt\"?",
+    "pasuk": {
+     "text": "אבל כבד זה למצרים",
+     "ref": "Genesis 50:11",
+     "label": "Genesis 50:11"
+    },
+    "question": "The mourners were Jacob's sons, yet the Canaanites said this is a heavy mourning \"for Egypt\", and the place was named Abel-Mizraim. Why attribute it to Egypt, and why \"heavy\"?",
+    "asked_by": [
+     {
+      "name": "Kli Yakar",
+      "ref": "Kli Yakar on Genesis 50:10:1",
+      "era": "acharon",
+      "quote": "ועוד למה הספידו המצרים וכי היו בניו או קרוביו שהספידו עליו כל כך בלב שלם"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Midrash Lekach Tov: they pointed with a finger at Jacob's coffin and said \"this is a heavy mourning for Egypt\".",
+      "sources": [
+       {
+        "name": "Midrash Lekach Tov",
+        "ref": "Midrash Lekach Tov, Genesis 50:11:1",
+        "quote": "מלמד שהראו באצבע בארונו של יעקב אבינו"
+       }
+      ]
+     },
+     {
+      "text": "Haamek Davar: the mourning was mainly for Egypt's own sake, since Jacob brought them much good by the rising of the Nile, so they were mourners in their own right.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Genesis 50:11:1",
+        "quote": "בשביל מצרים עצמם"
+       }
+      ]
+     },
+     {
+      "text": "Kli Yakar: when Jacob died the famine would return as before, so the Egyptians' mourning was heavy.",
+      "sources": [
+       {
+        "name": "Kli Yakar",
+        "ref": "Kli Yakar on Genesis 50:10:2",
+        "quote": "ועל כן עשו המצריים אבל כבד בעבור כי כבד הרעב כבראשונה"
+       }
+      ]
+     },
+     {
+      "text": "Malbim: only when they reached the Jordan did the Egyptians feel they had lost much, because they were not worthy of his burial in their land.",
+      "sources": [
+       {
+        "name": "Malbim",
+        "ref": "Malbim on Genesis 50:10:1",
+        "quote": "עתה שבאו לעבר הירדן הרגישו מצרים כי אבדו אבדה גדולה במותו"
+       }
+      ]
+     }
+    ],
+    "why": "The Canaanite observers see a grief larger than the family's, and the commentators ask whose grief it was."
+   },
+   {
+    "title": "What exactly had Jacob commanded his sons, \"as he commanded them\"?",
+    "pasuk": {
+     "text": "ויעשו בניו לו כן כאשר צום",
+     "ref": "Genesis 50:12",
+     "label": "Genesis 50:12"
+    },
+    "question": "The verse says his sons did for him as he had commanded them. What was the command, and why were the grandsons excluded when the sons of Canaanite wives are among his sons' sons?",
+    "asked_by": [
+     {
+      "name": "Rashi",
+      "ref": "Rashi on Genesis 50:12:1",
+      "era": "rishon",
+      "quote": "מהו אשר צום"
+     },
+     {
+      "name": "Tur HaArokh",
+      "ref": "Tur HaArokh, Genesis 50:12:1",
+      "era": "rishon",
+      "quote": "האיך לא יזהרו מלישא בנות כנען"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: that only his sons carry his bier, not grandsons, nor any Egyptian, and that each take a place, as the flags journey in the wilderness; Levi and Joseph did not carry, Menashe and Efraim took their places.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 50:13:1",
+        "quote": "אל ישאו מטתי לא איש מצרי ולא אחד מבניכם שהם מבנות כנען אלא אתם"
+       }
+      ]
+     },
+     {
+      "text": "Malbim: only his sons, and in the order of the camps of the flags, an order that remains for generations in the flags.",
+      "sources": [
+       {
+        "name": "Malbim",
+        "ref": "Malbim on Genesis 50:12:1",
+        "quote": "שצוה שרק בניו ישאו לא בני בניו ולא זולתם וכן צוה שישאו אותו כסדר חניית הדגלים"
+       }
+      ]
+     },
+     {
+      "text": "Haamek Davar: they did not examine the reasons Jacob gave; they did it solely because their father commanded it, and so with mitzvot of God.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Genesis 50:12:2",
+        "quote": "אלא העיקר משום שכך צוה אביהם"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Lekach Tov: they did not deviate from his instruction, and the Egyptians began to treat them with honor.",
+      "sources": [
+       {
+        "name": "Midrash Lekach Tov",
+        "ref": "Midrash Lekach Tov, Genesis 50:12:1",
+        "quote": "לא שינו מפקודתו"
+       }
+      ]
+     }
+    ],
+    "why": "Rashi sees a command of order and exclusion; others see the quality of obedience."
+   },
+   {
+    "title": "What did the brothers \"see\" that made them fear Joseph's revenge?",
+    "pasuk": {
+     "text": "ויראו אחי יוסף כי מת אביהם",
+     "ref": "Genesis 50:15",
+     "label": "Genesis 50:15"
+    },
+    "question": "After seventeen years of Joseph's support, the verse says \"the brothers saw that their father was dead\" and feared he would pay them back. What did they see?",
+    "asked_by": [
+     {
+      "name": "Rashi",
+      "ref": "Rashi on Genesis 50:15:1",
+      "era": "rishon",
+      "quote": "מהו ויראו הכירו במיתתו אצל יוסף"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi (from Bereshit Rabbah): they noticed their father's death at Joseph's table, since Joseph used to draw them near for Jacob's honor, and after Jacob died he no longer did.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 50:15:1",
+        "quote": "והיה מקרבן בשביל כבוד אביו ומשמת יעקב לא קרבן"
+       }
+      ]
+     },
+     {
+      "text": "Chizkuni: on their return Joseph passed the pit and said \"blessed is He who made a miracle for me in this place\", and they concluded hatred still lingered.",
+      "sources": [
+       {
+        "name": "Chizkuni",
+        "ref": "Chizkuni, Genesis 50:15:1",
+        "quote": "עבר על בור שהשליכוהו אחיו וברך עליו שעשה לי נסים במקום הזה"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Aggadah: they saw that he separated from them, because while Jacob lived he ate with them.",
+      "sources": [
+       {
+        "name": "Midrash Aggadah",
+        "ref": "Midrash Aggadah, Genesis 50:15:1",
+        "quote": "ראו שפירש מהם שכל זמן שהיה יעקב אביהם קים היה אוכל עמהם"
+       }
+      ]
+     },
+     {
+      "text": "Malbim: while their father lived and was not yet buried, the brothers' unity stemmed from him; now they saw nothing would bind their brotherhood, which itself awakens enmity by recalling what they did.",
+      "sources": [
+       {
+        "name": "Malbim",
+        "ref": "Malbim on Genesis 50:15:1",
+        "quote": "עתה הכירו וידעו שמת אביהם שאין דבר שיאגד האחוה ביניהם"
+       }
+      ]
+     }
+    ],
+    "why": "It asks whether the fear came from a change in Joseph's behavior or from the brothers' own conscience."
+   },
+   {
+    "title": "Did Jacob really command that Joseph forgive his brothers?",
+    "pasuk": {
+     "text": "אביך צוה לפני מותו לאמר",
+     "ref": "Genesis 50:16",
+     "label": "Genesis 50:16"
+    },
+    "question": "The brothers say \"your father commanded before he died.\" The Torah records no such command, and Joseph was with Jacob at his death. Was this a true command, or an invention?",
+    "asked_by": [
+     {
+      "name": "Haamek Davar",
+      "ref": "Haamek Davar on Genesis 50:16:1",
+      "era": "acharon",
+      "quote": "הוא תמוה שהרי יוסף לא זזה ידו מאביו בשעת מותו ואיך צוה והוא לא ידע"
+     },
+     {
+      "name": "Da'at Zekenim",
+      "ref": "Da'at Zekenim on Genesis 50:16:1",
+      "era": "rishon",
+      "quote": "ובחיי אביהם למה לא צוו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: they altered the matter for the sake of peace; Jacob did not command this, so that Joseph would not be suspected in his eyes.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 50:16:2",
+        "quote": "שנו בדבר מפני השלום כי לא צוה יעקב כן"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Lekach Tov: it is permitted to change for the sake of peace, as Scripture does with Sarah.",
+      "sources": [
+       {
+        "name": "Midrash Lekach Tov",
+        "ref": "Midrash Lekach Tov, Genesis 50:16:2",
+        "quote": "מותר לשנות מפני דרכי שלום"
+       }
+      ]
+     },
+     {
+      "text": "Sforno: Jacob did command that they say \"your father commanded\" if they feared, but not because he suspected Joseph at all.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 50:16:2",
+        "quote": "שאינו חושד אותך כלל אבל שאם יראו אחיך"
+       }
+      ]
+     },
+     {
+      "text": "Haamek Davar: they understood from Jacob's blessing of Joseph that his arms were nimble, praising him for not shooting arrows at those who embittered him, and this was Jacob's request.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Genesis 50:16:1",
+        "quote": "ויפזו זרועי ידיו ששבח אותו שלא ירה חצים וקשת להממררים לו"
+       }
+      ]
+     }
+    ],
+    "why": "It tests whether peace in the family may justify rewording a father's words."
+   }
+  ],
+  "sources_consulted": [
+   "Mizrachi",
+   "Rashi",
+   "Sforno",
+   "Shadal",
+   "Midrash Lekach Tov",
+   "Haamek Davar",
+   "Chizkuni",
+   "Chatam Sofer",
+   "Rashbam",
+   "Or HaChaim",
+   "Kli Yakar",
+   "Bereshit Rabbah",
+   "Malbim",
+   "Tur HaArokh",
+   "Midrash Aggadah",
+   "Da'at Zekenim"
+  ]
+ },
+ "hebrew": {
+  "summary": "יעקב מסיים לברך את בניו בבנימין, זאב הטורף בבוקר ומחלק שלל בערב, ומצוה אותם לקברו במערת המכפלה עם אברהם ושרה, יצחק ורבקה, ולאה. הוא נפטר, ויוסף בוכה עליו וחונטים אותו. מצרים בוכים שבעים יום, פרעה מתיר ליוסף לעלות, ומסע גדול קובר את יעקב במכפלה אחרי אבל שבעה ימים בגורן האטד. בחזרה האחים חוששים שיוסף ינקום בהם עתה שמת אביהם, ושולחים אליו שיעקב צוה לסלוח להם; יוסף בוכה ואומר להם אל תיראו, כי אלהים חשבה לטובה להחיות עם רב.",
+  "questions": [
+   {
+    "title": "למה בכו המצרים שבעים יום על יעקב?",
+    "pasuk": {
+     "text": "ויבכו אתו מצרים שבעים יום",
+     "ref": "Genesis 50:3",
+     "label": "בראשית נ, ג"
+    },
+    "question": "ארבעים יום לחניטה, ומצרים בכו אותו שבעים יום. מדוע בכו המצרים על יעקב, והעבריים היו מאוסים בעיניהם, ומדוע אין די בכבוד יוסף?",
+    "asked_by": [
+     {
+      "name": "מזרחי",
+      "ref": "Mizrachi, Genesis 50:3:3",
+      "era": "acharon",
+      "quote": "למה בכו אותו והלא העבריים מאוסים היו בעיני המצריים"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: לפי שבאה להם ברכה לרגלו.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 50:3:2",
+        "quote": "לפי שבאה להם ברכה לרגלו"
+       }
+      ]
+     },
+     {
+      "text": "ספורנו: בכו מצד מה שהוא ישראל, שהיה ראוי לשררה ולכבוד מלכות.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 50:3:1",
+        "quote": "מצד מה שהוא ישראל שהיה ראוי לשררה ולכבוד מלכות"
+       }
+      ]
+     },
+     {
+      "text": "שד\"ל: בכו לכבודו של יוסף.",
+      "sources": [
+       {
+        "name": "שד\"ל",
+        "ref": "Shadal on Genesis 50:3:1",
+        "quote": "לכבודו של יוסף"
+       }
+      ]
+     },
+     {
+      "text": "מדרש לקח טוב: שבעים יום כנגד שבעים נפש שבאו למצרים.",
+      "sources": [
+       {
+        "name": "מדרש לקח טוב",
+        "ref": "Midrash Lekach Tov, Genesis 50:3:1",
+        "quote": "כנגד שבעים נפש שבאו למצרים"
+       }
+      ]
+     }
+    ],
+    "why": "היא שואלת אם בכי מצרים היה הכרת טובה, כבוד ליוסף, או הכרה ביעקב עצמו."
+   },
+   {
+    "title": "מדוע פונה יוסף אל בית פרעה ולא אל פרעה עצמו?",
+    "pasuk": {
+     "text": "וידבר יוסף אל בית פרעה לאמר",
+     "ref": "Genesis 50:4",
+     "label": "בראשית נ, ד"
+    },
+    "question": "יוסף היה צריך רשות פרעה לצאת ממצרים, אך הכתוב אומר שדיבר אל בית פרעה וביקש מהם לדבר באזני פרעה.",
+    "asked_by": [
+     {
+      "name": "שד\"ל",
+      "ref": "Shadal on Genesis 50:4:1",
+      "era": "acharon",
+      "quote": "ולא דבר לפרעה עצמו כי אין לבוא אל שער המלך בלבוש שק ואבל"
+     }
+    ],
+    "answers": [
+     {
+      "text": "ספורנו: אין לבוא אל שער המלך בלבוש שק.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 50:4:1",
+        "quote": "אין לבא אל שער המלך בלבוש שק"
+       }
+      ]
+     },
+     {
+      "text": "העמק דבר: כל זמן שלא נקבר אביו הוא אונן ואינו ראוי להתראות את המלך.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Genesis 50:4:1",
+        "quote": "כל זמן שלא נקבר אביו הרי הוא בכלל אונן ואינו ראוי להתראות את המלך"
+       }
+      ]
+     },
+     {
+      "text": "חזקוני: יוסף חשש שיקשה בעיני פרעה שהוא יעזוב את הארץ, ופרעה ירא שמא ישאר יוסף בארץ כנען.",
+      "sources": [
+       {
+        "name": "חזקוני",
+        "ref": "Chizkuni, Genesis 50:4:1",
+        "quote": "חשב שיקשה בעיני פרעה איך יעזוב הוא את הארץ"
+       }
+      ]
+     }
+    ],
+    "why": "שתי דרכי הסבר: דין אבלות, או זהירות מדינית."
+   },
+   {
+    "title": "מדוע מוסיף יוסף \"ואשובה\" בבקשתו לקבור את אביו?",
+    "pasuk": {
+     "text": "אבי השביעני לאמר הנה אנכי מת",
+     "ref": "Genesis 50:5",
+     "label": "בראשית נ, ה"
+    },
+    "question": "יוסף אומר \"ועתה אעלה נא ואקברה את אבי ואשובה\". למה נאמרו \"ועתה\" ו\"ואשובה\", ואיך שבועה מחייבת בן שאינו ברשות עצמו?",
+    "asked_by": [
+     {
+      "name": "חתם סופר",
+      "ref": "Chatam Sofer on Torah, Vayechi 51",
+      "era": "acharon",
+      "quote": "לשון ועתה וגם ואשובה מיותר והנה לכאורה השבועה עצמה נראה כמורד"
+     }
+    ],
+    "answers": [
+     {
+      "text": "חתם סופר: דברי יעקב לא ישובו ריקם, ורוח עלולה לשאת אותו לשם, ולכן ביקש רשות ללכת ואז לשוב.",
+      "sources": [
+       {
+        "name": "חתם סופר",
+        "ref": "Chatam Sofer on Torah, Vayechi 51",
+        "quote": "ורוח מאת ד יבוא וישאני לשם ואז לא אדע אם בידי לשוב"
+       }
+      ]
+     },
+     {
+      "text": "רשב\"ם: \"ואשובה\" - שלא ידאג פרעה שיעזוב את ארצו לגמרי.",
+      "sources": [
+       {
+        "name": "רשב\"ם",
+        "ref": "Rashbam on Genesis 50:5:1",
+        "quote": "אל ידאג שאני מניח את ארצו לגמרי"
+       }
+      ]
+     },
+     {
+      "text": "העמק דבר: יוסף לא אמר נשבעתי לאבי אלא אבי השביעני, כדי שפרעה לא ישאל איך נשבע בלי רשות.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Genesis 50:5:1",
+        "quote": "לא אמר נשבעתי לאבי שלא ישאל פרעה היאך נשבע בלי רשות"
+       }
+      ]
+     },
+     {
+      "text": "אור החיים: יוסף שולל את טענת פרעה למה לא נמלך עמו; יעקב לא נתן לו זמן להמלך.",
+      "sources": [
+       {
+        "name": "אור החיים",
+        "ref": "Or HaChaim on Genesis 50:5:2",
+        "quote": "למה לא נמלך עמו קדם השבועה"
+       }
+      ]
+     }
+    ],
+    "why": "היא מראה איך הציג יוסף שבועה שאינו יכול להפר בפני מלך ששולט בו."
+   },
+   {
+    "title": "מדוע נקרא המקום \"גורן האטד\"?",
+    "pasuk": {
+     "text": "ויבאו עד גרן האטד",
+     "ref": "Genesis 50:10",
+     "label": "בראשית נ, י"
+    },
+    "question": "אם כל גורן מוקף קוצים, מדוע נקרא זה גורן האטד יותר משאר הגרנות, ולמה חוזר הכתוב על השם בדברי הכנענים?",
+    "asked_by": [
+     {
+      "name": "כלי יקר",
+      "ref": "Kli Yakar on Genesis 50:10:1",
+      "era": "acharon",
+      "quote": "ואם דרכו של כל גרן להיות מוקף קוצים למה נקרא זה גרן האטד יותר משאר הגרנות"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: מלכי כנען ונשיאי ישמעאל באו למלחמה, ראו כתרו של יוסף תלוי בארונו, ותלו כתריהם והקיפוהו כגורן המוקף סייג של קוצים.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 50:10:1",
+        "quote": "וכיון שראו כתרו של יוסף תלוי בארונו של יעקב עמדו כלן ותלו בו כתריהם"
+       }
+      ]
+     },
+     {
+      "text": "בראשית רבה: לא מצאנו מקום ששמו אטד; הכנענים ראויים היו לדוש כאטד ונצולו בזכות החסד שעשו.",
+      "sources": [
+       {
+        "name": "בראשית רבה",
+        "ref": "Bereshit Rabbah 100:6",
+        "quote": "חזרנו על כל המקרא ולא מצאנו מקום ששמו אטד"
+       }
+      ]
+     },
+     {
+      "text": "כלי יקר: גורן מוקף קוצים מכל צד נזדמן להם פתאום, סימן שהרעב יחזור במות יעקב.",
+      "sources": [
+       {
+        "name": "כלי יקר",
+        "ref": "Kli Yakar on Genesis 50:10:2",
+        "quote": "פתאום נזדמן להם גרן אחד שהיה מוקף קוצים מכל צד"
+       }
+      ]
+     },
+     {
+      "text": "שד\"ל: כך היה נקרא המקום, ואטד הוא מין קוצים.",
+      "sources": [
+       {
+        "name": "שד\"ל",
+        "ref": "Shadal on Genesis 50:10:1",
+        "quote": "כך היה נקרא המקום ההוא ואטד מין ממיני הקוצים"
+       }
+      ]
+     }
+    ],
+    "why": "שם שנראה פשוט נהפך לנס, למדרש על כנען, או לשם מקום פשוט."
+   },
+   {
+    "title": "מדוע קראו הכנענים לאבל יעקב \"אבל כבד זה למצרים\"?",
+    "pasuk": {
+     "text": "אבל כבד זה למצרים",
+     "ref": "Genesis 50:11",
+     "label": "בראשית נ, יא"
+    },
+    "question": "המתאבלים היו בני יעקב, אך הכנענים אמרו \"אבל כבד זה למצרים\" והמקום נקרא אבל מצרים. למה ייחסו לאבל זה למצרים, ולמה \"כבד\"?",
+    "asked_by": [
+     {
+      "name": "כלי יקר",
+      "ref": "Kli Yakar on Genesis 50:10:1",
+      "era": "acharon",
+      "quote": "ועוד למה הספידו המצרים וכי היו בניו או קרוביו שהספידו עליו כל כך בלב שלם"
+     }
+    ],
+    "answers": [
+     {
+      "text": "מדרש לקח טוב: הראו באצבע בארונו של יעקב ואמרו אבל כבד זה למצרים.",
+      "sources": [
+       {
+        "name": "מדרש לקח טוב",
+        "ref": "Midrash Lekach Tov, Genesis 50:11:1",
+        "quote": "מלמד שהראו באצבע בארונו של יעקב אבינו"
+       }
+      ]
+     },
+     {
+      "text": "העמק דבר: עיקר האבל היה בשביל מצרים עצמם, שעשה להם יעקב רוב טובה בעליית היאור.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Genesis 50:11:1",
+        "quote": "בשביל מצרים עצמם"
+       }
+      ]
+     },
+     {
+      "text": "כלי יקר: כשמת יעקב חזר הרעב כבתחילה, ולכן היה אבל המצרים כבד.",
+      "sources": [
+       {
+        "name": "כלי יקר",
+        "ref": "Kli Yakar on Genesis 50:10:2",
+        "quote": "ועל כן עשו המצריים אבל כבד בעבור כי כבד הרעב כבראשונה"
+       }
+      ]
+     },
+     {
+      "text": "מלבי\"ם: רק כשבאו לעבר הירדן הרגישו המצרים שאבדו אבדה גדולה, שלא זכו שיקבר בארצם.",
+      "sources": [
+       {
+        "name": "מלבי\"ם",
+        "ref": "Malbim on Genesis 50:10:1",
+        "quote": "עתה שבאו לעבר הירדן הרגישו מצרים כי אבדו אבדה גדולה במותו"
+       }
+      ]
+     }
+    ],
+    "why": "המסתכלים הכנענים רואים אבל גדול מאבל המשפחה, והמפרשים שואלים אבל של מי הוא."
+   },
+   {
+    "title": "מה בדיוק צוה יעקב את בניו \"כאשר צום\"?",
+    "pasuk": {
+     "text": "ויעשו בניו לו כן כאשר צום",
+     "ref": "Genesis 50:12",
+     "label": "בראשית נ, יב"
+    },
+    "question": "הכתוב אומר שבניו עשו לו כאשר צום. מה היה הציווי, ולמה הוצאו בני הבנים?",
+    "asked_by": [
+     {
+      "name": "רש\"י",
+      "ref": "Rashi on Genesis 50:12:1",
+      "era": "rishon",
+      "quote": "מהו אשר צום"
+     },
+     {
+      "name": "טור הארוך",
+      "ref": "Tur HaArokh, Genesis 50:12:1",
+      "era": "rishon",
+      "quote": "האיך לא יזהרו מלישא בנות כנען"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: שישאו רק בניו, לא בני בניו ולא איש מצרי, וקבע להם מקום כסדר מסע הדגלים; לוי ויוסף לא נשאו ומנשה ואפרים תחתיהם.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 50:13:1",
+        "quote": "אל ישאו מטתי לא איש מצרי ולא אחד מבניכם שהם מבנות כנען אלא אתם"
+       }
+      ]
+     },
+     {
+      "text": "מלבי\"ם: צוה שרק בניו ישאו, כסדר חניית הדגלים, וסדר זה נשאר לדורות בדגלים.",
+      "sources": [
+       {
+        "name": "מלבי\"ם",
+        "ref": "Malbim on Genesis 50:12:1",
+        "quote": "שצוה שרק בניו ישאו לא בני בניו ולא זולתם וכן צוה שישאו אותו כסדר חניית הדגלים"
+       }
+      ]
+     },
+     {
+      "text": "העמק דבר: לא חקרו את הטעמים שאמר להם יעקב, אלא עשו כי כך צוה אביהם; כן במצוות ה'.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Genesis 50:12:2",
+        "quote": "אלא העיקר משום שכך צוה אביהם"
+       }
+      ]
+     },
+     {
+      "text": "מדרש לקח טוב: לא שינו מפקודתו, ומצרים התחילו לנהוג בהם כבוד.",
+      "sources": [
+       {
+        "name": "מדרש לקח טוב",
+        "ref": "Midrash Lekach Tov, Genesis 50:12:1",
+        "quote": "לא שינו מפקודתו"
+       }
+      ]
+     }
+    ],
+    "why": "רש\"י רואה ציווי של סדר והרחקה; אחרים רואים את איכות הציות."
+   },
+   {
+    "title": "מה \"ראו\" האחים ולמה פחדו מנקמת יוסף?",
+    "pasuk": {
+     "text": "ויראו אחי יוסף כי מת אביהם",
+     "ref": "Genesis 50:15",
+     "label": "בראשית נ, טו"
+    },
+    "question": "אחרי שנים של פרנסה מיוסף, אומר הכתוב \"ויראו אחי יוסף כי מת אביהם\" ופחדו שישיב להם. מה ראו?",
+    "asked_by": [
+     {
+      "name": "רש\"י",
+      "ref": "Rashi on Genesis 50:15:1",
+      "era": "rishon",
+      "quote": "מהו ויראו הכירו במיתתו אצל יוסף"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: הכירו במיתתו אצל יוסף, שהיה מקרבן בשביל כבוד אביו, ומשמת יעקב לא קירבן.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 50:15:1",
+        "quote": "והיה מקרבן בשביל כבוד אביו ומשמת יעקב לא קרבן"
+       }
+      ]
+     },
+     {
+      "text": "חזקוני: בחזרתם עבר יוסף על הבור וברך שעשה לו נס במקום הזה, והם חששו שתתחדש עליו הרעה.",
+      "sources": [
+       {
+        "name": "חזקוני",
+        "ref": "Chizkuni, Genesis 50:15:1",
+        "quote": "עבר על בור שהשליכוהו אחיו וברך עליו שעשה לי נסים במקום הזה"
+       }
+      ]
+     },
+     {
+      "text": "מדרש אגדה: ראו שפירש מהם, כי כל זמן שיעקב חי היה אוכל עמהם.",
+      "sources": [
+       {
+        "name": "מדרש אגדה",
+        "ref": "Midrash Aggadah, Genesis 50:15:1",
+        "quote": "ראו שפירש מהם שכל זמן שהיה יעקב אביהם קים היה אוכל עמהם"
+       }
+      ]
+     },
+     {
+      "text": "מלבי\"ם: כל עוד לא נקבר, האחווה הייתה מצד האב; עתה ראו שאין דבר שיאגד אותה, והאחווה מעוררת איבה בזכרם מה שעשו.",
+      "sources": [
+       {
+        "name": "מלבי\"ם",
+        "ref": "Malbim on Genesis 50:15:1",
+        "quote": "עתה הכירו וידעו שמת אביהם שאין דבר שיאגד האחוה ביניהם"
+       }
+      ]
+     }
+    ],
+    "why": "היא שואלת אם הפחד נבע משינוי בהתנהגות יוסף או מצפונם של האחים."
+   },
+   {
+    "title": "האם באמת צוה יעקב שיסלח יוסף לאחיו?",
+    "pasuk": {
+     "text": "אביך צוה לפני מותו לאמר",
+     "ref": "Genesis 50:16",
+     "label": "בראשית נ, טז"
+    },
+    "question": "האחים אומרים \"אביך צוה לפני מותו\". התורה לא מזכירה ציווי כזה, ויוסף היה אצל יעקב במותו. האם זה ציווי אמת או המצאה?",
+    "asked_by": [
+     {
+      "name": "העמק דבר",
+      "ref": "Haamek Davar on Genesis 50:16:1",
+      "era": "acharon",
+      "quote": "הוא תמוה שהרי יוסף לא זזה ידו מאביו בשעת מותו ואיך צוה והוא לא ידע"
+     },
+     {
+      "name": "דעת זקנים",
+      "ref": "Da'at Zekenim on Genesis 50:16:1",
+      "era": "rishon",
+      "quote": "ובחיי אביהם למה לא צוו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: שינו בדבר מפני השלום, כי לא צוה יעקב כן, שלא נחשד יוסף בעיניו.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 50:16:2",
+        "quote": "שנו בדבר מפני השלום כי לא צוה יעקב כן"
+       }
+      ]
+     },
+     {
+      "text": "מדרש לקח טוב: מותר לשנות מפני דרכי שלום, כדכתיב בשרה.",
+      "sources": [
+       {
+        "name": "מדרש לקח טוב",
+        "ref": "Midrash Lekach Tov, Genesis 50:16:2",
+        "quote": "מותר לשנות מפני דרכי שלום"
+       }
+      ]
+     },
+     {
+      "text": "ספורנו: צוה שיאמרו לו זאת אם יראו, אך לא מצד שחושד ביוסף כלל.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 50:16:2",
+        "quote": "שאינו חושד אותך כלל אבל שאם יראו אחיך"
+       }
+      ]
+     },
+     {
+      "text": "העמק דבר: הבינו מברכת יוסף שיעקב שיבח אותו שלא ירה חצים בממררים אותו, ובזה צוה.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Genesis 50:16:1",
+        "quote": "ויפזו זרועי ידיו ששבח אותו שלא ירה חצים וקשת להממררים לו"
+       }
+      ]
+     }
+    ],
+    "why": "היא בוחנת אם שלום בית מתיר לשנות את דברי האב."
+   }
+  ],
+  "sources_consulted": [
+   "מזרחי",
+   "רש\"י",
+   "ספורנו",
+   "שד\"ל",
+   "מדרש לקח טוב",
+   "העמק דבר",
+   "חזקוני",
+   "חתם סופר",
+   "רשב\"ם",
+   "אור החיים",
+   "כלי יקר",
+   "בראשית רבה",
+   "מלבי\"ם",
+   "טור הארוך",
+   "מדרש אגדה",
+   "דעת זקנים"
+  ]
+ }
+}
