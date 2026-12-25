@@ -1,0 +1,1134 @@
+{
+ "date": "2026-12-25",
+ "reading": {
+  "en": "Vayechi",
+  "he": "ויחי",
+  "ref": "Genesis 47:28-50:26",
+  "slugs": [
+   "vayechi"
+  ]
+ },
+ "aliyah": 7,
+ "aliyah_name": {
+  "en": "Shevi'i",
+  "he": "שביעי"
+ },
+ "range": "Genesis 50:21-50:26",
+ "maftir": "Genesis 50:23-50:26",
+ "hebrew_date": {
+  "hebrew": "ט״ו בְּטֵבֵת תשפ״ז",
+  "english": "15 Tevet 5787"
+ },
+ "english": {
+  "summary": "Joseph calms his brothers a second time, promising to sustain them and their children, and speaks to their hearts. Joseph and his father's household stay in Egypt, and he lives 110 years, seeing Ephraim's descendants and the children of Machir born on his knees. Near death he tells his brothers that God will surely remember them and bring them up to the land sworn to Abraham, Isaac and Jacob. He makes the sons of Israel swear to carry up his bones. Joseph dies at 110, is embalmed and placed in a coffin in Egypt, closing the book of Bereshit.",
+  "questions": [
+   {
+    "title": "Why does Joseph tell them again not to fear?",
+    "pasuk": {
+     "text": "אל תיראו אנכי אכלכל אתכם ואת טפכם",
+     "ref": "Genesis 50:21",
+     "label": "Genesis 50:21"
+    },
+    "question": "Joseph had already reassured the brothers at verse 19–20 that God meant it for good. Why do they need to hear 'fear not' a second time, and why does he promise to sustain them?",
+    "asked_by": [
+     {
+      "name": "Chatam Sofer",
+      "ref": "Chatam Sofer on Torah, Vayechi 60",
+      "era": "acharon",
+      "quote": "יל\"ד למה יראו עוד אחר שכבר פייסום"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Haamek Davar: he says it a second time so they will not think that although he will not harm them, he will no longer sustain them.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Genesis 50:21:1",
+        "quote": "שלא יחשבו שאע״ג שלא ירע להם מ״מ לא יכלכל אותם עוד"
+       }
+      ]
+     },
+     {
+      "text": "Tzror HaMor: the famine returned to Egypt after Jacob's death, and 'I will sustain you' meant Joseph would feed them.",
+      "sources": [
+       {
+        "name": "Tzror HaMor",
+        "ref": "Tzror HaMor on Torah, Genesis 50:21:1",
+        "quote": "לאות שחזר הרעב למצרים אחר פטירת יעקב"
+       }
+      ]
+     },
+     {
+      "text": "Sifrei Devarim: the sustaining spoken of here is the same as in the years of famine mentioned earlier.",
+      "sources": [
+       {
+        "name": "Sifrei Devarim",
+        "ref": "Sifrei Devarim 38:8",
+        "quote": "מה כלכול האמור להלן בשני רעבון הכתוב מדבר"
+       }
+      ]
+     },
+     {
+      "text": "Chatam Sofer: the brothers feared Joseph would take vengeance on them in this world, and he told them he would not.",
+      "sources": [
+       {
+        "name": "Chatam Sofer",
+        "ref": "Chatam Sofer on Torah, Vayechi 60",
+        "quote": "והנה האחים דאגו שיוסף ינקום נקמתם בעוה\"ז"
+       }
+      ]
+     },
+     {
+      "text": "HaKtav VeHaKabalah: he promised to sustain them from his own, so they would not wait at others' tables, and spoke to their heart about this.",
+      "sources": [
+       {
+        "name": "HaKtav VeHaKabalah",
+        "ref": "HaKtav VeHaKabalah, Genesis 50:21:1",
+        "quote": "לפי שהבטיחם לכלכלם ולהאכילם משלו"
+       }
+      ]
+     }
+    ],
+    "why": "It shows that the brothers' fear was not fully calmed by the first reassurance."
+   },
+   {
+    "title": "Does 'ten candles cannot put out one candle' really comfort the brothers?",
+    "pasuk": {
+     "text": "וינחם אותם וידבר על לבם",
+     "ref": "Genesis 50:21",
+     "label": "Genesis 50:21"
+    },
+    "question": "The midrash says Joseph comforted them with 'ten candles could not extinguish one candle'. But why is that a comfort, when a king can have ten men killed, and why call people 'candles'?",
+    "asked_by": [
+     {
+      "name": "Siftei Chakhamim",
+      "ref": "Siftei Chakhamim, Genesis 50:21:1",
+      "era": "acharon",
+      "quote": "אבל א\"ל דאין יכול להרוג עשרה דזה אין ראיה דיוסף היה מלך"
+     },
+     {
+      "name": "Chatam Sofer",
+      "ref": "Chatam Sofer on Torah, Vayechi 62",
+      "era": "acharon",
+      "quote": "אין ללמוד ק\"ו אם עשרה רצחנים לא יוכלו להתגבר על א'"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: he spoke words that are accepted by the heart: Is there a brother who kills his brothers?",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Genesis 50:21:1",
+        "quote": "יש לך אח שהורג את אחיו"
+       }
+      ]
+     },
+     {
+      "text": "Gur Aryeh: the tribes are like shining candles, like the twelve stars that light the world, so they could not be destroyed.",
+      "sources": [
+       {
+        "name": "Gur Aryeh",
+        "ref": "Gur Aryeh on Bereishit 50:21:1",
+        "quote": "השבטים הם כמו נרות המאירים"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Tanchuma Buber: Joseph said: you were ten and could not prevail over me, and I am one who can prevail over ten, therefore he comforted them.",
+      "sources": [
+       {
+        "name": "Midrash Tanchuma Buber",
+        "ref": "Midrash Tanchuma Buber, Shemot 2:2",
+        "quote": "אתם עשרה ולא יכולתם לי"
+       }
+      ]
+     },
+     {
+      "text": "Bereshit Rabbah: ten stars sought to destroy one star and could not, and the twelve tribes correspond to the twelve hours and twelve constellations.",
+      "sources": [
+       {
+        "name": "Bereshit Rabbah",
+        "ref": "Bereshit Rabbah 100:9",
+        "quote": "עשרה כוכבים בקשו לאבד כוכב אחד ולא יכלו לו"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how the sages explained what 'speaking to the heart' meant."
+   },
+   {
+    "title": "Did Joseph see Ephraim's grandchildren or great-grandchildren?",
+    "pasuk": {
+     "text": "וירא יוסף לאפרים בני שלשים",
+     "ref": "Genesis 50:23",
+     "label": "Genesis 50:23"
+    },
+    "question": "'Children of thirds' (shilleshim) can mean third generation or the fourth. How many generations did Joseph see from Ephraim, and what does 'also the children of Machir' add?",
+    "asked_by": [
+     {
+      "name": "Shadal",
+      "ref": "Shadal on Genesis 50:23:1",
+      "era": "acharon",
+      "quote": "בני בנים נקראים לפעמים שלשים"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Ibn Ezra: because the word 'children' is in the construct, the children are fourth generation.",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Genesis 50:23:1",
+        "quote": "בעבור היות מלת בני סמוכה"
+       }
+      ]
+     },
+     {
+      "text": "Ralbag: the children of the thirds of Ephraim are his fourth generation.",
+      "sources": [
+       {
+        "name": "Ralbag",
+        "ref": "Ralbag Beur HaMilot on Torah, Genesis 50:23:1",
+        "quote": "בני השלישים לאפרים הם רביעים לו"
+       }
+      ]
+     },
+     {
+      "text": "Bekhor Shor: it is the fourth generation, and Ephraim already received Jacob's blessing that he would be greater than Manasseh.",
+      "sources": [
+       {
+        "name": "Bekhor Shor",
+        "ref": "Bekhor Shor, Genesis 50:23:1",
+        "quote": "לאפרים בני שלשים. והוא רביעי"
+       }
+      ]
+     },
+     {
+      "text": "Bereshit Rabbati: he saw three generations from Ephraim and four from Manasseh.",
+      "sources": [
+       {
+        "name": "Bereshit Rabbati",
+        "ref": "Bereshit Rabbati, Parashat Vayechi 48",
+        "quote": "שראה לאפרים ג' דורות ולמנשה ד' דורות"
+       }
+      ]
+     }
+    ],
+    "why": "The sources disagree on which son was blessed with more generations, and this touches Jacob's blessing."
+   },
+   {
+    "title": "Why is the doubled 'pakod yifkod' the sign of the true redeemer?",
+    "pasuk": {
+     "text": "ואלהים פקד יפקד אתכם",
+     "ref": "Genesis 50:24",
+     "label": "Genesis 50:24"
+    },
+    "question": "Joseph says 'God will surely remember you' with the verb doubled. Why would a doubled word of remembrance be a sign of the true redeemer?",
+    "asked_by": [
+     {
+      "name": "Alshekh",
+      "ref": "Alshekh on Torah, Genesis 50:23:1-3",
+      "era": "acharon",
+      "quote": "וצריך טוב טעם אל היות כפל הפקידה סימן אל אמתת הגואל"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Alshekh: Israel had a great pledge to be redeemed, since the Shekhinah and the heavenly retinue were in Egypt with them.",
+      "sources": [
+       {
+        "name": "Alshekh",
+        "ref": "Alshekh on Torah, Genesis 50:23:1-3",
+        "quote": "משכון גדול היה להם לישראל ליגאל"
+       }
+      ]
+     },
+     {
+      "text": "Bereshit Rabbati: Abraham passed the sign to Isaac, Isaac to Jacob, and Jacob to Joseph, that every redeemer who says it in the doubled form is a true redeemer.",
+      "sources": [
+       {
+        "name": "Bereshit Rabbati",
+        "ref": "Bereshit Rabbati, Parashat Vayechi 49",
+        "quote": "ואומר בלשון פקודה מוכפלת, דעו שהוא גואל של אמת"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Tanchuma Buber: when Moses and Aaron said 'pakod pakadti', the people believed immediately.",
+      "sources": [
+       {
+        "name": "Midrash Tanchuma Buber",
+        "ref": "Midrash Tanchuma Buber, Shemot 21:1",
+        "quote": "כל גואל שיבא בסימן הזה פקוד פקדתי"
+       }
+      ]
+     },
+     {
+      "text": "Meshekh Chokhmah: this taught the generations not to go up on their own until a prophet from God says 'pakod'.",
+      "sources": [
+       {
+        "name": "Meshekh Chokhmah",
+        "ref": "Meshekh Chokhmah, Vayekhi 35",
+        "quote": "שלא יעלו מעצמן ולא כמו שעשו בני אפרים"
+       }
+      ]
+     }
+    ],
+    "why": "The same words later identified Moses as the true redeemer."
+   },
+   {
+    "title": "Why did Joseph swear 'the sons of Israel' and not his brothers?",
+    "pasuk": {
+     "text": "וישבע יוסף את בני ישראל",
+     "ref": "Genesis 50:25",
+     "label": "Genesis 50:25"
+    },
+    "question": "The verse says Joseph made the sons of Israel swear, not his brothers or his own sons. Who was included in the oath, and why was it not worded as his brothers?",
+    "asked_by": [
+     {
+      "name": "Rabbeinu Bahya",
+      "ref": "Rabbeinu Bahya, Bereshit 50:25:1-3",
+      "era": "rishon",
+      "quote": "היה הכתוב ראוי לומר וישבע יוסף את אחיו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rabbeinu Bahya: the verse teaches that he made everyone of the sons of Israel swear, even those yet to be born.",
+      "sources": [
+       {
+        "name": "Rabbeinu Bahya",
+        "ref": "Rabbeinu Bahya, Bereshit 50:25:1-3",
+        "quote": "מלמד שהשביע לכל מי שהוא מבני ישראל ואפילו העתידים להיות"
+       }
+      ]
+     },
+     {
+      "text": "Tur HaArokh: seeing that his brothers were old, he made all their sons swear to command their own sons at the time of redemption.",
+      "sources": [
+       {
+        "name": "Tur HaArokh",
+        "ref": "Tur HaArokh, Genesis 50:25:1",
+        "quote": "כי בראותו שאחיו זקנים השביע כל בניהם"
+       }
+      ]
+     },
+     {
+      "text": "Meshekh Chokhmah: he did not swear his own sons, since some of them would inherit across the Jordan and might bury him there.",
+      "sources": [
+       {
+        "name": "Meshekh Chokhmah",
+        "ref": "Meshekh Chokhmah, Vayekhi 36",
+        "quote": "משום שידע שבניו חלק מהם ירשו מעבר הירדן"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how wide the commitment to bring up Joseph's bones was meant to be."
+   },
+   {
+    "title": "Why did Joseph not ask to be taken up at once, as Jacob did?",
+    "pasuk": {
+     "text": "וישבע יוסף את בני ישראל לאמר פקד יפקד אלהים אתכם והעליתם את עצמתי מזה",
+     "ref": "Genesis 50:25",
+     "label": "Genesis 50:25"
+    },
+    "question": "Jacob had Joseph take him to Canaan immediately, but Joseph asks only that his bones be taken up much later. Why the difference?",
+    "asked_by": [
+     {
+      "name": "Bekhor Shor",
+      "ref": "Bekhor Shor, Genesis 50:24:1",
+      "era": "rishon",
+      "quote": "ולא השביע אליהם מיד כמו שעשה יעקב לו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Bekhor Shor: because they had no certainty of being able to do it.",
+      "sources": [
+       {
+        "name": "Bekhor Shor",
+        "ref": "Bekhor Shor, Genesis 50:24:1",
+        "quote": "לפי שאין ספק בידם"
+       }
+      ]
+     },
+     {
+      "text": "Tur HaArokh: perhaps they could not carry him now, and Pharaoh would not have let them take him out of the land.",
+      "sources": [
+       {
+        "name": "Tur HaArokh",
+        "ref": "Tur HaArokh, Genesis 50:25:1",
+        "quote": "וגם פרעה לא היה מניחם להוציאו מן הארץ"
+       }
+      ]
+     },
+     {
+      "text": "Bereshit Rabbah: the word 'with you' teaches it was to be when they would go up.",
+      "sources": [
+       {
+        "name": "Bereshit Rabbah",
+        "ref": "Bereshit Rabbah 100:11",
+        "quote": "אתכם כשתהיו עולין"
+       }
+      ]
+     }
+    ],
+    "why": "The contrast shows how Joseph understood the length of the exile."
+   },
+   {
+    "title": "Why does Joseph say 'my bones' instead of 'me'?",
+    "pasuk": {
+     "text": "והעליתם את עצמתי מזה",
+     "ref": "Genesis 50:25",
+     "label": "Genesis 50:25"
+    },
+    "question": "Joseph asks that they take up 'my bones'. Why does he call himself bones while still alive?",
+    "asked_by": [
+     {
+      "name": "Torah Temimah",
+      "ref": "Torah Temimah on Torah, Genesis 50:25:2",
+      "era": "acharon",
+      "quote": "מפני מה נקרא יוסף עצמות בחייו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Torah Temimah: because he did not protest the honor of his father.",
+      "sources": [
+       {
+        "name": "Torah Temimah",
+        "ref": "Torah Temimah on Torah, Genesis 50:25:2",
+        "quote": "מפני שלא מיחה בכבוד אביו"
+       }
+      ]
+     },
+     {
+      "text": "Bereshit Rabbati: he heard his brothers call Jacob 'your servant our father' and did not protest, so he is called by a word of disgrace.",
+      "sources": [
+       {
+        "name": "Bereshit Rabbati",
+        "ref": "Bereshit Rabbati, Parashat Vayechi 50",
+        "quote": "זה יוסף שהיה שומע בזיונו של אביו שהיו אחיו אומרים לו עבדך אבינו ולא מיחה בהם"
+       }
+      ]
+     }
+    ],
+    "why": "It links the wording of his request to his silence at his father's dishonor."
+   },
+   {
+    "title": "Who embalmed Joseph?",
+    "pasuk": {
+     "text": "וימת יוסף בן מאה ועשר שנים ויחנטו אתו",
+     "ref": "Genesis 50:26",
+     "label": "Genesis 50:26"
+    },
+    "question": "The verse says 'and they embalmed him' without saying who. Did the Egyptian physicians embalm him, or his brothers?",
+    "asked_by": [
+     {
+      "name": "Bereshit Rabbah",
+      "ref": "Bereshit Rabbah 100:11",
+      "era": "chazal",
+      "quote": "מי חנטו רבי פנחס ורבי יהודה בשם רבי נחמיה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rabbi Yehudah in Bereshit Rabbah: physicians embalmed him.",
+      "sources": [
+       {
+        "name": "Bereshit Rabbah",
+        "ref": "Bereshit Rabbah 100:11",
+        "quote": "רבי יהודה אמר רופאים חנטו אותו"
+       }
+      ]
+     },
+     {
+      "text": "Rabbi Pinchas in Bereshit Rabbah: the tribes embalmed him.",
+      "sources": [
+       {
+        "name": "Bereshit Rabbah",
+        "ref": "Bereshit Rabbah 100:11",
+        "quote": "ורבי פנחס אמר שבטים חנטו אותו"
+       }
+      ]
+     },
+     {
+      "text": "Ibn Ezra: the physicians.",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Genesis 50:26:1",
+        "quote": "ויחנטו אותו הרופאים"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Tanchuma: Joseph was buried in the burial of kings, as it says 'and they embalmed him'.",
+      "sources": [
+       {
+        "name": "Midrash Tanchuma",
+        "ref": "Midrash Tanchuma, Beshalach 2:2",
+        "quote": "בקבורת המלכים היה יוסף קבור"
+       }
+      ]
+     }
+    ],
+    "why": "It shows whether his honor in death came from Egypt or from his brothers."
+   },
+   {
+    "title": "Why was Joseph placed in a coffin, unlike the other patriarchs?",
+    "pasuk": {
+     "text": "ויישם בארון במצרים",
+     "ref": "Genesis 50:26",
+     "label": "Genesis 50:26"
+    },
+    "question": "Joseph is the only one of the forefathers whose coffin is mentioned, and the word is pointed 'ba-aron'. Why was he put in a coffin and not buried?",
+    "asked_by": [
+     {
+      "name": "Chizkuni",
+      "ref": "Chizkuni, Genesis 50:26:3",
+      "era": "rishon",
+      "quote": "בכל שאר האבות לא נזכר הארון"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Chizkuni: the kamatz teaches that during his life they chose it for him and prepared it.",
+      "sources": [
+       {
+        "name": "Chizkuni",
+        "ref": "Chizkuni, Genesis 50:26:3",
+        "quote": "ללמדך שבחייו בחרוהו לו והכינוהו"
+       }
+      ]
+     },
+     {
+      "text": "Ibn Ezra: the kamatz means that he prepared it for himself.",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Genesis 50:26:3",
+        "quote": "וטעם בארון בקמצות הבי\"ת הוא שהכין לנפשו"
+       }
+      ]
+     },
+     {
+      "text": "Bekhor Shor: so that he would be easy to carry when God remembers them.",
+      "sources": [
+       {
+        "name": "Bekhor Shor",
+        "ref": "Bekhor Shor, Genesis 50:26:1",
+        "quote": "כדי שיהיה מצוי לנשאו"
+       }
+      ]
+     },
+     {
+      "text": "Sforno: they left his bones in the coffin and did not bury him in the ground, so the coffin would be known for the generations.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Genesis 50:26:1",
+        "quote": "ולא קברוהו בקרקע"
+       }
+      ]
+     },
+     {
+      "text": "Shadal: his coffin was only a deposit until Israel left Egypt.",
+      "sources": [
+       {
+        "name": "Shadal",
+        "ref": "Shadal on Genesis 50:26:2",
+        "quote": "לא היה אלא לפקדון עד צאתם משם"
+       }
+      ]
+     }
+    ],
+    "why": "The coffin is what made it possible for Moses to take Joseph up at the Exodus."
+   }
+  ],
+  "sources_consulted": [
+   "Chatam Sofer",
+   "Haamek Davar",
+   "Tzror HaMor",
+   "Sifrei Devarim",
+   "HaKtav VeHaKabalah",
+   "Siftei Chakhamim",
+   "Rashi",
+   "Gur Aryeh",
+   "Midrash Tanchuma Buber",
+   "Bereshit Rabbah",
+   "Shadal",
+   "Ibn Ezra",
+   "Ralbag",
+   "Bekhor Shor",
+   "Bereshit Rabbati",
+   "Alshekh",
+   "Meshekh Chokhmah",
+   "Rabbeinu Bahya",
+   "Tur HaArokh",
+   "Torah Temimah",
+   "Midrash Tanchuma",
+   "Chizkuni",
+   "Sforno"
+  ]
+ },
+ "hebrew": {
+  "summary": "יוסף מרגיע את אחיו פעם שנייה, מבטיח לכלכל אותם ואת טפם, ומדבר על לבם. יוסף ובית אביו יושבים במצרים, והוא חי מאה ועשר שנים, רואה את צאצאי אפרים ואת בני מכיר שנולדו על ברכיו. סמוך למותו אומר לאחיו שאלהים פקד יפקד אותם ויעלה אותם אל הארץ שנשבע לאברהם, ליצחק וליעקב. הוא משביע את בני ישראל להעלות את עצמותיו. יוסף מת בן מאה ועשר שנים, חונטים אותו ומשימים אותו בארון במצרים, וסיום ספר בראשית.",
+  "questions": [
+   {
+    "title": "למה אומר יוסף שוב לאחים 'אל תיראו'?",
+    "pasuk": {
+     "text": "אל תיראו אנכי אכלכל אתכם ואת טפכם",
+     "ref": "Genesis 50:21",
+     "label": "בראשית נ, כא"
+    },
+    "question": "יוסף כבר הרגיע את אחיו בפסוקים יט–כ שאלהים חשבה לטובה. מדוע צריכים הם לשמוע 'אל תיראו' פעם שנייה, ומה טעם ההבטחה לכלכל אותם?",
+    "asked_by": [
+     {
+      "name": "חתם סופר",
+      "ref": "Chatam Sofer on Torah, Vayechi 60",
+      "era": "acharon",
+      "quote": "יל\"ד למה יראו עוד אחר שכבר פייסום"
+     }
+    ],
+    "answers": [
+     {
+      "text": "העמק דבר: אמר זאת פעם שנייה שלא יחשבו שאף שלא ירע להם, לא יכלכל אותם עוד.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Genesis 50:21:1",
+        "quote": "שלא יחשבו שאע״ג שלא ירע להם מ״מ לא יכלכל אותם עוד"
+       }
+      ]
+     },
+     {
+      "text": "צרור המור: הרעב חזר למצרים אחר פטירת יעקב, ו'אנכי אכלכל אתכם' הוא הבטחה לזון אותם.",
+      "sources": [
+       {
+        "name": "צרור המור",
+        "ref": "Tzror HaMor on Torah, Genesis 50:21:1",
+        "quote": "לאות שחזר הרעב למצרים אחר פטירת יעקב"
+       }
+      ]
+     },
+     {
+      "text": "ספרי דברים: הכלכול האמור כאן הוא כמו בשני הרעבון האמורים למעלה.",
+      "sources": [
+       {
+        "name": "ספרי דברים",
+        "ref": "Sifrei Devarim 38:8",
+        "quote": "מה כלכול האמור להלן בשני רעבון הכתוב מדבר"
+       }
+      ]
+     },
+     {
+      "text": "חתם סופר: האחים דאגו שיוסף ינקום מהם בעולם הזה, ואמר להם שאינו כן.",
+      "sources": [
+       {
+        "name": "חתם סופר",
+        "ref": "Chatam Sofer on Torah, Vayechi 60",
+        "quote": "והנה האחים דאגו שיוסף ינקום נקמתם בעוה\"ז"
+       }
+      ]
+     },
+     {
+      "text": "הכתב והקבלה: הבטיחם לכלכלם משלו, כדי שלא יצפו לשולחן אחרים, ודיבר על לבם בענין זה.",
+      "sources": [
+       {
+        "name": "הכתב והקבלה",
+        "ref": "HaKtav VeHaKabalah, Genesis 50:21:1",
+        "quote": "לפי שהבטיחם לכלכלם ולהאכילם משלו"
+       }
+      ]
+     }
+    ],
+    "why": "היא מראה שהפחד של האחים לא נרגע לגמרי מהפיוס הראשון."
+   },
+   {
+    "title": "האם 'עשרה נרות לא יכלו לכבות נר אחד' באמת מנחם את האחים?",
+    "pasuk": {
+     "text": "וינחם אותם וידבר על לבם",
+     "ref": "Genesis 50:21",
+     "label": "בראשית נ, כא"
+    },
+    "question": "המדרש אומר שיוסף ניחם אותם ב'עשרה נרות לא יכלו לכבות נר אחד'. אך מה נחמה בכך, והרי מלך יכול להרוג עשרה, ולמה קוראים לשבטים 'נרות'?",
+    "asked_by": [
+     {
+      "name": "שפתי חכמים",
+      "ref": "Siftei Chakhamim, Genesis 50:21:1",
+      "era": "acharon",
+      "quote": "אבל א\"ל דאין יכול להרוג עשרה דזה אין ראיה דיוסף היה מלך"
+     },
+     {
+      "name": "חתם סופר",
+      "ref": "Chatam Sofer on Torah, Vayechi 62",
+      "era": "acharon",
+      "quote": "אין ללמוד ק\"ו אם עשרה רצחנים לא יוכלו להתגבר על א'"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: דיבר דברים המתקבלים על הלב, שאין אח הורג את אחיו.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Genesis 50:21:1",
+        "quote": "יש לך אח שהורג את אחיו"
+       }
+      ]
+     },
+     {
+      "text": "גור אריה: השבטים הם כנרות המאירים, כנגד י\"ב כוכבים המאירים את העולם, ולכן אי אפשר לאבדם.",
+      "sources": [
+       {
+        "name": "גור אריה",
+        "ref": "Gur Aryeh on Bereishit 50:21:1",
+        "quote": "השבטים הם כמו נרות המאירים"
+       }
+      ]
+     },
+     {
+      "text": "מדרש תנחומא בובר: אמר להם: אתם עשרה ולא יכולתם לי, ואני אחד ואוכל לעשרה, לפיכך וינחם אותם.",
+      "sources": [
+       {
+        "name": "מדרש תנחומא בובר",
+        "ref": "Midrash Tanchuma Buber, Shemot 2:2",
+        "quote": "אתם עשרה ולא יכולתם לי"
+       }
+      ]
+     },
+     {
+      "text": "בראשית רבה: עשרה כוכבים ביקשו לאבד כוכב אחד ולא יכלו לו, ושנים עשר השבטים כנגד שנים עשר שעות וכנגד שנים עשר מזלות.",
+      "sources": [
+       {
+        "name": "בראשית רבה",
+        "ref": "Bereshit Rabbah 100:9",
+        "quote": "עשרה כוכבים בקשו לאבד כוכב אחד ולא יכלו לו"
+       }
+      ]
+     }
+    ],
+    "why": "היא מראה איך הסבירו חז\"ל את 'וידבר על לבם'."
+   },
+   {
+    "title": "האם ראה יוסף את נכדי אפרים או את נינים?",
+    "pasuk": {
+     "text": "וירא יוסף לאפרים בני שלשים",
+     "ref": "Genesis 50:23",
+     "label": "בראשית נ, כג"
+    },
+    "question": "'בני שלשים' יכול להיות דור שלישי או רביעי. כמה דורות ראה יוסף מאפרים, ומה מוסיף 'גם בני מכיר'?",
+    "asked_by": [
+     {
+      "name": "שד\"ל",
+      "ref": "Shadal on Genesis 50:23:1",
+      "era": "acharon",
+      "quote": "בני בנים נקראים לפעמים שלשים"
+     }
+    ],
+    "answers": [
+     {
+      "text": "אבן עזרא: מפני שמלת 'בני' סמוכה, הבנים הם רבעים.",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Genesis 50:23:1",
+        "quote": "בעבור היות מלת בני סמוכה"
+       }
+      ]
+     },
+     {
+      "text": "רלב\"ג: בני השלישים לאפרים הם רביעים לו.",
+      "sources": [
+       {
+        "name": "רלב\"ג",
+        "ref": "Ralbag Beur HaMilot on Torah, Genesis 50:23:1",
+        "quote": "בני השלישים לאפרים הם רביעים לו"
+       }
+      ]
+     },
+     {
+      "text": "בכור שור: והוא דור רביעי, וכבר הגיעה לאפרים ברכת יעקב שיהיה גדול ממנשה.",
+      "sources": [
+       {
+        "name": "בכור שור",
+        "ref": "Bekhor Shor, Genesis 50:23:1",
+        "quote": "לאפרים בני שלשים. והוא רביעי"
+       }
+      ]
+     },
+     {
+      "text": "בראשית רבתי: ראה לאפרים שלשה דורות ולמנשה ארבעה.",
+      "sources": [
+       {
+        "name": "בראשית רבתי",
+        "ref": "Bereshit Rabbati, Parashat Vayechi 48",
+        "quote": "שראה לאפרים ג' דורות ולמנשה ד' דורות"
+       }
+      ]
+     }
+    ],
+    "why": "המקורות חלוקים איזה בן זכה ליותר דורות, וזה נוגע בברכת יעקב."
+   },
+   {
+    "title": "מדוע כפל הלשון 'פקד יפקד' הוא סימן לגואל אמת?",
+    "pasuk": {
+     "text": "ואלהים פקד יפקד אתכם",
+     "ref": "Genesis 50:24",
+     "label": "בראשית נ, כד"
+    },
+    "question": "יוסף אומר 'פקד יפקד' בכפל. מדוע כפל לשון הפקידה הוא סימן לאמיתות הגואל?",
+    "asked_by": [
+     {
+      "name": "אלשיך",
+      "ref": "Alshekh on Torah, Genesis 50:23:1-3",
+      "era": "acharon",
+      "quote": "וצריך טוב טעם אל היות כפל הפקידה סימן אל אמתת הגואל"
+     }
+    ],
+    "answers": [
+     {
+      "text": "אלשיך: היה להם משכון גדול ליגאל, כי השכינה ופמליא של מעלה היו במצרים.",
+      "sources": [
+       {
+        "name": "אלשיך",
+        "ref": "Alshekh on Torah, Genesis 50:23:1-3",
+        "quote": "משכון גדול היה להם לישראל ליגאל"
+       }
+      ]
+     },
+     {
+      "text": "בראשית רבתי: אברהם מסר את הסימן ליצחק, יצחק ליעקב ויעקב ליוסף, שכל גואל שיאמר בלשון פקודה מוכפלת הוא גואל אמת.",
+      "sources": [
+       {
+        "name": "בראשית רבתי",
+        "ref": "Bereshit Rabbati, Parashat Vayechi 49",
+        "quote": "ואומר בלשון פקודה מוכפלת, דעו שהוא גואל של אמת"
+       }
+      ]
+     },
+     {
+      "text": "מדרש תנחומא בובר: כשהזכירו משה ואהרן 'פקוד פקדתי', מיד האמין העם.",
+      "sources": [
+       {
+        "name": "מדרש תנחומא בובר",
+        "ref": "Midrash Tanchuma Buber, Shemot 21:1",
+        "quote": "כל גואל שיבא בסימן הזה פקוד פקדתי"
+       }
+      ]
+     },
+     {
+      "text": "משך חכמה: למדם שלא יעלו בחומה עד בוא נביא מהקב\"ה ויאמר פקד.",
+      "sources": [
+       {
+        "name": "משך חכמה",
+        "ref": "Meshekh Chokhmah, Vayekhi 35",
+        "quote": "שלא יעלו מעצמן ולא כמו שעשו בני אפרים"
+       }
+      ]
+     }
+    ],
+    "why": "אותן מילים זיהו אחר כך את משה כגואל אמת."
+   },
+   {
+    "title": "למה השביע יוסף את 'בני ישראל' ולא את אחיו?",
+    "pasuk": {
+     "text": "וישבע יוסף את בני ישראל",
+     "ref": "Genesis 50:25",
+     "label": "בראשית נ, כה"
+    },
+    "question": "הפסוק אומר שהשביע את בני ישראל ולא את אחיו או את בניו. את מי כלל השבועה, ולמה לא נכתב 'אחיו'?",
+    "asked_by": [
+     {
+      "name": "רבנו בחיי",
+      "ref": "Rabbeinu Bahya, Bereshit 50:25:1-3",
+      "era": "rishon",
+      "quote": "היה הכתוב ראוי לומר וישבע יוסף את אחיו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רבנו בחיי: מלמד שהשביע כל מי שהוא מבני ישראל ואפילו העתידים להיות.",
+      "sources": [
+       {
+        "name": "רבנו בחיי",
+        "ref": "Rabbeinu Bahya, Bereshit 50:25:1-3",
+        "quote": "מלמד שהשביע לכל מי שהוא מבני ישראל ואפילו העתידים להיות"
+       }
+      ]
+     },
+     {
+      "text": "טור הארוך: בראותו שאחיו זקנים השביע כל בניהם שיצוו לבניהם לעת הגאולה.",
+      "sources": [
+       {
+        "name": "טור הארוך",
+        "ref": "Tur HaArokh, Genesis 50:25:1",
+        "quote": "כי בראותו שאחיו זקנים השביע כל בניהם"
+       }
+      ]
+     },
+     {
+      "text": "משך חכמה: לא השביע את בניו, שידע שחלק מהם ירשו בעבר הירדן ויקברוהו אצלם.",
+      "sources": [
+       {
+        "name": "משך חכמה",
+        "ref": "Meshekh Chokhmah, Vayekhi 36",
+        "quote": "משום שידע שבניו חלק מהם ירשו מעבר הירדן"
+       }
+      ]
+     }
+    ],
+    "why": "היא מראה כמה רחבה הייתה החובה להעלות את עצמות יוסף."
+   },
+   {
+    "title": "למה לא ביקש יוסף שיעלו אותו מיד, כמו יעקב?",
+    "pasuk": {
+     "text": "וישבע יוסף את בני ישראל לאמר פקד יפקד אלהים אתכם והעליתם את עצמתי מזה",
+     "ref": "Genesis 50:25",
+     "label": "בראשית נ, כה"
+    },
+    "question": "יעקב ביקש שיעלו אותו מיד, ויוסף ביקש להעלות את עצמותיו רק לימים רבים. מדוע ההבדל?",
+    "asked_by": [
+     {
+      "name": "בכור שור",
+      "ref": "Bekhor Shor, Genesis 50:24:1",
+      "era": "rishon",
+      "quote": "ולא השביע אליהם מיד כמו שעשה יעקב לו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "בכור שור: מפני שאין ספק בידם.",
+      "sources": [
+       {
+        "name": "בכור שור",
+        "ref": "Bekhor Shor, Genesis 50:24:1",
+        "quote": "לפי שאין ספק בידם"
+       }
+      ]
+     },
+     {
+      "text": "טור הארוך: אולי לא היו יכולים עתה לישא אותו, וגם פרעה לא היה מניחם להוציאו מן הארץ.",
+      "sources": [
+       {
+        "name": "טור הארוך",
+        "ref": "Tur HaArokh, Genesis 50:25:1",
+        "quote": "וגם פרעה לא היה מניחם להוציאו מן הארץ"
+       }
+      ]
+     },
+     {
+      "text": "בראשית רבה: 'אתכם' מלמד שהכוונה כשתהיו עולין.",
+      "sources": [
+       {
+        "name": "בראשית רבה",
+        "ref": "Bereshit Rabbah 100:11",
+        "quote": "אתכם כשתהיו עולין"
+       }
+      ]
+     }
+    ],
+    "why": "ההבדל מראה איך הבין יוסף את אורך הגלות."
+   },
+   {
+    "title": "מדוע אומר יוסף 'את עצמותי' ולא 'אותי'?",
+    "pasuk": {
+     "text": "והעליתם את עצמתי מזה",
+     "ref": "Genesis 50:25",
+     "label": "בראשית נ, כה"
+    },
+    "question": "יוסף מבקש 'והעליתם את עצמותי'. מדוע קורא לעצמו עצמות בעודו בחיים?",
+    "asked_by": [
+     {
+      "name": "תורה תמימה",
+      "ref": "Torah Temimah on Torah, Genesis 50:25:2",
+      "era": "acharon",
+      "quote": "מפני מה נקרא יוסף עצמות בחייו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "תורה תמימה: מפני שלא מיחה בכבוד אביו.",
+      "sources": [
+       {
+        "name": "תורה תמימה",
+        "ref": "Torah Temimah on Torah, Genesis 50:25:2",
+        "quote": "מפני שלא מיחה בכבוד אביו"
+       }
+      ]
+     },
+     {
+      "text": "בראשית רבתי: שמע את אחיו אומרים עבדך אבינו ולא מיחה, ולכן נקרא עצמו בלשון בזיון.",
+      "sources": [
+       {
+        "name": "בראשית רבתי",
+        "ref": "Bereshit Rabbati, Parashat Vayechi 50",
+        "quote": "זה יוסף שהיה שומע בזיונו של אביו שהיו אחיו אומרים לו עבדך אבינו ולא מיחה בהם"
+       }
+      ]
+     }
+    ],
+    "why": "היא קושרת את לשון בקשתו לשתיקתו על בזיון אביו."
+   },
+   {
+    "title": "מי חנט את יוסף?",
+    "pasuk": {
+     "text": "וימת יוסף בן מאה ועשר שנים ויחנטו אתו",
+     "ref": "Genesis 50:26",
+     "label": "בראשית נ, כו"
+    },
+    "question": "הפסוק אומר 'ויחנטו אותו' בלי לומר מי. האם רופאי מצרים חנטוהו, או השבטים?",
+    "asked_by": [
+     {
+      "name": "בראשית רבה",
+      "ref": "Bereshit Rabbah 100:11",
+      "era": "chazal",
+      "quote": "מי חנטו רבי פנחס ורבי יהודה בשם רבי נחמיה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רבי יהודה בבראשית רבה: רופאים חנטו אותו.",
+      "sources": [
+       {
+        "name": "בראשית רבה",
+        "ref": "Bereshit Rabbah 100:11",
+        "quote": "רבי יהודה אמר רופאים חנטו אותו"
+       }
+      ]
+     },
+     {
+      "text": "רבי פנחס בבראשית רבה: השבטים חנטו אותו.",
+      "sources": [
+       {
+        "name": "בראשית רבה",
+        "ref": "Bereshit Rabbah 100:11",
+        "quote": "ורבי פנחס אמר שבטים חנטו אותו"
+       }
+      ]
+     },
+     {
+      "text": "אבן עזרא: הרופאים.",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Genesis 50:26:1",
+        "quote": "ויחנטו אותו הרופאים"
+       }
+      ]
+     },
+     {
+      "text": "מדרש תנחומא: יוסף נקבר בקבורת המלכים, שנאמר ויחנטו אותו.",
+      "sources": [
+       {
+        "name": "מדרש תנחומא",
+        "ref": "Midrash Tanchuma, Beshalach 2:2",
+        "quote": "בקבורת המלכים היה יוסף קבור"
+       }
+      ]
+     }
+    ],
+    "why": "היא מראה אם כבודו במותו בא ממצרים או מאחיו."
+   },
+   {
+    "title": "למה הושם יוסף בארון, בניגוד לשאר האבות?",
+    "pasuk": {
+     "text": "ויישם בארון במצרים",
+     "ref": "Genesis 50:26",
+     "label": "בראשית נ, כו"
+    },
+    "question": "יוסף הוא היחיד מהאבות שהארון נזכר אצלו, והמילה 'בארון' מנוקדת בקמץ. מדוע הושם בארון ולא נקבר?",
+    "asked_by": [
+     {
+      "name": "חזקוני",
+      "ref": "Chizkuni, Genesis 50:26:3",
+      "era": "rishon",
+      "quote": "בכל שאר האבות לא נזכר הארון"
+     }
+    ],
+    "answers": [
+     {
+      "text": "חזקוני: הקמץ מלמד שבחייו בחרוהו לו והכינוהו.",
+      "sources": [
+       {
+        "name": "חזקוני",
+        "ref": "Chizkuni, Genesis 50:26:3",
+        "quote": "ללמדך שבחייו בחרוהו לו והכינוהו"
+       }
+      ]
+     },
+     {
+      "text": "אבן עזרא: טעם הקמץ שהכין לנפשו.",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Genesis 50:26:3",
+        "quote": "וטעם בארון בקמצות הבי\"ת הוא שהכין לנפשו"
+       }
+      ]
+     },
+     {
+      "text": "בכור שור: כדי שיהיה מצוי לנשאו כשיפקדם הקב\"ה.",
+      "sources": [
+       {
+        "name": "בכור שור",
+        "ref": "Bekhor Shor, Genesis 50:26:1",
+        "quote": "כדי שיהיה מצוי לנשאו"
+       }
+      ]
+     },
+     {
+      "text": "ספורנו: הניחו עצמותיו בארון ולא קברוהו בקרקע, ובזה נודע הארון לדורות.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Genesis 50:26:1",
+        "quote": "ולא קברוהו בקרקע"
+       }
+      ]
+     },
+     {
+      "text": "שד\"ל: ארונו של יוסף לא היה אלא לפקדון עד צאתם.",
+      "sources": [
+       {
+        "name": "שד\"ל",
+        "ref": "Shadal on Genesis 50:26:2",
+        "quote": "לא היה אלא לפקדון עד צאתם משם"
+       }
+      ]
+     }
+    ],
+    "why": "הארון הוא שאפשר למשה להעלות את יוסף ביציאת מצרים."
+   }
+  ],
+  "sources_consulted": [
+   "חתם סופר",
+   "העמק דבר",
+   "צרור המור",
+   "ספרי דברים",
+   "הכתב והקבלה",
+   "שפתי חכמים",
+   "רש\"י",
+   "גור אריה",
+   "מדרש תנחומא בובר",
+   "בראשית רבה",
+   "שד\"ל",
+   "אבן עזרא",
+   "רלב\"ג",
+   "בכור שור",
+   "בראשית רבתי",
+   "אלשיך",
+   "משך חכמה",
+   "רבנו בחיי",
+   "טור הארוך",
+   "תורה תמימה",
+   "מדרש תנחומא",
+   "חזקוני",
+   "ספורנו"
+  ]
+ }
+}
