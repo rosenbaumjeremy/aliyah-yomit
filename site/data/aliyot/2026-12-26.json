@@ -1,0 +1,1333 @@
+{
+ "date": "2026-12-26",
+ "reading": {
+  "en": "Shemot",
+  "he": "שמות",
+  "ref": "Exodus 1:1-6:1",
+  "slugs": [
+   "shemot"
+  ]
+ },
+ "aliyah": 1,
+ "aliyah_name": {
+  "en": "Rishon",
+  "he": "ראשון"
+ },
+ "range": "Exodus 1:1-1:17",
+ "hebrew_date": {
+  "hebrew": "ט״ז בְּטֵבֵת תשפ״ז",
+  "english": "16 Tevet 5787"
+ },
+ "english": {
+  "summary": "The book of Shemot opens by listing the sons of Israel who came to Egypt with Jacob, seventy in all with Joseph already there. Joseph, his brothers and all that generation died, and the Israelites were fruitful, increased and filled the land. A new king arose who did not know Joseph and told his people that Israel was too numerous, and urged dealing shrewdly with them lest they join an enemy in war. Taskmasters were set over them and they built the store-cities Pithom and Raamses, but the more they were oppressed the more they grew, and the Egyptians were made to dread them. They were made to serve with harsh labor, and the king of Egypt ordered the Hebrew midwives Shiphrah and Puah to kill every boy, but the midwives feared God and let the boys live.",
+  "questions": [
+   {
+    "title": "Why does the Torah list the sons of Israel again when Vayigash already did?",
+    "pasuk": {
+     "text": "ואלה שמות בני ישראל הבאים מצרימה",
+     "ref": "Exodus 1:1",
+     "label": "Exodus 1:1"
+    },
+    "question": "The names of those who came to Egypt were already counted in Genesis. Why does Sefer Shemot open by repeating them?",
+    "asked_by": [
+     {
+      "name": "Malbim",
+      "ref": "Malbim on Exodus 1:1:1",
+      "era": "acharon",
+      "quote": "למה חזר שנית ואלה שמות בני ישראל הבאים מצרימה שכבר נאמר בפרטות בפ' ויגש"
+     },
+     {
+      "name": "Abarbanel",
+      "ref": "Abarbanel on Torah, Exodus 1:1",
+      "era": "acharon",
+      "quote": "מה צורך בזכרון שמות בני ישראל במקום הזה כיון שלמעלה בסדר ויגש"
+     },
+     {
+      "name": "Siftei Chakhamim",
+      "ref": "Siftei Chakhamim, Exodus 1:1:1",
+      "era": "acharon",
+      "quote": "דקשה לרש\"י, למה מנאן פעם אחרת, הא כבר מנאן לעיל בפ' ויגש"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: although He counted them in their lifetimes, He counted them again at their death to show how dear they are, like the stars that He brings out and brings in by number.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Exodus 1:1:1",
+        "quote": "חזר ומנאם במיתתם, להודיע חבתם, שנמשלו לכוכבים"
+       }
+      ]
+     },
+     {
+      "text": "Ibn Ezra: the opening vav links back to the end of the first book; the repetition tells that the brothers were few when they came down and then were fruitful and multiplied.",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Exodus 1:1:2",
+        "quote": "הזכיר כי אחיו ברדתם היו מעטים ופרו ורבו"
+       }
+      ]
+     },
+     {
+      "text": "Rashbam: because the text is about to tell that they were fruitful and swarmed, it had to repeat that on coming to Egypt they were only seventy.",
+      "sources": [
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Exodus 1:1:1",
+        "quote": "הוצרך לכפול ולומר בבואם למצרים לא היו אלא שבעים"
+       }
+      ]
+     },
+     {
+      "text": "Hadar Zekenim: like a king whose pearls fell into the dust and who counts them when he finds them, the names are counted because Israel fell into Egyptian hands, yet did not lose its standing.",
+      "sources": [
+       {
+        "name": "Hadar Zekenim",
+        "ref": "Hadar Zekenim on Torah, Exodus 1:2:1",
+        "quote": "משל למלך שהיו לו מרגליות נפלו בעפר מצאם ומנאם"
+       }
+      ]
+     }
+    ],
+    "why": "The answer sets the theme of the whole book: the exile and its end."
+   },
+   {
+    "title": "What does \"and Joseph was in Egypt\" add, when everyone knows he was there?",
+    "pasuk": {
+     "text": "ויוסף היה במצרים",
+     "ref": "Exodus 1:5",
+     "label": "Exodus 1:5"
+    },
+    "question": "The verse says seventy souls came from Jacob's loins, and then adds that Joseph was already in Egypt. Joseph and his sons are already in the count of seventy, and we knew he was in Egypt.",
+    "asked_by": [
+     {
+      "name": "Rashi",
+      "ref": "Rashi on Exodus 1:5:1",
+      "era": "rishon",
+      "quote": "וכי לא היינו יודעים שהוא היה במצרים"
+     },
+     {
+      "name": "Gur Aryeh",
+      "ref": "Gur Aryeh on Shemot 1:5:1",
+      "era": "acharon",
+      "quote": "קשה ממה נפשך למה כתב ויוסף היה במצרים"
+     },
+     {
+      "name": "Malbim",
+      "ref": "Malbim on Exodus 1:1:1",
+      "era": "acharon",
+      "quote": "ומ\"ש ויוסף היה במצרים לא ידענו למה אמר זה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: to teach Joseph's righteousness. He is the Joseph who shepherded his father's flock, and the Joseph who was in Egypt, became king and still stood in his righteousness.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Exodus 1:5:1",
+        "quote": "להודיעך צדקתו של יוסף"
+       }
+      ]
+     },
+     {
+      "text": "Da'at Zekenim: the verse means that with Joseph, who was in Egypt, there were seventy, so Yocheved, born within the walls, need not be counted.",
+      "sources": [
+       {
+        "name": "Da'at Zekenim",
+        "ref": "Da'at Zekenim on Exodus 1:5:1",
+        "quote": "עם יוסף שהיה במצרי' הי' שבעי'"
+       }
+      ]
+     },
+     {
+      "text": "Ibn Ezra: sixty-nine came down, and Jacob is counted first; Joseph, who was in Egypt, is counted with his two sons.",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Exodus 1:5:2",
+        "quote": "כי ששים ותשע היו, אך יעקב יחשב בראשונה"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how the Torah's count of seventy works, or what the verse wants us to learn about Joseph."
+   },
+   {
+    "title": "Was the new king really new, and how could he not know Joseph?",
+    "pasuk": {
+     "text": "ויקם מלך חדש על מצרים אשר לא ידע את יוסף",
+     "ref": "Exodus 1:8",
+     "label": "Exodus 1:8"
+    },
+    "question": "The verse calls him a \"new king\" who \"did not know Joseph\". Was he a new person, or the same king with new decrees, and why does the text say this at all?",
+    "asked_by": [
+     {
+      "name": "Torah Temimah",
+      "ref": "Torah Temimah on Torah, Exodus 1:8:1",
+      "era": "acharon",
+      "quote": "צ\"ע קצת לפרש הלשון ויקם מלך חדש כיון דלא קם עתה כלל"
+     },
+     {
+      "name": "Gur Aryeh",
+      "ref": "Gur Aryeh on Shemot 1:8:1",
+      "era": "acharon",
+      "quote": "ואם תאמר למאן דאמר חדש ממש לא לכתוב חדש"
+     },
+     {
+      "name": "Midrash Tanchuma Buber",
+      "ref": "Midrash Tanchuma Buber, Shemot 7:1",
+      "era": "chazal",
+      "quote": "וכי מלך חדש היה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: Rav and Shmuel disagree. One says he was truly new; the other says his decrees were renewed.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Exodus 1:8:1",
+        "quote": "חד אמר חדש ממש, וחד אמר שנתחדשו גזרותיו"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Tanchuma Buber: was he a new king? No. He renewed decrees of calamity against them.",
+      "sources": [
+       {
+        "name": "Midrash Tanchuma Buber",
+        "ref": "Midrash Tanchuma Buber, Shemot 7:1",
+        "quote": "אלא שחידש עליהן גזירות של פורעניות"
+       }
+      ]
+     },
+     {
+      "text": "Ibn Ezra: it means just what it says. He was not of the royal line, which is why the text says \"arose\".",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Exodus 1:8:1",
+        "quote": "שלא היה מזרע המלוכה על כן כתיב ויקם"
+       }
+      ]
+     }
+    ],
+    "why": "It decides whether the enslavement began with a new ruler or a change of policy."
+   },
+   {
+    "title": "Why does Pharaoh say \"deal shrewdly with him\" in the singular about the people?",
+    "pasuk": {
+     "text": "הבה נתחכמה לו",
+     "ref": "Exodus 1:10",
+     "label": "Exodus 1:10"
+    },
+    "question": "Pharaoh speaks of the Israelite people but says \"lo\" (him), not \"them\". What does the singular mean, and why not simply say \"let us deal shrewdly\"?",
+    "asked_by": [
+     {
+      "name": "Gur Aryeh",
+      "ref": "Gur Aryeh on Shemot 1:10:1",
+      "era": "acharon",
+      "quote": "והוי למכתב נתחכמה להם"
+     },
+     {
+      "name": "Siftei Chakhamim",
+      "ref": "Siftei Chakhamim, Exodus 1:10:2",
+      "era": "acharon",
+      "quote": "דקשה לרש\"י, דהוה ליה למיכתב נתחכם עליו"
+     },
+     {
+      "name": "Torah Temimah",
+      "ref": "Torah Temimah on Torah, Exodus 1:10:1",
+      "era": "acharon",
+      "quote": "כדמפרש דהול\"ל נתחכמה להם"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: \"to him\" means to the people: let us think what to do to him.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Exodus 1:10:2",
+        "quote": "נתחכמה מה לעשות לו"
+       }
+      ]
+     },
+     {
+      "text": "Rashi, from Chazal: they plotted against the savior of Israel, to drown them in water.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Exodus 1:10:2",
+        "quote": "נתחכם למושיען של ישראל לדונם במים"
+       }
+      ]
+     },
+     {
+      "text": "Ibn Ezra: \"lo\" means on his account, as in \"say of me\".",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Exodus 1:10:3",
+        "quote": "לו. בעבורו, כמו אמרי לי"
+       }
+      ]
+     }
+    ],
+    "why": "Chazal read the singular as a hint about Israel's savior."
+   },
+   {
+    "title": "Why would the Egyptians fear that Israel would \"go up from the land\"?",
+    "pasuk": {
+     "text": "ועלה מן הארץ",
+     "ref": "Exodus 1:10",
+     "label": "Exodus 1:10"
+    },
+    "question": "If war breaks out and Israel joins the enemy, why is their leaving the land a threat? Any people would want invaders to leave. And why \"from the land\" and not \"against the land\"?",
+    "asked_by": [
+     {
+      "name": "Gur Aryeh",
+      "ref": "Gur Aryeh on Shemot 1:10:2",
+      "era": "acharon",
+      "quote": "מאי איכפת להו, כל אדם רוצה שיעלו לוחמיו מן הארץ"
+     },
+     {
+      "name": "Torah Temimah",
+      "ref": "Torah Temimah on Torah, Exodus 1:10:2",
+      "era": "acharon",
+      "quote": "ועלה מן הארץ. ועלינו מבעי ליה"
+     },
+     {
+      "name": "Ramban",
+      "ref": "Ramban on Exodus 1:10:2",
+      "era": "rishon",
+      "quote": "ואם כפרוש הרב היה אומר ועלה על הארץ"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: \"in spite of ourselves\". Chazal add that he spoke like one who curses himself and attaches the curse to others: as if he wrote \"and they will go up from us\".",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Exodus 1:10:3",
+        "quote": "על כרחנו. ורבותינו דרשו כאדם שמקלל עצמו ותולה קללתו באחרים"
+       }
+      ]
+     },
+     {
+      "text": "Ramban: it means Israel would join the enemy to plunder Egypt, then go up to Canaan with all that belongs to Egypt, and Egypt could not take revenge.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Exodus 1:10:2",
+        "quote": "ויעלה לו מן הארץ הזאת אל ארץ כנען עם כל אשר לנו"
+       }
+      ]
+     },
+     {
+      "text": "Rashbam: to return to the land of their fathers.",
+      "sources": [
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Exodus 1:10:3",
+        "quote": "לשוב אל ארץ אבותיהם"
+       }
+      ]
+     },
+     {
+      "text": "Sforno: of themselves, without our driving them out by force.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Exodus 1:10:2",
+        "quote": "מעצמו, מבלי שנגרשם בכח"
+       }
+      ]
+     },
+     {
+      "text": "Bekhor Shor: the land would be above him, that is, Israel would rule over Egypt.",
+      "sources": [
+       {
+        "name": "Bekhor Shor",
+        "ref": "Bekhor Shor, Exodus 1:10:2",
+        "quote": "מן הארץ יהיה עליון יותר ממנו"
+       }
+      ]
+     }
+    ],
+    "why": "Five readings show how differently the early commentators understood Pharaoh's fear."
+   },
+   {
+    "title": "How does a tax collector's \"tax\" oppress, when a money tax would excuse them from labor?",
+    "pasuk": {
+     "text": "וישימו עליו שרי מסים למען ענתו בסבלתם",
+     "ref": "Exodus 1:11",
+     "label": "Exodus 1:11"
+    },
+    "question": "Pharaoh set \"officers of tax\" over them \"in order to afflict them with their burdens\". A money tax would free them from bodily labor, so why does the verse link the officers to affliction?",
+    "asked_by": [
+     {
+      "name": "Torah Temimah",
+      "ref": "Torah Temimah on Torah, Exodus 1:11:2",
+      "era": "acharon",
+      "quote": "הלא ענין המס הוא היפך מתכלית המכוון"
+     },
+     {
+      "name": "Haamek Davar",
+      "ref": "Haamek Davar on Exodus 1:11:1",
+      "era": "acharon",
+      "quote": "אלו היה הפי׳ מלשון מס לחוד. היה ראוי לכתוב מסים בפת״ח"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Ramban: it was a labor levy. The officers took men for the king's work in rotation, a month or more at the king's building and the rest of the days at home.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Exodus 1:11:1",
+        "quote": "שם על העם מס לקחת מהם אנשים לעבודת המלך"
+       }
+      ]
+     },
+     {
+      "text": "Torah Temimah: the word \"mas\" here is not a money tax but a labor levy, as in \"a levy of workers\".",
+      "sources": [
+       {
+        "name": "Torah Temimah",
+        "ref": "Torah Temimah on Torah, Exodus 1:11:2",
+        "quote": "הלשון מס שבכאן אינו מס ממון אלא מס עבודה"
+       }
+      ]
+     },
+     {
+      "text": "Malbim: the officers were pressers who made them pay many kinds of taxes at the officers' will, and their burdens were worse than the taxes.",
+      "sources": [
+       {
+        "name": "Malbim",
+        "ref": "Malbim on Exodus 1:11:1",
+        "quote": "שהם נוגשים ולוחצים שינגשו אותם לפרוע כמה מיני מסים לפי רצון השרים"
+       }
+      ]
+     },
+     {
+      "text": "Haamek Davar: the word contains two roots; the officers would be wicked and afflicting, so that their strength melts.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Exodus 1:11:1",
+        "quote": "והשרים האלה יהיו רשעים ומענים"
+       }
+      ]
+     },
+     {
+      "text": "Sforno: so that they would agree to leave for another land.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Exodus 1:11:1",
+        "quote": "כדי שיסכימו לצאת אל ארץ אחרת"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how the enslavement began: by law, in stages."
+   },
+   {
+    "title": "How can oppression make Israel grow, and why is \"will increase\" in the future?",
+    "pasuk": {
+     "text": "וכאשר יענו אתו כן ירבה וכן יפרץ",
+     "ref": "Exodus 1:12",
+     "label": "Exodus 1:12"
+    },
+    "question": "The more they afflicted Israel, the more it increased. How does affliction cause growth? And why does the verse speak of the future (\"yirbeh\") rather than the past?",
+    "asked_by": [
+     {
+      "name": "Siftei Chakhamim",
+      "ref": "Siftei Chakhamim, Exodus 1:12:1",
+      "era": "acharon",
+      "quote": "ועוד קשה, דאדרבה עינוי ממעט פריה ורביה"
+     },
+     {
+      "name": "Mizrachi",
+      "ref": "Mizrachi, Exodus 1:12:1",
+      "era": "acharon",
+      "quote": "דאיך יתכן שיהיה המקבל הענוי פרה ורבה"
+     },
+     {
+      "name": "Gur Aryeh",
+      "ref": "Gur Aryeh on Shemot 1:12:1",
+      "era": "acharon",
+      "quote": "ומפני שקשה כן ירבה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: in everything they set their heart to afflict, so the heart of the Holy One was to increase and spread.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Exodus 1:12:1",
+        "quote": "בכל מה שהם נותנין לב לענות"
+       }
+      ]
+     },
+     {
+      "text": "Rashi (midrash): the holy spirit says so: you say \"lest he increase\" and I say \"so will he increase\".",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Exodus 1:12:2",
+        "quote": "אתם אומרים פן ירבה ואני אומר כן ירבה"
+       }
+      ]
+     },
+     {
+      "text": "Ibn Ezra: even under affliction he would increase as in the days when he was not afflicted.",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Exodus 1:12:1",
+        "quote": "כן ירבה כימים אשר לא עונה"
+       }
+      ]
+     },
+     {
+      "text": "Cassuto: the king of Egypt said \"lest he increase\", but the King of the world said \"so will he increase\", and this is the plain sense, not only a midrash.",
+      "sources": [
+       {
+        "name": "Cassuto",
+        "ref": "Cassuto on Exodus 1:12:1",
+        "quote": "מלך מצרים אמר פן ירבה, אבל מלכו של עולם אמר כן ירבה"
+       }
+      ]
+     },
+     {
+      "text": "Rashbam: it means he increased as before.",
+      "sources": [
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Exodus 1:12:1",
+        "quote": "כמו כן הרבה כמלפנים"
+       }
+      ]
+     }
+    ],
+    "why": "It is the clearest place where the text sets Pharaoh's plan against God's."
+   },
+   {
+    "title": "How could two midwives serve a whole nation, and who were Shifra and Puah?",
+    "pasuk": {
+     "text": "אשר שם האחת שפרה ושם השנית פועה",
+     "ref": "Exodus 1:15",
+     "label": "Exodus 1:15"
+    },
+    "question": "Israel was a numerous people, yet the king speaks to just two Hebrew midwives. Were there only two, and who were they?",
+    "asked_by": [
+     {
+      "name": "Ibn Ezra",
+      "ref": "Ibn Ezra on Exodus 1:15:1",
+      "era": "rishon",
+      "quote": "כי אין ספק כי יותר מחמש מאות מילדות היו"
+     },
+     {
+      "name": "Sforno",
+      "ref": "Sforno on Exodus 1:15:1",
+      "era": "acharon",
+      "quote": "כי אמנם בעם כל כך רב לא היו שתי מילדות בלבד"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Ibn Ezra: there were certainly more than five hundred midwives; these two were the heads over all of them.",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Exodus 1:15:1",
+        "quote": "אלא אלו שתיהן שרות היו עליהן"
+       }
+      ]
+     },
+     {
+      "text": "Sforno: the two were those in the city of Egypt; with so many people, there were surely more.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Exodus 1:15:1",
+        "quote": "לאותן שהיו בעיר מצרים"
+       }
+      ]
+     },
+     {
+      "text": "Rashi: Shifra was Yocheved, so called because she beautified the newborn (Puah was Miriam).",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Exodus 1:15:2",
+        "quote": "יוכבד, על שם שמשפרת את הולד"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Lekach Tov: the two were a woman and her daughter, Yocheved and Miriam, or a daughter-in-law and mother-in-law, Yocheved and Elisheva.",
+      "sources": [
+       {
+        "name": "Midrash Lekach Tov",
+        "ref": "Midrash Lekach Tov, Exodus 1:15:1",
+        "quote": "חד אמר אשה ובתה, וחד אמר כלה וחמותה"
+       }
+      ]
+     },
+     {
+      "text": "Gur Aryeh: the words \"the one\" and \"the second\" show that they were a mother and daughter.",
+      "sources": [
+       {
+        "name": "Gur Aryeh",
+        "ref": "Gur Aryeh on Shemot 1:15:4",
+        "quote": "למה למכתב שנית לה, אלא על כרחך שהיו אמה ובתה"
+       }
+      ]
+     }
+    ],
+    "why": "It tells whether the royal order reached all of Israel's midwives and who risked their lives."
+   },
+   {
+    "title": "If Pharaoh wanted fewer Israelites, why order only the boys killed?",
+    "pasuk": {
+     "text": "אם בן הוא והמתן אתו ואם בת הוא וחיה",
+     "ref": "Exodus 1:16",
+     "label": "Exodus 1:16"
+    },
+    "question": "Pharaoh's stated fear was that Israel would multiply, yet he orders only the boys killed and lets the girls live. Why?",
+    "asked_by": [
+     {
+      "name": "Gur Aryeh",
+      "ref": "Gur Aryeh on Shemot 1:16:1",
+      "era": "acharon",
+      "quote": "אם בשביל שלא ירבו העם, היה לו לגזור על הנקיבות"
+     },
+     {
+      "name": "Siftei Chakhamim",
+      "ref": "Siftei Chakhamim, Exodus 1:16:1",
+      "era": "acharon",
+      "quote": "דילמא כדי שלא יפרו וירבו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: he cared only about the males, because his astrologers told him a son would be born who would save them.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Exodus 1:16:3",
+        "quote": "שאמרו לו אצטגניניו"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Sekhel Tov: because Pharaoh's astrologers saw that Israel's savior would be born at that time, he decreed death on the males.",
+      "sources": [
+       {
+        "name": "Midrash Sekhel Tov",
+        "ref": "Midrash Sekhel Tov, Shemot 1:16:4",
+        "quote": "לפי שראו איצטגניני פרעה שמושיען של ישראל עתיד להוולד באותו פרק"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Tanchuma Buber: the astrologers told them that on this day a redeemer of Israel is born.",
+      "sources": [
+       {
+        "name": "Midrash Tanchuma Buber",
+        "ref": "Midrash Tanchuma Buber, Vayakhel 5:1",
+        "quote": "היו האיסטרולגין אומרים להן ביום הזה גואל של ישראל נולד"
+       }
+      ]
+     }
+    ],
+    "why": "It reveals what Pharaoh actually feared: a particular savior, not only numbers."
+   }
+  ],
+  "sources_consulted": [
+   "Malbim",
+   "Abarbanel",
+   "Siftei Chakhamim",
+   "Rashi",
+   "Ibn Ezra",
+   "Rashbam",
+   "Hadar Zekenim",
+   "Gur Aryeh",
+   "Da'at Zekenim",
+   "Torah Temimah",
+   "Midrash Tanchuma Buber",
+   "Ramban",
+   "Sforno",
+   "Bekhor Shor",
+   "Haamek Davar",
+   "Mizrachi",
+   "Cassuto",
+   "Midrash Lekach Tov",
+   "Midrash Sekhel Tov"
+  ]
+ },
+ "hebrew": {
+  "summary": "ספר שמות נפתח ברשימת בני ישראל הבאים למצרים עם יעקב, שבעים נפש ויוסף כבר היה במצרים. יוסף ואחיו וכל הדור ההוא מתו, ובני ישראל פרו וישרצו וירבו ותמלא הארץ אותם. קם מלך חדש אשר לא ידע את יוסף ואמר לעמו שבני ישראל רבים ועצומים, ויעץ להתחכם להם פן יצטרפו לאויב במלחמה. שמו עליהם שרי מסים והם בנו את ערי המסכנות פיתום ורעמסס, אך ככל שעינו אותם כן רבו ופרצו, והמצרים קצו בהם. העבידו אותם בפרך בעבודה קשה, ומלך מצרים ציווה על המילדות העבריות שפרה ופועה להמית כל בן, אך המילדות יראו את האלהים והחיו את הילדים.",
+  "questions": [
+   {
+    "title": "למה חוזרת התורה ומונה את בני ישראל אחרי שכבר נמנו בפרשת ויגש?",
+    "pasuk": {
+     "text": "ואלה שמות בני ישראל הבאים מצרימה",
+     "ref": "Exodus 1:1",
+     "label": "שמות א, א"
+    },
+    "question": "שמות הבאים למצרים כבר נמנו בבראשית. מדוע פותח ספר שמות בחזרה עליהם?",
+    "asked_by": [
+     {
+      "name": "מלבי\"ם",
+      "ref": "Malbim on Exodus 1:1:1",
+      "era": "acharon",
+      "quote": "למה חזר שנית ואלה שמות בני ישראל הבאים מצרימה שכבר נאמר בפרטות בפ' ויגש"
+     },
+     {
+      "name": "אברבנאל",
+      "ref": "Abarbanel on Torah, Exodus 1:1",
+      "era": "acharon",
+      "quote": "מה צורך בזכרון שמות בני ישראל במקום הזה כיון שלמעלה בסדר ויגש"
+     },
+     {
+      "name": "שפתי חכמים",
+      "ref": "Siftei Chakhamim, Exodus 1:1:1",
+      "era": "acharon",
+      "quote": "דקשה לרש\"י, למה מנאן פעם אחרת, הא כבר מנאן לעיל בפ' ויגש"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: אף על פי שמנאם בחייהם חזר ומנאם במיתתם, להודיע חבתם, שנמשלו לכוכבים.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Exodus 1:1:1",
+        "quote": "חזר ומנאם במיתתם, להודיע חבתם, שנמשלו לכוכבים"
+       }
+      ]
+     },
+     {
+      "text": "אבן עזרא: הוי\"ו בא לחבר לסוף הספר הקודם, ולהזכיר שאחיו ברדתם היו מעטים ופרו ורבו.",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Exodus 1:1:2",
+        "quote": "הזכיר כי אחיו ברדתם היו מעטים ופרו ורבו"
+       }
+      ]
+     },
+     {
+      "text": "רשב\"ם: מפני שרוצה לספר שפרו וישרצו, הוצרך לכפול ולומר שבבואם למצרים לא היו אלא שבעים.",
+      "sources": [
+       {
+        "name": "רשב\"ם",
+        "ref": "Rashbam on Exodus 1:1:1",
+        "quote": "הוצרך לכפול ולומר בבואם למצרים לא היו אלא שבעים"
+       }
+      ]
+     },
+     {
+      "text": "הדר זקנים: משל למלך שמרגליותיו נפלו בעפר ומצאם ומנאם – כך נמנו שמות ישראל, שנפלו ביד המצרים ולא ירדו ממעלתם.",
+      "sources": [
+       {
+        "name": "הדר זקנים",
+        "ref": "Hadar Zekenim on Torah, Exodus 1:2:1",
+        "quote": "משל למלך שהיו לו מרגליות נפלו בעפר מצאם ומנאם"
+       }
+      ]
+     }
+    ],
+    "why": "התשובה קובעת את נושא הספר כולו: הגלות והיציאה ממנה."
+   },
+   {
+    "title": "מה בא ללמד \"ויוסף היה במצרים\" כשכולם יודעים שהיה שם?",
+    "pasuk": {
+     "text": "ויוסף היה במצרים",
+     "ref": "Exodus 1:5",
+     "label": "שמות א, ה"
+    },
+    "question": "הפסוק מונה שבעים נפש יוצאי ירך יעקב ומוסיף שיוסף היה במצרים. יוסף ובניו נכללו כבר בשבעים, ואנו יודעים שהיה במצרים.",
+    "asked_by": [
+     {
+      "name": "רש\"י",
+      "ref": "Rashi on Exodus 1:5:1",
+      "era": "rishon",
+      "quote": "וכי לא היינו יודעים שהוא היה במצרים"
+     },
+     {
+      "name": "גור אריה",
+      "ref": "Gur Aryeh on Shemot 1:5:1",
+      "era": "acharon",
+      "quote": "קשה ממה נפשך למה כתב ויוסף היה במצרים"
+     },
+     {
+      "name": "מלבי\"ם",
+      "ref": "Malbim on Exodus 1:1:1",
+      "era": "acharon",
+      "quote": "ומ\"ש ויוסף היה במצרים לא ידענו למה אמר זה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: להודיעך צדקתו של יוסף – הוא יוסף הרועה את צאן אביו, הוא יוסף שהיה במצרים ונעשה מלך ועומד בצדקו.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Exodus 1:5:1",
+        "quote": "להודיעך צדקתו של יוסף"
+       }
+      ]
+     },
+     {
+      "text": "דעת זקנים: עם יוסף שהיה במצרים היו שבעים, ולכן אין צורך למנות את יוכבד שנולדה בין החומות.",
+      "sources": [
+       {
+        "name": "דעת זקנים",
+        "ref": "Da'at Zekenim on Exodus 1:5:1",
+        "quote": "עם יוסף שהיה במצרי' הי' שבעי'"
+       }
+      ]
+     },
+     {
+      "text": "אבן עזרא: ששים ותשע היו, ויעקב נחשב ראשונה; יוסף שהיה במצרים נמנה הוא ושני בניו.",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Exodus 1:5:2",
+        "quote": "כי ששים ותשע היו, אך יעקב יחשב בראשונה"
+       }
+      ]
+     }
+    ],
+    "why": "התשובה מגלה איך נמנים השבעים, או מה בא הפסוק ללמד על יוסף."
+   },
+   {
+    "title": "האם המלך החדש היה באמת חדש, ואיך לא ידע את יוסף?",
+    "pasuk": {
+     "text": "ויקם מלך חדש על מצרים אשר לא ידע את יוסף",
+     "ref": "Exodus 1:8",
+     "label": "שמות א, ח"
+    },
+    "question": "הפסוק קורא לו \"מלך חדש אשר לא ידע את יוסף\". האם היה אדם חדש, או אותו מלך בגזירות חדשות, ולמה מדגיש זאת הכתוב?",
+    "asked_by": [
+     {
+      "name": "תורה תמימה",
+      "ref": "Torah Temimah on Torah, Exodus 1:8:1",
+      "era": "acharon",
+      "quote": "צ\"ע קצת לפרש הלשון ויקם מלך חדש כיון דלא קם עתה כלל"
+     },
+     {
+      "name": "גור אריה",
+      "ref": "Gur Aryeh on Shemot 1:8:1",
+      "era": "acharon",
+      "quote": "ואם תאמר למאן דאמר חדש ממש לא לכתוב חדש"
+     },
+     {
+      "name": "מדרש תנחומא בובר",
+      "ref": "Midrash Tanchuma Buber, Shemot 7:1",
+      "era": "chazal",
+      "quote": "וכי מלך חדש היה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: רב ושמואל חלוקים – אחד אומר חדש ממש, ואחד אומר שנתחדשו גזרותיו.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Exodus 1:8:1",
+        "quote": "חד אמר חדש ממש, וחד אמר שנתחדשו גזרותיו"
+       }
+      ]
+     },
+     {
+      "text": "מדרש תנחומא בובר: וכי מלך חדש היה? אלא שחידש עליהן גזירות של פורעניות.",
+      "sources": [
+       {
+        "name": "מדרש תנחומא בובר",
+        "ref": "Midrash Tanchuma Buber, Shemot 7:1",
+        "quote": "אלא שחידש עליהן גזירות של פורעניות"
+       }
+      ]
+     },
+     {
+      "text": "אבן עזרא: פירושו כמשמעו – לא היה מזרע המלוכה, ולכן כתוב ויקם.",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Exodus 1:8:1",
+        "quote": "שלא היה מזרע המלוכה על כן כתיב ויקם"
+       }
+      ]
+     }
+    ],
+    "why": "התשובה קובעת אם השעבוד התחיל במלך חדש או בשינוי מדיניות."
+   },
+   {
+    "title": "למה אומר פרעה \"נתחכמה לו\" בלשון יחיד על העם?",
+    "pasuk": {
+     "text": "הבה נתחכמה לו",
+     "ref": "Exodus 1:10",
+     "label": "שמות א, י"
+    },
+    "question": "פרעה מדבר על עם בני ישראל ואומר \"לו\" ולא \"להם\". מה פירוש הלשון היחיד, ולמה לא אמר סתם \"נתחכמה\"?",
+    "asked_by": [
+     {
+      "name": "גור אריה",
+      "ref": "Gur Aryeh on Shemot 1:10:1",
+      "era": "acharon",
+      "quote": "והוי למכתב נתחכמה להם"
+     },
+     {
+      "name": "שפתי חכמים",
+      "ref": "Siftei Chakhamim, Exodus 1:10:2",
+      "era": "acharon",
+      "quote": "דקשה לרש\"י, דהוה ליה למיכתב נתחכם עליו"
+     },
+     {
+      "name": "תורה תמימה",
+      "ref": "Torah Temimah on Torah, Exodus 1:10:1",
+      "era": "acharon",
+      "quote": "כדמפרש דהול\"ל נתחכמה להם"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: נתחכמה לו – לעם; נתחכמה מה לעשות לו.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Exodus 1:10:2",
+        "quote": "נתחכמה מה לעשות לו"
+       }
+      ]
+     },
+     {
+      "text": "רש\"י, בשם רבותינו: נתחכם למושיען של ישראל לדונם במים.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Exodus 1:10:2",
+        "quote": "נתחכם למושיען של ישראל לדונם במים"
+       }
+      ]
+     },
+     {
+      "text": "אבן עזרא: לו – בעבורו, כמו \"אמרי לי\".",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Exodus 1:10:3",
+        "quote": "לו. בעבורו, כמו אמרי לי"
+       }
+      ]
+     }
+    ],
+    "why": "חז\"ל דרשו את לשון היחיד כרמז למושיען של ישראל."
+   },
+   {
+    "title": "למה יראו המצרים שישראל \"יעלה מן הארץ\"?",
+    "pasuk": {
+     "text": "ועלה מן הארץ",
+     "ref": "Exodus 1:10",
+     "label": "שמות א, י"
+    },
+    "question": "אם תפרוץ מלחמה וישראל יצטרפו לאויב, למה יהיה איום בכך שיעלו מן הארץ? כל עם רוצה שהאויב יעזוב. ולמה \"מן הארץ\" ולא \"על הארץ\"?",
+    "asked_by": [
+     {
+      "name": "גור אריה",
+      "ref": "Gur Aryeh on Shemot 1:10:2",
+      "era": "acharon",
+      "quote": "מאי איכפת להו, כל אדם רוצה שיעלו לוחמיו מן הארץ"
+     },
+     {
+      "name": "תורה תמימה",
+      "ref": "Torah Temimah on Torah, Exodus 1:10:2",
+      "era": "acharon",
+      "quote": "ועלה מן הארץ. ועלינו מבעי ליה"
+     },
+     {
+      "name": "רמב\"ן",
+      "ref": "Ramban on Exodus 1:10:2",
+      "era": "rishon",
+      "quote": "ואם כפרוש הרב היה אומר ועלה על הארץ"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: על כרחנו. ורבותינו דרשו כאדם שמקלל עצמו ותולה קללתו באחרים.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Exodus 1:10:3",
+        "quote": "על כרחנו. ורבותינו דרשו כאדם שמקלל עצמו ותולה קללתו באחרים"
+       }
+      ]
+     },
+     {
+      "text": "רמב\"ן: יעלה לו מן הארץ אל ארץ כנען עם כל אשר לנו, ולא נוכל לנקום נקמתנו.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Exodus 1:10:2",
+        "quote": "ויעלה לו מן הארץ הזאת אל ארץ כנען עם כל אשר לנו"
+       }
+      ]
+     },
+     {
+      "text": "רשב\"ם: לשוב אל ארץ אבותיהם.",
+      "sources": [
+       {
+        "name": "רשב\"ם",
+        "ref": "Rashbam on Exodus 1:10:3",
+        "quote": "לשוב אל ארץ אבותיהם"
+       }
+      ]
+     },
+     {
+      "text": "ספורנו: מעצמו, מבלי שנגרשם בכוח.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Exodus 1:10:2",
+        "quote": "מעצמו, מבלי שנגרשם בכח"
+       }
+      ]
+     },
+     {
+      "text": "בכור שור: מן הארץ יהיה עליון יותר ממנו.",
+      "sources": [
+       {
+        "name": "בכור שור",
+        "ref": "Bekhor Shor, Exodus 1:10:2",
+        "quote": "מן הארץ יהיה עליון יותר ממנו"
+       }
+      ]
+     }
+    ],
+    "why": "חמש דעות מראות כמה שונה הבנת הראשונים בפחדו של פרעה."
+   },
+   {
+    "title": "איך \"שרי מסים\" מענים, והרי מס כספי היה פוטר מעבודה?",
+    "pasuk": {
+     "text": "וישימו עליו שרי מסים למען ענתו בסבלתם",
+     "ref": "Exodus 1:11",
+     "label": "שמות א, יא"
+    },
+    "question": "פרעה שם עליהם \"שרי מסים למען ענתו בסבלתם\". מס ממון היה פוטר אותם מעבודת הגוף, ואם כן איך קשור המס לעינוי?",
+    "asked_by": [
+     {
+      "name": "תורה תמימה",
+      "ref": "Torah Temimah on Torah, Exodus 1:11:2",
+      "era": "acharon",
+      "quote": "הלא ענין המס הוא היפך מתכלית המכוון"
+     },
+     {
+      "name": "העמק דבר",
+      "ref": "Haamek Davar on Exodus 1:11:1",
+      "era": "acharon",
+      "quote": "אלו היה הפי׳ מלשון מס לחוד. היה ראוי לכתוב מסים בפת״ח"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רמב\"ן: שם על העם מס לקחת מהם אנשים לעבודת המלך, חליפות – חדש או יותר בבנין המלך ושאר הימים בביתו.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Exodus 1:11:1",
+        "quote": "שם על העם מס לקחת מהם אנשים לעבודת המלך"
+       }
+      ]
+     },
+     {
+      "text": "תורה תמימה: לשון מס כאן אינו מס ממון אלא מס עבודה.",
+      "sources": [
+       {
+        "name": "תורה תמימה",
+        "ref": "Torah Temimah on Torah, Exodus 1:11:2",
+        "quote": "הלשון מס שבכאן אינו מס ממון אלא מס עבודה"
+       }
+      ]
+     },
+     {
+      "text": "מלבי\"ם: השרים נוגשים ולוחצים לפרוע מיני מסים לפי רצונם, וסבלות השרים גרועות מן המסים.",
+      "sources": [
+       {
+        "name": "מלבי\"ם",
+        "ref": "Malbim on Exodus 1:11:1",
+        "quote": "שהם נוגשים ולוחצים שינגשו אותם לפרוע כמה מיני מסים לפי רצון השרים"
+       }
+      ]
+     },
+     {
+      "text": "העמק דבר: התיבה כוללת שני שורשים – השרים יהיו רשעים ומענים, ובזה ימס כחם.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Exodus 1:11:1",
+        "quote": "והשרים האלה יהיו רשעים ומענים"
+       }
+      ]
+     },
+     {
+      "text": "ספורנו: כדי שיסכימו לצאת אל ארץ אחרת.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Exodus 1:11:1",
+        "quote": "כדי שיסכימו לצאת אל ארץ אחרת"
+       }
+      ]
+     }
+    ],
+    "why": "התשובה מראה איך התחיל השעבוד: בחוק, בשלבים."
+   },
+   {
+    "title": "איך העינוי מרבה את ישראל, ולמה \"ירבה\" בלשון עתיד?",
+    "pasuk": {
+     "text": "וכאשר יענו אתו כן ירבה וכן יפרץ",
+     "ref": "Exodus 1:12",
+     "label": "שמות א, יב"
+    },
+    "question": "ככל שענו את ישראל כך ירבה. איך גורם העינוי לריבוי? ולמה הכתוב בלשון עתיד \"ירבה\" ולא \"רבה\"?",
+    "asked_by": [
+     {
+      "name": "שפתי חכמים",
+      "ref": "Siftei Chakhamim, Exodus 1:12:1",
+      "era": "acharon",
+      "quote": "ועוד קשה, דאדרבה עינוי ממעט פריה ורביה"
+     },
+     {
+      "name": "מזרחי",
+      "ref": "Mizrachi, Exodus 1:12:1",
+      "era": "acharon",
+      "quote": "דאיך יתכן שיהיה המקבל הענוי פרה ורבה"
+     },
+     {
+      "name": "גור אריה",
+      "ref": "Gur Aryeh on Shemot 1:12:1",
+      "era": "acharon",
+      "quote": "ומפני שקשה כן ירבה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: בכל מה שהם נותנין לב לענות, כן לב הקב\"ה להרבות ולהפריץ.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Exodus 1:12:1",
+        "quote": "בכל מה שהם נותנין לב לענות"
+       }
+      ]
+     },
+     {
+      "text": "רש\"י (מדרש): רוח הקודש אומרת – אתם אומרים פן ירבה ואני אומר כן ירבה.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Exodus 1:12:2",
+        "quote": "אתם אומרים פן ירבה ואני אומר כן ירבה"
+       }
+      ]
+     },
+     {
+      "text": "אבן עזרא: אף על פי שהיה בעינוי, כן ירבה כימים אשר לא עונה.",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Exodus 1:12:1",
+        "quote": "כן ירבה כימים אשר לא עונה"
+       }
+      ]
+     },
+     {
+      "text": "קאסוטו: מלך מצרים אמר פן ירבה, אבל מלכו של עולם אמר כן ירבה, וזה פשוטו של מקרא ולא רק דרש.",
+      "sources": [
+       {
+        "name": "קאסוטו",
+        "ref": "Cassuto on Exodus 1:12:1",
+        "quote": "מלך מצרים אמר פן ירבה, אבל מלכו של עולם אמר כן ירבה"
+       }
+      ]
+     },
+     {
+      "text": "רשב\"ם: כמו כן הרבה כמלפנים.",
+      "sources": [
+       {
+        "name": "רשב\"ם",
+        "ref": "Rashbam on Exodus 1:12:1",
+        "quote": "כמו כן הרבה כמלפנים"
+       }
+      ]
+     }
+    ],
+    "why": "זה המקום הברור ביותר שהכתוב מעמיד את תכנית פרעה מול תכנית ה'."
+   },
+   {
+    "title": "איך שתי מילדות שירתו עם שלם, ומי היו שפרה ופועה?",
+    "pasuk": {
+     "text": "אשר שם האחת שפרה ושם השנית פועה",
+     "ref": "Exodus 1:15",
+     "label": "שמות א, טו"
+    },
+    "question": "ישראל עם רב, ובכל זאת המלך פונה לשתי מילדות עבריות בלבד. האם רק שתיים היו, ומי הן?",
+    "asked_by": [
+     {
+      "name": "אבן עזרא",
+      "ref": "Ibn Ezra on Exodus 1:15:1",
+      "era": "rishon",
+      "quote": "כי אין ספק כי יותר מחמש מאות מילדות היו"
+     },
+     {
+      "name": "ספורנו",
+      "ref": "Sforno on Exodus 1:15:1",
+      "era": "acharon",
+      "quote": "כי אמנם בעם כל כך רב לא היו שתי מילדות בלבד"
+     }
+    ],
+    "answers": [
+     {
+      "text": "אבן עזרא: אין ספק שיותר מחמש מאות מילדות היו, אלא אלו שתיהן שרות היו עליהן.",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Exodus 1:15:1",
+        "quote": "אלא אלו שתיהן שרות היו עליהן"
+       }
+      ]
+     },
+     {
+      "text": "ספורנו: אלו שבעיר מצרים; בעם כל כך רב לא היו שתי מילדות בלבד.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Exodus 1:15:1",
+        "quote": "לאותן שהיו בעיר מצרים"
+       }
+      ]
+     },
+     {
+      "text": "רש\"י: שפרה היא יוכבד, על שם שמשפרת את הולד (ופועה – מרים).",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Exodus 1:15:2",
+        "quote": "יוכבד, על שם שמשפרת את הולד"
+       }
+      ]
+     },
+     {
+      "text": "מדרש לקח טוב: אחד אומר אשה ובתה, ואחד אומר כלה וחמותה – יוכבד ומרים או יוכבד ואלישבע.",
+      "sources": [
+       {
+        "name": "מדרש לקח טוב",
+        "ref": "Midrash Lekach Tov, Exodus 1:15:1",
+        "quote": "חד אמר אשה ובתה, וחד אמר כלה וחמותה"
+       }
+      ]
+     },
+     {
+      "text": "גור אריה: מן \"האחת\" ו\"השנית\" משמע שהיו אם ובת.",
+      "sources": [
+       {
+        "name": "גור אריה",
+        "ref": "Gur Aryeh on Shemot 1:15:4",
+        "quote": "למה למכתב שנית לה, אלא על כרחך שהיו אמה ובתה"
+       }
+      ]
+     }
+    ],
+    "why": "התשובה מראה אם הצו הגיע לכל מילדות ישראל ומי סיכנו את נפשן."
+   },
+   {
+    "title": "אם פרעה רצה למעט את ישראל, למה גזר רק על הבנים?",
+    "pasuk": {
+     "text": "אם בן הוא והמתן אתו ואם בת הוא וחיה",
+     "ref": "Exodus 1:16",
+     "label": "שמות א, טז"
+    },
+    "question": "פחדו המוצהר של פרעה היה שישראל ירבו, ובכל זאת גזר להמית רק את הבנים ולהחיות את הבנות. מדוע?",
+    "asked_by": [
+     {
+      "name": "גור אריה",
+      "ref": "Gur Aryeh on Shemot 1:16:1",
+      "era": "acharon",
+      "quote": "אם בשביל שלא ירבו העם, היה לו לגזור על הנקיבות"
+     },
+     {
+      "name": "שפתי חכמים",
+      "ref": "Siftei Chakhamim, Exodus 1:16:1",
+      "era": "acharon",
+      "quote": "דילמא כדי שלא יפרו וירבו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: לא היה מקפיד אלא על הזכרים, שאמרו לו אצטגניניו שעתיד להיולד בן המושיע אותם.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Exodus 1:16:3",
+        "quote": "שאמרו לו אצטגניניו"
+       }
+      ]
+     },
+     {
+      "text": "מדרש שכל טוב: לפי שראו אצטגניני פרעה שמושיען של ישראל עתיד להיוולד באותו פרק, גזר מיתה על הזכרים.",
+      "sources": [
+       {
+        "name": "מדרש שכל טוב",
+        "ref": "Midrash Sekhel Tov, Shemot 1:16:4",
+        "quote": "לפי שראו איצטגניני פרעה שמושיען של ישראל עתיד להוולד באותו פרק"
+       }
+      ]
+     },
+     {
+      "text": "מדרש תנחומא בובר: האיסטרולוגים אמרו להם שביום הזה נולד גואל של ישראל.",
+      "sources": [
+       {
+        "name": "מדרש תנחומא בובר",
+        "ref": "Midrash Tanchuma Buber, Vayakhel 5:1",
+        "quote": "היו האיסטרולגין אומרים להן ביום הזה גואל של ישראל נולד"
+       }
+      ]
+     }
+    ],
+    "why": "התשובה מגלה ממה פחד פרעה באמת: ממושיע מסוים, לא רק ממספרים."
+   }
+  ],
+  "sources_consulted": [
+   "מלבי\"ם",
+   "אברבנאל",
+   "שפתי חכמים",
+   "רש\"י",
+   "אבן עזרא",
+   "רשב\"ם",
+   "הדר זקנים",
+   "גור אריה",
+   "דעת זקנים",
+   "תורה תמימה",
+   "מדרש תנחומא בובר",
+   "רמב\"ן",
+   "ספורנו",
+   "בכור שור",
+   "העמק דבר",
+   "מזרחי",
+   "קאסוטו",
+   "מדרש לקח טוב",
+   "מדרש שכל טוב"
+  ]
+ }
+}
