@@ -1,0 +1,1149 @@
+{
+ "date": "2026-12-27",
+ "reading": {
+  "en": "Shemot",
+  "he": "שמות",
+  "ref": "Exodus 1:1-6:1",
+  "slugs": [
+   "shemot"
+  ]
+ },
+ "aliyah": 2,
+ "aliyah_name": {
+  "en": "Sheni",
+  "he": "שני"
+ },
+ "range": "Exodus 1:18-2:10",
+ "hebrew_date": {
+  "hebrew": "י״ז בְּטֵבֵת תשפ״ז",
+  "english": "17 Tevet 5787"
+ },
+ "english": {
+  "summary": "In the second aliyah of Shemot, Pharaoh summons the midwives and asks why they let the boys live. They answer that the Hebrew women are vigorous and give birth before a midwife arrives, and God deals well with them and makes them households while the people multiply. Pharaoh then orders his whole people to throw every newborn boy into the Nile. A man of the house of Levi marries a woman of Levi, and she bears a son, hides him for three months, and then places him in a basket among the reeds with his sister watching. Pharaoh's daughter finds him, takes pity, and his sister offers to bring a Hebrew nurse, who is his mother. When the child grows up he is brought to Pharaoh's daughter, who names him Moshe. The aliyah ends at Exodus 2:10.",
+  "questions": [
+   {
+    "title": "What exactly is Pharaoh asking the midwives when he says \"Why have you done this?\"",
+    "pasuk": {
+     "text": "מדוע עשיתן הדבר הזה ותחיין את הילדים",
+     "ref": "Exodus 1:18",
+     "label": "Exodus 1:18"
+    },
+    "question": "The midwives had refused to kill the boys, and Pharaoh asks \"Why have you done this thing, letting the boys live?\" Is he asking about refusing his order, or about something more?",
+    "asked_by": [
+     {
+      "name": "Malbim",
+      "ref": "Malbim on Exodus 1:18:1",
+      "era": "acharon",
+      "quote": "אחר שהי\"ל שאלה יותר גדולה שחוץ ממה שלא עשו להמית עשו עוד בהפך להחיות את הילדים"
+     },
+     {
+      "name": "Haamek Davar",
+      "ref": "Haamek Davar on Exodus 1:18:2",
+      "era": "acharon",
+      "quote": "אבל מדוע הם מסכנות א״ע להחיות את הילדים"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Sforno: the charge is betrayal. When Pharaoh gave the order they had not refused to carry out his command, and he had trusted that they would kill the boys, but his hope was disappointed.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Exodus 1:18:1",
+        "quote": "שבגדתן בי כי הנה כשצויתי לא מאנתם לעשות מצותי"
+       }
+      ]
+     },
+     {
+      "text": "Shadal: Pharaoh is not asking for a reason (\"why did you do this\") but expressing outrage: how did you dare to cancel his command?",
+      "sources": [
+       {
+        "name": "Shadal",
+        "ref": "Shadal on Exodus 1:18:1",
+        "quote": "איך היה שעשיתן כך, לא למה עשיתן כך, אלא איך היה שזדתן כל כך לבטל את מצותי"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Lekach Tov: the question is a rebuke and reprimand, not a request for information.",
+      "sources": [
+       {
+        "name": "Lekach Tov",
+        "ref": "Midrash Lekach Tov, Exodus 1:18:1",
+        "quote": "מדוע עשיתן הדבר הזה ותחיין. תוכחה ונזיפה"
+       }
+      ]
+     }
+    ],
+    "why": "It shows what the king was actually angry about, and whether it was disobedience, or saving lives at their own risk."
+   },
+   {
+    "title": "Why does Pharaoh accept the midwives' answer that the Hebrew women are \"vigorous\"?",
+    "pasuk": {
+     "text": "כי לא כנשים המצריות העבריות כי חיות הנה",
+     "ref": "Exodus 1:19",
+     "label": "Exodus 1:19"
+    },
+    "question": "The midwives say the Hebrew women are \"chayot\" and give birth before the midwife arrives. What does chayot mean, and why is this a sufficient answer when midwives are surely still needed?",
+    "asked_by": [
+     {
+      "name": "Or HaChaim",
+      "ref": "Or HaChaim on Exodus 1:19:1",
+      "era": "acharon",
+      "quote": "עוד צריך לדקדק מה מענה בפיהם על סיפוק המזון"
+     },
+     {
+      "name": "Siftei Chakhamim",
+      "ref": "Siftei Chakhamim, Exodus 1:19:1",
+      "era": "acharon",
+      "quote": "וכי מילדות אינה צריכה מילדת לאולודה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: chayot means skilled, like midwives themselves (the Targum renders midwives as chayata). Our Rabbis also taught that the Hebrew women are compared to the animals of the field and need no midwives.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Exodus 1:19:1",
+        "quote": "בקיאות כמילדות תרגום מילדות חיתא"
+       }
+      ]
+     },
+     {
+      "text": "Sforno: they are expert in the work of midwifery, so if the king wanted to do or say something improper they would notice and would no longer call on the midwives.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Exodus 1:19:1",
+        "quote": "בקיאות במלאכת המילדת ואם נחפוץ לעשות דבר או לדבר שלא כהוגן תהיינה מרגישות בדבר"
+       }
+      ]
+     },
+     {
+      "text": "Rashbam: chayot means healthy, quick-witted and quick to give birth.",
+      "sources": [
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Exodus 1:19:1",
+        "quote": "כי חיות הנה בריאות ופקחות וממהרות לילד"
+       }
+      ]
+     },
+     {
+      "text": "Haamek Davar: the mothers see first that the child is alive, and the midwives are called only to revive a child who needs it, so the midwives say they cannot be there in time.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Exodus 1:19:1",
+        "quote": "אין אנו נקראים בשביל היולדות אלא כדי להחיות את הולד"
+       }
+      ]
+     }
+    ],
+    "why": "It decides whether the midwives' reply is a plain statement, or a skilful answer that Pharaoh could accept."
+   },
+   {
+    "title": "What are the \"houses\" made for the midwives, and why does the verse say \"for them\"?",
+    "pasuk": {
+     "text": "ויהי כי יראו המילדת את האלהים ויעש להם בתים",
+     "ref": "Exodus 1:21",
+     "label": "Exodus 1:21"
+    },
+    "question": "The verse says God dealt well with the midwives and also that He made them houses. What were these houses, and why does the text use a second expression and a masculine \"them\"?",
+    "asked_by": [
+     {
+      "name": "Alshekh",
+      "ref": "Alshekh on Torah, Exodus 1:21:1-6",
+      "era": "acharon",
+      "quote": "שאם לא כן למה חילקן ושינה בלשונם"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Midrash Lekach Tov: one view says the houses were houses of priesthood and Levite service (Aaron and Moses), and the other says royal houses (David, who descends through Miriam).",
+      "sources": [
+       {
+        "name": "Lekach Tov",
+        "ref": "Midrash Lekach Tov, Exodus 1:21:1",
+        "quote": "חד אמר בתי כהונה ולויה וחד אמר בתי מלכות"
+       }
+      ]
+     },
+     {
+      "text": "Malbim: the houses were special residences where the midwives lived permanently, so that anyone who needed a midwife had to call her from there and the king's officers would know where each woman was giving birth.",
+      "sources": [
+       {
+        "name": "Malbim",
+        "ref": "Malbim on Exodus 1:21:1",
+        "quote": "עשה בתים מיוחדים ששם ישבו המילדות בקביעות"
+       }
+      ]
+     },
+     {
+      "text": "Rashbam: the houses were made to guard them, so that they would not go to the Hebrew women in labor.",
+      "sources": [
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Exodus 1:21:1",
+        "quote": "ויעש להם בתים לשמרם פן ילכו לעבריות היולדות"
+       }
+      ]
+     },
+     {
+      "text": "Haamek Davar: Pharaoh set guards over them to see where they went to deliver, and the guards followed them to see what was born there.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Exodus 1:21:2",
+        "quote": "צוה שומרים עליהן שיראו לאיזה מקום הולכות להוליד"
+       }
+      ]
+     }
+    ],
+    "why": "It is the sharpest example of one verse read as divine reward by some and as a royal measure by others."
+   },
+   {
+    "title": "Why does the verse say Amram \"went\" to take his wife, when he had already married her?",
+    "pasuk": {
+     "text": "וילך איש מבית לוי ויקח את בת לוי",
+     "ref": "Exodus 2:1",
+     "label": "Exodus 2:1"
+    },
+    "question": "Amram and Yocheved already had Aaron and Miriam. Why does the verse say \"a man of the house of Levi went and took\" a woman of Levi, and where did he go?",
+    "asked_by": [
+     {
+      "name": "Malbim",
+      "ref": "Malbim on Exodus 2:1:1",
+      "era": "acharon",
+      "quote": "וילך איש לאיזה מקום הלך ועוד הלא כבר לקחה ימים רבים שכבר הולידה את מרים ואת אהרן"
+     },
+     {
+      "name": "Alshekh",
+      "ref": "Alshekh on Torah, Exodus 2:1:1-4",
+      "era": "acharon",
+      "quote": "הזכירו ההליכה מיותר ומהראוי יאמר ויקח איש מבית לוי את בת לוי"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Midrash Lekach Tov: \"he went\" teaches that he went by the counsel of his daughter. Amram, the leader of the generation, had divorced his wife and Miriam told him his decree was harsher than Pharaoh's, so he took her back.",
+      "sources": [
+       {
+        "name": "Lekach Tov",
+        "ref": "Midrash Lekach Tov, Exodus 2:1:1",
+        "quote": "מאי וילך שהלך בעצת בתו"
+       }
+      ]
+     },
+     {
+      "text": "Chizkuni: by the plain sense this took place before Pharaoh's decree, since Aaron and Miriam had already been born; the Torah begins from the start of their marriage in order to tell what happened at the time of the decree.",
+      "sources": [
+       {
+        "name": "Chizkuni",
+        "ref": "Chizkuni, Exodus 2:1:1",
+        "quote": "ולפי הפשט מעשה זה לפני גזרת פרעה היה שהרי נולדו להם אהרן ומרים קודם לכן"
+       }
+      ]
+     },
+     {
+      "text": "Tur HaArokh, citing Ramban: the Torah says \"he went\" because he did not fear Pharaoh's decree and took a wife to have children.",
+      "sources": [
+       {
+        "name": "Tur HaArokh (citing Ramban)",
+        "ref": "Tur HaArokh, Exodus 2:1:1",
+        "quote": "בעבור שלא חשש בגזירת פרעה ולקח לו אשה להוליד בנים"
+       }
+      ]
+     }
+    ],
+    "why": "It decides whether this describes a first marriage, a remarriage after the divorce, or a bold decision to have children despite the decree."
+   },
+   {
+    "title": "Why did seeing that the baby was \"good\" lead his mother to hide him?",
+    "pasuk": {
+     "text": "ותרא אתו כי טוב הוא ותצפנהו שלשה ירחים",
+     "ref": "Exodus 2:2",
+     "label": "Exodus 2:2"
+    },
+    "question": "Every mother loves her child, so why does the verse say it was because she saw he was \"good\" that she hid him? What did she see?",
+    "asked_by": [
+     {
+      "name": "Gur Aryeh",
+      "ref": "Gur Aryeh on Shemot 2:2:1",
+      "era": "acharon",
+      "quote": "כל אדם חס על בנו לחפש כל דבר שאפשר לו לעשות"
+     },
+     {
+      "name": "Mizrachi",
+      "ref": "Mizrachi, Exodus 2:2:1",
+      "era": "acharon",
+      "quote": "למה השתדלה שתצפנהו ושתעשה לו תיבת גומא"
+     },
+     {
+      "name": "Rashbam",
+      "ref": "Rashbam on Exodus 2:2:2",
+      "era": "rishon",
+      "quote": "שכל הוולדות אמותן מרחמות עליהן"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Gur Aryeh: unless she saw the house fill with light, a sign of a miracle, she would not have hidden him, since hiding him was dangerous.",
+      "sources": [
+       {
+        "name": "Gur Aryeh",
+        "ref": "Gur Aryeh on Shemot 2:2:1",
+        "quote": "אם לא שראתה הבית נתמלא אורה"
+       }
+      ]
+     },
+     {
+      "text": "Mizrachi: she did this only because she saw in him an extraordinary change, unlike other children, and thought a miracle would be done through him.",
+      "sources": [
+       {
+        "name": "Mizrachi",
+        "ref": "Mizrachi, Exodus 2:2:1",
+        "quote": "לא עשתה זה אלא לפי שראתה בו שנוי מופלא שלא כמנהג הילדים"
+       }
+      ]
+     },
+     {
+      "text": "Rashbam: Moses was born after six months, so she could hide him for three months, because the Egyptians checked pregnant women at nine months; and \"good\" means his features were complete, so he was viable.",
+      "sources": [
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Exodus 2:2:2",
+        "quote": "לפי שמשה נולד לסוף ששה חדשים"
+       }
+      ]
+     },
+     {
+      "text": "Shadal: \"good\" is meant simply; a baby is called good when he does not cry and shout, and that is why she was able to hide him.",
+      "sources": [
+       {
+        "name": "Shadal",
+        "ref": "Shadal on Exodus 2:2:1",
+        "quote": "קוראים טוב לתינוק כשאינו בוכה וצועק"
+       }
+      ]
+     }
+    ],
+    "why": "Four different pictures of the first days of Moses' life come from a single word."
+   },
+   {
+    "title": "Why is the baby called both a \"child\" and a \"lad\" in the same verse?",
+    "pasuk": {
+     "text": "והנה נער בכה ותחמל עליו",
+     "ref": "Exodus 2:6",
+     "label": "Exodus 2:6"
+    },
+    "question": "The verse says she saw the child, and then calls him a \"na'ar\" who was crying. A baby is not a lad, so what does the word mean here?",
+    "asked_by": [
+     {
+      "name": "Siftei Chakhamim",
+      "ref": "Siftei Chakhamim, Exodus 2:6:2",
+      "era": "acharon",
+      "quote": "קשה לרש\"י למה קורא אותו נער"
+     },
+     {
+      "name": "Gur Aryeh",
+      "ref": "Gur Aryeh on Shemot 2:6:3",
+      "era": "acharon",
+      "quote": "דאם כן יהיה משה רבנו עליו השלום בעל מום"
+     },
+     {
+      "name": "Hadar Zekenim",
+      "ref": "Hadar Zekenim on Torah, Exodus 2:6:1",
+      "era": "rishon",
+      "quote": "אך קשה דאם כן עשיתו למשה בעל מום"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: it was a child, but his voice was like that of a lad.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Exodus 2:6:2",
+        "quote": "והנה נער בכה. קולו כנער"
+       }
+      ]
+     },
+     {
+      "text": "Gur Aryeh: he cried loudly with a great voice, and this was from the Holy One, blessed be He, so that she would take pity on him.",
+      "sources": [
+       {
+        "name": "Gur Aryeh",
+        "ref": "Gur Aryeh on Shemot 2:6:3",
+        "quote": "שהיה בוכה בכי גדול בקול גדול והיה מאת הקב\"ה כדי שתחמול עליו"
+       }
+      ]
+     },
+     {
+      "text": "Hadar Zekenim: the \"lad\" who was crying was Aaron, and when Pharaoh's daughter heard him she concluded that this was one of the Hebrew children.",
+      "sources": [
+       {
+        "name": "Hadar Zekenim",
+        "ref": "Hadar Zekenim on Torah, Exodus 2:6:1",
+        "quote": "והנה נער בוכה. זה אהרן"
+       }
+      ]
+     },
+     {
+      "text": "Tur HaArokh, citing Ramban: the correct reading is that he cried like a lad, with vigor and energy, and for this reason she took pity on him.",
+      "sources": [
+       {
+        "name": "Tur HaArokh (citing Ramban)",
+        "ref": "Tur HaArokh, Exodus 2:6:1",
+        "quote": "שבכה כנער בחריצות ובזריזות ולכך חמלה עליו"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Aggadah: the word na'ar hints at his future, nun for ne'eman (faithful), ayin for anav (humble), reish for ro'eh (shepherd).",
+      "sources": [
+       {
+        "name": "Midrash Aggadah",
+        "ref": "Midrash Aggadah, Exodus 2:6:1",
+        "quote": "נ' נאמן כמו שנאמר בכל ביתי נאמן"
+       }
+      ]
+     }
+    ],
+    "why": "The answers range from the sound of his voice, to Aaron, to a hint about Moses' future."
+   },
+   {
+    "title": "How could Pharaoh's daughter give Moses a Hebrew name?",
+    "pasuk": {
+     "text": "ותקרא שמו משה ותאמר כי מן המים משיתהו",
+     "ref": "Exodus 2:10",
+     "label": "Exodus 2:10"
+    },
+    "question": "Pharaoh's daughter was Egyptian, yet the name Moshe and its explanation are in Hebrew. Who gave the name, and in what language?",
+    "asked_by": [
+     {
+      "name": "Hadar Zekenim",
+      "ref": "Hadar Zekenim on Torah, Exodus 2:10:1",
+      "era": "rishon",
+      "quote": "וא\"ת והלא היתה מצרית והיאך קראתו לשון עברית"
+     },
+     {
+      "name": "Da'at Zekenim",
+      "ref": "Da'at Zekenim on Exodus 2:10:1",
+      "era": "rishon",
+      "quote": "וא\"ת והלא מצריית היתה והיאך קראה בלשון עברי"
+     },
+     {
+      "name": "Abarbanel",
+      "ref": "Abarbanel on Torah, Exodus 2:10",
+      "era": "rishon",
+      "quote": "והיא לא היתה מדברת בלשון יהודית כי מצרית היתה לשונה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Ibn Ezra: the name Moshe is a translation into the holy tongue from the Egyptian language; or perhaps Pharaoh's daughter learned our language, or asked.",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Exodus 2:10:2",
+        "quote": "שם משה מתורגם מלשון מצרים בלשון הקדש"
+       }
+      ]
+     },
+     {
+      "text": "Da'at Zekenim: another answer is that she learned Hebrew since the Hebrew women came to Egypt, and Pharaoh likewise gave Joseph a name, Tzafnat Paneach.",
+      "sources": [
+       {
+        "name": "Da'at Zekenim",
+        "ref": "Da'at Zekenim on Exodus 2:10:1",
+        "quote": "שלמדה לשון עברי משבאו העבריות למצרים"
+       }
+      ]
+     },
+     {
+      "text": "Chizkuni: by the plain sense Yocheved gave the name Moshe, and Pharaoh's daughter asked what it means and then said it was well chosen because \"from the water I drew him.\"",
+      "sources": [
+       {
+        "name": "Chizkuni",
+        "ref": "Chizkuni, Exodus 2:10:2",
+        "quote": "ותקרא יוכבד את שמו משה ותאמר לה בת פרעה מהו לשון משה"
+       }
+      ]
+     },
+     {
+      "text": "Shadal: she spoke in Egyptian, and the verse reports it in the holy tongue, using a wordplay.",
+      "sources": [
+       {
+        "name": "Shadal",
+        "ref": "Shadal on Exodus 2:10:2",
+        "quote": "היא אמרה בל' מצרי והכתוב אמר בלה\"ק"
+       }
+      ]
+     }
+    ],
+    "why": "It touches on the name by which the Torah calls its greatest prophet, and on who actually chose it."
+   },
+   {
+    "title": "Why is the name \"Moshe\" and not \"Mashuy\", if he was the one drawn out?",
+    "pasuk": {
+     "text": "ותקרא שמו משה ותאמר כי מן המים משיתהו",
+     "ref": "Exodus 2:10",
+     "label": "Exodus 2:10"
+    },
+    "question": "Pharaoh's daughter says \"because I drew him from the water,\" which would fit the passive form Mashuy, yet the name means one who draws out. Why?",
+    "asked_by": [
+     {
+      "name": "Lekach Tov",
+      "ref": "Midrash Lekach Tov, Exodus 2:10:4",
+      "era": "chazal",
+      "quote": "משוי היה ראוי לומר שהרי משה משוי היה"
+     },
+     {
+      "name": "Chizkuni",
+      "ref": "Chizkuni, Exodus 2:10:2",
+      "era": "rishon",
+      "quote": "משוי אין כתיב כאן אלא משה"
+     },
+     {
+      "name": "Tur HaArokh (citing Radak)",
+      "ref": "Tur HaArokh, Exodus 2:10:1",
+      "era": "rishon",
+      "quote": "הי' ראוי לקרותו משוי כי מן המים משיתיהו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Midrash Lekach Tov: he was called Moshe because he would draw out others, namely Israel from Egypt, not because he himself was drawn out.",
+      "sources": [
+       {
+        "name": "Lekach Tov",
+        "ref": "Midrash Lekach Tov, Exodus 2:10:4",
+        "quote": "לכך נקרא שמו משה שהוא משה אחרים"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Sekhel Tov: she prophesied without knowing what she was saying, since the name means one who draws Israel out.",
+      "sources": [
+       {
+        "name": "Sekhel Tov",
+        "ref": "Midrash Sekhel Tov, Shemot 2:10:2",
+        "quote": "אלא נתנבאה ולא ידעה מה שקראתו משה שהוא משה את ישראל"
+       }
+      ]
+     },
+     {
+      "text": "Sforno: the name means one who rescues and draws others out of trouble.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Exodus 2:10:1",
+        "quote": "ממלט ומושה את אחרים מצרה"
+       }
+      ]
+     },
+     {
+      "text": "Tur HaArokh, citing Radak: Pharaoh's daughter did not know the grammar of the language well enough to distinguish active from passive, and it was arranged from heaven because he would draw Israel out of their exile.",
+      "sources": [
+       {
+        "name": "Tur HaArokh (citing Radak)",
+        "ref": "Tur HaArokh, Exodus 2:10:1",
+        "quote": "אלא שבת פרעה לא היתה יודעת עיקר הלשון להפריד בין פועל ופעול"
+       }
+      ]
+     }
+    ],
+    "why": "The grammar of one name is made into a prophecy of the Exodus."
+   }
+  ],
+  "sources_consulted": [
+   "Malbim",
+   "Haamek Davar",
+   "Sforno",
+   "Shadal",
+   "Lekach Tov",
+   "Or HaChaim",
+   "Siftei Chakhamim",
+   "Rashi",
+   "Rashbam",
+   "Alshekh",
+   "Chizkuni",
+   "Tur HaArokh (citing Ramban)",
+   "Gur Aryeh",
+   "Mizrachi",
+   "Hadar Zekenim",
+   "Midrash Aggadah",
+   "Da'at Zekenim",
+   "Abarbanel",
+   "Ibn Ezra",
+   "Tur HaArokh (citing Radak)",
+   "Sekhel Tov"
+  ]
+ },
+ "hebrew": {
+  "summary": "בעלייה השנייה של פרשת שמות קורא פרעה למיילדות ושואל מדוע החיו את הבנים. הן משיבות שהעבריות חיות ויולדות לפני בוא המיילדת, ואלוקים מיטיב להן ועושה להן בתים והעם רב ועצום. אז מצווה פרעה את כל עמו להשליך כל בן יילוד ליאור. איש מבית לוי לוקח בת לוי, והיא יולדת בן ומצפינה אותו שלושה ירחים, ואז שמה אותו בתיבה בסוף על שפת היאור ואחותו מתיצבת מרחוק. בת פרעה מוצאת אותו וחומלת עליו, ואחותו מציעה להביא מינקת עברייה, והיא אמו. כשהילד גדל מביאה אותו לבת פרעה, והיא קוראת שמו משה. העלייה מסתיימת בשמות ב, י.",
+  "questions": [
+   {
+    "title": "מה בדיוק שואל פרעה את המיילדות במילים \"מדוע עשיתן הדבר הזה\"?",
+    "pasuk": {
+     "text": "מדוע עשיתן הדבר הזה ותחיין את הילדים",
+     "ref": "Exodus 1:18",
+     "label": "שמות א, יח"
+    },
+    "question": "המיילדות לא המיתו את הילדים, ופרעה שואל \"מדוע עשיתן הדבר הזה ותחיין את הילדים\". האם הוא שואל על כך שלא מילאו את פקודתו, או על דבר חמור יותר?",
+    "asked_by": [
+     {
+      "name": "מלבי\"ם",
+      "ref": "Malbim on Exodus 1:18:1",
+      "era": "acharon",
+      "quote": "אחר שהי\"ל שאלה יותר גדולה שחוץ ממה שלא עשו להמית עשו עוד בהפך להחיות את הילדים"
+     },
+     {
+      "name": "העמק דבר",
+      "ref": "Haamek Davar on Exodus 1:18:2",
+      "era": "acharon",
+      "quote": "אבל מדוע הם מסכנות א״ע להחיות את הילדים"
+     }
+    ],
+    "answers": [
+     {
+      "text": "ספורנו: הטענה היא בגידה. כשציווה פרעה לא מיאנו לעשות את מצוותו, והוא בטח בהן שימיתו את הילדים, אך תוחלתו נכזבה.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Exodus 1:18:1",
+        "quote": "שבגדתן בי כי הנה כשצויתי לא מאנתם לעשות מצותי"
+       }
+      ]
+     },
+     {
+      "text": "שד\"ל: פרעה אינו שואל על הסיבה אלא מביע זעם: איך העזו לבטל את מצוותו.",
+      "sources": [
+       {
+        "name": "שד\"ל",
+        "ref": "Shadal on Exodus 1:18:1",
+        "quote": "איך היה שעשיתן כך, לא למה עשיתן כך, אלא איך היה שזדתן כל כך לבטל את מצותי"
+       }
+      ]
+     },
+     {
+      "text": "מדרש לקח טוב: השאלה היא תוכחה ונזיפה, ולא בקשת מידע.",
+      "sources": [
+       {
+        "name": "מדרש לקח טוב",
+        "ref": "Midrash Lekach Tov, Exodus 1:18:1",
+        "quote": "מדוע עשיתן הדבר הזה ותחיין. תוכחה ונזיפה"
+       }
+      ]
+     }
+    ],
+    "why": "השאלה מגלה על מה כעס המלך באמת: על המרידה, או על הצלת הנפשות תוך סיכון עצמי."
+   },
+   {
+    "title": "מדוע מקבל פרעה את תשובת המיילדות שהעבריות \"חיות\" הן?",
+    "pasuk": {
+     "text": "כי לא כנשים המצריות העבריות כי חיות הנה",
+     "ref": "Exodus 1:19",
+     "label": "שמות א, יט"
+    },
+    "question": "המיילדות אומרות שהעבריות חיות הנה וילדו לפני בוא המיילדת. מה פירוש \"חיות\", ולמה זו תשובה מספקת כשבוודאי עדיין צריך מיילדות?",
+    "asked_by": [
+     {
+      "name": "אור החיים",
+      "ref": "Or HaChaim on Exodus 1:19:1",
+      "era": "acharon",
+      "quote": "עוד צריך לדקדק מה מענה בפיהם על סיפוק המזון"
+     },
+     {
+      "name": "שפתי חכמים",
+      "ref": "Siftei Chakhamim, Exodus 1:19:1",
+      "era": "acharon",
+      "quote": "וכי מילדות אינה צריכה מילדת לאולודה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: חיות הן בקיאות כמיילדות, ותרגום מיילדות הוא חיתא. ורבותינו דרשו שהן משולות לחיות השדה ואינן צריכות מיילדות.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Exodus 1:19:1",
+        "quote": "בקיאות כמילדות תרגום מילדות חיתא"
+       }
+      ]
+     },
+     {
+      "text": "ספורנו: הן בקיאות במלאכת המיילדת, ואם יחפוץ המלך לעשות או לדבר דבר שלא כהוגן, ירגישו בדבר ולא יקראו עוד למיילדות.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Exodus 1:19:1",
+        "quote": "בקיאות במלאכת המילדת ואם נחפוץ לעשות דבר או לדבר שלא כהוגן תהיינה מרגישות בדבר"
+       }
+      ]
+     },
+     {
+      "text": "רשב\"ם: חיות הן בריאות, פקחות וממהרות ללדת.",
+      "sources": [
+       {
+        "name": "רשב\"ם",
+        "ref": "Rashbam on Exodus 1:19:1",
+        "quote": "כי חיות הנה בריאות ופקחות וממהרות לילד"
+       }
+      ]
+     },
+     {
+      "text": "העמק דבר: היולדות רואות תחילה שהוולד חי, והמיילדות נקראות רק כדי להחיות את הוולד כשצריך, ולכן אינן מגיעות בזמן.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Exodus 1:19:1",
+        "quote": "אין אנו נקראים בשביל היולדות אלא כדי להחיות את הולד"
+       }
+      ]
+     }
+    ],
+    "why": "השאלה קובעת אם תשובת המיילדות היא דברי אמת פשוטים או תשובה פיקחית שפרעה יכול היה לקבל."
+   },
+   {
+    "title": "מהם ה\"בתים\" שנעשו למיילדות, ולמה נאמר \"להם\"?",
+    "pasuk": {
+     "text": "ויהי כי יראו המילדת את האלהים ויעש להם בתים",
+     "ref": "Exodus 1:21",
+     "label": "שמות א, כא"
+    },
+    "question": "הכתוב אומר שהיטיב אלוקים למיילדות, ואחר כך שעשה להן בתים. מהם הבתים, ולמה יש לשון נוסף ו\"להם\" בלשון זכר?",
+    "asked_by": [
+     {
+      "name": "אלשיך",
+      "ref": "Alshekh on Torah, Exodus 1:21:1-6",
+      "era": "acharon",
+      "quote": "שאם לא כן למה חילקן ושינה בלשונם"
+     }
+    ],
+    "answers": [
+     {
+      "text": "מדרש לקח טוב: אחד אומר בתי כהונה ולויה (אהרן ומשה), ואחד אומר בתי מלכות (דוד, שבא ממרים).",
+      "sources": [
+       {
+        "name": "מדרש לקח טוב",
+        "ref": "Midrash Lekach Tov, Exodus 1:21:1",
+        "quote": "חד אמר בתי כהונה ולויה וחד אמר בתי מלכות"
+       }
+      ]
+     },
+     {
+      "text": "מלבי\"ם: אלה היו בתים מיוחדים שבהם ישבו המיילדות בקביעות, כדי שהקורא למיילדת יצטרך לקרוא לה משם, ופקידי המלך ידעו לאן היא הולכת.",
+      "sources": [
+       {
+        "name": "מלבי\"ם",
+        "ref": "Malbim on Exodus 1:21:1",
+        "quote": "עשה בתים מיוחדים ששם ישבו המילדות בקביעות"
+       }
+      ]
+     },
+     {
+      "text": "רשב\"ם: הבתים נעשו כדי לשמרן, שלא ילכו אל העבריות היולדות.",
+      "sources": [
+       {
+        "name": "רשב\"ם",
+        "ref": "Rashbam on Exodus 1:21:1",
+        "quote": "ויעש להם בתים לשמרם פן ילכו לעבריות היולדות"
+       }
+      ]
+     },
+     {
+      "text": "העמק דבר: פרעה הציב עליהן שומרים שיראו לאן הן הולכות ללדת, ויבואו אחריהן לראות מה נולד שם.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Exodus 1:21:2",
+        "quote": "צוה שומרים עליהן שיראו לאיזה מקום הולכות להוליד"
+       }
+      ]
+     }
+    ],
+    "why": "זה בית מחלוקת חד: בפסוק אחד יש הרואים שכר אלוקי ויש הרואים צעד של פרעה."
+   },
+   {
+    "title": "מדוע נאמר שעמרם \"הלך\" לקחת את אשתו, והלא כבר נשא אותה?",
+    "pasuk": {
+     "text": "וילך איש מבית לוי ויקח את בת לוי",
+     "ref": "Exodus 2:1",
+     "label": "שמות ב, א"
+    },
+    "question": "לעמרם וליוכבד כבר היו אהרן ומרים. מדוע נאמר \"וילך איש מבית לוי ויקח את בת לוי\", ולאן הלך?",
+    "asked_by": [
+     {
+      "name": "מלבי\"ם",
+      "ref": "Malbim on Exodus 2:1:1",
+      "era": "acharon",
+      "quote": "וילך איש לאיזה מקום הלך ועוד הלא כבר לקחה ימים רבים שכבר הולידה את מרים ואת אהרן"
+     },
+     {
+      "name": "אלשיך",
+      "ref": "Alshekh on Torah, Exodus 2:1:1-4",
+      "era": "acharon",
+      "quote": "הזכירו ההליכה מיותר ומהראוי יאמר ויקח איש מבית לוי את בת לוי"
+     }
+    ],
+    "answers": [
+     {
+      "text": "מדרש לקח טוב: \"וילך\" מלמד שהלך בעצת בתו. עמרם, גדול הדור, גירש את אשתו, ומרים אמרה לו שגזירתו קשה משל פרעה, והוא החזיר אותה.",
+      "sources": [
+       {
+        "name": "מדרש לקח טוב",
+        "ref": "Midrash Lekach Tov, Exodus 2:1:1",
+        "quote": "מאי וילך שהלך בעצת בתו"
+       }
+      ]
+     },
+     {
+      "text": "חזקוני: לפי הפשט מעשה זה היה לפני גזרת פרעה, שהרי כבר נולדו להם אהרן ומרים. הכתוב מתחיל מתחילת נישואיהם כדי לספר מה אירע בשעת הגזרה.",
+      "sources": [
+       {
+        "name": "חזקוני",
+        "ref": "Chizkuni, Exodus 2:1:1",
+        "quote": "ולפי הפשט מעשה זה לפני גזרת פרעה היה שהרי נולדו להם אהרן ומרים קודם לכן"
+       }
+      ]
+     },
+     {
+      "text": "טור האר\"ך, בשם הרמב\"ן: נאמר \"וילך\" משום שלא חשש מגזרת פרעה ולקח אשה להוליד בנים.",
+      "sources": [
+       {
+        "name": "טור האר\"ך (מביא את הרמב\"ן)",
+        "ref": "Tur HaArokh, Exodus 2:1:1",
+        "quote": "בעבור שלא חשש בגזירת פרעה ולקח לו אשה להוליד בנים"
+       }
+      ]
+     }
+    ],
+    "why": "השאלה קובעת אם מדובר בנישואים ראשונים, בנישואים חוזרים אחרי הגירושין, או בהחלטה נועזת להוליד למרות הגזרה."
+   },
+   {
+    "title": "מדוע ראיית ה\"טוב\" גרמה לאמו להצפינו?",
+    "pasuk": {
+     "text": "ותרא אתו כי טוב הוא ותצפנהו שלשה ירחים",
+     "ref": "Exodus 2:2",
+     "label": "שמות ב, ב"
+    },
+    "question": "כל אם אוהבת את בנה, ולמה נאמר שדווקא משום שראתה שהוא \"טוב\" הצפינה אותו? מה ראתה?",
+    "asked_by": [
+     {
+      "name": "גור אריה",
+      "ref": "Gur Aryeh on Shemot 2:2:1",
+      "era": "acharon",
+      "quote": "כל אדם חס על בנו לחפש כל דבר שאפשר לו לעשות"
+     },
+     {
+      "name": "מזרחי",
+      "ref": "Mizrachi, Exodus 2:2:1",
+      "era": "acharon",
+      "quote": "למה השתדלה שתצפנהו ושתעשה לו תיבת גומא"
+     },
+     {
+      "name": "רשב\"ם",
+      "ref": "Rashbam on Exodus 2:2:2",
+      "era": "rishon",
+      "quote": "שכל הוולדות אמותן מרחמות עליהן"
+     }
+    ],
+    "answers": [
+     {
+      "text": "גור אריה: אילולא ראתה את הבית מתמלא אורה, סימן לנס, לא היתה מצפינה אותו, כי היה בכך סכנה.",
+      "sources": [
+       {
+        "name": "גור אריה",
+        "ref": "Gur Aryeh on Shemot 2:2:1",
+        "quote": "אם לא שראתה הבית נתמלא אורה"
+       }
+      ]
+     },
+     {
+      "text": "מזרחי: היא עשתה זאת רק משום שראתה בו שינוי מופלא שלא כמנהג הילדים, וחשבה שייעשה נס על ידו.",
+      "sources": [
+       {
+        "name": "מזרחי",
+        "ref": "Mizrachi, Exodus 2:2:1",
+        "quote": "לא עשתה זה אלא לפי שראתה בו שנוי מופלא שלא כמנהג הילדים"
+       }
+      ]
+     },
+     {
+      "text": "רשב\"ם: משה נולד לאחר ששה חדשים, ולכן יכלה להצפינו שלושה חדשים, שהמצרים היו בודקים את ההרות בתשעה חדשים. \"טוב\" פירושו שסימניו נגמרו והוא בר קיימא.",
+      "sources": [
+       {
+        "name": "רשב\"ם",
+        "ref": "Rashbam on Exodus 2:2:2",
+        "quote": "לפי שמשה נולד לסוף ששה חדשים"
+       }
+      ]
+     },
+     {
+      "text": "שד\"ל: \"טוב\" כמשמעו; קוראים טוב לתינוק כשאינו בוכה וצועק, ובגלל זה יכלה להצפינו.",
+      "sources": [
+       {
+        "name": "שד\"ל",
+        "ref": "Shadal on Exodus 2:2:1",
+        "quote": "קוראים טוב לתינוק כשאינו בוכה וצועק"
+       }
+      ]
+     }
+    ],
+    "why": "ממילה אחת נולדים ארבעה תיאורים שונים של ימיו הראשונים של משה."
+   },
+   {
+    "title": "מדוע התינוק נקרא גם \"ילד\" וגם \"נער\" באותו פסוק?",
+    "pasuk": {
+     "text": "והנה נער בכה ותחמל עליו",
+     "ref": "Exodus 2:6",
+     "label": "שמות ב, ו"
+    },
+    "question": "הכתוב אומר שראתה את הילד, ואחר כך קורא לו \"נער\" בוכה. תינוק אינו נער, ומה פירוש המילה כאן?",
+    "asked_by": [
+     {
+      "name": "שפתי חכמים",
+      "ref": "Siftei Chakhamim, Exodus 2:6:2",
+      "era": "acharon",
+      "quote": "קשה לרש\"י למה קורא אותו נער"
+     },
+     {
+      "name": "גור אריה",
+      "ref": "Gur Aryeh on Shemot 2:6:3",
+      "era": "acharon",
+      "quote": "דאם כן יהיה משה רבנו עליו השלום בעל מום"
+     },
+     {
+      "name": "הדר זקנים",
+      "ref": "Hadar Zekenim on Torah, Exodus 2:6:1",
+      "era": "rishon",
+      "quote": "אך קשה דאם כן עשיתו למשה בעל מום"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: הוא היה ילד, אך קולו היה כקול נער.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Exodus 2:6:2",
+        "quote": "והנה נער בכה. קולו כנער"
+       }
+      ]
+     },
+     {
+      "text": "גור אריה: הוא בכה בכי גדול בקול גדול, והיה זה מאת הקב\"ה כדי שתחמול עליו.",
+      "sources": [
+       {
+        "name": "גור אריה",
+        "ref": "Gur Aryeh on Shemot 2:6:3",
+        "quote": "שהיה בוכה בכי גדול בקול גדול והיה מאת הקב\"ה כדי שתחמול עליו"
+       }
+      ]
+     },
+     {
+      "text": "הדר זקנים: ה\"נער\" הבוכה הוא אהרן, ובת פרעה הבינה מכך שזה מילדי העברים.",
+      "sources": [
+       {
+        "name": "הדר זקנים",
+        "ref": "Hadar Zekenim on Torah, Exodus 2:6:1",
+        "quote": "והנה נער בוכה. זה אהרן"
+       }
+      ]
+     },
+     {
+      "text": "טור האר\"ך, בשם הרמב\"ן: הנכון לפרש שבכה כנער בחריצות ובזריזות, ולכן חמלה עליו.",
+      "sources": [
+       {
+        "name": "טור האר\"ך (מביא את הרמב\"ן)",
+        "ref": "Tur HaArokh, Exodus 2:6:1",
+        "quote": "שבכה כנער בחריצות ובזריזות ולכך חמלה עליו"
+       }
+      ]
+     },
+     {
+      "text": "מדרש אגדה: המילה \"נער\" רומזת לעתידו: נ' נאמן, ע' עניו, ר' רועה.",
+      "sources": [
+       {
+        "name": "מדרש אגדה",
+        "ref": "Midrash Aggadah, Exodus 2:6:1",
+        "quote": "נ' נאמן כמו שנאמר בכל ביתי נאמן"
+       }
+      ]
+     }
+    ],
+    "why": "התשובות נעות מקול הבכי, דרך אהרן, ועד רמז לעתידו של משה."
+   },
+   {
+    "title": "איך יכלה בת פרעה לקרוא למשה בשם עברי?",
+    "pasuk": {
+     "text": "ותקרא שמו משה ותאמר כי מן המים משיתהו",
+     "ref": "Exodus 2:10",
+     "label": "שמות ב, י"
+    },
+    "question": "בת פרעה היתה מצרית, ובכל זאת השם משה וטעמו הם בלשון עברית. מי נתן את השם, ובאיזו לשון?",
+    "asked_by": [
+     {
+      "name": "הדר זקנים",
+      "ref": "Hadar Zekenim on Torah, Exodus 2:10:1",
+      "era": "rishon",
+      "quote": "וא\"ת והלא היתה מצרית והיאך קראתו לשון עברית"
+     },
+     {
+      "name": "דעת זקנים",
+      "ref": "Da'at Zekenim on Exodus 2:10:1",
+      "era": "rishon",
+      "quote": "וא\"ת והלא מצריית היתה והיאך קראה בלשון עברי"
+     },
+     {
+      "name": "אברבנאל",
+      "ref": "Abarbanel on Torah, Exodus 2:10",
+      "era": "rishon",
+      "quote": "והיא לא היתה מדברת בלשון יהודית כי מצרית היתה לשונה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "אבן עזרא: השם משה מתורגם מלשון מצרים ללשון הקודש; או שמא למדה בת פרעה את לשוננו, או ששאלה.",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Exodus 2:10:2",
+        "quote": "שם משה מתורגם מלשון מצרים בלשון הקדש"
+       }
+      ]
+     },
+     {
+      "text": "דעת זקנים: דבר אחר: שלמדה לשון עברי מאז שבאו העבריות למצרים, וכן מצאנו שפרעה קרא ליוסף צפנת פענח.",
+      "sources": [
+       {
+        "name": "דעת זקנים",
+        "ref": "Da'at Zekenim on Exodus 2:10:1",
+        "quote": "שלמדה לשון עברי משבאו העבריות למצרים"
+       }
+      ]
+     },
+     {
+      "text": "חזקוני: לפי פשוטו של מקרא יוכבד קראה את שמו משה, ובת פרעה שאלה מה פירוש משה, ואמרה שיפה קראתו כן כי מן המים משיתהו.",
+      "sources": [
+       {
+        "name": "חזקוני",
+        "ref": "Chizkuni, Exodus 2:10:2",
+        "quote": "ותקרא יוכבד את שמו משה ותאמר לה בת פרעה מהו לשון משה"
+       }
+      ]
+     },
+     {
+      "text": "שד\"ל: היא אמרה בלשון מצרי, והכתוב מביא זאת בלשון הקודש ומשתמש בלשון הנופל על הלשון.",
+      "sources": [
+       {
+        "name": "שד\"ל",
+        "ref": "Shadal on Exodus 2:10:2",
+        "quote": "היא אמרה בל' מצרי והכתוב אמר בלה\"ק"
+       }
+      ]
+     }
+    ],
+    "why": "השאלה נוגעת בשם שבו התורה קוראת לגדול הנביאים, ובשאלה מי בחר בו."
+   },
+   {
+    "title": "מדוע שמו \"משה\" ולא \"משוי\", אם הוא זה שנמשה מן המים?",
+    "pasuk": {
+     "text": "ותקרא שמו משה ותאמר כי מן המים משיתהו",
+     "ref": "Exodus 2:10",
+     "label": "שמות ב, י"
+    },
+    "question": "בת פרעה אומרת \"כי מן המים משיתיהו\", והיה מתאים לקרוא לו משוי בלשון נפעל, אך השם משמעותו מי שמושה. מדוע?",
+    "asked_by": [
+     {
+      "name": "מדרש לקח טוב",
+      "ref": "Midrash Lekach Tov, Exodus 2:10:4",
+      "era": "chazal",
+      "quote": "משוי היה ראוי לומר שהרי משה משוי היה"
+     },
+     {
+      "name": "חזקוני",
+      "ref": "Chizkuni, Exodus 2:10:2",
+      "era": "rishon",
+      "quote": "משוי אין כתיב כאן אלא משה"
+     },
+     {
+      "name": "טור האר\"ך (מביא את הרד\"ק)",
+      "ref": "Tur HaArokh, Exodus 2:10:1",
+      "era": "rishon",
+      "quote": "הי' ראוי לקרותו משוי כי מן המים משיתיהו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "מדרש לקח טוב: נקרא משה כי הוא ימשה אחרים, את ישראל ממצרים, ולא על שם שהוא עצמו נמשה.",
+      "sources": [
+       {
+        "name": "מדרש לקח טוב",
+        "ref": "Midrash Lekach Tov, Exodus 2:10:4",
+        "quote": "לכך נקרא שמו משה שהוא משה אחרים"
+       }
+      ]
+     },
+     {
+      "text": "מדרש שכל טוב: היא התנבאה ולא ידעה מה שקראה, שהשם מורה שהוא ימשה את ישראל.",
+      "sources": [
+       {
+        "name": "מדרש שכל טוב",
+        "ref": "Midrash Sekhel Tov, Shemot 2:10:2",
+        "quote": "אלא נתנבאה ולא ידעה מה שקראתו משה שהוא משה את ישראל"
+       }
+      ]
+     },
+     {
+      "text": "ספורנו: השם פירושו מי שממלט ומושה אחרים מצרה.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Exodus 2:10:1",
+        "quote": "ממלט ומושה את אחרים מצרה"
+       }
+      ]
+     },
+     {
+      "text": "טור האר\"ך, בשם הרד\"ק: בת פרעה לא ידעה את עיקר הלשון להפריד בין פועל לנפעל, ונזדמן מן השמים לפי שהוא ימשה את ישראל מגלותם.",
+      "sources": [
+       {
+        "name": "טור האר\"ך (מביא את הרד\"ק)",
+        "ref": "Tur HaArokh, Exodus 2:10:1",
+        "quote": "אלא שבת פרעה לא היתה יודעת עיקר הלשון להפריד בין פועל ופעול"
+       }
+      ]
+     }
+    ],
+    "why": "דקדוקו של שם אחד נעשה נבואה על יציאת מצרים."
+   }
+  ],
+  "sources_consulted": [
+   "מלבי\"ם",
+   "העמק דבר",
+   "ספורנו",
+   "שד\"ל",
+   "מדרש לקח טוב",
+   "אור החיים",
+   "שפתי חכמים",
+   "רש\"י",
+   "רשב\"ם",
+   "אלשיך",
+   "חזקוני",
+   "טור האר\"ך (מביא את הרמב\"ן)",
+   "גור אריה",
+   "מזרחי",
+   "הדר זקנים",
+   "מדרש אגדה",
+   "דעת זקנים",
+   "אברבנאל",
+   "אבן עזרא",
+   "טור האר\"ך (מביא את הרד\"ק)",
+   "מדרש שכל טוב"
+  ]
+ }
+}
