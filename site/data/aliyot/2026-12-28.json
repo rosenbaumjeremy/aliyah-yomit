@@ -1,0 +1,1027 @@
+{
+ "date": "2026-12-28",
+ "reading": {
+  "en": "Shemot",
+  "he": "שמות",
+  "ref": "Exodus 1:1-6:1",
+  "slugs": [
+   "shemot"
+  ]
+ },
+ "aliyah": 3,
+ "aliyah_name": {
+  "en": "Shlishi",
+  "he": "שלישי"
+ },
+ "range": "Exodus 2:11-2:25",
+ "hebrew_date": {
+  "hebrew": "י״ח בְּטֵבֵת תשפ״ז",
+  "english": "18 Tevet 5787"
+ },
+ "english": {
+  "summary": "In the third aliyah of Shemot, Moshe grows up and goes out to his brothers and sees their burdens. He sees an Egyptian beating a Hebrew, looks this way and that, strikes the Egyptian and hides him in the sand. The next day he finds two Hebrews quarrelling, and the wrongdoer asks whether he means to kill him as he killed the Egyptian. Moshe fears the matter is known, Pharaoh seeks to kill him, and he flees to Midian and sits by a well. There he rescues the seven daughters of the priest of Midian from the shepherds, is invited to eat, and marries Tzipporah, who bears Gershom. Years later the king of Egypt dies, Israel groans, and God hears their cry and remembers His covenant with Avraham, Yitzchak and Yaakov.",
+  "questions": [
+   {
+    "title": "Why does the verse call the beaten man a Hebrew 'from his brothers'?",
+    "pasuk": {
+     "text": "מכה איש עברי מאחיו",
+     "ref": "Exodus 2:11",
+     "label": "Exodus 2:11"
+    },
+    "question": "The verse already says the man was a Hebrew. Why add 'from his brothers' (me'echav)?",
+    "asked_by": [
+     {
+      "name": "Tur HaArokh",
+      "ref": "Tur HaArokh, Exodus 2:11:2",
+      "era": "rishon",
+      "quote": "אחר שכתב עברי למה אמר מאחיו"
+     },
+     {
+      "name": "Or HaChaim",
+      "ref": "Or HaChaim on Exodus 2:11:1",
+      "era": "acharon",
+      "quote": "דקדק לומר מאחיו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Ibn Ezra: after calling him a Hebrew, 'from his brothers' means he was of Moshe's own family, as in 'for we are men, brothers'.",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Exodus 2:11:1",
+        "quote": "אחר הזכיר עברי ממשפחתו"
+       }
+      ]
+     },
+     {
+      "text": "Or HaChaim: the word hints that this man was among the righteous of Israel, for there were wicked ones then; the two quarrelling men a day later are not called 'his brothers'.",
+      "sources": [
+       {
+        "name": "Or HaChaim",
+        "ref": "Or HaChaim on Exodus 2:11:1",
+        "quote": "ירמוז כי הביט בו שהיה מהצדיקים שבישראל"
+       }
+      ]
+     },
+     {
+      "text": "Sforno: it was the bond of brotherhood that stirred Moshe to take revenge.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Exodus 2:11:2",
+        "quote": "ומצד האחוה התעורר להנקם"
+       }
+      ]
+     }
+    ],
+    "why": "It shows what moved Moshe to act: the beaten man was his own kin, and perhaps a righteous one."
+   },
+   {
+    "title": "Why 'he turned this way and that' if the verse then says 'he saw there was no man'?",
+    "pasuk": {
+     "text": "ויפן כה וכה וירא כי אין איש",
+     "ref": "Exodus 2:12",
+     "label": "Exodus 2:12"
+    },
+    "question": "If Moshe saw that no one was there, why does the verse first say he turned this way and that? The two phrases seem to say the same thing.",
+    "asked_by": [
+     {
+      "name": "Gur Aryeh",
+      "ref": "Gur Aryeh on Shemot 2:12:1",
+      "era": "acharon",
+      "quote": "דאם לא כן \"ויפן כה וכה\" למה לי"
+     },
+     {
+      "name": "Mizrachi",
+      "ref": "Mizrachi, Exodus 2:12:1",
+      "era": "rishon",
+      "quote": "דאל\"כ ויפן כה וכה למה לי"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: Moshe saw what the Egyptian had done to the man in the house and in the field, and that no man worthy of conversion would come from him; this is not the plain sense but the midrash.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Exodus 2:12:1",
+        "quote": "ראה מה עשה לו בבית ומה עשה לו בשדה"
+       },
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Exodus 2:12:2",
+        "quote": "עתיד לצאת ממנו שיתגיר"
+       }
+      ]
+     },
+     {
+      "text": "Siftei Chakhamim: the verse says 'ish' rather than 'adam', so 'no man' means no righteous man who would convert from him.",
+      "sources": [
+       {
+        "name": "Siftei Chakhamim",
+        "ref": "Siftei Chakhamim, Exodus 2:12:1",
+        "quote": "ולכן אמר איש, ר\"ל צדיק, שעתיד להתגייר"
+       }
+      ]
+     },
+     {
+      "text": "Shemot Rabbah: 'there was no man' means that no man would be jealous for God and kill him.",
+      "sources": [
+       {
+        "name": "Shemot Rabbah",
+        "ref": "Shemot Rabbah 1:29",
+        "quote": "כי אין איש שיקנא להקדוש ברוך הוא ויהרגנו"
+       }
+      ]
+     }
+    ],
+    "why": "It decides whether Moshe acted in secret out of fear or after judging the Egyptian."
+   },
+   {
+    "title": "By what right did Moshe kill the Egyptian?",
+    "pasuk": {
+     "text": "ויך את המצרי ויטמנהו בחול",
+     "ref": "Exodus 2:12",
+     "label": "Exodus 2:12"
+    },
+    "question": "Moshe killed a man who only struck a Hebrew. Humanity was already warned against bloodshed, and the Egyptian's own act did not seem to carry a death penalty. How was this permitted?",
+    "asked_by": [
+     {
+      "name": "Reggio",
+      "ref": "Reggio on Torah, Exodus 2:12:1",
+      "era": "acharon",
+      "quote": "איך בעבור הכותו איש עברי יהרגנו"
+     },
+     {
+      "name": "Siftei Chakhamim",
+      "ref": "Siftei Chakhamim, Exodus 2:11:3",
+      "era": "acharon",
+      "quote": "היאך רשאי משה להרוג אותו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Reggio: Moshe did not do this by his own reckoning; the spirit of God rested on him and he acted by it.",
+      "sources": [
+       {
+        "name": "Reggio",
+        "ref": "Reggio on Torah, Exodus 2:12:1",
+        "quote": "צלחה עליו אז רוח אלהים"
+       }
+      ]
+     },
+     {
+      "text": "Siftei Chakhamim: gentiles are forbidden to strike, as Israel is, and their warning is death; had Moshe seen a good man coming from him, he would have judged him by the law of Israel, not of the sons of Noach.",
+      "sources": [
+       {
+        "name": "Siftei Chakhamim",
+        "ref": "Siftei Chakhamim, Exodus 2:11:3",
+        "quote": "בני נח אזהרתן זו מיתתן"
+       }
+      ]
+     }
+    ],
+    "why": "It shapes how we understand Moshe's first act as a leader."
+   },
+   {
+    "title": "How is the man called wicked if he had not yet struck anyone?",
+    "pasuk": {
+     "text": "ויאמר לרשע למה תכה רעך",
+     "ref": "Exodus 2:13",
+     "label": "Exodus 2:13"
+    },
+    "question": "Moshe says 'why do you strike' (takeh), not 'why did you strike'. How can he call the man wicked, and call the other 'your fellow', before any blow?",
+    "asked_by": [
+     {
+      "name": "Siftei Chakhamim",
+      "ref": "Siftei Chakhamim, Exodus 2:13:2",
+      "era": "acharon",
+      "quote": "דהיה לו לומר למה אתה מכה רעך"
+     },
+     {
+      "name": "Kli Yakar",
+      "ref": "Kli Yakar on Exodus 2:13:1",
+      "era": "acharon",
+      "quote": "מי הגיד למשה כי זה רשע כמותו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi and the midrash: even though he had not struck, one who raises his hand against his fellow is called wicked.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Exodus 2:13:3",
+        "quote": "אע\"פ שלא הכהו נקרא רשע בהרמת יד"
+       },
+       {
+        "name": "Midrash Lekach Tov",
+        "ref": "Midrash Lekach Tov, Exodus 2:13:3",
+        "quote": "כל המגביה ידו על חבירו אע״פ שלא הכהו נקרא רשע"
+       }
+      ]
+     },
+     {
+      "text": "Kli Yakar: striking can be done with words, as in 'one who speaks rashly is like the piercings of a sword'; Moshe saw two Hebrews trading insults, so both were wicked.",
+      "sources": [
+       {
+        "name": "Kli Yakar",
+        "ref": "Kli Yakar on Exodus 2:13:1",
+        "quote": "ונראה לי שלשון הכאה שיך גם בלשון"
+       },
+       {
+        "name": "Kli Yakar",
+        "ref": "Kli Yakar on Exodus 2:13:1",
+        "quote": "ומשה ראה שני עברים נצים בחרופים וגדופים"
+       }
+      ]
+     },
+     {
+      "text": "Sforno: because each was his brother, Moshe did not act to take revenge but rebuked them with fairness.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Exodus 2:13:1",
+        "quote": "לא התעורר להנקם אבל הוכיח במישור"
+       }
+      ]
+     }
+    ],
+    "why": "It defines when a person becomes wicked: by the raised hand, or by words that wound."
+   },
+   {
+    "title": "How did the wicked man know that Moshe had killed the Egyptian?",
+    "pasuk": {
+     "text": "הלהרגני אתה אמר כאשר הרגת את המצרי",
+     "ref": "Exodus 2:14",
+     "label": "Exodus 2:14"
+    },
+    "question": "Moshe buried the Egyptian in the sand because no one was there. If he killed him by speaking the Name, as Rashi says, how did the man know it was Moshe who killed him?",
+    "asked_by": [
+     {
+      "name": "Ramban",
+      "ref": "Ramban on Exodus 2:14:1",
+      "era": "rishon",
+      "quote": "ואני תמה, אם כן מי הגיד לרשע כי משה הרגו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Ramban: perhaps Moshe laid his hand on him and cursed him by God's Name, which is 'he struck him'; or the man saw him burying the body and knew he was the cause, or assumed he had killed him with a sword.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Exodus 2:14:1",
+        "quote": "אולי סמך ידו עליו ויקללהו בשם ה'"
+       },
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Exodus 2:14:1",
+        "quote": "או חשב שהרגו בחרב כי לא ראה רק הקבורה"
+       }
+      ]
+     },
+     {
+      "text": "Ibn Ezra, as Ramban cites him: 'you say' means 'you think', as in 'I said in my heart'; so the man only guessed what Moshe was thinking.",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Exodus 2:14:1",
+        "quote": "הלהרגני אתה אומר בלבך"
+       },
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Exodus 2:14:1",
+        "quote": "אתה אומר פרושו חושב"
+       }
+      ]
+     },
+     {
+      "text": "Rashbam: the man was saying: do you intend to kill me because I struck my fellow, as you killed the Egyptian because he struck a Hebrew?",
+      "sources": [
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Exodus 2:14:1",
+        "quote": "בשביל שאני מכה את חברי"
+       }
+      ]
+     }
+    ],
+    "why": "It asks how the secret got out, which is where the exile of Moshe begins."
+   },
+   {
+    "title": "What 'matter' became known when Moshe said 'the matter is known'?",
+    "pasuk": {
+     "text": "ויירא משה ויאמר אכן נודע הדבר",
+     "ref": "Exodus 2:14",
+     "label": "Exodus 2:14"
+    },
+    "question": "Moshe says 'indeed the matter is known'. Is this only that the killing had been exposed, or does it solve a deeper puzzle about why Israel was in servitude?",
+    "asked_by": [
+     {
+      "name": "Hadar Zekenim",
+      "ref": "Hadar Zekenim on Torah, Exodus 2:14:1",
+      "era": "rishon",
+      "quote": "עד עתה נבהלתי למה הם גולים יותר משאר אומות"
+     },
+     {
+      "name": "Rashi",
+      "ref": "Rashi on Exodus 2:14:4",
+      "era": "rishon",
+      "quote": "מה חטאו ישראל מכל שבעים אמות להיות נרדים בעבודת פרך"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi's midrash: now I see that they deserve it, because informers are among them.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Exodus 2:14:4",
+        "quote": "אבל רואה אני שהם ראויים לכך"
+       }
+      ]
+     },
+     {
+      "text": "Kli Yakar: the sin of speech, for which Israel is in more trouble than all the nations.",
+      "sources": [
+       {
+        "name": "Kli Yakar",
+        "ref": "Kli Yakar on Exodus 2:14:1",
+        "quote": "חטא הדבור אשר בעבורו ישראל שרויין בצרה יותר מכל האומות"
+       }
+      ]
+     },
+     {
+      "text": "Rashbam, plain sense: not as Moshe had supposed when he buried him in the sand, that it would not be known; rather it is known.",
+      "sources": [
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Exodus 2:14:3",
+        "quote": "לא כמו שהייתי סבור כשטמנתיו בחול שלא נודע"
+       }
+      ]
+     }
+    ],
+    "why": "It joins the plain story of flight to the question of why Israel was enslaved at all."
+   },
+   {
+    "title": "Why did the shepherds drive away the daughters of the priest of Midian?",
+    "pasuk": {
+     "text": "ויבאו הרעים ויגרשום",
+     "ref": "Exodus 2:17",
+     "label": "Exodus 2:17"
+    },
+    "question": "Their father was the chief priest of Midian. Why would the shepherds chase his daughters away from the water?",
+    "asked_by": [
+     {
+      "name": "Siftei Chakhamim",
+      "ref": "Siftei Chakhamim, Exodus 2:16:1",
+      "era": "acharon",
+      "quote": "כיון שיתרו היה כהן מדין אם כן למה גרשו הרועים את צאנו"
+     },
+     {
+      "name": "Rabbeinu Bahya",
+      "ref": "Rabbeinu Bahya, Shemot 2:17:1",
+      "era": "rishon",
+      "quote": "היאך היו מגרשים הרעים את בנותיו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: Yitro had separated from idolatry and they excommunicated him, so the shepherds drove his daughters off.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Exodus 2:16:1",
+        "quote": "פרש לו מע\"ז ונדוהו מאצלם"
+       }
+      ]
+     },
+     {
+      "text": "Ramban: no excommunication is needed. The shepherds always filled the troughs and watered first; that day the women came early, and the shepherds drove them off to water first as usual.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Exodus 2:16:2",
+        "quote": "כי היו הרועים בכל הימים באים וממלאים הרהטים ומשקים צאנם בתחלה"
+       }
+      ]
+     },
+     {
+      "text": "Rabbeinu Bahya: they banned him because he removed all his idolatrous items before Moshe came, and agreed not to work with him or graze his flock.",
+      "sources": [
+       {
+        "name": "Rabbeinu Bahya",
+        "ref": "Rabbeinu Bahya, Shemot 2:17:1",
+        "quote": "שלא יעשו עמו מלאכה ולא ירעו את צאנו"
+       }
+      ]
+     }
+    ],
+    "why": "It tells us either about Yitro's break with idolatry or about an ordinary custom at the well."
+   },
+   {
+    "title": "Why did Israel groan when Pharaoh died?",
+    "pasuk": {
+     "text": "וימת מלך מצרים ויאנחו בני ישראל מן העבדה",
+     "ref": "Exodus 2:23",
+     "label": "Exodus 2:23"
+    },
+    "question": "The king who oppressed them had died. Why did Israel sigh and cry out at that moment, instead of rejoicing?",
+    "asked_by": [
+     {
+      "name": "Mizrachi",
+      "ref": "Mizrachi, Exodus 2:23:1",
+      "era": "rishon",
+      "quote": "דאל\"כ למה נאנחו אדרבה היה להם לשמוח"
+     },
+     {
+      "name": "Malbim",
+      "ref": "Malbim on Exodus 2:23:1",
+      "era": "acharon",
+      "quote": "ולמה נאנחו יזעקו עתה במות המלך הרשע ולא קודם"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi, from the midrash: Pharaoh became a leper and slaughtered Israelite children to bathe in their blood.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Exodus 2:23:2",
+        "quote": "נצטרע והיה שוחט תינוקות ישראל ורוחץ בדמם"
+       },
+       {
+        "name": "Shemot Rabbah",
+        "ref": "Shemot Rabbah 1:34",
+        "quote": "אין לך רפואה אם לא נשחט מקטני ישראל"
+       }
+      ]
+     },
+     {
+      "text": "Hadar Zekenim and Bekhor Shor: while he lived they hoped his death would cancel the decree; when it did not, they sighed that there was no end.",
+      "sources": [
+       {
+        "name": "Hadar Zekenim",
+        "ref": "Hadar Zekenim on Torah, Exodus 2:23:1",
+        "quote": "מצפים שימות ויבטל הגזרה"
+       },
+       {
+        "name": "Bekhor Shor",
+        "ref": "Bekhor Shor, Exodus 2:23:1",
+        "quote": "אמרו עתה אין לדבר סוף"
+       }
+      ]
+     },
+     {
+      "text": "Haamek Davar: that day brought a rest from work, so for the first time they had room to sigh over what would become of them.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Exodus 2:23:1",
+        "quote": "והיה באותו יום יום מנוחה מן העבודה"
+       }
+      ]
+     },
+     {
+      "text": "Rabbeinu Bahya: they were distressed at the king's death, wicked as he was, for fear a worse one would follow.",
+      "sources": [
+       {
+        "name": "Rabbeinu Bahya",
+        "ref": "Rabbeinu Bahya, Shemot 2:23:1-3",
+        "quote": "מפחדם פן יקום אחריו רשע יותר ממנו"
+       }
+      ]
+     }
+    ],
+    "why": "It decides whether Israel's cry rested on a new decree, on lost hope, or on fear of what came next."
+   }
+  ],
+  "sources_consulted": [
+   "Tur HaArokh",
+   "Or HaChaim",
+   "Ibn Ezra",
+   "Sforno",
+   "Gur Aryeh",
+   "Mizrachi",
+   "Rashi",
+   "Siftei Chakhamim",
+   "Shemot Rabbah",
+   "Reggio",
+   "Kli Yakar",
+   "Midrash Lekach Tov",
+   "Ramban",
+   "Rashbam",
+   "Hadar Zekenim",
+   "Rabbeinu Bahya",
+   "Malbim",
+   "Bekhor Shor",
+   "Haamek Davar"
+  ]
+ },
+ "hebrew": {
+  "summary": "בעלייה השלישית של פרשת שמות משה גדל ויוצא אל אחיו ורואה בסבלותם. הוא רואה איש מצרי מכה איש עברי, פונה כה וכה, מכה את המצרי וטומנו בחול. למחרת הוא מוצא שני עברים נצים, והרשע שואל אם הוא רוצה להרגו כמו שהרג את המצרי. משה ירא שהדבר נודע, פרעה מבקש להרגו, והוא בורח למדין ויושב על הבאר. שם הוא מציל את שבע בנות כהן מדין מיד הרועים, מוזמן לאכול לחם, ונושא את צפורה שיולדת את גרשם. אחרי ימים רבים מת מלך מצרים, ישראל נאנחים, והקב\"ה שומע את נאקתם וזוכר את בריתו עם אברהם, יצחק ויעקב.",
+  "questions": [
+   {
+    "title": "למה התורה מוסיפה 'מאחיו' אחרי שכבר כתבה 'איש עברי'?",
+    "pasuk": {
+     "text": "מכה איש עברי מאחיו",
+     "ref": "Exodus 2:11",
+     "label": "שמות ב, יא"
+    },
+    "question": "הכתוב כבר אמר שהיה זה איש עברי. מה בא ללמד בתוספת 'מאחיו'?",
+    "asked_by": [
+     {
+      "name": "טור הארוך",
+      "ref": "Tur HaArokh, Exodus 2:11:2",
+      "era": "rishon",
+      "quote": "אחר שכתב עברי למה אמר מאחיו"
+     },
+     {
+      "name": "אור החיים",
+      "ref": "Or HaChaim on Exodus 2:11:1",
+      "era": "acharon",
+      "quote": "דקדק לומר מאחיו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "אבן עזרא: אחרי שהזכיר 'עברי', 'מאחיו' פירושו ממשפחתו, כמו 'כי אנשים אחים אנחנו'.",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Exodus 2:11:1",
+        "quote": "אחר הזכיר עברי ממשפחתו"
+       }
+      ]
+     },
+     {
+      "text": "אור החיים: הכתוב רומז שהיה מצדיקי ישראל, שהרי היו אז רשעים; ובשני האנשים הנצים לא נאמר 'מאחיו'.",
+      "sources": [
+       {
+        "name": "אור החיים",
+        "ref": "Or HaChaim on Exodus 2:11:1",
+        "quote": "ירמוז כי הביט בו שהיה מהצדיקים שבישראל"
+       }
+      ]
+     },
+     {
+      "text": "ספורנו: מצד האחווה התעורר משה להינקם.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Exodus 2:11:2",
+        "quote": "ומצד האחוה התעורר להנקם"
+       }
+      ]
+     }
+    ],
+    "why": "זה מגלה מה הניע את משה לפעול: המוכה היה מאחיו, ואולי מן הצדיקים."
+   },
+   {
+    "title": "מדוע 'ויפן כה וכה' ואחר כך 'וירא כי אין איש'?",
+    "pasuk": {
+     "text": "ויפן כה וכה וירא כי אין איש",
+     "ref": "Exodus 2:12",
+     "label": "שמות ב, יב"
+    },
+    "question": "אם משה ראה שאין איש, מה בא ללמד 'ויפן כה וכה'? נראה ששני הביטויים אומרים דבר אחד.",
+    "asked_by": [
+     {
+      "name": "גור אריה",
+      "ref": "Gur Aryeh on Shemot 2:12:1",
+      "era": "acharon",
+      "quote": "דאם לא כן \"ויפן כה וכה\" למה לי"
+     },
+     {
+      "name": "מזרחי",
+      "ref": "Mizrachi, Exodus 2:12:1",
+      "era": "rishon",
+      "quote": "דאל\"כ ויפן כה וכה למה לי"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: ראה מה עשה לו בבית ומה עשה לו בשדה, ושאין עתיד לצאת ממנו מי שיתגייר.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Exodus 2:12:1",
+        "quote": "ראה מה עשה לו בבית ומה עשה לו בשדה"
+       },
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Exodus 2:12:2",
+        "quote": "עתיד לצאת ממנו שיתגיר"
+       }
+      ]
+     },
+     {
+      "text": "שפתי חכמים: הכתוב אומר 'איש' ולא 'אדם', ולכן הכוונה שלא יצא ממנו איש צדיק שיתגייר.",
+      "sources": [
+       {
+        "name": "שפתי חכמים",
+        "ref": "Siftei Chakhamim, Exodus 2:12:1",
+        "quote": "ולכן אמר איש, ר\"ל צדיק, שעתיד להתגייר"
+       }
+      ]
+     },
+     {
+      "text": "שמות רבה: 'אין איש' פירושו שאין איש שיקנא לה' ויהרגנו.",
+      "sources": [
+       {
+        "name": "שמות רבה",
+        "ref": "Shemot Rabbah 1:29",
+        "quote": "כי אין איש שיקנא להקדוש ברוך הוא ויהרגנו"
+       }
+      ]
+     }
+    ],
+    "why": "מכאן תלוי אם משה פעל בסתר מיראה או אחרי שפסק את דינו של המצרי."
+   },
+   {
+    "title": "באיזו זכות הרג משה את המצרי?",
+    "pasuk": {
+     "text": "ויך את המצרי ויטמנהו בחול",
+     "ref": "Exodus 2:12",
+     "label": "שמות ב, יב"
+    },
+    "question": "משה הרג אדם שרק הכה עברי. בני אדם הוזהרו על שפיכות דמים עוד לפני מתן תורה, ונראה שהכאה אינה חייבת מיתה. איך הותר לו?",
+    "asked_by": [
+     {
+      "name": "רי\"ק",
+      "ref": "Reggio on Torah, Exodus 2:12:1",
+      "era": "acharon",
+      "quote": "איך בעבור הכותו איש עברי יהרגנו"
+     },
+     {
+      "name": "שפתי חכמים",
+      "ref": "Siftei Chakhamim, Exodus 2:11:3",
+      "era": "acharon",
+      "quote": "היאך רשאי משה להרוג אותו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רי\"ק: משה לא עשה זאת לפי משפט לבו, אלא צלחה עליו רוח אלהים.",
+      "sources": [
+       {
+        "name": "רי\"ק",
+        "ref": "Reggio on Torah, Exodus 2:12:1",
+        "quote": "צלחה עליו אז רוח אלהים"
+       }
+      ]
+     },
+     {
+      "text": "שפתי חכמים: בני נח מוזהרים על ההכאה כישראל ואזהרתם מיתתם; ואילו ראה שיצא ממנו איש טוב היה דן אותו בדין ישראל.",
+      "sources": [
+       {
+        "name": "שפתי חכמים",
+        "ref": "Siftei Chakhamim, Exodus 2:11:3",
+        "quote": "בני נח אזהרתן זו מיתתן"
+       }
+      ]
+     }
+    ],
+    "why": "זה קובע איך מבינים את מעשהו הראשון של משה כמנהיג."
+   },
+   {
+    "title": "איך נקרא רשע מי שעדיין לא הכה?",
+    "pasuk": {
+     "text": "ויאמר לרשע למה תכה רעך",
+     "ref": "Exodus 2:13",
+     "label": "שמות ב, יג"
+    },
+    "question": "משה אומר 'למה תכה' ולא 'למה הכית'. איך קורא לו רשע, ואת השני 'רעך', לפני שהיתה הכאה?",
+    "asked_by": [
+     {
+      "name": "שפתי חכמים",
+      "ref": "Siftei Chakhamim, Exodus 2:13:2",
+      "era": "acharon",
+      "quote": "דהיה לו לומר למה אתה מכה רעך"
+     },
+     {
+      "name": "כלי יקר",
+      "ref": "Kli Yakar on Exodus 2:13:1",
+      "era": "acharon",
+      "quote": "מי הגיד למשה כי זה רשע כמותו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י והמדרש: אף על פי שלא הכהו, המגביה ידו על חברו נקרא רשע.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Exodus 2:13:3",
+        "quote": "אע\"פ שלא הכהו נקרא רשע בהרמת יד"
+       },
+       {
+        "name": "מדרש לקח טוב",
+        "ref": "Midrash Lekach Tov, Exodus 2:13:3",
+        "quote": "כל המגביה ידו על חבירו אע״פ שלא הכהו נקרא רשע"
+       }
+      ]
+     },
+     {
+      "text": "כלי יקר: הכאה יכולה להיות גם בלשון, ומשה ראה שני עברים נצים בחרופים וגדופים, ולכן שניהם רשעים.",
+      "sources": [
+       {
+        "name": "כלי יקר",
+        "ref": "Kli Yakar on Exodus 2:13:1",
+        "quote": "ונראה לי שלשון הכאה שיך גם בלשון"
+       },
+       {
+        "name": "כלי יקר",
+        "ref": "Kli Yakar on Exodus 2:13:1",
+        "quote": "ומשה ראה שני עברים נצים בחרופים וגדופים"
+       }
+      ]
+     },
+     {
+      "text": "ספורנו: מפני שכל אחד מהם אחיו, לא התעורר להינקם אלא הוכיח במישור.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Exodus 2:13:1",
+        "quote": "לא התעורר להנקם אבל הוכיח במישור"
+       }
+      ]
+     }
+    ],
+    "why": "זה מגדיר מתי אדם נעשה רשע: ברוממות היד, או בדברים שפוגעים."
+   },
+   {
+    "title": "איך ידע הרשע שמשה הרג את המצרי?",
+    "pasuk": {
+     "text": "הלהרגני אתה אמר כאשר הרגת את המצרי",
+     "ref": "Exodus 2:14",
+     "label": "שמות ב, יד"
+    },
+    "question": "משה טמן את המצרי בחול כי לא היה איש. אם הרגו בשם המפורש, כדברי רש\"י, איך ידע הרשע שמשה הוא ההורג?",
+    "asked_by": [
+     {
+      "name": "רמב\"ן",
+      "ref": "Ramban on Exodus 2:14:1",
+      "era": "rishon",
+      "quote": "ואני תמה, אם כן מי הגיד לרשע כי משה הרגו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רמב\"ן: אולי סמך ידו עליו וקללו בשם ה', וזהו 'ויך'; או ראה אותו קובר ידע שהוא הגורם, או חשב שהרגו בחרב.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Exodus 2:14:1",
+        "quote": "אולי סמך ידו עליו ויקללהו בשם ה'"
+       },
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Exodus 2:14:1",
+        "quote": "או חשב שהרגו בחרב כי לא ראה רק הקבורה"
+       }
+      ]
+     },
+     {
+      "text": "אבן עזרא, כפי שמביאו הרמב\"ן: 'אתה אומר' פירושו 'חושב', כמו 'אמרתי אני בלבי'.",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Exodus 2:14:1",
+        "quote": "הלהרגני אתה אומר בלבך"
+       },
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Exodus 2:14:1",
+        "quote": "אתה אומר פרושו חושב"
+       }
+      ]
+     },
+     {
+      "text": "רשב\"ם: הכוונה — האם בשביל שאני מכה את חברי אתה רוצה להרגני, כמו שהרגת את המצרי בשביל שהיה מכה עברי?",
+      "sources": [
+       {
+        "name": "רשב\"ם",
+        "ref": "Rashbam on Exodus 2:14:1",
+        "quote": "בשביל שאני מכה את חברי"
+       }
+      ]
+     }
+    ],
+    "why": "זה שואל איך נודע הסוד, ומכאן מתחיל גלותו של משה."
+   },
+   {
+    "title": "איזה 'דבר' נודע כשאמר משה 'אכן נודע הדבר'?",
+    "pasuk": {
+     "text": "ויירא משה ויאמר אכן נודע הדבר",
+     "ref": "Exodus 2:14",
+     "label": "שמות ב, יד"
+    },
+    "question": "משה אומר 'אכן נודע הדבר'. האם הכוונה רק שהמעשה נתגלה, או שנפתרה תמיהה עמוקה למה ישראל משועבדים?",
+    "asked_by": [
+     {
+      "name": "הדר זקנים",
+      "ref": "Hadar Zekenim on Torah, Exodus 2:14:1",
+      "era": "rishon",
+      "quote": "עד עתה נבהלתי למה הם גולים יותר משאר אומות"
+     },
+     {
+      "name": "רש\"י",
+      "ref": "Rashi on Exodus 2:14:4",
+      "era": "rishon",
+      "quote": "מה חטאו ישראל מכל שבעים אמות להיות נרדים בעבודת פרך"
+     }
+    ],
+    "answers": [
+     {
+      "text": "מדרש רש\"י: עכשיו אני רואה שהם ראויים לכך, כי יש בהם מלשינים.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Exodus 2:14:4",
+        "quote": "אבל רואה אני שהם ראויים לכך"
+       }
+      ]
+     },
+     {
+      "text": "כלי יקר: חטא הדיבור, שבגללו ישראל שרויים בצרה יותר מכל האומות.",
+      "sources": [
+       {
+        "name": "כלי יקר",
+        "ref": "Kli Yakar on Exodus 2:14:1",
+        "quote": "חטא הדבור אשר בעבורו ישראל שרויין בצרה יותר מכל האומות"
+       }
+      ]
+     },
+     {
+      "text": "רשב\"ם, כפשוטו: לא כפי שחשב כשטמנו בחול שלא יודע, אלא נודע.",
+      "sources": [
+       {
+        "name": "רשב\"ם",
+        "ref": "Rashbam on Exodus 2:14:3",
+        "quote": "לא כמו שהייתי סבור כשטמנתיו בחול שלא נודע"
+       }
+      ]
+     }
+    ],
+    "why": "זה מחבר בין סיפור הבריחה הפשוט לשאלה למה שועבדו ישראל מלכתחילה."
+   },
+   {
+    "title": "למה גירשו הרועים את בנות כהן מדין?",
+    "pasuk": {
+     "text": "ויבאו הרעים ויגרשום",
+     "ref": "Exodus 2:17",
+     "label": "שמות ב, יז"
+    },
+    "question": "אביהן היה כהן ושר במדין. מדוע גירשו הרועים את בנותיו מן המים?",
+    "asked_by": [
+     {
+      "name": "שפתי חכמים",
+      "ref": "Siftei Chakhamim, Exodus 2:16:1",
+      "era": "acharon",
+      "quote": "כיון שיתרו היה כהן מדין אם כן למה גרשו הרועים את צאנו"
+     },
+     {
+      "name": "רבנו בחיי",
+      "ref": "Rabbeinu Bahya, Shemot 2:17:1",
+      "era": "rishon",
+      "quote": "היאך היו מגרשים הרעים את בנותיו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: יתרו פירש מעבודה זרה ונידוהו מאצלם, ולכן גירשום.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Exodus 2:16:1",
+        "quote": "פרש לו מע\"ז ונדוהו מאצלם"
+       }
+      ]
+     },
+     {
+      "text": "רמב\"ן: אין צורך בנידוי. הרועים תמיד ממלאים ומשקים תחילה; באותו יום הקדימו הנשים, והרועים גירשום כדרכם.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Exodus 2:16:2",
+        "quote": "כי היו הרועים בכל הימים באים וממלאים הרהטים ומשקים צאנם בתחלה"
+       }
+      ]
+     },
+     {
+      "text": "רבנו בחיי: נידוהו כי הוציא מביתו את כל תשמישי העבודה הזרה לפני בוא משה, והסכימו שלא יעשו עמו מלאכה ולא ירעו את צאנו.",
+      "sources": [
+       {
+        "name": "רבנו בחיי",
+        "ref": "Rabbeinu Bahya, Shemot 2:17:1",
+        "quote": "שלא יעשו עמו מלאכה ולא ירעו את צאנו"
+       }
+      ]
+     }
+    ],
+    "why": "זה מלמד או על פרישת יתרו מעבודה זרה או על מנהג רגיל בבאר."
+   },
+   {
+    "title": "למה נאנחו בני ישראל דווקא כשמת המלך?",
+    "pasuk": {
+     "text": "וימת מלך מצרים ויאנחו בני ישראל מן העבדה",
+     "ref": "Exodus 2:23",
+     "label": "שמות ב, כג"
+    },
+    "question": "המלך שהכביד עליהם מת. מדוע נאנחו וזעקו אז, ולא שמחו?",
+    "asked_by": [
+     {
+      "name": "מזרחי",
+      "ref": "Mizrachi, Exodus 2:23:1",
+      "era": "rishon",
+      "quote": "דאל\"כ למה נאנחו אדרבה היה להם לשמוח"
+     },
+     {
+      "name": "מלבי\"ם",
+      "ref": "Malbim on Exodus 2:23:1",
+      "era": "acharon",
+      "quote": "ולמה נאנחו יזעקו עתה במות המלך הרשע ולא קודם"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י, מן המדרש: נצטרע והיה שוחט תינוקות ישראל ורוחץ בדמם.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Exodus 2:23:2",
+        "quote": "נצטרע והיה שוחט תינוקות ישראל ורוחץ בדמם"
+       },
+       {
+        "name": "שמות רבה",
+        "ref": "Shemot Rabbah 1:34",
+        "quote": "אין לך רפואה אם לא נשחט מקטני ישראל"
+       }
+      ]
+     },
+     {
+      "text": "הדר זקנים ובכור שור: כל זמן שחי ציפו שמותו יבטל הגזרה; כשלא בטלה, נאנחו שאין לדבר סוף.",
+      "sources": [
+       {
+        "name": "הדר זקנים",
+        "ref": "Hadar Zekenim on Torah, Exodus 2:23:1",
+        "quote": "מצפים שימות ויבטל הגזרה"
+       },
+       {
+        "name": "בכור שור",
+        "ref": "Bekhor Shor, Exodus 2:23:1",
+        "quote": "אמרו עתה אין לדבר סוף"
+       }
+      ]
+     },
+     {
+      "text": "העמק דבר: באותו יום נחו מן העבודה, ולראשונה היה להם פנאי להתאנח על סופם.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Exodus 2:23:1",
+        "quote": "והיה באותו יום יום מנוחה מן העבודה"
+       }
+      ]
+     },
+     {
+      "text": "רבנו בחיי: חרה להם מות המלך אף על פי שהיה רשע, מפחד שיקום אחריו רשע ממנו.",
+      "sources": [
+       {
+        "name": "רבנו בחיי",
+        "ref": "Rabbeinu Bahya, Shemot 2:23:1-3",
+        "quote": "מפחדם פן יקום אחריו רשע יותר ממנו"
+       }
+      ]
+     }
+    ],
+    "why": "זה מכריע אם הזעקה באה מגזרה חדשה, מאובדן תקווה או מפחד ממה שיבוא."
+   }
+  ],
+  "sources_consulted": [
+   "טור הארוך",
+   "אור החיים",
+   "אבן עזרא",
+   "ספורנו",
+   "גור אריה",
+   "מזרחי",
+   "רש\"י",
+   "שפתי חכמים",
+   "שמות רבה",
+   "רי\"ק",
+   "כלי יקר",
+   "מדרש לקח טוב",
+   "רמב\"ן",
+   "רשב\"ם",
+   "הדר זקנים",
+   "רבנו בחיי",
+   "מלבי\"ם",
+   "בכור שור",
+   "העמק דבר"
+  ]
+ }
+}
