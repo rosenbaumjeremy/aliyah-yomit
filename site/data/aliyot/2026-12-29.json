@@ -1,0 +1,855 @@
+{
+ "date": "2026-12-29",
+ "reading": {
+  "en": "Shemot",
+  "he": "שמות",
+  "ref": "Exodus 1:1-6:1",
+  "slugs": [
+   "shemot"
+  ]
+ },
+ "aliyah": 4,
+ "aliyah_name": {
+  "en": "Revi'i",
+  "he": "רביעי"
+ },
+ "range": "Exodus 3:1-3:15",
+ "hebrew_date": {
+  "hebrew": "י״ט בְּטֵבֵת תשפ״ז",
+  "english": "19 Tevet 5787"
+ },
+ "english": {
+  "summary": "In the fourth aliyah of Shemot, Moshe is shepherding the flock of Yitro his father-in-law and leads it past the wilderness to Horeb, the mountain of God. An angel of God appears to him in a flame of fire from within a bush that burns and is not consumed. Moshe turns aside to see, God calls to him from the bush, tells him to remove his shoes from holy ground, and identifies Himself as the God of his father, Avraham, Yitzchak and Yaakov; Moshe hides his face. God says He has seen the affliction of His people and sends Moshe to Pharaoh. Moshe answers 'Who am I?', God promises 'I will be with you' and gives a sign, and Moshe asks what name to tell Israel. God answers 'Ehyeh asher Ehyeh' and calls Himself the God of the fathers, 'this is My name forever'.",
+  "questions": [
+   {
+    "title": "Why did the angel appear in a thorn bush and not in another tree?",
+    "pasuk": {
+     "text": "וירא מלאך יהוה אליו בלבת־אש מתוך הסנה",
+     "ref": "Exodus 3:2",
+     "label": "Exodus 3:2"
+    },
+    "question": "Of all trees, why is the fire in a lowly thorn bush?",
+    "asked_by": [
+     {
+      "name": "Rashi",
+      "ref": "Rashi on Exodus 3:2:2",
+      "era": "rishon",
+      "quote": "ולא אילן אחר"
+     }
+    ],
+    "answers": [
+     {
+      "text": "In a thorn bush, not another tree, because of 'I am with him in distress': the Shechinah shares Israel's suffering.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Exodus 3:2:2",
+        "quote": "משום עמו אנכי בצרה"
+       },
+       {
+        "name": "Shemot Rabbah",
+        "ref": "Shemot Rabbah 2:5",
+        "quote": "ממקום שאני מדבר עמך מתוך הקוצים כביכול אני שתף בצערן"
+       }
+      ]
+     }
+    ],
+    "why": "The place of the revelation already tells Moshe, and Israel, what God is doing in Egypt."
+   },
+   {
+    "title": "Was it an angel or God who appeared in the bush?",
+    "pasuk": {
+     "text": "וירא מלאך יהוה אליו בלבת־אש מתוך הסנה",
+     "ref": "Exodus 3:2",
+     "label": "Exodus 3:2"
+    },
+    "question": "The verse first says an angel of God appeared, then that God called to Moshe from the bush. Who was it?",
+    "asked_by": [
+     {
+      "name": "Ramban",
+      "ref": "Ramban on Exodus 3:2:1",
+      "era": "rishon",
+      "quote": "אמר הכתוב מתחלה וירא מלאך ה'"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Ibn Ezra: the 'Elohim' of the passage is the angel mentioned first, and an agent speaks in the language of the one who sent him. Ramban calls this incorrect, since Moshe, the great prophet, would not hide his face from an angel.",
+      "sources": [
+       {
+        "name": "Ibn Ezra (as quoted by Ramban)",
+        "ref": "Ramban on Exodus 3:2:1",
+        "quote": "בכאן הוא המלאך הנזכר"
+       },
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Exodus 3:2:1",
+        "quote": "משה גדול הנבואה לא יסתיר את פניו מן המלאך"
+       }
+      ]
+     },
+     {
+      "text": "Our Sages: the angel is Michael, and wherever Michael appears the glory of the Shechinah is there; Moshe first saw Michael, and only when he turned aside did the Shechinah's vision appear. In Shemot Rabbah one sage says Michael and another Gavriel.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Exodus 3:2:1",
+        "quote": "כל מקום שמיכאל נראה שם הוא כבוד השכינה"
+       },
+       {
+        "name": "Shemot Rabbah",
+        "ref": "Shemot Rabbah 2:5",
+        "quote": "רבי יוחנן אמר זה מיכאל"
+       }
+      ]
+     }
+    ],
+    "why": "It decides whether Moshe heard a messenger or the Shechinah itself."
+   },
+   {
+    "title": "Which 'father' is meant by 'the God of your father'?",
+    "pasuk": {
+     "text": "ויאמר אנכי אלהי אביך אלהי אברהם אלהי יצחק ואלהי יעקב",
+     "ref": "Exodus 3:6",
+     "label": "Exodus 3:6"
+    },
+    "question": "The verse says 'your father' in the singular, then lists three Avot. Who is the father?",
+    "asked_by": [
+     {
+      "name": "Ibn Ezra",
+      "ref": "Ibn Ezra on Exodus 3:6:1",
+      "era": "rishon",
+      "quote": "אחר שהזכיר אלהי אביך"
+     },
+     {
+      "name": "Shemot Rabbah",
+      "ref": "Shemot Rabbah 3:1",
+      "era": "chazal",
+      "quote": "איני אביך אלא אלהי אביך"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Ibn Ezra: the 'father' is Avraham, who began to call in God's name, and the three Avot are named together as the fathers of all Israel.",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Exodus 3:6:1",
+        "quote": "פירש כי הם אברהם יצחק ויעקב"
+       }
+      ]
+     },
+     {
+      "text": "Ramban, on the plain level: a single father stands for the plural, 'the God of each father of yours'. Our Sages read it as 'the God of Amram your father'.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Exodus 3:6:1",
+        "quote": "יזכיר יחיד במקום רבים"
+       },
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Exodus 3:6:1",
+        "quote": "אלהי עמרם אביך"
+       }
+      ]
+     },
+     {
+      "text": "Shemot Rabbah: God appeared in the voice of Moshe's father so he would not be frightened, but said 'I am not your father, but the God of your father'.",
+      "sources": [
+       {
+        "name": "Shemot Rabbah",
+        "ref": "Shemot Rabbah 3:1",
+        "quote": "נגלה עליו בקולו של אביו"
+       }
+      ]
+     }
+    ],
+    "why": "It tells whether God was speaking to Moshe as an individual or as the representative of Israel."
+   },
+   {
+    "title": "What exactly was Moshe's objection in 'Who am I?'",
+    "pasuk": {
+     "text": "ויאמר משה אל־האלהים מי אנכי כי אלך אל־פרעה וכי אוציא את־בני ישראל ממצרים",
+     "ref": "Exodus 3:11",
+     "label": "Exodus 3:11"
+    },
+    "question": "Moshe says 'Who am I that I should go to Pharaoh, and that I should take Israel out?' What is he refusing, and why?",
+    "asked_by": [
+     {
+      "name": "Abarbanel",
+      "ref": "Abarbanel on Torah, Exodus 3:11",
+      "era": "acharon",
+      "quote": "אפשר לפרשם באחד מג' דרכים"
+     },
+     {
+      "name": "Alshich",
+      "ref": "Alshekh on Torah, Exodus 3:11:1-6",
+      "era": "acharon",
+      "quote": "ימאן בשליחות מי שאמר והיה העולם"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi, Ibn Ezra and Or HaChaim: Moshe was too lowly to speak before a king. Ibn Ezra: I am a shepherd and he is a great king.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Exodus 3:11:1",
+        "quote": "מה אני חשוב לדבר עם המלכים"
+       },
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Exodus 3:11:1",
+        "quote": "השיב הנה אני רועה והוא מלך גדול"
+       },
+       {
+        "name": "Or HaChaim",
+        "ref": "Or HaChaim on Exodus 3:11:1",
+        "quote": "איני חשוב לדבר לפני מלך"
+       }
+      ]
+     },
+     {
+      "text": "Rashbam and Kli Yakar: two objections, one about going to Pharaoh and one about taking Israel out. Kli Yakar: Moshe is too lowly, and Israel too exalted to follow him.",
+      "sources": [
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Exodus 3:11:1",
+        "quote": "משה השיב על שני דברים שאמר לו הקב\"ה"
+       },
+       {
+        "name": "Kli Yakar",
+        "ref": "Kli Yakar on Exodus 3:11:1",
+        "quote": "משני צדדים אין אני ראוי לשליחות זה"
+       }
+      ]
+     },
+     {
+      "text": "Alshich: Moshe feared Pharaoh's sword, since he had fled from it. Shemot Rabbah: Moshe objected that God had promised Yaakov 'I will bring you up' Himself.",
+      "sources": [
+       {
+        "name": "Alshich",
+        "ref": "Alshekh on Torah, Exodus 3:11:1-6",
+        "quote": "שכל עיקר טענתו היה מאימת המלך"
+       },
+       {
+        "name": "Shemot Rabbah",
+        "ref": "Shemot Rabbah 3:4",
+        "quote": "לא שפחה מטרונית פסקת לתן לי"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how the greatest leader understood his own task, and why God's reply is 'I will be with you'."
+   },
+   {
+    "title": "How can 'this is your sign' refer to something that only happens later?",
+    "pasuk": {
+     "text": "ויאמר כי־אהיה עמך וזה־לך האות כי אנכי שלחתיך בהוציאך את־העם ממצרים תעבדון את־האלהים על ההר הזה",
+     "ref": "Exodus 3:12",
+     "label": "Exodus 3:12"
+    },
+    "question": "God says the sign is that Israel will serve Him at this mountain after the Exodus. What kind of sign is that?",
+    "asked_by": [
+     {
+      "name": "Ramban",
+      "ref": "Ramban on Exodus 3:12:1",
+      "era": "rishon",
+      "quote": "רבו הפרושים במקרא הזה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: the sign is the bush that burned and was not consumed, so Moshe will go on God's mission and not be harmed. A second view: the sign is the promise that Israel will serve God on this mountain.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Exodus 3:12:1",
+        "quote": "וזה המראה אשר ראית בסנה לך האות"
+       },
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Exodus 3:12:1",
+        "quote": "תעבדון אותי על ההר הזה"
+       }
+      ]
+     },
+     {
+      "text": "Sforno: the sign is that wherever Moshe turns, all will see that God sent him and will treat him and his words with respect.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Exodus 3:12:1",
+        "quote": "ובזה יכירו הכל ששלחתיך ויחשיבו אותך ואת דבריך"
+       }
+      ]
+     },
+     {
+      "text": "Bekhor Shor: if you are not worthy, I am, because the matter is from Me, not from you.",
+      "sources": [
+       {
+        "name": "Bekhor Shor",
+        "ref": "Bekhor Shor, Exodus 3:12:1",
+        "quote": "ואם אין אתה כדי אני כדי"
+       }
+      ]
+     }
+    ],
+    "why": "It sets what Moshe must trust before he has any proof in hand."
+   },
+   {
+    "title": "Why would Moshe ask for God's name, and how does a name prove anything?",
+    "pasuk": {
+     "text": "ויאמר משה אל־האלהים הנה אנכי בא אל־בני ישראל ואמרתי להם אלהי אבותיכם שלחני אליכם ואמרו־לי מה־שמו מה אמר אלהם",
+     "ref": "Exodus 3:13",
+     "label": "Exodus 3:13"
+    },
+    "question": "Israel already knows God as the God of their fathers. How could telling them a name make them believe Moshe?",
+    "asked_by": [
+     {
+      "name": "Ramban",
+      "ref": "Ramban on Exodus 3:13:1",
+      "era": "rishon",
+      "quote": "אינה אות למי שלא יאמין בו מתחלה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Ibn Ezra: Moshe asked which of God's names to tell Israel, since signs would be done with the great Name and not with 'El Shadai'. Ramban: not correct, since no signs had been mentioned yet.",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Exodus 3:13:1",
+        "quote": "עתה ביקש משה מה שם יאמר לישראל משמותיו"
+       },
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Exodus 3:13:1",
+        "quote": "ואין דבריו נכונים בעיני"
+       }
+      ]
+     },
+     {
+      "text": "Abarbanel, following the Rambam: Moshe asked that God first prove that He exists, and only then prove Moshe's prophecy.",
+      "sources": [
+       {
+        "name": "Abarbanel",
+        "ref": "Abarbanel on Torah, Exodus 3:13",
+        "quote": "ששאל מרע\"ה שיאמת להם ראשונה מציאות האל"
+       }
+      ]
+     },
+     {
+      "text": "Ramban: Moshe asked for a name that teaches God's existence and providence, and God answered that Israel needs no other proof: 'I will be with them in all their distress'.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Exodus 3:13:2",
+        "quote": "אין להם צרך לראיה אחרת כי אהיה עמהם בכל צרתם"
+       }
+      ]
+     }
+    ],
+    "why": "It reveals what Moshe thought Israel needed to hear before they could trust a redeemer."
+   },
+   {
+    "title": "What does 'Ehyeh asher Ehyeh' mean, and why does it repeat?",
+    "pasuk": {
+     "text": "ויאמר אלהים אל־משה אהיה אשר אהיה ויאמר כה תאמר לבני ישראל אהיה שלחני אליכם",
+     "ref": "Exodus 3:14",
+     "label": "Exodus 3:14"
+    },
+    "question": "God answers Moshe's question about His name with a repeated phrase. What is He saying?",
+    "asked_by": [
+     {
+      "name": "Rashi",
+      "ref": "Rashi on Exodus 3:14:1",
+      "era": "rishon",
+      "quote": "מה אני מזכיר להם צרה אחרת"
+     },
+     {
+      "name": "Shemot Rabbah",
+      "ref": "Shemot Rabbah 3:6",
+      "era": "chazal",
+      "quote": "לכך כתיב אהיה שלש פעמים"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: 'I will be with them in this distress, and in the bondage of the other kingdoms'. Moshe said: why mention another distress? God replied: you spoke well.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Exodus 3:14:1",
+        "quote": "אהיה עמם בצרה זו אשר אהיה עמם בשעבוד שאר מלכיות"
+       }
+      ]
+     },
+     {
+      "text": "Shemot Rabbah: God is called according to His deeds, and 'Ehyeh' is written three times: I was, I am, and I will be.",
+      "sources": [
+       {
+        "name": "Shemot Rabbah",
+        "ref": "Shemot Rabbah 3:6",
+        "quote": "אני נקרא לפי מעשי"
+       },
+       {
+        "name": "Shemot Rabbah",
+        "ref": "Shemot Rabbah 3:6",
+        "quote": "אני שהייתי ואני הוא עכשו ואני הוא לעתיד לבא"
+       }
+      ]
+     },
+     {
+      "text": "Rashbam and Sforno: it is His name forever, the One who always is, unchanging; from this Sforno derives that He loves existence and hates cruelty, as in Egypt.",
+      "sources": [
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Exodus 3:14:1",
+        "quote": "כי שמי אהיה לעולם"
+       },
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Exodus 3:14:1",
+        "quote": "ההוה תמיד על ענין אחד מצד עצמו"
+       }
+      ]
+     }
+    ],
+    "why": "It is the name Moshe is told to give Israel, so what it means is what they are meant to trust."
+   }
+  ],
+  "sources_consulted": [
+   "Rashi",
+   "Shemot Rabbah",
+   "Ramban",
+   "Ibn Ezra (as quoted by Ramban)",
+   "Ibn Ezra",
+   "Abarbanel",
+   "Alshich",
+   "Or HaChaim",
+   "Rashbam",
+   "Kli Yakar",
+   "Sforno",
+   "Bekhor Shor"
+  ]
+ },
+ "hebrew": {
+  "summary": "בעלייה הרביעית של פרשת שמות משה רועה את צאן יתרו חותנו, ונוהג אותו אחר המדבר אל הר האלהים חורבה. מלאך ה' נראה אליו בלבת אש מתוך סנה בוער ואיננו אוכל. משה סר לראות, ואלהים קורא אליו מן הסנה, מצווה אותו לשלוף נעליו מעל אדמת קודש, ומזדהה כאלהי אביו, אלהי אברהם יצחק ויעקב; משה מסתיר פניו. הקב\"ה אומר שראה את עני עמו ושולח את משה אל פרעה. משה משיב 'מי אנכי', הקב\"ה מבטיח 'כי אהיה עמך' ונותן אות, ומשה שואל מה שם יאמר לישראל. הקב\"ה משיב 'אהיה אשר אהיה' וקורא לעצמו אלהי האבות, 'זה שמי לעולם'.",
+  "questions": [
+   {
+    "title": "מדוע הופיע המלאך בסנה ולא באילן אחר?",
+    "pasuk": {
+     "text": "וירא מלאך יהוה אליו בלבת־אש מתוך הסנה",
+     "ref": "Exodus 3:2",
+     "label": "שמות ג, ב"
+    },
+    "question": "מכל העצים, מדוע האש בוערת דווקא בסנה, עץ קוצים שפל?",
+    "asked_by": [
+     {
+      "name": "רש\"י",
+      "ref": "Rashi on Exodus 3:2:2",
+      "era": "rishon",
+      "quote": "ולא אילן אחר"
+     }
+    ],
+    "answers": [
+     {
+      "text": "בסנה ולא באילן אחר, משום 'עמו אנכי בצרה': השכינה שותפה בצערם של ישראל.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Exodus 3:2:2",
+        "quote": "משום עמו אנכי בצרה"
+       },
+       {
+        "name": "שמות רבה",
+        "ref": "Shemot Rabbah 2:5",
+        "quote": "ממקום שאני מדבר עמך מתוך הקוצים כביכול אני שתף בצערן"
+       }
+      ]
+     }
+    ],
+    "why": "מקום ההתגלות כבר מלמד את משה ואת ישראל מה עושה הקב\"ה במצרים."
+   },
+   {
+    "title": "מי נגלה בסנה: מלאך או הקב\"ה?",
+    "pasuk": {
+     "text": "וירא מלאך יהוה אליו בלבת־אש מתוך הסנה",
+     "ref": "Exodus 3:2",
+     "label": "שמות ג, ב"
+    },
+    "question": "הפסוק אומר תחילה שמלאך ה' נראה, ואחר כך שאלהים קרא אל משה מתוך הסנה. מי היה זה?",
+    "asked_by": [
+     {
+      "name": "רמב\"ן",
+      "ref": "Ramban on Exodus 3:2:1",
+      "era": "rishon",
+      "quote": "אמר הכתוב מתחלה וירא מלאך ה'"
+     }
+    ],
+    "answers": [
+     {
+      "text": "אבן עזרא: 'אלהים' כאן הוא המלאך שהוזכר תחילה, והשליח מדבר בלשון שולחו. הרמב\"ן דוחה זאת: משה גדול הנבואה לא היה מסתיר את פניו מן המלאך.",
+      "sources": [
+       {
+        "name": "אבן עזרא (כפי שהובא ברמב\"ן)",
+        "ref": "Ramban on Exodus 3:2:1",
+        "quote": "בכאן הוא המלאך הנזכר"
+       },
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Exodus 3:2:1",
+        "quote": "משה גדול הנבואה לא יסתיר את פניו מן המלאך"
+       }
+      ]
+     },
+     {
+      "text": "חז\"ל: המלאך הוא מיכאל, ובכל מקום שמיכאל נראה שם כבוד השכינה; משה ראה תחילה את מיכאל, ורק כשסר לראות נתגלה אליו מראה השכינה. בשמות רבה אחד אומר מיכאל ואחר גבריאל.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Exodus 3:2:1",
+        "quote": "כל מקום שמיכאל נראה שם הוא כבוד השכינה"
+       },
+       {
+        "name": "שמות רבה",
+        "ref": "Shemot Rabbah 2:5",
+        "quote": "רבי יוחנן אמר זה מיכאל"
+       }
+      ]
+     }
+    ],
+    "why": "מכאן תלוי אם משה שמע שליח או את השכינה עצמה."
+   },
+   {
+    "title": "מיהו 'אביך' בפסוק 'אנכי אלהי אביך'?",
+    "pasuk": {
+     "text": "ויאמר אנכי אלהי אביך אלהי אברהם אלהי יצחק ואלהי יעקב",
+     "ref": "Exodus 3:6",
+     "label": "שמות ג, ו"
+    },
+    "question": "הפסוק אומר 'אביך' ביחיד, ואחר כך מפרט שלושה אבות. מיהו האב?",
+    "asked_by": [
+     {
+      "name": "אבן עזרא",
+      "ref": "Ibn Ezra on Exodus 3:6:1",
+      "era": "rishon",
+      "quote": "אחר שהזכיר אלהי אביך"
+     },
+     {
+      "name": "שמות רבה",
+      "ref": "Shemot Rabbah 3:1",
+      "era": "chazal",
+      "quote": "איני אביך אלא אלהי אביך"
+     }
+    ],
+    "answers": [
+     {
+      "text": "אבן עזרא: ה'אביך' הוא אברהם, שהחל לקרוא בשם ה', ושלושת האבות הוזכרו יחד כאבות כל ישראל.",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Exodus 3:6:1",
+        "quote": "פירש כי הם אברהם יצחק ויעקב"
+       }
+      ]
+     },
+     {
+      "text": "רמב\"ן, על דרך הפשט: יחיד במקום רבים, 'אלהי כל אב מאבותיך'. ורבותינו דרשו 'אלהי עמרם אביך'.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Exodus 3:6:1",
+        "quote": "יזכיר יחיד במקום רבים"
+       },
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Exodus 3:6:1",
+        "quote": "אלהי עמרם אביך"
+       }
+      ]
+     },
+     {
+      "text": "שמות רבה: הקב\"ה נגלה בקולו של אביו של משה כדי שלא יירא, ואמר 'איני אביך אלא אלהי אביך'.",
+      "sources": [
+       {
+        "name": "שמות רבה",
+        "ref": "Shemot Rabbah 3:1",
+        "quote": "נגלה עליו בקולו של אביו"
+       }
+      ]
+     }
+    ],
+    "why": "מכאן יוצא אם הקב\"ה דיבר אל משה כיחיד או כנציג ישראל."
+   },
+   {
+    "title": "מהי טענתו של משה ב'מי אנכי'?",
+    "pasuk": {
+     "text": "ויאמר משה אל־האלהים מי אנכי כי אלך אל־פרעה וכי אוציא את־בני ישראל ממצרים",
+     "ref": "Exodus 3:11",
+     "label": "שמות ג, יא"
+    },
+    "question": "משה אומר 'מי אנכי כי אלך אל פרעה וכי אוציא את בני ישראל'. מה בדיוק הוא מסרב, ומדוע?",
+    "asked_by": [
+     {
+      "name": "אברבנאל",
+      "ref": "Abarbanel on Torah, Exodus 3:11",
+      "era": "acharon",
+      "quote": "אפשר לפרשם באחד מג' דרכים"
+     },
+     {
+      "name": "אלשיך",
+      "ref": "Alshekh on Torah, Exodus 3:11:1-6",
+      "era": "acharon",
+      "quote": "ימאן בשליחות מי שאמר והיה העולם"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י, אבן עזרא ואור החיים: משה חשב עצמו קטן מלדבר לפני מלך. אבן עזרא: אני רועה והוא מלך גדול.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Exodus 3:11:1",
+        "quote": "מה אני חשוב לדבר עם המלכים"
+       },
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Exodus 3:11:1",
+        "quote": "השיב הנה אני רועה והוא מלך גדול"
+       },
+       {
+        "name": "אור החיים",
+        "ref": "Or HaChaim on Exodus 3:11:1",
+        "quote": "איני חשוב לדבר לפני מלך"
+       }
+      ]
+     },
+     {
+      "text": "רשב\"ם וכלי יקר: שתי טענות, אחת על ההליכה אל פרעה ואחת על הוצאת ישראל. כלי יקר: משה שפל, וישראל נעלים מכדי ללכת אחריו.",
+      "sources": [
+       {
+        "name": "רשב\"ם",
+        "ref": "Rashbam on Exodus 3:11:1",
+        "quote": "משה השיב על שני דברים שאמר לו הקב\"ה"
+       },
+       {
+        "name": "כלי יקר",
+        "ref": "Kli Yakar on Exodus 3:11:1",
+        "quote": "משני צדדים אין אני ראוי לשליחות זה"
+       }
+      ]
+     },
+     {
+      "text": "אלשיך: משה פחד מחרבו של פרעה, שהרי ברח ממנה. שמות רבה: משה טען שהקב\"ה עצמו הבטיח ליעקב 'ואנכי אעלך'.",
+      "sources": [
+       {
+        "name": "אלשיך",
+        "ref": "Alshekh on Torah, Exodus 3:11:1-6",
+        "quote": "שכל עיקר טענתו היה מאימת המלך"
+       },
+       {
+        "name": "שמות רבה",
+        "ref": "Shemot Rabbah 3:4",
+        "quote": "לא שפחה מטרונית פסקת לתן לי"
+       }
+      ]
+     }
+    ],
+    "why": "מכאן רואים איך גדול המנהיגים הבין את שליחותו, ומדוע התשובה היא 'כי אהיה עמך'."
+   },
+   {
+    "title": "איך יכול 'זה לך האות' להיות דבר שיקרה רק אחר כך?",
+    "pasuk": {
+     "text": "ויאמר כי־אהיה עמך וזה־לך האות כי אנכי שלחתיך בהוציאך את־העם ממצרים תעבדון את־האלהים על ההר הזה",
+     "ref": "Exodus 3:12",
+     "label": "שמות ג, יב"
+    },
+    "question": "הקב\"ה אומר שהאות הוא שישראל יעבדוהו על ההר הזה אחרי יציאת מצרים. איזה אות הוא זה?",
+    "asked_by": [
+     {
+      "name": "רמב\"ן",
+      "ref": "Ramban on Exodus 3:12:1",
+      "era": "rishon",
+      "quote": "רבו הפרושים במקרא הזה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: האות הוא הסנה שבער ולא נאכל, וכך משה ילך בשליחות ולא ינזק. דבר אחר: האות הוא ההבטחה שיעבדו את האלהים על ההר הזה.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Exodus 3:12:1",
+        "quote": "וזה המראה אשר ראית בסנה לך האות"
+       },
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Exodus 3:12:1",
+        "quote": "תעבדון אותי על ההר הזה"
+       }
+      ]
+     },
+     {
+      "text": "ספורנו: האות הוא שבכל אשר יפנה משה יכירו הכל ששלחו ה' ויחשיבו אותו ואת דבריו.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Exodus 3:12:1",
+        "quote": "ובזה יכירו הכל ששלחתיך ויחשיבו אותך ואת דבריך"
+       }
+      ]
+     },
+     {
+      "text": "בכור שור: אם אינך כדאי, אני כדאי, כי ממני הדבר לא ממך.",
+      "sources": [
+       {
+        "name": "בכור שור",
+        "ref": "Bekhor Shor, Exodus 3:12:1",
+        "quote": "ואם אין אתה כדי אני כדי"
+       }
+      ]
+     }
+    ],
+    "why": "הוא קובע במה משה צריך להאמין עוד לפני שיש בידו הוכחה."
+   },
+   {
+    "title": "מדוע ביקש משה את שמו של הקב\"ה, ואיך שם יכול להוכיח?",
+    "pasuk": {
+     "text": "ויאמר משה אל־האלהים הנה אנכי בא אל־בני ישראל ואמרתי להם אלהי אבותיכם שלחני אליכם ואמרו־לי מה־שמו מה אמר אלהם",
+     "ref": "Exodus 3:13",
+     "label": "שמות ג, יג"
+    },
+    "question": "ישראל כבר מכירים אותו כאלהי אבותיהם. איך אמירת שם תגרום להם להאמין למשה?",
+    "asked_by": [
+     {
+      "name": "רמב\"ן",
+      "ref": "Ramban on Exodus 3:13:1",
+      "era": "rishon",
+      "quote": "אינה אות למי שלא יאמין בו מתחלה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "אבן עזרא: משה שאל איזה משמותיו יאמר לישראל, כי באל שדי לא יעשה אותות אלא בשם הנכבד. הרמב\"ן: אין דבריו נכונים, כי עדיין לא נאמר שיעשה אותות.",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Exodus 3:13:1",
+        "quote": "עתה ביקש משה מה שם יאמר לישראל משמותיו"
+       },
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Exodus 3:13:1",
+        "quote": "ואין דבריו נכונים בעיני"
+       }
+      ]
+     },
+     {
+      "text": "אברבנאל, בדעת הרמב\"ם: משה ביקש שיאמת להם תחילה מציאות האל, ואחר כך את נבואתו.",
+      "sources": [
+       {
+        "name": "אברבנאל",
+        "ref": "Abarbanel on Torah, Exodus 3:13",
+        "quote": "ששאל מרע\"ה שיאמת להם ראשונה מציאות האל"
+       }
+      ]
+     },
+     {
+      "text": "רמב\"ן: משה ביקש שם המורה על המציאות ועל ההשגחה, והקב\"ה השיבו שאין להם צורך בראיה אחרת, כי 'אהיה עמהם בכל צרתם'.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Exodus 3:13:2",
+        "quote": "אין להם צרך לראיה אחרת כי אהיה עמהם בכל צרתם"
+       }
+      ]
+     }
+    ],
+    "why": "מכאן רואים מה משה סבר שישראל צריכים לשמוע כדי לבטוח בגואל."
+   },
+   {
+    "title": "מה פירוש 'אהיה אשר אהיה', ומדוע הוא חוזר?",
+    "pasuk": {
+     "text": "ויאמר אלהים אל־משה אהיה אשר אהיה ויאמר כה תאמר לבני ישראל אהיה שלחני אליכם",
+     "ref": "Exodus 3:14",
+     "label": "שמות ג, יד"
+    },
+    "question": "הקב\"ה משיב לשאלת משה על שמו בביטוי כפול. מה הוא אומר?",
+    "asked_by": [
+     {
+      "name": "רש\"י",
+      "ref": "Rashi on Exodus 3:14:1",
+      "era": "rishon",
+      "quote": "מה אני מזכיר להם צרה אחרת"
+     },
+     {
+      "name": "שמות רבה",
+      "ref": "Shemot Rabbah 3:6",
+      "era": "chazal",
+      "quote": "לכך כתיב אהיה שלש פעמים"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: 'אהיה עמם בצרה זו אשר אהיה עמם בשעבוד שאר מלכיות'. אמר משה: מה אני מזכיר להם צרה אחרת? אמר לו הקב\"ה: יפה אמרת.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Exodus 3:14:1",
+        "quote": "אהיה עמם בצרה זו אשר אהיה עמם בשעבוד שאר מלכיות"
+       }
+      ]
+     },
+     {
+      "text": "שמות רבה: הקב\"ה נקרא לפי מעשיו, ו'אהיה' נכתב שלוש פעמים: שהייתי, ואני הוא עכשיו, ולעתיד לבוא.",
+      "sources": [
+       {
+        "name": "שמות רבה",
+        "ref": "Shemot Rabbah 3:6",
+        "quote": "אני נקרא לפי מעשי"
+       },
+       {
+        "name": "שמות רבה",
+        "ref": "Shemot Rabbah 3:6",
+        "quote": "אני שהייתי ואני הוא עכשו ואני הוא לעתיד לבא"
+       }
+      ]
+     },
+     {
+      "text": "רשב\"ם וספורנו: זהו שמו לעולם, ההווה תמיד בלי שינוי; מכאן מסיק ספורנו שהוא אוהב את המציאות ושונא חמס ואכזריות, כמו במצרים.",
+      "sources": [
+       {
+        "name": "רשב\"ם",
+        "ref": "Rashbam on Exodus 3:14:1",
+        "quote": "כי שמי אהיה לעולם"
+       },
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Exodus 3:14:1",
+        "quote": "ההוה תמיד על ענין אחד מצד עצמו"
+       }
+      ]
+     }
+    ],
+    "why": "זה השם שמשה נצטווה לומר לישראל, ולכן פירושו הוא מה שעליהם לבטוח בו."
+   }
+  ],
+  "sources_consulted": [
+   "רש\"י",
+   "שמות רבה",
+   "רמב\"ן",
+   "אבן עזרא (כפי שהובא ברמב\"ן)",
+   "אבן עזרא",
+   "אברבנאל",
+   "אלשיך",
+   "אור החיים",
+   "רשב\"ם",
+   "כלי יקר",
+   "ספורנו",
+   "בכור שור"
+  ]
+ }
+}
