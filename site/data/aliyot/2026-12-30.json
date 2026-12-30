@@ -1,0 +1,949 @@
+{
+ "date": "2026-12-30",
+ "reading": {
+  "en": "Shemot",
+  "he": "שמות",
+  "ref": "Exodus 1:1-6:1",
+  "slugs": [
+   "shemot"
+  ]
+ },
+ "aliyah": 5,
+ "aliyah_name": {
+  "en": "Chamishi",
+  "he": "חמישי"
+ },
+ "range": "Exodus 3:16-4:17",
+ "hebrew_date": {
+  "hebrew": "כ׳ בְּטֵבֵת תשפ״ז",
+  "english": "20 Tevet 5787"
+ },
+ "english": {
+  "summary": "God tells Moshe to gather the elders, tell them he has seen their suffering, and then go with them to Pharaoh to ask for a three-day journey, though Pharaoh will not yield until God strikes Egypt. The women are to ask their neighbours for silver, gold and clothing. Moshe fears the people will not believe him, so God turns his staff into a snake, makes his hand leprous and then healthy, and offers the water-to-blood sign. Moshe says he is not a man of words, and God answers that he made the mouth. When Moshe asks God to send someone else, God's anger flares and He sends Aharon as his spokesman.",
+  "questions": [
+   {
+    "title": "Why ask Pharaoh only for a three-day journey if Israel is to leave for good?",
+    "pasuk": {
+     "text": "ועתה נלכה נא דרך שלשת ימים",
+     "ref": "Exodus 3:18",
+     "label": "Exodus 3:18"
+    },
+    "question": "God tells Moshe to have the elders ask Pharaoh to let them go 'a three-day journey into the wilderness'. Yet the plan is to take Israel out of Egypt altogether. Why is the request framed as a short trip?",
+    "asked_by": [
+     {
+      "name": "Abarbanel",
+      "ref": "Abarbanel on Torah, Exodus 3:16",
+      "quote": "למה צוה הב\"ה שיאמרו לפרעה דרך שלשת",
+      "era": "acharon"
+     },
+     {
+      "name": "Shadal",
+      "ref": "Shadal on Exodus 3:22:1",
+      "quote": "הם לא אמרו להם שלא לשוב עוד, אלא ללכת דרך שלשת ימים ולשוב;",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Abarbanel brings the view that it was meant to stir Pharaoh's heart afterwards, when Israel did not return after three days. He prefers a different reason: it was done to show how hard Pharaoh's heart was.",
+      "sources": [
+       {
+        "name": "Abarbanel",
+        "ref": "Abarbanel on Torah, Exodus 3:16",
+        "quote": "שהוא כדי שיתפעל אחר כך לב פרעה כאשר לא ישובו",
+        "era": "acharon"
+       },
+       {
+        "name": "Abarbanel",
+        "ref": "Abarbanel on Torah, Exodus 3:16",
+        "quote": "כדי להראות לבני אדם חוזק לב פרעה",
+        "era": "acharon"
+       }
+      ]
+     },
+     {
+      "text": "Or HaChaim: the request for a three-day journey, together with the borrowing of vessels, would draw Egypt into pursuing Israel and going down into the depths of the sea.",
+      "sources": [
+       {
+        "name": "Or HaChaim",
+        "ref": "Or HaChaim on Exodus 3:22:1",
+        "quote": "זה יסובב אותם לרדוף אחריהם",
+        "era": "acharon"
+       }
+      ]
+     },
+     {
+      "text": "Shadal: it was a ruse from God, in the manner of 'set an ambush for the city'.",
+      "sources": [
+       {
+        "name": "Shadal",
+        "ref": "Shadal on Exodus 3:22:1",
+        "quote": "כי זה תחבולה מאת ה' על דרך שים",
+        "era": "acharon"
+       }
+      ]
+     }
+    ],
+    "why": "It touches whether the exodus was announced openly or by design, and why Pharaoh's pursuit was foreseen."
+   },
+   {
+    "title": "How can God command borrowing from the Egyptians without intending to return?",
+    "pasuk": {
+     "text": "ושאלה אשה משכנתה",
+     "ref": "Exodus 3:22",
+     "label": "Exodus 3:22"
+    },
+    "question": "Each woman is told to 'ask' her neighbour for silver, gold and garments, and Israel then 'empties' Egypt. If 'ask' means borrow, God seems to command deceit. How is this to be understood?",
+    "asked_by": [
+     {
+      "name": "Kli Yakar",
+      "ref": "Kli Yakar on Exodus 3:22:1",
+      "quote": "כי איך יצוה ה׳ לדבר שקר ולקח בערמה,",
+      "era": "acharon"
+     },
+     {
+      "name": "Rabbeinu Bahya",
+      "ref": "Rabbeinu Bahya, Shemot 3:22:1",
+      "quote": "חס ושלום שיתיר הקדוש ברוך הוא לגנב",
+      "era": "rishon"
+     },
+     {
+      "name": "Ibn Ezra",
+      "ref": "Ibn Ezra on Exodus 3:22:2",
+      "quote": "ויש מתאוננים ואומרים כי אבותינו גנבים היו,",
+      "era": "rishon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "It was a complete gift: the verb 'ask' can mean asking for a gift, as in 'ask what I shall give you'.",
+      "sources": [
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Exodus 3:22:1",
+        "quote": "במתנה גמורה וחלוטה.",
+        "era": "rishon"
+       },
+       {
+        "name": "Rabbeinu Bahya",
+        "ref": "Rabbeinu Bahya, Shemot 3:22:1",
+        "quote": "הוא שתתן לה במתנה,",
+        "era": "rishon"
+       }
+      ]
+     },
+     {
+      "text": "It was a loan that Israel was bound to return, but Egypt's pursuit and defeat at the sea made the spoil rightfully Israel's.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Exodus 3:22:1",
+        "quote": "אף על פי שתקבלו הכל מהם דרך השאלה, ותהיו חיבים",
+        "era": "acharon"
+       }
+      ]
+     },
+     {
+      "text": "Everything belongs to God, who gives wealth to whom he wishes and takes it back, so there is nothing wrong.",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Exodus 3:22:2",
+        "quote": "כי השם ברא הכל, והוא נתן עושר למי",
+        "era": "rishon"
+       }
+      ]
+     },
+     {
+      "text": "It was a stratagem by God, but a just one: Israel had served as slaves and left property behind.",
+      "sources": [
+       {
+        "name": "Shadal",
+        "ref": "Shadal on Exodus 3:22:1",
+        "quote": "וה' רצה במשפט וצדק שלא יצאו ישראל ממצרים ריקם,",
+        "era": "acharon"
+       }
+      ]
+     }
+    ],
+    "why": "It decides whether the exodus began with an act of deceit or with a rightful payment for slavery."
+   },
+   {
+    "title": "Why does Moshe say 'they will not believe me' when God already promised 'they will listen to your voice'?",
+    "pasuk": {
+     "text": "והן לא יאמינו לי",
+     "ref": "Exodus 4:1",
+     "label": "Exodus 4:1"
+    },
+    "question": "God had said that Israel would listen to Moshe, and Moshe answers that they will not believe him. On what ground does he contradict God's own promise?",
+    "asked_by": [
+     {
+      "name": "Or HaChaim",
+      "ref": "Or HaChaim on Exodus 4:1:1",
+      "quote": "צריך לדעת מה מקום לטענת",
+      "era": "acharon"
+     },
+     {
+      "name": "Ramban",
+      "ref": "Ramban on Exodus 4:1:1",
+      "quote": "אותה שעה דבר משה שלא כהגן,",
+      "era": "rishon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Moshe spoke improperly, so God answered him according to his own words, with signs. The snake hinted that he had spoken slander about Israel.",
+      "sources": [
+       {
+        "name": "Shemot Rabbah",
+        "ref": "Shemot Rabbah 3:12",
+        "quote": "מיד השיבו הקדוש ברוך הוא בשיטתו, נתן לו אותות לפי דבריו.",
+        "era": "chazal"
+       },
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Exodus 4:3:1",
+        "quote": "רמז לו שספר לשון הרע על ישראל",
+        "era": "rishon"
+       }
+      ]
+     },
+     {
+      "text": "Ibn Ezra: God's promise was that the elders would believe, not necessarily that the people would believe in their hearts.",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Exodus 4:1:1",
+        "quote": "הנה השם אמר שיאמינו בו הזקנים",
+        "era": "rishon"
+       }
+      ]
+     },
+     {
+      "text": "Moshe grants that the people are believers, children of believers; it is in him that they will not believe.",
+      "sources": [
+       {
+        "name": "Midrash Sekhel Tov",
+        "ref": "Midrash Sekhel Tov, Shemot 4:1:1",
+        "quote": "ודאי מאמינים בני מאמינים הם בך, אבל בי לא יאמינו:",
+        "era": "chazal"
+       }
+      ]
+     },
+     {
+      "text": "God said 'to your voice', not 'to your words': it was Moshe's own voice that would be heard.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Exodus 3:18:1",
+        "quote": "וזהו דיוק דבר ה׳ ושמעו לקלך ולא לדבריך.",
+        "era": "acharon"
+       }
+      ]
+     }
+    ],
+    "why": "It shows that the signs answer Moshe's own doubt, not any lack in God's promise."
+   },
+   {
+    "title": "Why was Moshe left with a heavy mouth when God could heal him?",
+    "pasuk": {
+     "text": "כי כבד פה וכבד לשון אנכי",
+     "ref": "Exodus 4:10",
+     "label": "Exodus 4:10"
+    },
+    "question": "Moshe says he is 'heavy of mouth and tongue', and God does not remove the defect but sends Aharon. Why was the greatest prophet left with a speech difficulty?",
+    "asked_by": [
+     {
+      "name": "Abarbanel",
+      "ref": "Abarbanel on Torah, Exodus 4:10",
+      "quote": "למה היה מרע\"ה חסר הדבור וערל שפתים",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "So that no one would think Moshe drew Israel after the Torah by the power of his speech.",
+      "sources": [
+       {
+        "name": "Abarbanel",
+        "ref": "Abarbanel on Torah, Exodus 4:10",
+        "quote": "למען לא יחשב שהמשיך לבות בני ישראל אחרי תורתו בכח",
+        "era": "acharon"
+       }
+      ]
+     },
+     {
+      "text": "Moshe, so eager not to go, never prayed to have his heavy speech removed, so God did not heal him.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Exodus 4:10:1",
+        "quote": "מרב חפצו שלא ילך לא התפלל לפניו יתברך שיסיר כבדות פיו.",
+        "era": "rishon"
+       }
+      ]
+     },
+     {
+      "text": "God wanted to perform a miracle through him: when he speaks his words would be right.",
+      "sources": [
+       {
+        "name": "Shemot Rabbah",
+        "ref": "Shemot Rabbah 3:15",
+        "quote": "אלא לעשות בך נס אני חפץ,",
+        "era": "chazal"
+       }
+      ]
+     },
+     {
+      "text": "Rashi: God asks, who taught you to speak when you were judged before Pharaoh for the Egyptian?",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Exodus 4:11:1",
+        "quote": "מי למדך לדבר, כשהיית נדון לפני פרעה על המצרי?",
+        "era": "rishon"
+       }
+      ]
+     }
+    ],
+    "why": "It tells whether Moshe's defect was a flaw, a design, or a result of his own choice."
+   },
+   {
+    "title": "Why does Moshe keep refusing after all the signs and answers?",
+    "pasuk": {
+     "text": "שלח נא ביד תשלח",
+     "ref": "Exodus 4:13",
+     "label": "Exodus 4:13"
+    },
+    "question": "After the signs and God's promise to be with his mouth, Moshe still says 'send through whom you will send'. Why did he say this only at the end, and what was driving the refusal?",
+    "asked_by": [
+     {
+      "name": "Malbim",
+      "ref": "Malbim on Exodus 4:14:1",
+      "quote": "אחר כל הדברים אמר סתם שלח נא ביד",
+      "era": "acharon"
+     },
+     {
+      "name": "Midrash Lekach Tov",
+      "ref": "Midrash Lekach Tov, Exodus 4:14:1",
+      "quote": "אלא אחר כל העסקים הללו, תאמר שלח נא ביד תשלח.",
+      "era": "chazal"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: he did not want to take greatness over Aharon, his older brother, who was already a prophet.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Exodus 4:10:1",
+        "quote": "וכל זה שלא היה רוצה לטל גדלה על אהרן אחיו שהיה גדול הימנו",
+        "era": "rishon"
+       }
+      ]
+     },
+     {
+      "text": "Ramban: the cause of all this refusal was Moshe's great humility.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Exodus 4:13:1",
+        "quote": "והסבה למשה בכל הסרבנות הזאת, ענותו הגדולה מכל האדם",
+        "era": "rishon"
+       }
+      ]
+     },
+     {
+      "text": "Rashi (another reading): send another, since Moshe's end is not to bring them into the land and be their redeemer later.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Exodus 4:13:1",
+        "quote": "אין סופי להכניסם לארץ ולהיות גואלם לעתיד,",
+        "era": "rishon"
+       }
+      ]
+     },
+     {
+      "text": "Bekhor Shor: you can fulfil your wish through anyone, so why send me?",
+      "sources": [
+       {
+        "name": "Bekhor Shor",
+        "ref": "Bekhor Shor, Exodus 4:13:1",
+        "quote": "ביד כל אדם אתה יכול למלאות חפצך ולמה תשלח אותי",
+        "era": "rishon"
+       }
+      ]
+     }
+    ],
+    "why": "It shows whether the refusal was humility, concern for Aharon, or something that earned a rebuke."
+   },
+   {
+    "title": "What was God's anger at Moshe, and did it leave a mark?",
+    "pasuk": {
+     "text": "ויחר אף יהוה במשה",
+     "ref": "Exodus 4:14",
+     "label": "Exodus 4:14"
+    },
+    "question": "The verse says God's anger flared at Moshe, yet no punishment is named and Aharon's role seems a kindness. What did the anger do?",
+    "asked_by": [
+     {
+      "name": "Rashi",
+      "ref": "Rashi on Exodus 4:14:1",
+      "quote": "כל חרון אף שבתורה עושה רשם וזה לא נאמר בו רשם",
+      "era": "rishon"
+     },
+     {
+      "name": "Alshich",
+      "ref": "Alshekh on Torah, Exodus 4:14:1-5",
+      "quote": "יפלא איך הוא בכעס עמו ואדרבה עושה רצונו",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rabbi Yosei: the mark is in 'Aharon your brother the Levite': Moshe would be only a Levi and the priesthood would go to Aharon.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Exodus 4:14:1",
+        "quote": "שהיה עתיד להיות לוי ולא כהן, והכהנה הייתי אומר לצאת ממך,",
+        "era": "rishon"
+       },
+       {
+        "name": "Gur Aryeh",
+        "ref": "Gur Aryeh on Shemot 4:14:1",
+        "quote": "אבל עתה שאין אתה הולך מרצון אין אתה ראוי לכהן,",
+        "era": "acharon"
+       }
+      ]
+     },
+     {
+      "text": "The mark was that Moshe remained with a permanent heavy mouth and tongue.",
+      "sources": [
+       {
+        "name": "Or HaChaim",
+        "ref": "Or HaChaim on Exodus 4:14:1",
+        "quote": "שהרושם שעשה חרון אפו הוא שנשאר משה קבוע בו מום כבדות פה ולשון,",
+        "era": "acharon"
+       }
+      ]
+     },
+     {
+      "text": "Ibn Ezra rejects any punishment and says 'the Levite' is just how the prophet was known among Israel.",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Exodus 4:14:1",
+        "quote": "ולא בא נזק לאהרן,",
+        "era": "rishon"
+       },
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Exodus 4:14:1",
+        "quote": "וטעם הלוי שכן היה נודע בישראל הנביא הלוי,",
+        "era": "rishon"
+       }
+      ]
+     },
+     {
+      "text": "Bekhor Shor: God's anger flared only when Moshe said 'send through whom you will' without any claim.",
+      "sources": [
+       {
+        "name": "Bekhor Shor",
+        "ref": "Bekhor Shor, Exodus 4:14:1",
+        "quote": "כיון שאמר בלא שום טענה שלח נא ביד תשלח אז חרה לו",
+        "era": "rishon"
+       }
+      ]
+     }
+    ],
+    "why": "It tests whether divine anger in the Torah always leaves a visible mark."
+   }
+  ],
+  "sources_consulted": [
+   "Abarbanel",
+   "Shadal",
+   "Or HaChaim",
+   "Kli Yakar",
+   "Rabbeinu Bahya",
+   "Ibn Ezra",
+   "Rashbam",
+   "Sforno",
+   "Ramban",
+   "Shemot Rabbah",
+   "Rashi",
+   "Midrash Sekhel Tov",
+   "Haamek Davar",
+   "Malbim",
+   "Midrash Lekach Tov",
+   "Bekhor Shor",
+   "Alshich",
+   "Gur Aryeh"
+  ]
+ },
+ "hebrew": {
+  "summary": "הקב\"ה מצווה על משה לאסוף את זקני ישראל, לספר להם שהוא ראה את סבלם, ואחר כך ללכת איתם אל פרעה ולבקש דרך שלושת ימים, אף שפרעה לא ייכנע עד שה' יכה את מצרים. הנשים מצוות לשאול משכנותיהן כלי כסף וזהב ושמלות. משה חושש שלא יאמינו לו, ולכן ה' הופך את מטהו לנחש, מצריע את ידו ומרפאה, ונותן לו את אות המים והדם. משה אומר שאינו איש דברים, והקב\"ה משיב שהוא ברא את הפה. כשמשה מבקש שה' ישלח אחר, חרה אף ה', והוא שולח את אהרן כפה למשה.",
+  "questions": [
+   {
+    "title": "מדוע לבקש מפרעה רק דרך שלושת ימים, אם ישראל יוצאים לתמיד?",
+    "pasuk": {
+     "text": "ועתה נלכה נא דרך שלשת ימים",
+     "ref": "Exodus 3:18",
+     "label": "שמות ג, יח"
+    },
+    "question": "הקב\"ה מצווה על משה שהזקנים יבקשו מפרעה ללכת 'דרך שלשת ימים במדבר', והרי התכנית היא להוציא את ישראל ממצרים לגמרי. מדוע הבקשה מנוסחת כנסיעה קצרה?",
+    "asked_by": [
+     {
+      "name": "אברבנאל",
+      "ref": "Abarbanel on Torah, Exodus 3:16",
+      "quote": "למה צוה הב\"ה שיאמרו לפרעה דרך שלשת",
+      "era": "acharon"
+     },
+     {
+      "name": "שד\"ל",
+      "ref": "Shadal on Exodus 3:22:1",
+      "quote": "הם לא אמרו להם שלא לשוב עוד, אלא ללכת דרך שלשת ימים ולשוב;",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "האברבנאל מביא את הדעה שהדבר נועד לעורר את לב פרעה אחר כך, כשלא ישובו אחרי שלושה ימים. אך נראה לו נכון יותר שהדבר נעשה כדי להראות את חוזק לבו וקשיות ערפו של פרעה.",
+      "sources": [
+       {
+        "name": "אברבנאל",
+        "ref": "Abarbanel on Torah, Exodus 3:16",
+        "quote": "שהוא כדי שיתפעל אחר כך לב פרעה כאשר לא ישובו",
+        "era": "acharon"
+       },
+       {
+        "name": "אברבנאל",
+        "ref": "Abarbanel on Torah, Exodus 3:16",
+        "quote": "כדי להראות לבני אדם חוזק לב פרעה",
+        "era": "acharon"
+       }
+      ]
+     },
+     {
+      "text": "האור החיים: הבקשה ללכת דרך שלושת ימים, יחד עם שאילת הכלים, תסב את מצרים לרדוף אחריהם ולרדת במצולות הים.",
+      "sources": [
+       {
+        "name": "אור החיים",
+        "ref": "Or HaChaim on Exodus 3:22:1",
+        "quote": "זה יסובב אותם לרדוף אחריהם",
+        "era": "acharon"
+       }
+      ]
+     },
+     {
+      "text": "שד\"ל: זו תחבולה מאת ה', על דרך 'שים לך אורב לעיר'.",
+      "sources": [
+       {
+        "name": "שד\"ל",
+        "ref": "Shadal on Exodus 3:22:1",
+        "quote": "כי זה תחבולה מאת ה' על דרך שים",
+        "era": "acharon"
+       }
+      ]
+     }
+    ],
+    "why": "הדבר נוגע לשאלה אם היציאה הוכרזה בגלוי או בתחבולה, ומדוע רדיפת פרעה כבר נצפתה."
+   },
+   {
+    "title": "איך מצווה ה' לשאול מהמצרים כלים בלי כוונה להחזיר?",
+    "pasuk": {
+     "text": "ושאלה אשה משכנתה",
+     "ref": "Exodus 3:22",
+     "label": "שמות ג, כב"
+    },
+    "question": "כל אשה מצווה 'לשאול' משכנתה כלי כסף וזהב ושמלות, וישראל 'מנצלים' את מצרים. אם 'שאלה' פירושה השאלה, נראה שה' מצווה על ערמה. כיצד יש להבין זאת?",
+    "asked_by": [
+     {
+      "name": "כלי יקר",
+      "ref": "Kli Yakar on Exodus 3:22:1",
+      "quote": "כי איך יצוה ה׳ לדבר שקר ולקח בערמה,",
+      "era": "acharon"
+     },
+     {
+      "name": "רבינו בחיי",
+      "ref": "Rabbeinu Bahya, Shemot 3:22:1",
+      "quote": "חס ושלום שיתיר הקדוש ברוך הוא לגנב",
+      "era": "rishon"
+     },
+     {
+      "name": "אבן עזרא",
+      "ref": "Ibn Ezra on Exodus 3:22:2",
+      "quote": "ויש מתאוננים ואומרים כי אבותינו גנבים היו,",
+      "era": "rishon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "זו מתנה גמורה: הלשון 'שאלה' יכולה להיות בקשת מתנה, כמו 'שאל מה אתן לך'.",
+      "sources": [
+       {
+        "name": "רשב\"ם",
+        "ref": "Rashbam on Exodus 3:22:1",
+        "quote": "במתנה גמורה וחלוטה.",
+        "era": "rishon"
+       },
+       {
+        "name": "רבינו בחיי",
+        "ref": "Rabbeinu Bahya, Shemot 3:22:1",
+        "quote": "הוא שתתן לה במתנה,",
+        "era": "rishon"
+       }
+      ]
+     },
+     {
+      "text": "זו הייתה הלוואה שחייבים להחזיר, אך רדיפת מצרים ומפלתם בים הפכו את השלל לשל ישראל בדין.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Exodus 3:22:1",
+        "quote": "אף על פי שתקבלו הכל מהם דרך השאלה, ותהיו חיבים",
+        "era": "acharon"
+       }
+      ]
+     },
+     {
+      "text": "הכל שייך להקב\"ה, והוא נותן עושר למי שירצה ולוקחו, ולכן אין זה רע.",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Exodus 3:22:2",
+        "quote": "כי השם ברא הכל, והוא נתן עושר למי",
+        "era": "rishon"
+       }
+      ]
+     },
+     {
+      "text": "זו תחבולה מאת ה', אך צודקת: ישראל עבדו כעבדים והשאירו רכוש מאחוריהם.",
+      "sources": [
+       {
+        "name": "שד\"ל",
+        "ref": "Shadal on Exodus 3:22:1",
+        "quote": "וה' רצה במשפט וצדק שלא יצאו ישראל ממצרים ריקם,",
+        "era": "acharon"
+       }
+      ]
+     }
+    ],
+    "why": "מכריע אם היציאה החלה במעשה ערמה או בגמול הוגן על השעבוד."
+   },
+   {
+    "title": "מדוע אומר משה 'והן לא יאמינו לי' אחרי שהובטח לו 'ושמעו לקולך'?",
+    "pasuk": {
+     "text": "והן לא יאמינו לי",
+     "ref": "Exodus 4:1",
+     "label": "שמות ד, א"
+    },
+    "question": "הקב\"ה אמר שישראל ישמעו לקול משה, ומשה משיב שלא יאמינו לו. על מה הוא חולק על הבטחת ה' עצמה?",
+    "asked_by": [
+     {
+      "name": "אור החיים",
+      "ref": "Or HaChaim on Exodus 4:1:1",
+      "quote": "צריך לדעת מה מקום לטענת",
+      "era": "acharon"
+     },
+     {
+      "name": "רמב\"ן",
+      "ref": "Ramban on Exodus 4:1:1",
+      "quote": "אותה שעה דבר משה שלא כהגן,",
+      "era": "rishon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "משה דיבר שלא כהוגן, ולכן השיבו הקב\"ה לפי דבריו ונתן לו אותות. הנחש רמז שהוציא לשון הרע על ישראל.",
+      "sources": [
+       {
+        "name": "שמות רבה",
+        "ref": "Shemot Rabbah 3:12",
+        "quote": "מיד השיבו הקדוש ברוך הוא בשיטתו, נתן לו אותות לפי דבריו.",
+        "era": "chazal"
+       },
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Exodus 4:3:1",
+        "quote": "רמז לו שספר לשון הרע על ישראל",
+        "era": "rishon"
+       }
+      ]
+     },
+     {
+      "text": "אבן עזרא: ה' אמר שהזקנים יאמינו, ולא הובטח שהעם יאמין בלב.",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Exodus 4:1:1",
+        "quote": "הנה השם אמר שיאמינו בו הזקנים",
+        "era": "rishon"
+       }
+      ]
+     },
+     {
+      "text": "משה מודה שהם מאמינים בני מאמינים, אך בו לא יאמינו.",
+      "sources": [
+       {
+        "name": "מדרש שכל טוב",
+        "ref": "Midrash Sekhel Tov, Shemot 4:1:1",
+        "quote": "ודאי מאמינים בני מאמינים הם בך, אבל בי לא יאמינו:",
+        "era": "chazal"
+       }
+      ]
+     },
+     {
+      "text": "ה' אמר 'לקלך' ולא 'לדבריך': קולו ממש של משה הוא שישמעו.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Exodus 3:18:1",
+        "quote": "וזהו דיוק דבר ה׳ ושמעו לקלך ולא לדבריך.",
+        "era": "acharon"
+       }
+      ]
+     }
+    ],
+    "why": "מראה שהאותות באים להשיב על ספקו של משה עצמו, ולא על חסרון בהבטחת ה'."
+   },
+   {
+    "title": "מדוע נותר משה כבד פה, והקב\"ה יכול לרפאו?",
+    "pasuk": {
+     "text": "כי כבד פה וכבד לשון אנכי",
+     "ref": "Exodus 4:10",
+     "label": "שמות ד, י"
+    },
+    "question": "משה אומר שהוא 'כבד פה וכבד לשון', והקב\"ה אינו מסיר את המום אלא שולח את אהרן. מדוע נשאר גדול הנביאים עם קושי בדיבור?",
+    "asked_by": [
+     {
+      "name": "אברבנאל",
+      "ref": "Abarbanel on Torah, Exodus 4:10",
+      "quote": "למה היה מרע\"ה חסר הדבור וערל שפתים",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "כדי שלא יחשבו שמשה משך את לב ישראל אחרי תורתו בכוח דבריו.",
+      "sources": [
+       {
+        "name": "אברבנאל",
+        "ref": "Abarbanel on Torah, Exodus 4:10",
+        "quote": "למען לא יחשב שהמשיך לבות בני ישראל אחרי תורתו בכח",
+        "era": "acharon"
+       }
+      ]
+     },
+     {
+      "text": "משה, מרוב חפצו שלא ילך, לא התפלל שיוסר כבדות פיו, ולכן לא רפאו הקב\"ה.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Exodus 4:10:1",
+        "quote": "מרב חפצו שלא ילך לא התפלל לפניו יתברך שיסיר כבדות פיו.",
+        "era": "rishon"
+       }
+      ]
+     },
+     {
+      "text": "הקב\"ה רצה לעשות בו נס: בעת שידבר יהיו דבריו נכונים.",
+      "sources": [
+       {
+        "name": "שמות רבה",
+        "ref": "Shemot Rabbah 3:15",
+        "quote": "אלא לעשות בך נס אני חפץ,",
+        "era": "chazal"
+       }
+      ]
+     },
+     {
+      "text": "רש\"י: ה' שואל מי לימד אותך לדבר כשנדונת לפני פרעה על המצרי.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Exodus 4:11:1",
+        "quote": "מי למדך לדבר, כשהיית נדון לפני פרעה על המצרי?",
+        "era": "rishon"
+       }
+      ]
+     }
+    ],
+    "why": "קובע אם המום היה פגם, תכנון אלוקי, או תוצאה של בחירתו."
+   },
+   {
+    "title": "מדוע ממשיך משה לסרב אחרי כל האותות והתשובות?",
+    "pasuk": {
+     "text": "שלח נא ביד תשלח",
+     "ref": "Exodus 4:13",
+     "label": "שמות ד, יג"
+    },
+    "question": "אחרי האותות והבטחת ה' להיות עם פיו, משה עדיין אומר 'שלח נא ביד תשלח'. מדוע אמר זאת רק בסוף, ומה עמד מאחורי הסירוב?",
+    "asked_by": [
+     {
+      "name": "מלבי\"ם",
+      "ref": "Malbim on Exodus 4:14:1",
+      "quote": "אחר כל הדברים אמר סתם שלח נא ביד",
+      "era": "acharon"
+     },
+     {
+      "name": "מדרש לקח טוב",
+      "ref": "Midrash Lekach Tov, Exodus 4:14:1",
+      "quote": "אלא אחר כל העסקים הללו, תאמר שלח נא ביד תשלח.",
+      "era": "chazal"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: הוא לא רצה ליטול גדולה על אהרן אחיו הגדול ממנו, שכבר היה נביא.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Exodus 4:10:1",
+        "quote": "וכל זה שלא היה רוצה לטל גדלה על אהרן אחיו שהיה גדול הימנו",
+        "era": "rishon"
+       }
+      ]
+     },
+     {
+      "text": "רמב\"ן: הסיבה לכל הסירוב הזה הייתה ענוותנותו הגדולה של משה.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Exodus 4:13:1",
+        "quote": "והסבה למשה בכל הסרבנות הזאת, ענותו הגדולה מכל האדם",
+        "era": "rishon"
+       }
+      ]
+     },
+     {
+      "text": "רש\"י (דבר אחר): שלח אחר, שכן סופו של משה אינו להכניסם לארץ ולהיות גואלם לעתיד.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Exodus 4:13:1",
+        "quote": "אין סופי להכניסם לארץ ולהיות גואלם לעתיד,",
+        "era": "rishon"
+       }
+      ]
+     },
+     {
+      "text": "בכור שור: אתה יכול למלא את חפצך בכל אדם, ולמה לשלוח אותי?",
+      "sources": [
+       {
+        "name": "בכור שור",
+        "ref": "Bekhor Shor, Exodus 4:13:1",
+        "quote": "ביד כל אדם אתה יכול למלאות חפצך ולמה תשלח אותי",
+        "era": "rishon"
+       }
+      ]
+     }
+    ],
+    "why": "מראה אם הסירוב נבע מענווה, מחשש לאהרן, או ממשהו שעורר תוכחה."
+   },
+   {
+    "title": "מה היה חרון אפו של ה' במשה, והאם הותיר רושם?",
+    "pasuk": {
+     "text": "ויחר אף יהוה במשה",
+     "ref": "Exodus 4:14",
+     "label": "שמות ד, יד"
+    },
+    "question": "הפסוק אומר שחרה אף ה' במשה, אך לא נזכר עונש ותפקידו של אהרן נראה כחסד. מה עשה החרון?",
+    "asked_by": [
+     {
+      "name": "רש\"י",
+      "ref": "Rashi on Exodus 4:14:1",
+      "quote": "כל חרון אף שבתורה עושה רשם וזה לא נאמר בו רשם",
+      "era": "rishon"
+     },
+     {
+      "name": "אלשיך",
+      "ref": "Alshekh on Torah, Exodus 4:14:1-5",
+      "quote": "יפלא איך הוא בכעס עמו ואדרבה עושה רצונו",
+      "era": "acharon"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רבי יוסי: הרושם הוא ב'אהרן אחיך הלוי': משה יהיה רק לוי והכהונה תהיה לאהרן.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Exodus 4:14:1",
+        "quote": "שהיה עתיד להיות לוי ולא כהן, והכהנה הייתי אומר לצאת ממך,",
+        "era": "rishon"
+       },
+       {
+        "name": "גור אריה",
+        "ref": "Gur Aryeh on Shemot 4:14:1",
+        "quote": "אבל עתה שאין אתה הולך מרצון אין אתה ראוי לכהן,",
+        "era": "acharon"
+       }
+      ]
+     },
+     {
+      "text": "הרושם היה שמשה נשאר עם כבדות פה ולשון קבועה.",
+      "sources": [
+       {
+        "name": "אור החיים",
+        "ref": "Or HaChaim on Exodus 4:14:1",
+        "quote": "שהרושם שעשה חרון אפו הוא שנשאר משה קבוע בו מום כבדות פה ולשון,",
+        "era": "acharon"
+       }
+      ]
+     },
+     {
+      "text": "אבן עזרא דוחה כל עונש, ואומר ש'הלוי' הוא כינוי שבו היה ידוע הנביא בישראל.",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Exodus 4:14:1",
+        "quote": "ולא בא נזק לאהרן,",
+        "era": "rishon"
+       },
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Exodus 4:14:1",
+        "quote": "וטעם הלוי שכן היה נודע בישראל הנביא הלוי,",
+        "era": "rishon"
+       }
+      ]
+     },
+     {
+      "text": "בכור שור: חרה אפו של ה' רק כשאמר 'שלח נא ביד תשלח' בלא שום טענה.",
+      "sources": [
+       {
+        "name": "בכור שור",
+        "ref": "Bekhor Shor, Exodus 4:14:1",
+        "quote": "כיון שאמר בלא שום טענה שלח נא ביד תשלח אז חרה לו",
+        "era": "rishon"
+       }
+      ]
+     }
+    ],
+    "why": "בוחן אם חרון אף בתורה משאיר תמיד רושם גלוי."
+   }
+  ],
+  "sources_consulted": [
+   "אברבנאל",
+   "שד\"ל",
+   "אור החיים",
+   "כלי יקר",
+   "רבינו בחיי",
+   "אבן עזרא",
+   "רשב\"ם",
+   "ספורנו",
+   "רמב\"ן",
+   "שמות רבה",
+   "רש\"י",
+   "מדרש שכל טוב",
+   "העמק דבר",
+   "מלבי\"ם",
+   "מדרש לקח טוב",
+   "בכור שור",
+   "אלשיך",
+   "גור אריה"
+  ]
+ }
+}
