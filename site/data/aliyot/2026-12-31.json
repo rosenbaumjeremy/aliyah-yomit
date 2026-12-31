@@ -1,0 +1,985 @@
+{
+ "date": "2026-12-31",
+ "reading": {
+  "en": "Shemot",
+  "he": "שמות",
+  "ref": "Exodus 1:1-6:1",
+  "slugs": [
+   "shemot"
+  ]
+ },
+ "aliyah": 6,
+ "aliyah_name": {
+  "en": "Shishi",
+  "he": "שישי"
+ },
+ "range": "Exodus 4:18-4:31",
+ "hebrew_date": {
+  "hebrew": "כ״א בְּטֵבֵת תשפ״ז",
+  "english": "21 Tevet 5787"
+ },
+ "english": {
+  "summary": "Moshe goes back to Yitro and asks leave to return to his brothers in Egypt, and Yitro says go in peace. In Midian God tells him that the men who sought his life are dead, so he sets out with his wife and sons and takes the staff of God. God tells him that He will harden Pharaoh's heart, and that he must warn Pharaoh that Israel is His firstborn son and that Pharaoh's firstborn will die if he refuses. On the road God seeks to kill Moshe, and Zipporah circumcises her son and saves him. God sends Aharon to meet Moshe at the mountain of God. Together they gather the elders, Aharon speaks and Moshe does the signs, and the people believe and bow down.",
+  "questions": [
+   {
+    "title": "Why does God tell Moshe to go to Egypt only now, in Midian, and not at the burning bush?",
+    "pasuk": {
+     "text": "לך שב מצרים כי מתו כל האנשים המבקשים את נפשך",
+     "ref": "Exodus 4:19",
+     "label": "Exodus 4:19"
+    },
+    "question": "God's news that 'all the men who seek your life are dead' would have calmed Moshe's fear at the start of his mission. Why is it said only after Moshe has returned to Midian and taken leave of Yitro?",
+    "asked_by": [
+     {
+      "name": "Abarbanel",
+      "ref": "Abarbanel on Torah, Exodus 4:18",
+      "era": "acharon",
+      "quote": "ואיך לא זכרו שם בשעת המראה בהר סיני ובא להודיעו במדין"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Ramban says Moshe had first meant to go alone and in secret, 'to see whether my brothers are still alive'. Only then did God tell him in Midian to go back to Egypt and settle there.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Exodus 4:19:1",
+        "quote": "היה סבור ללכת יחידי מתנכר"
+       }
+      ]
+     },
+     {
+      "text": "Abarbanel: God was answering what Yitro had said to Moshe. Until now Moshe meant to visit and return to Midian. Now God told him to go back for good and not fear.",
+      "sources": [
+       {
+        "name": "Abarbanel",
+        "ref": "Abarbanel on Torah, Exodus 4:18",
+        "quote": "ועתה לא תעשה כן אבל לך שוב מצרימה בדרך תשובה מוחלטת לשבת שם בתמידות"
+       }
+      ]
+     },
+     {
+      "text": "Rashbam: Moshe had settled in Midian when he fled Pharaoh. So God now told him in Midian that the Pharaoh who sought his life was dead.",
+      "sources": [
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Exodus 4:19:1",
+        "quote": "ועתה אמר לו במדין שוב כי מת אותו פרעה המבקש את נפשך"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how Moshe's own plan and God's plan met in Midian."
+   },
+   {
+    "title": "Who are 'all the men who sought your life', and in what sense were they dead?",
+    "pasuk": {
+     "text": "כי מתו כל האנשים המבקשים את נפשך",
+     "ref": "Exodus 4:19",
+     "label": "Exodus 4:19"
+    },
+    "question": "Pharaoh who sought to kill Moshe had died, yet the verse speaks of 'all the men' who are dead. Who were they, and were they really dead?",
+    "asked_by": [
+     {
+      "name": "Rashi",
+      "ref": "Rashi on Exodus 4:19:1",
+      "era": "rishon",
+      "quote": "מי הם דתן ואבירם חיים היו"
+     },
+     {
+      "name": "Hadar Zekenim",
+      "ref": "Hadar Zekenim on Torah, Exodus 4:19:1",
+      "era": "rishon",
+      "quote": "וא\"ת מנא לן שירדו מנכסיהם"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: they were Datan and Aviram. They were alive, but had lost their wealth, and a poor man is counted as dead.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Exodus 4:19:1",
+        "quote": "אלא שירדו מנכסיהם והעני חשוב כמת"
+       }
+      ]
+     },
+     {
+      "text": "Da'at Zekenim adds that they had lost their wealth and so had no power to harm anyone. If they were rich, Moshe would still have had reason to fear.",
+      "sources": [
+       {
+        "name": "Da'at Zekenim",
+        "ref": "Da'at Zekenim on Exodus 4:19:1",
+        "quote": "שירדו מנכסיהם ואין בידם כח להרע לשום אדם"
+       }
+      ]
+     },
+     {
+      "text": "Gur Aryeh explains why a poor man counts as dead. He has no life of his own, since he depends on others.",
+      "sources": [
+       {
+        "name": "Gur Aryeh",
+        "ref": "Gur Aryeh on Shemot 4:19:2",
+        "quote": "והעני אשר בעצמו חסר וצריך לזולתו הוא כמת בעבור חסרונו"
+       }
+      ]
+     },
+     {
+      "text": "Chizkuni gives the plain sense: the men were the relatives of the Egyptian whom Moshe killed. Lekach Tov brings this too, as 'some say'.",
+      "sources": [
+       {
+        "name": "Chizkuni",
+        "ref": "Chizkuni, Exodus 4:19:2",
+        "quote": "ולפי הפשט כל האנשים קרובי המצרי שהרגת"
+       },
+       {
+        "name": "Midrash Lekach Tov",
+        "ref": "Midrash Lekach Tov, Exodus 4:19:1",
+        "quote": "וי\"א אלו משפחות המצרי"
+       }
+      ]
+     }
+    ],
+    "why": "It decides who still threatened Moshe, and why God says he can go back."
+   },
+   {
+    "title": "Why does Moshe take his wife and sons to Egypt on a mission to redeem Israel?",
+    "pasuk": {
+     "text": "ויקח משה את אשתו ואת בניו וירכבם על החמר",
+     "ref": "Exodus 4:20",
+     "label": "Exodus 4:20"
+    },
+    "question": "Moshe is going to take a nation out of slavery. Why bring his family into Egypt, instead of leaving them safely in Midian?",
+    "asked_by": [
+     {
+      "name": "Ibn Ezra",
+      "ref": "Ibn Ezra on Exodus 4:20:1",
+      "era": "rishon",
+      "quote": "וחשב להוליך אשתו ובניו למצרים ושיצאו יחדו עם ישראל, ולא היתה עצה נכונה"
+     },
+     {
+      "name": "Shemot Rabbah",
+      "ref": "Shemot Rabbah 5:5",
+      "era": "chazal",
+      "quote": "ויקח משה את אשתו ואת בניו למה הוליכן"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Ramban: it was a good plan. Seeing Moshe bring his own family would make Israel trust him more. A man who stayed safe in Midian would not bring a people into bitter slavery.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Exodus 4:19:1",
+        "quote": "כי היה זה עצה נכונה להוליכם עמו כי בעבור זה יבטחו בו ישראל יותר"
+       }
+      ]
+     },
+     {
+      "text": "Abarbanel: it was truly a good plan, to strengthen the heart of Israel. Israel's faith in the redemption was weak, and Moshe showed he had no fear.",
+      "sources": [
+       {
+        "name": "Abarbanel",
+        "ref": "Abarbanel on Torah, Exodus 4:18",
+        "quote": "והיתה זאת באמת עצה נכונה לחזק לבב ישראל"
+       }
+      ]
+     },
+     {
+      "text": "Shemot Rabbah: he brought them so that they would be with Israel to receive the Torah.",
+      "sources": [
+       {
+        "name": "Shemot Rabbah",
+        "ref": "Shemot Rabbah 5:5",
+        "quote": "כדי שיהיו עם ישראל לקבל התורה"
+       }
+      ]
+     }
+    ],
+    "why": "Ibn Ezra calls the plan a mistake, while Ramban and Abarbanel call it wise."
+   },
+   {
+    "title": "Which 'wonders' did God put in Moshe's hand to do before Pharaoh?",
+    "pasuk": {
+     "text": "ראה כל המופתים אשר שמתי בידך ועשיתם לפני פרעה",
+     "ref": "Exodus 4:21",
+     "label": "Exodus 4:21"
+    },
+    "question": "The three signs, staff, hand and water, were given for Israel, and the text never says Moshe did them before Pharaoh. So which wonders does God mean?",
+    "asked_by": [
+     {
+      "name": "Shemot Rabbah",
+      "ref": "Shemot Rabbah 5:6",
+      "era": "chazal",
+      "quote": "וכי על איזה מופת אמר"
+     },
+     {
+      "name": "Rashi",
+      "ref": "Rashi on Exodus 4:21:2",
+      "era": "rishon",
+      "quote": "שהרי לא לפני פרעה צוה לעשותם אלא לפני ישראל שיאמינו לו"
+     },
+     {
+      "name": "Abarbanel",
+      "ref": "Abarbanel on Torah, Exodus 4:18",
+      "era": "acharon",
+      "quote": "ואיך ישכח עצם שליחותו לשיצטרך ית' להזהירו עליו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Shemot Rabbah: the staff, on which the ten plagues were written as the letters Detzach Adash Be'achav. God tells Moshe to bring those plagues before Pharaoh with this staff.",
+      "sources": [
+       {
+        "name": "Shemot Rabbah",
+        "ref": "Shemot Rabbah 5:6",
+        "quote": "זה המטה שהיו כתובין עליו עשר מכות"
+       }
+      ]
+     },
+     {
+      "text": "Rashi: not the three signs, but wonders that God will yet put in Moshe's hand in Egypt, like those in Exodus 7.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Exodus 4:21:2",
+        "quote": "אלא מופתים שאני עתיד לשום בידך במצרים"
+       }
+      ]
+     },
+     {
+      "text": "Ramban's second view: Moshe also did the three signs before Pharaoh, so that Pharaoh would know the elders spoke in God's name, even though the text does not record it.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Exodus 4:21:1",
+        "quote": "ותעשה אותם גם כן לפני פרעה בעבור שידע פרעה כי זקני העם"
+       }
+      ]
+     },
+     {
+      "text": "Sforno: 'then you will succeed in doing them before Pharaoh, if you do not change them'. He treats this as a warning to do exactly as told.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Exodus 4:21:3",
+        "quote": "אז תצליח לעשותם לפני פרעה כשלא תשנה"
+       }
+      ]
+     }
+    ],
+    "why": "It decides whether the verse speaks of the signs, the plagues, or a warning."
+   },
+   {
+    "title": "If God hardens Pharaoh's heart, how can Pharaoh be punished for it?",
+    "pasuk": {
+     "text": "ואני אחזק את לבו ולא ישלח את העם",
+     "ref": "Exodus 4:21",
+     "label": "Exodus 4:21"
+    },
+    "question": "God says He will harden Pharaoh's heart so he will not send out the people. If Pharaoh has no free choice, why is he punished?",
+    "asked_by": [
+     {
+      "name": "Malbim",
+      "ref": "Malbim on Exodus 4:22:1",
+      "era": "acharon",
+      "quote": "נתקשו כל המפרשים איך יתכן שה' יחזק את לבו וישלול ממנו הבחירה"
+     },
+     {
+      "name": "Chizkuni",
+      "ref": "Chizkuni, Exodus 4:21:2",
+      "era": "rishon",
+      "quote": "אין לומר שהקב\"ה מחזיק ומקשה הלבבות לבלתי שוב אליו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Chizkuni: God does not harden hearts against repentance. He means He will strengthen Pharaoh so he will not die of fear and his heart will not weaken until all the plagues are done.",
+      "sources": [
+       {
+        "name": "Chizkuni",
+        "ref": "Chizkuni, Exodus 4:21:2",
+        "quote": "אני אחזק את לבו שלא ימות מתוך מורא ולא ירך לבבו מתוך פחד"
+       }
+      ]
+     },
+     {
+      "text": "Malbim: God did not force Pharaoh. He knew Pharaoh's evil heart and that he would not let them go by his own choice. God did not take away his choice.",
+      "sources": [
+       {
+        "name": "Malbim",
+        "ref": "Malbim on Exodus 4:22:1",
+        "quote": "לא שה' יכריחהו לזה ביד חזקה שיהיה בזה משולל הבחירה"
+       }
+      ]
+     },
+     {
+      "text": "HaKtav VeHaKabalah: the language of 'hardening' only means that God brings hard suffering and strong punishments on Pharaoh for his many sins.",
+      "sources": [
+       {
+        "name": "HaKtav VeHaKabalah",
+        "ref": "HaKtav VeHaKabalah, Exodus 4:21:1",
+        "quote": "כי אמנם כל כוונת מליצות האלה אינם כ\"א הבאת יסורים קשים ועונשים חזקים"
+       }
+      ]
+     },
+     {
+      "text": "Shemot Rabbah: 'I will harden his heart', in order to exact payment from them.",
+      "sources": [
+       {
+        "name": "Shemot Rabbah",
+        "ref": "Shemot Rabbah 5:7",
+        "quote": "ואני אחזק את לבו כדי לפרע דינם מהם"
+       }
+      ]
+     }
+    ],
+    "why": "It is the question of free will, raised here for the first time in the Torah."
+   },
+   {
+    "title": "Why does God seek to kill Moshe on the road, while he goes on God's mission?",
+    "pasuk": {
+     "text": "ויהי בדרך במלון ויפגשהו ה' ויבקש המיתו",
+     "ref": "Exodus 4:24",
+     "label": "Exodus 4:24"
+    },
+    "question": "Moshe is on his way to carry out God's command. Why does God, or His angel, meet him and seek to kill him?",
+    "asked_by": [
+     {
+      "name": "Abarbanel",
+      "ref": "Abarbanel on Torah, Exodus 4:18",
+      "era": "acharon",
+      "quote": "ועל מה בקש להמיתו והלא שלוחי מצוה אינן נזוקין"
+     },
+     {
+      "name": "Alshekh",
+      "ref": "Alshekh on Torah, Exodus 4:24:1-8",
+      "era": "acharon",
+      "quote": "איך יתכן כי שם הרחמים יבקש המיתו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: because he did not circumcise his son Eliezer, and for being slack he was punished with death. Rashi also brings Rabbi Yose, who says he was not slack. He feared that circumcising would endanger the child on the road.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Exodus 4:24:2",
+        "quote": "לפי שלא מל את אליעזר בנו ועל שנתרשל נענש מיתה"
+       }
+      ]
+     },
+     {
+      "text": "Shemot Rabbah: circumcision is so dear that Moshe was not spared even for a single hour. He dealt with the inn and delayed circumcising Eliezer, so right away God sought to kill him.",
+      "sources": [
+       {
+        "name": "Shemot Rabbah",
+        "ref": "Shemot Rabbah 5:8",
+        "quote": "חביבה מילה שלא נתלה משה עליה אפילו שעה אחת"
+       }
+      ]
+     },
+     {
+      "text": "Ibn Ezra, citing Rav Shmuel ben Chofni: God would not seek to kill Moshe, who goes on His mission. He sought to kill Eliezer, the uncircumcised son.",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Exodus 4:24:2",
+        "quote": "חלילה להיות השם מבקש להמית משה שהולך בשלחותו להוציא עמו רק בקש להמית אליעזר"
+       }
+      ]
+     },
+     {
+      "text": "Rashbam: the angel met him because he was slow in his journey, since he was leading his wife and sons along.",
+      "sources": [
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Exodus 4:24:1",
+        "quote": "כי היה מתעצל בהליכתו ומוליך אשתו ובניו"
+       }
+      ]
+     },
+     {
+      "text": "Tzror HaMor: since Moshe was on a mission, he should not have been bound up with his wife. His punishment was for taking her along.",
+      "sources": [
+       {
+        "name": "Tzror HaMor",
+        "ref": "Tzror HaMor on Torah, Exodus 4:24:1",
+        "quote": "ולפי שהוא היה בדרך מצוה ולא היה לו להתדבק עם אשתו"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Aggadah: Moshe went back and forth between the inn and the road, wondering in his heart whether to go to Egypt at all. God was angry with him.",
+      "sources": [
+       {
+        "name": "Midrash Aggadah",
+        "ref": "Midrash Aggadah, Exodus 4:24:1",
+        "quote": "והיה מהרהר בדעתו ואומר אם ילך למצרים לגאול את ישראל אם לאו"
+       }
+      ]
+     }
+    ],
+    "why": "Six sources give six different reasons for this one verse."
+   },
+   {
+    "title": "How could Moshe be blamed for not circumcising before the journey, if it endangered the baby?",
+    "pasuk": {
+     "text": "ויהי בדרך במלון ויפגשהו ה' ויבקש המיתו",
+     "ref": "Exodus 4:24",
+     "label": "Exodus 4:24"
+    },
+    "question": "Rashi says Moshe was punished because he dealt with the inn first. But circumcising on the eve of travel would put the baby in danger. What could Moshe have done?",
+    "asked_by": [
+     {
+      "name": "Da'at Zekenim",
+      "ref": "Da'at Zekenim on Exodus 4:24:1",
+      "era": "rishon",
+      "quote": "ותימה שהרי למחרתו צריך לצאת ויסתכן הולד"
+     },
+     {
+      "name": "Chizkuni",
+      "ref": "Chizkuni, Exodus 4:24:4",
+      "era": "rishon",
+      "quote": "וא\"ת היה לו למשה רבינו להזדרז במילה תחלה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Hadar Zekenim: that inn was in Egypt, after Aharon met Moshe. Since they meant to turn back anyway, he could have circumcised first and Zipporah could have waited until the child healed.",
+      "sources": [
+       {
+        "name": "Hadar Zekenim",
+        "ref": "Hadar Zekenim on Torah, Exodus 4:24:1",
+        "quote": "וי\"ל שאותו מלון היה במצרים לאחר שפגש אותו אהרן"
+       }
+      ]
+     },
+     {
+      "text": "Mizrachi: Moshe was already near Egypt, so he could have circumcised the child and brought him into Egypt without danger.",
+      "sources": [
+       {
+        "name": "Mizrachi",
+        "ref": "Mizrachi, Exodus 4:24:3",
+        "quote": "וכבר היה קרוב למצריים ויכול היה למול ולהביאו למצריים בלא סכנה"
+       }
+      ]
+     },
+     {
+      "text": "Chizkuni: the penalty of karet falls on the uncircumcised man, not on the father. For that reason Moshe was slack and dealt with the inn first.",
+      "sources": [
+       {
+        "name": "Chizkuni",
+        "ref": "Chizkuni, Exodus 4:24:4",
+        "quote": "אין הכרת מוטל על האב אלא על הערל עצמו"
+       }
+      ]
+     }
+    ],
+    "why": "It tests whether Rashi's reason holds up, since the danger of circumcising was real."
+   }
+  ],
+  "sources_consulted": [
+   "Abarbanel",
+   "Ramban",
+   "Rashbam",
+   "Rashi",
+   "Hadar Zekenim",
+   "Da'at Zekenim",
+   "Gur Aryeh",
+   "Chizkuni",
+   "Midrash Lekach Tov",
+   "Ibn Ezra",
+   "Shemot Rabbah",
+   "Sforno",
+   "Malbim",
+   "HaKtav VeHaKabalah",
+   "Alshekh",
+   "Tzror HaMor",
+   "Midrash Aggadah",
+   "Mizrachi"
+  ]
+ },
+ "hebrew": {
+  "summary": "משה שב אל יתרו חותנו ומבקש רשות לשוב אל אחיו במצרים, ויתרו אומר לו לך לשלום. במדין אומר לו ה' שמתו האנשים המבקשים את נפשו, והוא יוצא עם אשתו ובניו ולוקח את מטה האלהים. ה' אומר לו שיחזק את לב פרעה, ושעליו להזהיר את פרעה שישראל בני בכורו של ה' ושבכור פרעה ימות אם ימאן לשלח. בדרך מבקש ה' להמית את משה, וציפורה מולה את בנה ומצילה אותו. ה' שולח את אהרן לפגוש את משה בהר האלהים. יחד הם אוספים את זקני ישראל, אהרן מדבר ומשה עושה את האותות, והעם מאמין ומשתחווה.",
+  "questions": [
+   {
+    "title": "מדוע אומר ה' למשה ״לך שב מצרים״ רק עכשיו, במדין, ולא במעמד הסנה?",
+    "pasuk": {
+     "text": "לך שב מצרים כי מתו כל האנשים המבקשים את נפשך",
+     "ref": "Exodus 4:19",
+     "label": "שמות ד, יט"
+    },
+    "question": "הבשורה ״מתו כל האנשים המבקשים את נפשך״ הייתה אמורה להרגיע את משה כבר בתחילת שליחותו. מדוע נאמרה רק לאחר ששב למדין ונטל רשות מיתרו?",
+    "asked_by": [
+     {
+      "name": "אברבנאל",
+      "ref": "Abarbanel on Torah, Exodus 4:18",
+      "era": "acharon",
+      "quote": "ואיך לא זכרו שם בשעת המראה בהר סיני ובא להודיעו במדין"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רמב\"ן: משה התכוון תחילה ללכת לבדו ובסתר, ״לראות העודם חיים״. רק אז אמר לו ה' במדין לשוב למצרים ולהישאר שם.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Exodus 4:19:1",
+        "quote": "היה סבור ללכת יחידי מתנכר"
+       }
+      ]
+     },
+     {
+      "text": "אברבנאל: ה' ענה לדברי יתרו. עד עתה התכוון משה לבקר ולשוב למדין, ועכשיו נצטווה לשוב למצרים לצמיתות ולא לירא.",
+      "sources": [
+       {
+        "name": "אברבנאל",
+        "ref": "Abarbanel on Torah, Exodus 4:18",
+        "quote": "ועתה לא תעשה כן אבל לך שוב מצרימה בדרך תשובה מוחלטת לשבת שם בתמידות"
+       }
+      ]
+     },
+     {
+      "text": "רשב\"ם: משה ישב במדין מאז שברח מפרעה, ולכן אמר לו ה' דווקא שם שמת אותו פרעה שביקש את נפשו.",
+      "sources": [
+       {
+        "name": "רשב\"ם",
+        "ref": "Rashbam on Exodus 4:19:1",
+        "quote": "ועתה אמר לו במדין שוב כי מת אותו פרעה המבקש את נפשך"
+       }
+      ]
+     }
+    ],
+    "why": "מראה כיצד פגשה תוכניתו של משה את תוכנית ה' במדין."
+   },
+   {
+    "title": "מי הם ״כל האנשים המבקשים את נפשך״, ובאיזה מובן ״מתו״?",
+    "pasuk": {
+     "text": "כי מתו כל האנשים המבקשים את נפשך",
+     "ref": "Exodus 4:19",
+     "label": "שמות ד, יט"
+    },
+    "question": "פרעה שביקש להרוג את משה מת, אך הפסוק מדבר על ״כל האנשים״ שמתו. מי הם, והאם מתו ממש?",
+    "asked_by": [
+     {
+      "name": "רש\"י",
+      "ref": "Rashi on Exodus 4:19:1",
+      "era": "rishon",
+      "quote": "מי הם דתן ואבירם חיים היו"
+     },
+     {
+      "name": "הדר זקנים",
+      "ref": "Hadar Zekenim on Torah, Exodus 4:19:1",
+      "era": "rishon",
+      "quote": "וא\"ת מנא לן שירדו מנכסיהם"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: הם דתן ואבירם. הם היו חיים, אלא שירדו מנכסיהם, והעני חשוב כמת.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Exodus 4:19:1",
+        "quote": "אלא שירדו מנכסיהם והעני חשוב כמת"
+       }
+      ]
+     },
+     {
+      "text": "דעת זקנים: ירדו מנכסיהם ולכן אין בידם כוח להרע לאיש. אילו היו עשירים, עדיין היה למשה מה לפחד.",
+      "sources": [
+       {
+        "name": "דעת זקנים",
+        "ref": "Da'at Zekenim on Exodus 4:19:1",
+        "quote": "שירדו מנכסיהם ואין בידם כח להרע לשום אדם"
+       }
+      ]
+     },
+     {
+      "text": "גור אריה מסביר מדוע העני חשוב כמת: אין לו חיות מעצמו והוא תלוי בזולתו.",
+      "sources": [
+       {
+        "name": "גור אריה",
+        "ref": "Gur Aryeh on Shemot 4:19:2",
+        "quote": "והעני אשר בעצמו חסר וצריך לזולתו הוא כמת בעבור חסרונו"
+       }
+      ]
+     },
+     {
+      "text": "חזקוני בפשט: אלה קרובי המצרי שהרג משה. גם מדרש לקח טוב מביא זאת בשם ״יש אומרים״.",
+      "sources": [
+       {
+        "name": "חזקוני",
+        "ref": "Chizkuni, Exodus 4:19:2",
+        "quote": "ולפי הפשט כל האנשים קרובי המצרי שהרגת"
+       },
+       {
+        "name": "מדרש לקח טוב",
+        "ref": "Midrash Lekach Tov, Exodus 4:19:1",
+        "quote": "וי\"א אלו משפחות המצרי"
+       }
+      ]
+     }
+    ],
+    "why": "מכריע מי עוד איים על משה, ומדוע אומר לו ה' שיכול לשוב."
+   },
+   {
+    "title": "מדוע לוקח משה את אשתו ובניו למצרים, בשליחות לגאול את ישראל?",
+    "pasuk": {
+     "text": "ויקח משה את אשתו ואת בניו וירכבם על החמר",
+     "ref": "Exodus 4:20",
+     "label": "שמות ד, כ"
+    },
+    "question": "משה הולך להוציא עם מעבדות. מדוע להכניס את משפחתו למצרים ולא להשאירה בבטחה במדין?",
+    "asked_by": [
+     {
+      "name": "אבן עזרא",
+      "ref": "Ibn Ezra on Exodus 4:20:1",
+      "era": "rishon",
+      "quote": "וחשב להוליך אשתו ובניו למצרים ושיצאו יחדו עם ישראל, ולא היתה עצה נכונה"
+     },
+     {
+      "name": "שמות רבה",
+      "ref": "Shemot Rabbah 5:5",
+      "era": "chazal",
+      "quote": "ויקח משה את אשתו ואת בניו למה הוליכן"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רמב\"ן: זו הייתה עצה נכונה. כשיראו ישראל שמשה מביא את משפחתו, יבטחו בו יותר.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Exodus 4:19:1",
+        "quote": "כי היה זה עצה נכונה להוליכם עמו כי בעבור זה יבטחו בו ישראל יותר"
+       }
+      ]
+     },
+     {
+      "text": "אברבנאל: זו באמת הייתה עצה נכונה לחזק את לב ישראל, שאמונתם בגאולה הייתה חלשה.",
+      "sources": [
+       {
+        "name": "אברבנאל",
+        "ref": "Abarbanel on Torah, Exodus 4:18",
+        "quote": "והיתה זאת באמת עצה נכונה לחזק לבב ישראל"
+       }
+      ]
+     },
+     {
+      "text": "שמות רבה: הוליכם כדי שיהיו עם ישראל לקבל את התורה.",
+      "sources": [
+       {
+        "name": "שמות רבה",
+        "ref": "Shemot Rabbah 5:5",
+        "quote": "כדי שיהיו עם ישראל לקבל התורה"
+       }
+      ]
+     }
+    ],
+    "why": "אבן עזרא רואה בכך טעות, ורמב\"ן ואברבנאל רואים בכך חכמה."
+   },
+   {
+    "title": "אילו ״מופתים״ שם ה' בידו של משה לעשות לפני פרעה?",
+    "pasuk": {
+     "text": "ראה כל המופתים אשר שמתי בידך ועשיתם לפני פרעה",
+     "ref": "Exodus 4:21",
+     "label": "שמות ד, כא"
+    },
+    "question": "שלושת האותות, מטה, יד ומים, ניתנו לישראל, ולא נאמר שעשה אותם משה לפני פרעה. אילו מופתים אפוא כוונת ה'?",
+    "asked_by": [
+     {
+      "name": "שמות רבה",
+      "ref": "Shemot Rabbah 5:6",
+      "era": "chazal",
+      "quote": "וכי על איזה מופת אמר"
+     },
+     {
+      "name": "רש\"י",
+      "ref": "Rashi on Exodus 4:21:2",
+      "era": "rishon",
+      "quote": "שהרי לא לפני פרעה צוה לעשותם אלא לפני ישראל שיאמינו לו"
+     },
+     {
+      "name": "אברבנאל",
+      "ref": "Abarbanel on Torah, Exodus 4:18",
+      "era": "acharon",
+      "quote": "ואיך ישכח עצם שליחותו לשיצטרך ית' להזהירו עליו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "שמות רבה: זה המטה שהיו כתובות עליו עשר המכות בסימן דצ\"ך עד\"ש באח\"ב, ובו יעשה משה את המכות לפני פרעה.",
+      "sources": [
+       {
+        "name": "שמות רבה",
+        "ref": "Shemot Rabbah 5:6",
+        "quote": "זה המטה שהיו כתובין עליו עשר מכות"
+       }
+      ]
+     },
+     {
+      "text": "רש\"י: לא שלושת האותות, אלא מופתים שה' עתיד לשים בידו במצרים.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Exodus 4:21:2",
+        "quote": "אלא מופתים שאני עתיד לשום בידך במצרים"
+       }
+      ]
+     },
+     {
+      "text": "רמב\"ן בפירוש שני: משה עשה גם את שלושת האותות לפני פרעה כדי שידע שזקני העם מדברים בשם ה', אף שלא נכתב.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Exodus 4:21:1",
+        "quote": "ותעשה אותם גם כן לפני פרעה בעבור שידע פרעה כי זקני העם"
+       }
+      ]
+     },
+     {
+      "text": "ספורנו: ״אז תצליח לעשותם לפני פרעה כשלא תשנה״. זהו אזהרה לעשות בדיוק כפי שנצטווה.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Exodus 4:21:3",
+        "quote": "אז תצליח לעשותם לפני פרעה כשלא תשנה"
+       }
+      ]
+     }
+    ],
+    "why": "מכריע אם הפסוק מדבר על האותות, על המכות או על אזהרה."
+   },
+   {
+    "title": "אם ה' מחזק את לב פרעה, כיצד אפשר להעניש את פרעה על כך?",
+    "pasuk": {
+     "text": "ואני אחזק את לבו ולא ישלח את העם",
+     "ref": "Exodus 4:21",
+     "label": "שמות ד, כא"
+    },
+    "question": "ה' אומר שיחזק את לב פרעה כדי שלא ישלח את העם. אם אין לפרעה בחירה, מדוע נענש?",
+    "asked_by": [
+     {
+      "name": "מלבי\"ם",
+      "ref": "Malbim on Exodus 4:22:1",
+      "era": "acharon",
+      "quote": "נתקשו כל המפרשים איך יתכן שה' יחזק את לבו וישלול ממנו הבחירה"
+     },
+     {
+      "name": "חזקוני",
+      "ref": "Chizkuni, Exodus 4:21:2",
+      "era": "rishon",
+      "quote": "אין לומר שהקב\"ה מחזיק ומקשה הלבבות לבלתי שוב אליו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "חזקוני: ה' אינו מקשה לבבות מלשוב. הכוונה שיחזק את פרעה שלא ימות מפחד ולא ירך לבבו עד שיושלמו כל המכות.",
+      "sources": [
+       {
+        "name": "חזקוני",
+        "ref": "Chizkuni, Exodus 4:21:2",
+        "quote": "אני אחזק את לבו שלא ימות מתוך מורא ולא ירך לבבו מתוך פחד"
+       }
+      ]
+     },
+     {
+      "text": "מלבי\"ם: ה' לא כפה על פרעה, אלא ידע את רוע לבו ושלא ישלח מבחירתו.",
+      "sources": [
+       {
+        "name": "מלבי\"ם",
+        "ref": "Malbim on Exodus 4:22:1",
+        "quote": "לא שה' יכריחהו לזה ביד חזקה שיהיה בזה משולל הבחירה"
+       }
+      ]
+     },
+     {
+      "text": "הכתב והקבלה: לשון ״חיזוק״ אינה אלא הבאת יסורים קשים ועונשים חזקים על פרעה על רוב פשעיו.",
+      "sources": [
+       {
+        "name": "הכתב והקבלה",
+        "ref": "HaKtav VeHaKabalah, Exodus 4:21:1",
+        "quote": "כי אמנם כל כוונת מליצות האלה אינם כ\"א הבאת יסורים קשים ועונשים חזקים"
+       }
+      ]
+     },
+     {
+      "text": "שמות רבה: ״ואני אחזק את לבו״ כדי לפרוע דינם מהם.",
+      "sources": [
+       {
+        "name": "שמות רבה",
+        "ref": "Shemot Rabbah 5:7",
+        "quote": "ואני אחזק את לבו כדי לפרע דינם מהם"
+       }
+      ]
+     }
+    ],
+    "why": "זוהי שאלת הבחירה החופשית, המופיעה כאן לראשונה בתורה."
+   },
+   {
+    "title": "מדוע מבקש ה' להמית את משה בדרך, בשעה שהוא הולך בשליחותו?",
+    "pasuk": {
+     "text": "ויהי בדרך במלון ויפגשהו ה' ויבקש המיתו",
+     "ref": "Exodus 4:24",
+     "label": "שמות ד, כד"
+    },
+    "question": "משה בדרכו למלא את צו ה'. מדוע פוגש אותו ה', או מלאכו, ומבקש להמיתו?",
+    "asked_by": [
+     {
+      "name": "אברבנאל",
+      "ref": "Abarbanel on Torah, Exodus 4:18",
+      "era": "acharon",
+      "quote": "ועל מה בקש להמיתו והלא שלוחי מצוה אינן נזוקין"
+     },
+     {
+      "name": "אלשיך",
+      "ref": "Alshekh on Torah, Exodus 4:24:1-8",
+      "era": "acharon",
+      "quote": "איך יתכן כי שם הרחמים יבקש המיתו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: לפי שלא מל את אליעזר בנו, ועל שנתרשל נענש מיתה. ורבי יוסי: חס ושלום לא נתרשל, אלא חשש שהמילה תסכן את התינוק בדרך.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Exodus 4:24:2",
+        "quote": "לפי שלא מל את אליעזר בנו ועל שנתרשל נענש מיתה"
+       }
+      ]
+     },
+     {
+      "text": "שמות רבה: חביבה מילה שלא נתלה משה עליה אפילו שעה אחת. נתעסק במלון והתעצל למול את אליעזר, ומיד ביקש ה' להמיתו.",
+      "sources": [
+       {
+        "name": "שמות רבה",
+        "ref": "Shemot Rabbah 5:8",
+        "quote": "חביבה מילה שלא נתלה משה עליה אפילו שעה אחת"
+       }
+      ]
+     },
+     {
+      "text": "אבן עזרא בשם רב שמואל בן חפני: לא ייתכן שה' מבקש להמית את משה השלוח, אלא את אליעזר שלא נימול.",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Exodus 4:24:2",
+        "quote": "חלילה להיות השם מבקש להמית משה שהולך בשלחותו להוציא עמו רק בקש להמית אליעזר"
+       }
+      ]
+     },
+     {
+      "text": "רשב\"ם: המלאך פגשו משום שהתעצל בהליכתו, כיוון שהוליך אשתו ובניו.",
+      "sources": [
+       {
+        "name": "רשב\"ם",
+        "ref": "Rashbam on Exodus 4:24:1",
+        "quote": "כי היה מתעצל בהליכתו ומוליך אשתו ובניו"
+       }
+      ]
+     },
+     {
+      "text": "צרור המור: כיוון שהיה בדרך מצוה לא היה לו להתדבק עם אשתו, ועל כך נענש.",
+      "sources": [
+       {
+        "name": "צרור המור",
+        "ref": "Tzror HaMor on Torah, Exodus 4:24:1",
+        "quote": "ולפי שהוא היה בדרך מצוה ולא היה לו להתדבק עם אשתו"
+       }
+      ]
+     },
+     {
+      "text": "מדרש אגדה: משה היה נכנס ויוצא ממלון לדרך ומהרהר בלבו אם ילך למצרים אם לאו, וה' כעס עליו.",
+      "sources": [
+       {
+        "name": "מדרש אגדה",
+        "ref": "Midrash Aggadah, Exodus 4:24:1",
+        "quote": "והיה מהרהר בדעתו ואומר אם ילך למצרים לגאול את ישראל אם לאו"
+       }
+      ]
+     }
+    ],
+    "why": "שישה מקורות מציעים שישה טעמים שונים לפסוק אחד."
+   },
+   {
+    "title": "כיצד אפשר להאשים את משה שלא מל לפני הנסיעה, אם המילה מסכנת את התינוק?",
+    "pasuk": {
+     "text": "ויהי בדרך במלון ויפגשהו ה' ויבקש המיתו",
+     "ref": "Exodus 4:24",
+     "label": "שמות ד, כד"
+    },
+    "question": "רש\"י אומר שמשה נענש משום שנתעסק במלון תחילה. אך מילה ערב נסיעה מסכנת את התינוק. מה יכול היה משה לעשות?",
+    "asked_by": [
+     {
+      "name": "דעת זקנים",
+      "ref": "Da'at Zekenim on Exodus 4:24:1",
+      "era": "rishon",
+      "quote": "ותימה שהרי למחרתו צריך לצאת ויסתכן הולד"
+     },
+     {
+      "name": "חזקוני",
+      "ref": "Chizkuni, Exodus 4:24:4",
+      "era": "rishon",
+      "quote": "וא\"ת היה לו למשה רבינו להזדרז במילה תחלה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "הדר זקנים: אותו מלון היה במצרים אחרי שפגש אהרן. כיוון שדעתם הייתה לחזור, היה יכול למול מיד וציפורה הייתה ממתינה עד שיתרפא התינוק.",
+      "sources": [
+       {
+        "name": "הדר זקנים",
+        "ref": "Hadar Zekenim on Torah, Exodus 4:24:1",
+        "quote": "וי\"ל שאותו מלון היה במצרים לאחר שפגש אותו אהרן"
+       }
+      ]
+     },
+     {
+      "text": "מזרחי: משה כבר היה קרוב למצרים, ויכול היה למול ולהביא את התינוק למצרים בלא סכנה.",
+      "sources": [
+       {
+        "name": "מזרחי",
+        "ref": "Mizrachi, Exodus 4:24:3",
+        "quote": "וכבר היה קרוב למצריים ויכול היה למול ולהביאו למצריים בלא סכנה"
+       }
+      ]
+     },
+     {
+      "text": "חזקוני: עונש הכרת מוטל על הערל עצמו ולא על האב, ולכן נתרשל משה ונתעסק במלון תחילה.",
+      "sources": [
+       {
+        "name": "חזקוני",
+        "ref": "Chizkuni, Exodus 4:24:4",
+        "quote": "אין הכרת מוטל על האב אלא על הערל עצמו"
+       }
+      ]
+     }
+    ],
+    "why": "בוחן אם טעמו של רש\"י עומד, שהרי סכנת המילה הייתה אמיתית."
+   }
+  ],
+  "sources_consulted": [
+   "אברבנאל",
+   "רמב\"ן",
+   "רשב\"ם",
+   "רש\"י",
+   "הדר זקנים",
+   "דעת זקנים",
+   "גור אריה",
+   "חזקוני",
+   "מדרש לקח טוב",
+   "אבן עזרא",
+   "שמות רבה",
+   "ספורנו",
+   "מלבי\"ם",
+   "הכתב והקבלה",
+   "אלשיך",
+   "צרור המור",
+   "מדרש אגדה",
+   "מזרחי"
+  ]
+ }
+}
