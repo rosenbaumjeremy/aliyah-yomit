@@ -1,0 +1,1160 @@
+{
+ "date": "2027-01-01",
+ "reading": {
+  "en": "Shemot",
+  "he": "שמות",
+  "ref": "Exodus 1:1-6:1",
+  "slugs": [
+   "shemot"
+  ]
+ },
+ "aliyah": 7,
+ "aliyah_name": {
+  "en": "Shevi'i",
+  "he": "שביעי"
+ },
+ "range": "Exodus 5:1-6:1",
+ "maftir": "Exodus 5:22-6:1",
+ "hebrew_date": {
+  "hebrew": "כ״ב בְּטֵבֵת תשפ״ז",
+  "english": "22 Tevet 5787"
+ },
+ "english": {
+  "summary": "Moshe and Aharon go to Pharaoh, without the elders, and ask him to let the people hold a festival to Hashem in the wilderness. Pharaoh says he does not know Hashem and will not let Israel go, and tells them to go back to their burdens. That same day he orders that the people no longer be given straw for bricks, but must gather it themselves and still make the same number. The people scatter through Egypt to gather stubble, and the Israelite foremen are beaten for the shortfall. The foremen cry out to Pharaoh, who calls them idle, and then meet Moshe and Aharon and blame them. Moshe returns to Hashem and asks why He has done evil to the people and why He sent him. Hashem answers that now Moshe will see what He does to Pharaoh, for by a strong hand Pharaoh will send them out.",
+  "questions": [
+   {
+    "title": "Pharaoh asks 'Who is Hashem?' and then says 'I do not know Hashem'. Does he know Him or not?",
+    "pasuk": {
+     "text": "מי יהוה אשר אשמע בקולו לשלח את ישראל",
+     "ref": "Exodus 5:2",
+     "label": "Exodus 5:2"
+    },
+    "question": "If Pharaoh asks who Hashem is, he seems not to know Him. But 'that I should listen to His voice' seems to admit there is someone whose voice could be obeyed. How do the two halves of his answer fit together?",
+    "asked_by": [
+     {
+      "name": "Alshich",
+      "ref": "Alshekh on Torah, Exodus 5:2:1-4",
+      "era": "acharon",
+      "quote": "ועוד כי אומרו מי ה' נראה שהוא לא ידע מי הוא ומאומר אשר אשמע בקולו נראה שיודע אותו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Alshich: by 'Hashem' Pharaoh means the four-letter Name. The name he knew was 'Elokim', so he did not know this Name.",
+      "sources": [
+       {
+        "name": "Alshich",
+        "ref": "Alshekh on Torah, Exodus 5:2:1-4",
+        "quote": "הנה לא ידעתי את ה' הוא שם ההוי\"ה כי אשר ידעתי היה שם אלהים"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Lekach Tov: Pharaoh searched the names of all the idols and did not find this Name in them.",
+      "sources": [
+       {
+        "name": "Midrash Lekach Tov",
+        "ref": "Midrash Lekach Tov, Exodus 5:2:3",
+        "quote": "פשפשתי בכל שמות תועבות ולא מצאתי שם שם ה׳"
+       }
+      ]
+     },
+     {
+      "text": "Rashbam: Pharaoh sees Israel as his own slaves and asks what share Hashem has in this people that they should serve Him.",
+      "sources": [
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Exodus 5:2:1",
+        "quote": "מה חלק יש לו בעם הזה שיעבדוהו"
+       }
+      ]
+     },
+     {
+      "text": "Or HaChaim: he does not mean that he knows Him. He means that Hashem is not great enough in his eyes to make him free Israel.",
+      "sources": [
+       {
+        "name": "Or HaChaim",
+        "ref": "Or HaChaim on Exodus 5:2:1",
+        "quote": "ואין כונתו בזה שהוא יודעו אלא שאינו גדול בעיניו לשלח ישראל"
+       }
+      ]
+     }
+    ],
+    "why": "It shows what Pharaoh denies: not that a God exists, but that this God has any claim on him."
+   },
+   {
+    "title": "Why do Moshe and Aharon repeat 'the God of the Hebrews' after Pharaoh has just said he does not know Hashem?",
+    "pasuk": {
+     "text": "אלהי העברים נקרא עלינו",
+     "ref": "Exodus 5:3",
+     "label": "Exodus 5:3"
+    },
+    "question": "Moshe and Aharon first said 'Hashem, the God of Israel'. Pharaoh answered that he did not know Hashem. What did they hope to gain by saying the same thing again in different words?",
+    "asked_by": [
+     {
+      "name": "Rabbeinu Bahya",
+      "ref": "Rabbeinu Bahya, Shemot 5:3:1-3",
+      "era": "rishon",
+      "quote": "יש לתמה אחר שהשיב להם פרעה"
+     },
+     {
+      "name": "Haamek Davar",
+      "ref": "Haamek Davar on Exodus 5:3:1",
+      "era": "acharon",
+      "quote": "הפלא מה קוו משה ואהרן דבמה שיאמרו בלשון אחר יהי ניחת פרעה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rabbeinu Bahya: Pharaoh knew the name 'Elokim' but not the special Name. So they answered in a name he did know, the God of the Hebrews.",
+      "sources": [
+       {
+        "name": "Rabbeinu Bahya",
+        "ref": "Rabbeinu Bahya, Shemot 5:3:1-3",
+        "quote": "אבל לא ידע השם המיחד ועל כן אחר שהשיב לא ידעתי את ה׳ חזרו ואמרו לו"
+       }
+      ]
+     },
+     {
+      "text": "Ramban: Pharaoh was wise and admitted 'Elokim', but did not know the special Name. So they repeated what they were commanded to say, 'the God of the Hebrews'.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Exodus 5:3:1",
+        "quote": "אבל לא היה יודע את השם המיחד וענה לא ידעתי את ה׳"
+       }
+      ]
+     },
+     {
+      "text": "Sforno: to 'who is He?' they answer that He is the God of the well-known Hebrews.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Exodus 5:3:1",
+        "quote": "על שאמרת מי הוא זה הנה הוא אלהי העברים המפורסמים"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Lekach Tov: 'the God of the Hebrews' has called on us, and not on any other nation.",
+      "sources": [
+       {
+        "name": "Midrash Lekach Tov",
+        "ref": "Midrash Lekach Tov, Exodus 5:3:1",
+        "quote": "נקרא עלינו ולא על אומה אחרת"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how Moshe and Aharon tried to speak to Pharaoh in words he could hear."
+   },
+   {
+    "title": "Why do they say 'lest He strike us' and not 'lest He strike you'? Who is included in 'us'?",
+    "pasuk": {
+     "text": "פן יפגענו בדבר או בחרב",
+     "ref": "Exodus 5:3",
+     "label": "Exodus 5:3"
+    },
+    "question": "Moshe and Aharon speak to Pharaoh but say the plague or sword may strike 'us'. Is this politeness to the king, or does the word include more than Israel?",
+    "asked_by": [
+     {
+      "name": "Rashi",
+      "ref": "Rashi on Exodus 5:3:1",
+      "era": "rishon",
+      "quote": "פן יפגעך היו צריכים לומר אלא שחלקו כבוד למלכות"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: they should have said 'lest He strike you', but they showed respect to the monarchy.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Exodus 5:3:1",
+        "quote": "פן יפגעך היו צריכים לומר אלא שחלקו כבוד למלכות"
+       }
+      ]
+     },
+     {
+      "text": "Ibn Ezra: 'lest He strike us' includes Israel, and also Pharaoh and all Egypt.",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Exodus 5:3:3",
+        "quote": "כוללת אנחנו ישראלים גם אתה פרעה עמנו וכל המצריים"
+       }
+      ]
+     },
+     {
+      "text": "Ramban rejects Ibn Ezra: they were not told to say that plague or sword would come on Israel if they did not sacrifice. His own reading is the secret of the sacrifices, which protect from being struck.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Exodus 5:3:1",
+        "quote": "ואין דברו זה נכון כי לא צוו לאמר שיהיה בישראל דבר או חרב אם לא יזבחו"
+       }
+      ]
+     },
+     {
+      "text": "Sforno: it is good for Pharaoh to listen, lest it strike us and you.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Exodus 5:3:1",
+        "quote": "מה טוב שתשמע בקולו פן יפגענו אותנו ואותך"
+       }
+      ]
+     }
+    ],
+    "why": "The same word is read as courtesy, as a warning to Egypt, or as the danger of skipping a sacrifice."
+   },
+   {
+    "title": "Why was the tribe of Levi not enslaved in Egypt?",
+    "pasuk": {
+     "text": "תפריעו את העם ממעשיו לכו לסבלתיכם",
+     "ref": "Exodus 5:4",
+     "label": "Exodus 5:4"
+    },
+    "question": "Pharaoh tells Moshe and Aharon, 'Go to your burdens'. Rashi notes that the labor of Egypt was not on the tribe of Levi. Yet Hashem told Avraham that all his descendants would be strangers and slaves. Why was Levi spared?",
+    "asked_by": [
+     {
+      "name": "Gur Aryeh",
+      "ref": "Gur Aryeh on Shemot 5:4:1",
+      "era": "acharon",
+      "quote": "ואם תאמר ומאי שנא שבטו של לוי שלא נשתעבד מכל שאר השבטים"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Gur Aryeh: the tribe of Levi was a portion set apart for God, because Yaakov gave it as a tithe.",
+      "sources": [
+       {
+        "name": "Gur Aryeh",
+        "ref": "Gur Aryeh on Shemot 5:4:1",
+        "quote": "ואילו שבטו של לוי היה חלק גבוה כי יעקב נתן אותו למעשר"
+       }
+      ]
+     },
+     {
+      "text": "Chizkuni: Levi did not enslave himself, and Pharaoh did not force them.",
+      "sources": [
+       {
+        "name": "Chizkuni",
+        "ref": "Chizkuni, Exodus 5:4:1",
+        "quote": "ולא רצה לשעבד את עצמו ולא הכריחם פרעה"
+       }
+      ]
+     },
+     {
+      "text": "Rabbeinu Bahya: Pharaoh wished to leave Levi free to guide the people in the laws of their Torah.",
+      "sources": [
+       {
+        "name": "Rabbeinu Bahya",
+        "ref": "Rabbeinu Bahya, Shemot 5:4:1-2",
+        "quote": "רצה פרעה להניח להם שבט לוי להנהיגם בחקי תורתם"
+       }
+      ]
+     }
+    ],
+    "why": "It shows that Levi's special place began in Egypt, before the Mishkan."
+   },
+   {
+    "title": "Why does Pharaoh call the request to sacrifice a sign of laziness?",
+    "pasuk": {
+     "text": "כי נרפים הם על כן הם צעקים לאמר נלכה נזבחה לאלהינו",
+     "ref": "Exodus 5:8",
+     "label": "Exodus 5:8"
+    },
+    "question": "Pharaoh says the people are 'idle' and that is why they cry 'Let us go and sacrifice'. Why would a heavy workload not make people more eager to rest, and why link idleness to their wish to serve God?",
+    "asked_by": [
+     {
+      "name": "Or HaChaim",
+      "ref": "Or HaChaim on Exodus 5:8:1",
+      "era": "acharon",
+      "quote": "צריך לדעת מי תלה צעקת עבודה לאלהים לצד שהעבודה רפויה עליהם"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: they are idle from the work, so their heart turns to laziness and they cry out 'Let us go'.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Exodus 5:8:2",
+        "quote": "לכך לבם פונה אל הבטלה וצועקים לאמר"
+       }
+      ]
+     },
+     {
+      "text": "Bekhor Shor: my work is not enough for them, so they ask for other work.",
+      "sources": [
+       {
+        "name": "Bekhor Shor",
+        "ref": "Bekhor Shor, Exodus 5:8:1",
+        "quote": "דלא די להם בעבודתי שמבקשים עבודה אחרת"
+       }
+      ]
+     },
+     {
+      "text": "Or HaChaim: they only wanted to sacrifice because they saw Hashem had eased the bondage, so Pharaoh makes the work heavy.",
+      "sources": [
+       {
+        "name": "Or HaChaim",
+        "ref": "Or HaChaim on Exodus 5:8:1",
+        "quote": "שלא רצו ללכת לזבוח אלא לצד שראו שהיטיב ה׳ עמהם"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Lekach Tov: they are idle from the work, and from their own idleness they seek to sacrifice to their God.",
+      "sources": [
+       {
+        "name": "Midrash Lekach Tov",
+        "ref": "Midrash Lekach Tov, Exodus 5:8:2",
+        "quote": "ועוד שהם נרפים מתוך פניות שלהם מבקשים להם לזבוח לאלהיהם"
+       }
+      ]
+     }
+    ],
+    "why": "Pharaoh turns a religious request into an excuse for laziness."
+   },
+   {
+    "title": "Where were the elders of Israel when Moshe and Aharon came to Pharaoh?",
+    "pasuk": {
+     "text": "ואחר באו משה ואהרן ויאמרו אל פרעה",
+     "ref": "Exodus 5:1",
+     "label": "Exodus 5:1"
+    },
+    "question": "Hashem told Moshe, 'You and the elders of Israel shall come to the king of Egypt.' The verse names only Moshe and Aharon. Why did the elders not go?",
+    "asked_by": [
+     {
+      "name": "Gur Aryeh",
+      "ref": "Gur Aryeh on Shemot 5:1:2",
+      "era": "acharon",
+      "quote": "כיון דכלל אותם הקב\"ה ללכת לפרעה…למה לא הלכו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: the elders slipped away one by one behind Moshe and Aharon, because they were afraid to go.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Exodus 5:1:1",
+        "quote": "נשמטו אחד אחד מאחר משה ואהרן…לפי שיראו ללכת"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Lekach Tov: they became afraid and slipped away one by one.",
+      "sources": [
+       {
+        "name": "Midrash Lekach Tov",
+        "ref": "Midrash Lekach Tov, Exodus 5:1:1",
+        "quote": "נתייראו והיו נשמטין אחד אחד"
+       }
+      ]
+     },
+     {
+      "text": "Haamek Davar: Moshe and Aharon came alone because the people's faith was not complete enough to reach self-sacrifice.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Exodus 5:1:2",
+        "quote": "האמונה שלימה שיגיע עד מסירת נפש"
+       }
+      ]
+     }
+    ],
+    "why": "It shows that even after the signs, the people's fear was still strong."
+   },
+   {
+    "title": "Hashem already told Moshe that Pharaoh would not let Israel go. Why does Moshe complain?",
+    "pasuk": {
+     "text": "למה הרעתה לעם הזה למה זה שלחתני",
+     "ref": "Exodus 5:22",
+     "label": "Exodus 5:22"
+    },
+    "question": "Moshe was told twice that the king of Egypt would not let them go. Why does he now say, 'Why have You done evil to this people? Why did You send me?'",
+    "asked_by": [
+     {
+      "name": "Ramban",
+      "ref": "Ramban on Exodus 5:22:2",
+      "era": "rishon",
+      "quote": "אחרי הודיע אלהים את משה פעמים…שלא יתן אותם מלך מצרים להלך מדוע יתרעם"
+     },
+     {
+      "name": "Ibn Ezra",
+      "ref": "Ibn Ezra on Exodus 5:22:1",
+      "era": "rishon",
+      "quote": "אם כן למה יתרעם משה"
+     },
+     {
+      "name": "Chizkuni",
+      "ref": "Chizkuni, Exodus 5:22:3",
+      "era": "rishon",
+      "quote": "וכי לא היה משה יודע שלא ישלחם פרעה בכך"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Ibn Ezra: Moshe thought that from the time he spoke to Pharaoh, their burden would be lighter.",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Exodus 5:22:1",
+        "quote": "חשב משה כי מעת דברו אל פרעה יקל מעליהם עולם"
+       }
+      ]
+     },
+     {
+      "text": "Ramban: that is not right, because Moshe says 'You have not saved them'. He thought the plagues would come one after another within a few days.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Exodus 5:22:2",
+        "quote": "ואיננו נכון בעיני בעבור שאמר והצל לא הצלת…אבל חשב כי יביאם עליו תכופות זו אחר זו בימים מעטים"
+       }
+      ]
+     },
+     {
+      "text": "Or HaChaim: Hashem had told him only that Pharaoh would harden his heart, not that the burden on Israel would grow heavier.",
+      "sources": [
+       {
+        "name": "Or HaChaim",
+        "ref": "Or HaChaim on Exodus 5:22:1",
+        "quote": "לא אמרת לי אלא שיחזק לבו ולא ישלח את העם אבל לא שיכבד עליהם הרע"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Lekach Tov: Moshe says he had asked that Hashem send someone else, and he knew the people's sins were not yet cleansed.",
+      "sources": [
+       {
+        "name": "Midrash Lekach Tov",
+        "ref": "Midrash Lekach Tov, Exodus 5:22:2",
+        "quote": "ואני הייתי יודע כי עדיין לא נתמרקו עוונות העם הזה"
+       }
+      ]
+     },
+     {
+      "text": "Rashi: Moshe says, 'If You ask what it matters to You, I complain that You sent me.'",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Exodus 5:22:1",
+        "quote": "ואם תאמר מה איכפת לך קובל אני על ששלחתני"
+       }
+      ]
+     }
+    ],
+    "why": "It shows that Moshe's first mission seemed, at first, to make things worse."
+   },
+   {
+    "title": "Why does Moshe address God as 'Adonai' here, and not by the four-letter Name?",
+    "pasuk": {
+     "text": "וישב משה אל יהוה ויאמר אדני למה הרעתה לעם הזה",
+     "ref": "Exodus 5:22",
+     "label": "Exodus 5:22"
+    },
+    "question": "The verse says Moshe returned to Hashem, but what he says begins with 'Adonai'. Why does the verse use two different names in one sentence?",
+    "asked_by": [
+     {
+      "name": "Alshich",
+      "ref": "Alshekh on Torah, Exodus 5:22:1-5",
+      "era": "acharon",
+      "quote": "ולמה שם הראשון של הוי\"ה והשני אדנות"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Ramban: the special Name is the attribute of mercy, which would not bring harm to the people.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Exodus 5:22:1",
+        "quote": "כי השם המיחד שהוא מדת הרחמים לא ירע לעם"
+       }
+      ]
+     },
+     {
+      "text": "Rabbeinu Bahya: Moshe did not fear harm from the attribute of mercy, but from the attribute of justice.",
+      "sources": [
+       {
+        "name": "Rabbeinu Bahya",
+        "ref": "Rabbeinu Bahya, Shemot 5:22:1-7",
+        "quote": "ממדת רחמים לא היה משה מפחד שירע לעם אבל היה מפחד ממדת הדין"
+       }
+      ]
+     },
+     {
+      "text": "Alshich: he returned to the attribute of mercy, but spoke to the name 'Adonai', the attribute of justice.",
+      "sources": [
+       {
+        "name": "Alshich",
+        "ref": "Alshekh on Torah, Exodus 5:22:1-5",
+        "quote": "האמירה היתה אל שם האדנות הוא מדה\"ד"
+       }
+      ]
+     },
+     {
+      "text": "Haamek Davar: 'Adonai' is the name that overrides nature.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Exodus 5:22:1",
+        "quote": "אדני שם המשדד את הטבע"
+       }
+      ]
+     }
+    ],
+    "why": "Each name is read as a sign of which attribute of God Moshe is pleading to."
+   },
+   {
+    "title": "Is God's 'Now you will see' a rebuke of Moshe, or a comfort?",
+    "pasuk": {
+     "text": "עתה תראה אשר אעשה לפרעה",
+     "ref": "Exodus 6:1",
+     "label": "Exodus 6:1"
+    },
+    "question": "Hashem answers Moshe's complaint with 'Now you will see what I will do to Pharaoh'. What is the point of the word 'now'?",
+    "asked_by": [
+     {
+      "name": "Or HaChaim",
+      "ref": "Or HaChaim on Exodus 6:1:1",
+      "era": "acharon",
+      "quote": "טעם אמרו עתה הוא תשובה למה שאמר"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: a rebuke. You questioned My ways, unlike Avraham. Now you will see what is done to Pharaoh, but not what is done to the kings of the seven nations.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Exodus 6:1:1",
+        "quote": "הרהרת על מדותי לא כאברהם"
+       }
+      ]
+     },
+     {
+      "text": "Kli Yakar: 'now' is the right answer to Moshe's complaint that things had become worse than before.",
+      "sources": [
+       {
+        "name": "Kli Yakar",
+        "ref": "Kli Yakar on Exodus 6:1:1",
+        "quote": "תשובה נכונה למשה על אשר אמר"
+       }
+      ]
+     },
+     {
+      "text": "Or HaChaim: now you will see this evil leave at once, increase and all.",
+      "sources": [
+       {
+        "name": "Or HaChaim",
+        "ref": "Or HaChaim on Exodus 6:1:1",
+        "quote": "עתה תראה כי רעה זו תכף תסתלק תוספת ועקר"
+       }
+      ]
+     },
+     {
+      "text": "Haamek Davar: by their being made to suffer, the time of redemption came closer.",
+      "sources": [
+       {
+        "name": "Haamek Davar",
+        "ref": "Haamek Davar on Exodus 6:1:1",
+        "quote": "במה שהרעו לישראל נתקרב זמן הגאולה"
+       }
+      ]
+     }
+    ],
+    "why": "One verse is read both as a rebuke of Moshe and as the start of the redemption."
+   }
+  ],
+  "sources_consulted": [
+   "Alshich",
+   "Midrash Lekach Tov",
+   "Rashbam",
+   "Or HaChaim",
+   "Rabbeinu Bahya",
+   "Haamek Davar",
+   "Ramban",
+   "Sforno",
+   "Rashi",
+   "Ibn Ezra",
+   "Gur Aryeh",
+   "Chizkuni",
+   "Bekhor Shor",
+   "Kli Yakar"
+  ]
+ },
+ "hebrew": {
+  "summary": "משה ואהרן באים אל פרעה, בלי הזקנים, ומבקשים שיניח לעם לחוג לה' במדבר. פרעה אומר שאינו מכיר את ה' ואינו משלח את ישראל, ומורה להם לשוב לסבלותיהם. באותו יום הוא מצווה שלא יינתן לעם עוד תבן ללבנים, אלא שיקושש בעצמו ויעשה אותה תכונת לבנים. העם מתפזר בכל ארץ מצרים לקושש קש, ושוטרי בני ישראל מוכים על החסר. השוטרים צועקים אל פרעה, והוא קורא להם נרפים, ואחר כך פוגשים את משה ואהרן ומתלוננים עליהם. משה שב אל ה' ושואל למה הרע לעם ולמה שלחו. ה' משיב שעתה יראה מה יעשה לפרעה, כי ביד חזקה ישלחם.",
+  "questions": [
+   {
+    "title": "פרעה שואל ״מי ה׳״ ואחר כך אומר ״לא ידעתי את ה׳״ — האם הוא מכיר אותו או לא?",
+    "pasuk": {
+     "text": "מי יהוה אשר אשמע בקולו לשלח את ישראל",
+     "ref": "Exodus 5:2",
+     "label": "שמות ה, ב"
+    },
+    "question": "אם פרעה שואל מי ה', נראה שאינו מכיר אותו; אך ״אשר אשמע בקולו״ נראה כמודה שיש מי שקולו ראוי להישמע. כיצד מתיישבים שני חלקי תשובתו?",
+    "asked_by": [
+     {
+      "name": "אלשיך",
+      "ref": "Alshekh on Torah, Exodus 5:2:1-4",
+      "era": "acharon",
+      "quote": "ועוד כי אומרו מי ה' נראה שהוא לא ידע מי הוא ומאומר אשר אשמע בקולו נראה שיודע אותו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "אלשיך: פרעה מתכוון לשם הוי״ה. השם שהכיר היה ״אלהים״, ולכן לא ידע את השם הזה.",
+      "sources": [
+       {
+        "name": "אלשיך",
+        "ref": "Alshekh on Torah, Exodus 5:2:1-4",
+        "quote": "הנה לא ידעתי את ה' הוא שם ההוי\"ה כי אשר ידעתי היה שם אלהים"
+       }
+      ]
+     },
+     {
+      "text": "מדרש לקח טוב: פרעה חיפש בשמות כל האלילים ולא מצא בהם את השם הזה.",
+      "sources": [
+       {
+        "name": "מדרש לקח טוב",
+        "ref": "Midrash Lekach Tov, Exodus 5:2:3",
+        "quote": "פשפשתי בכל שמות תועבות ולא מצאתי שם שם ה׳"
+       }
+      ]
+     },
+     {
+      "text": "רשב״ם: פרעה רואה בישראל את עבדיו, ושואל איזה חלק יש לה' בעם הזה שיעבדוהו.",
+      "sources": [
+       {
+        "name": "רשב״ם",
+        "ref": "Rashbam on Exodus 5:2:1",
+        "quote": "מה חלק יש לו בעם הזה שיעבדוהו"
+       }
+      ]
+     },
+     {
+      "text": "אור החיים: אין כוונתו שהוא מכיר אותו, אלא שאינו גדול בעיניו עד כדי לשלח את ישראל.",
+      "sources": [
+       {
+        "name": "אור החיים",
+        "ref": "Or HaChaim on Exodus 5:2:1",
+        "quote": "ואין כונתו בזה שהוא יודעו אלא שאינו גדול בעיניו לשלח ישראל"
+       }
+      ]
+     }
+    ],
+    "why": "מכאן רואים מה פרעה מכחיש: לא את עצם קיומו של אלוה, אלא את זכותו של אלוה זה לדרוש ממנו דבר."
+   },
+   {
+    "title": "מדוע משה ואהרן חוזרים על ״אלהי העברים״ אחרי שפרעה אמר שאינו מכיר את ה׳?",
+    "pasuk": {
+     "text": "אלהי העברים נקרא עלינו",
+     "ref": "Exodus 5:3",
+     "label": "שמות ה, ג"
+    },
+    "question": "משה ואהרן אמרו תחילה ״ה׳ אלהי ישראל״. פרעה ענה שאינו מכיר את ה׳. מה קיוו להשיג בכך שחזרו על הדברים בלשון אחרת?",
+    "asked_by": [
+     {
+      "name": "רבינו בחיי",
+      "ref": "Rabbeinu Bahya, Shemot 5:3:1-3",
+      "era": "rishon",
+      "quote": "יש לתמה אחר שהשיב להם פרעה"
+     },
+     {
+      "name": "העמק דבר",
+      "ref": "Haamek Davar on Exodus 5:3:1",
+      "era": "acharon",
+      "quote": "הפלא מה קוו משה ואהרן דבמה שיאמרו בלשון אחר יהי ניחת פרעה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רבינו בחיי: פרעה הכיר את השם ״אלהים״ אך לא את השם המיוחד, ולכן השיבו לו בשם שהכיר — אלהי העברים.",
+      "sources": [
+       {
+        "name": "רבינו בחיי",
+        "ref": "Rabbeinu Bahya, Shemot 5:3:1-3",
+        "quote": "אבל לא ידע השם המיחד ועל כן אחר שהשיב לא ידעתי את ה׳ חזרו ואמרו לו"
+       }
+      ]
+     },
+     {
+      "text": "רמב״ן: פרעה היה חכם והודה ב״אלהים״ אך לא ידע את השם המיוחד, ולכן חזרו ואמרו כפי שנצטוו ״אלהי העברים״.",
+      "sources": [
+       {
+        "name": "רמב״ן",
+        "ref": "Ramban on Exodus 5:3:1",
+        "quote": "אבל לא היה יודע את השם המיחד וענה לא ידעתי את ה׳"
+       }
+      ]
+     },
+     {
+      "text": "ספורנו: על השאלה ״מי הוא״ משיבים שהוא אלהי העברים המפורסמים.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Exodus 5:3:1",
+        "quote": "על שאמרת מי הוא זה הנה הוא אלהי העברים המפורסמים"
+       }
+      ]
+     },
+     {
+      "text": "מדרש לקח טוב: אלהי העברים נקרא עלינו, ולא על אומה אחרת.",
+      "sources": [
+       {
+        "name": "מדרש לקח טוב",
+        "ref": "Midrash Lekach Tov, Exodus 5:3:1",
+        "quote": "נקרא עלינו ולא על אומה אחרת"
+       }
+      ]
+     }
+    ],
+    "why": "מכאן רואים כיצד ניסו משה ואהרן לדבר אל פרעה בלשון שיוכל לשמוע."
+   },
+   {
+    "title": "מדוע אומרים ״פן יפגענו״ ולא ״פן יפגעך״? מי כלול ב״נו״?",
+    "pasuk": {
+     "text": "פן יפגענו בדבר או בחרב",
+     "ref": "Exodus 5:3",
+     "label": "שמות ה, ג"
+    },
+    "question": "משה ואהרן מדברים אל פרעה ואומרים שהדבר או החרב עלולים לפגוע ב״נו״. האם זו נימוס כלפי המלך, או שהמילה כוללת יותר מישראל?",
+    "asked_by": [
+     {
+      "name": "רש״י",
+      "ref": "Rashi on Exodus 5:3:1",
+      "era": "rishon",
+      "quote": "פן יפגעך היו צריכים לומר אלא שחלקו כבוד למלכות"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש״י: היו צריכים לומר ״פן יפגעך״, אלא שחלקו כבוד למלכות.",
+      "sources": [
+       {
+        "name": "רש״י",
+        "ref": "Rashi on Exodus 5:3:1",
+        "quote": "פן יפגעך היו צריכים לומר אלא שחלקו כבוד למלכות"
+       }
+      ]
+     },
+     {
+      "text": "אבן עזרא: ״פן יפגענו״ כולל את ישראל, וגם את פרעה ואת כל מצרים.",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Exodus 5:3:3",
+        "quote": "כוללת אנחנו ישראלים גם אתה פרעה עמנו וכל המצריים"
+       }
+      ]
+     },
+     {
+      "text": "רמב״ן דוחה את אבן עזרא: לא נצטוו לומר שיבוא על ישראל דבר או חרב אם לא יזבחו. לדעתו זהו סוד הקרבנות, שהם כפרה מפני הפגיעה.",
+      "sources": [
+       {
+        "name": "רמב״ן",
+        "ref": "Ramban on Exodus 5:3:1",
+        "quote": "ואין דברו זה נכון כי לא צוו לאמר שיהיה בישראל דבר או חרב אם לא יזבחו"
+       }
+      ]
+     },
+     {
+      "text": "ספורנו: טוב לפרעה לשמוע בקולו, פן יפגע בנו ובך.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Exodus 5:3:1",
+        "quote": "מה טוב שתשמע בקולו פן יפגענו אותנו ואותך"
+       }
+      ]
+     }
+    ],
+    "why": "אותה מילה נקראת כנימוס, כאזהרה למצרים, או כסכנה בהימנעות מקרבן."
+   },
+   {
+    "title": "מדוע שבט לוי לא נשתעבד במצרים?",
+    "pasuk": {
+     "text": "תפריעו את העם ממעשיו לכו לסבלתיכם",
+     "ref": "Exodus 5:4",
+     "label": "שמות ה, ד"
+    },
+    "question": "פרעה אומר למשה ולאהרן ״לכו לסבלתיכם״. רש״י מציין שעבודת מצרים לא הייתה על שבט לוי. אך ה' אמר לאברהם שכל זרעו יהיה גר ועבד. מדוע נחסך לוי?",
+    "asked_by": [
+     {
+      "name": "גור אריה",
+      "ref": "Gur Aryeh on Shemot 5:4:1",
+      "era": "acharon",
+      "quote": "ואם תאמר ומאי שנא שבטו של לוי שלא נשתעבד מכל שאר השבטים"
+     }
+    ],
+    "answers": [
+     {
+      "text": "גור אריה: שבט לוי היה חלק גבוה, כי יעקב נתן אותו למעשר.",
+      "sources": [
+       {
+        "name": "גור אריה",
+        "ref": "Gur Aryeh on Shemot 5:4:1",
+        "quote": "ואילו שבטו של לוי היה חלק גבוה כי יעקב נתן אותו למעשר"
+       }
+      ]
+     },
+     {
+      "text": "חזקוני: לוי לא רצה לשעבד את עצמו, ופרעה לא הכריחם.",
+      "sources": [
+       {
+        "name": "חזקוני",
+        "ref": "Chizkuni, Exodus 5:4:1",
+        "quote": "ולא רצה לשעבד את עצמו ולא הכריחם פרעה"
+       }
+      ]
+     },
+     {
+      "text": "רבינו בחיי: פרעה רצה להניח לשבט לוי להנהיג את העם בחוקי תורתם.",
+      "sources": [
+       {
+        "name": "רבינו בחיי",
+        "ref": "Rabbeinu Bahya, Shemot 5:4:1-2",
+        "quote": "רצה פרעה להניח להם שבט לוי להנהיגם בחקי תורתם"
+       }
+      ]
+     }
+    ],
+    "why": "מכאן רואים שמעמדו המיוחד של לוי החל כבר במצרים, לפני המשכן."
+   },
+   {
+    "title": "מדוע פרעה רואה בבקשה לזבוח סימן של עצלות?",
+    "pasuk": {
+     "text": "כי נרפים הם על כן הם צעקים לאמר נלכה נזבחה לאלהינו",
+     "ref": "Exodus 5:8",
+     "label": "שמות ה, ח"
+    },
+    "question": "פרעה אומר שהעם ״נרפים״ ולכן צועקים ״נלכה נזבחה״. מדוע לקשר בין בטלה לבין רצונם לעבוד את ה'?",
+    "asked_by": [
+     {
+      "name": "אור החיים",
+      "ref": "Or HaChaim on Exodus 5:8:1",
+      "era": "acharon",
+      "quote": "צריך לדעת מי תלה צעקת עבודה לאלהים לצד שהעבודה רפויה עליהם"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש״י: הם רפויים מן העבודה, ולכן לבם פונה אל הבטלה והם צועקים ״נלכה״.",
+      "sources": [
+       {
+        "name": "רש״י",
+        "ref": "Rashi on Exodus 5:8:2",
+        "quote": "לכך לבם פונה אל הבטלה וצועקים לאמר"
+       }
+      ]
+     },
+     {
+      "text": "בכור שור: עבודתי אינה מספיקה להם, ולכן הם מבקשים עבודה אחרת.",
+      "sources": [
+       {
+        "name": "בכור שור",
+        "ref": "Bekhor Shor, Exodus 5:8:1",
+        "quote": "דלא די להם בעבודתי שמבקשים עבודה אחרת"
+       }
+      ]
+     },
+     {
+      "text": "אור החיים: הם רצו לזבוח רק משום שראו שה' הקל מעליהם את השעבוד, ולכן פרעה מכביד את העבודה.",
+      "sources": [
+       {
+        "name": "אור החיים",
+        "ref": "Or HaChaim on Exodus 5:8:1",
+        "quote": "שלא רצו ללכת לזבוח אלא לצד שראו שהיטיב ה׳ עמהם"
+       }
+      ]
+     },
+     {
+      "text": "מדרש לקח טוב: הם רפויים מן העבודה, ומתוך בטלתם מבקשים לזבוח לאלהיהם.",
+      "sources": [
+       {
+        "name": "מדרש לקח טוב",
+        "ref": "Midrash Lekach Tov, Exodus 5:8:2",
+        "quote": "ועוד שהם נרפים מתוך פניות שלהם מבקשים להם לזבוח לאלהיהם"
+       }
+      ]
+     }
+    ],
+    "why": "פרעה הופך בקשה דתית לתירוץ של עצלות."
+   },
+   {
+    "title": "היכן היו זקני ישראל כשבאו משה ואהרן אל פרעה?",
+    "pasuk": {
+     "text": "ואחר באו משה ואהרן ויאמרו אל פרעה",
+     "ref": "Exodus 5:1",
+     "label": "שמות ה, א"
+    },
+    "question": "ה' אמר למשה ״ובאת אתה וזקני ישראל אל מלך מצרים״. הפסוק מזכיר רק את משה ואהרן. מדוע הזקנים לא הלכו?",
+    "asked_by": [
+     {
+      "name": "גור אריה",
+      "ref": "Gur Aryeh on Shemot 5:1:2",
+      "era": "acharon",
+      "quote": "כיון דכלל אותם הקב\"ה ללכת לפרעה…למה לא הלכו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש״י: הזקנים נשמטו אחד אחד מאחרי משה ואהרן, משום שיראו ללכת.",
+      "sources": [
+       {
+        "name": "רש״י",
+        "ref": "Rashi on Exodus 5:1:1",
+        "quote": "נשמטו אחד אחד מאחר משה ואהרן…לפי שיראו ללכת"
+       }
+      ]
+     },
+     {
+      "text": "מדרש לקח טוב: הם נתייראו ונשמטו אחד אחד.",
+      "sources": [
+       {
+        "name": "מדרש לקח טוב",
+        "ref": "Midrash Lekach Tov, Exodus 5:1:1",
+        "quote": "נתייראו והיו נשמטין אחד אחד"
+       }
+      ]
+     },
+     {
+      "text": "העמק דבר: משה ואהרן באו לבדם כי אמונת העם לא הייתה שלמה עד כדי מסירות נפש.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Exodus 5:1:2",
+        "quote": "האמונה שלימה שיגיע עד מסירת נפש"
+       }
+      ]
+     }
+    ],
+    "why": "מכאן רואים שגם אחרי האותות, פחד העם עדיין היה חזק."
+   },
+   {
+    "title": "ה' כבר אמר למשה שפרעה לא ישלח את ישראל. מדוע משה מתלונן?",
+    "pasuk": {
+     "text": "למה הרעתה לעם הזה למה זה שלחתני",
+     "ref": "Exodus 5:22",
+     "label": "שמות ה, כב"
+    },
+    "question": "למשה נאמר פעמיים שמלך מצרים לא ייתן אותם ללכת. מדוע הוא אומר עכשיו ״למה הרעתה לעם הזה, למה זה שלחתני״?",
+    "asked_by": [
+     {
+      "name": "רמב״ן",
+      "ref": "Ramban on Exodus 5:22:2",
+      "era": "rishon",
+      "quote": "אחרי הודיע אלהים את משה פעמים…שלא יתן אותם מלך מצרים להלך מדוע יתרעם"
+     },
+     {
+      "name": "אבן עזרא",
+      "ref": "Ibn Ezra on Exodus 5:22:1",
+      "era": "rishon",
+      "quote": "אם כן למה יתרעם משה"
+     },
+     {
+      "name": "חזקוני",
+      "ref": "Chizkuni, Exodus 5:22:3",
+      "era": "rishon",
+      "quote": "וכי לא היה משה יודע שלא ישלחם פרעה בכך"
+     }
+    ],
+    "answers": [
+     {
+      "text": "אבן עזרא: משה חשב שמן הרגע שידבר אל פרעה יוקל עולם.",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Exodus 5:22:1",
+        "quote": "חשב משה כי מעת דברו אל פרעה יקל מעליהם עולם"
+       }
+      ]
+     },
+     {
+      "text": "רמב״ן: זה אינו נכון, כי משה אומר ״והצל לא הצלת״. הוא חשב שהמכות יבואו זו אחר זו בימים מעטים.",
+      "sources": [
+       {
+        "name": "רמב״ן",
+        "ref": "Ramban on Exodus 5:22:2",
+        "quote": "ואיננו נכון בעיני בעבור שאמר והצל לא הצלת…אבל חשב כי יביאם עליו תכופות זו אחר זו בימים מעטים"
+       }
+      ]
+     },
+     {
+      "text": "אור החיים: ה' אמר לו רק שפרעה יחזק את לבו, לא שיכבד הרע על ישראל.",
+      "sources": [
+       {
+        "name": "אור החיים",
+        "ref": "Or HaChaim on Exodus 5:22:1",
+        "quote": "לא אמרת לי אלא שיחזק לבו ולא ישלח את העם אבל לא שיכבד עליהם הרע"
+       }
+      ]
+     },
+     {
+      "text": "מדרש לקח טוב: משה אומר שביקש שה' ישלח אחר, והוא ידע שעוונות העם עדיין לא נתמרקו.",
+      "sources": [
+       {
+        "name": "מדרש לקח טוב",
+        "ref": "Midrash Lekach Tov, Exodus 5:22:2",
+        "quote": "ואני הייתי יודע כי עדיין לא נתמרקו עוונות העם הזה"
+       }
+      ]
+     },
+     {
+      "text": "רש״י: משה אומר: ״ואם תאמר מה איכפת לך, קובל אני על ששלחתני״.",
+      "sources": [
+       {
+        "name": "רש״י",
+        "ref": "Rashi on Exodus 5:22:1",
+        "quote": "ואם תאמר מה איכפת לך קובל אני על ששלחתני"
+       }
+      ]
+     }
+    ],
+    "why": "מכאן רואים ששליחותו הראשונה של משה נראתה בתחילה כמחמירה את המצב."
+   },
+   {
+    "title": "מדוע משה פונה כאן בשם ״אדני״ ולא בשם הוי״ה?",
+    "pasuk": {
+     "text": "וישב משה אל יהוה ויאמר אדני למה הרעתה לעם הזה",
+     "ref": "Exodus 5:22",
+     "label": "שמות ה, כב"
+    },
+    "question": "הפסוק אומר שמשה שב אל ה', אך דבריו נפתחים ב״אדני״. מדוע שני שמות שונים במשפט אחד?",
+    "asked_by": [
+     {
+      "name": "אלשיך",
+      "ref": "Alshekh on Torah, Exodus 5:22:1-5",
+      "era": "acharon",
+      "quote": "ולמה שם הראשון של הוי\"ה והשני אדנות"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רמב״ן: השם המיוחד הוא מידת הרחמים, והיא אינה מרעה לעם.",
+      "sources": [
+       {
+        "name": "רמב״ן",
+        "ref": "Ramban on Exodus 5:22:1",
+        "quote": "כי השם המיחד שהוא מדת הרחמים לא ירע לעם"
+       }
+      ]
+     },
+     {
+      "text": "רבינו בחיי: משה לא חשש מהרעה ממידת הרחמים, אלא ממידת הדין.",
+      "sources": [
+       {
+        "name": "רבינו בחיי",
+        "ref": "Rabbeinu Bahya, Shemot 5:22:1-7",
+        "quote": "ממדת רחמים לא היה משה מפחד שירע לעם אבל היה מפחד ממדת הדין"
+       }
+      ]
+     },
+     {
+      "text": "אלשיך: הוא שב למידת הרחמים, אך דיבר אל שם ״אדני״, מידת הדין.",
+      "sources": [
+       {
+        "name": "אלשיך",
+        "ref": "Alshekh on Torah, Exodus 5:22:1-5",
+        "quote": "האמירה היתה אל שם האדנות הוא מדה\"ד"
+       }
+      ]
+     },
+     {
+      "text": "העמק דבר: ״אדני״ הוא השם המשדד את הטבע.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Exodus 5:22:1",
+        "quote": "אדני שם המשדד את הטבע"
+       }
+      ]
+     }
+    ],
+    "why": "כל שם נקרא כסימן לאיזו מידה של ה' משה פונה."
+   },
+   {
+    "title": "האם ״עתה תראה״ של ה' הוא תוכחה למשה או נחמה?",
+    "pasuk": {
+     "text": "עתה תראה אשר אעשה לפרעה",
+     "ref": "Exodus 6:1",
+     "label": "שמות ו, א"
+    },
+    "question": "ה' משיב לתלונת משה ״עתה תראה אשר אעשה לפרעה״. מה משמעות המילה ״עתה״?",
+    "asked_by": [
+     {
+      "name": "אור החיים",
+      "ref": "Or HaChaim on Exodus 6:1:1",
+      "era": "acharon",
+      "quote": "טעם אמרו עתה הוא תשובה למה שאמר"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש״י: תוכחה. הרהרת על מדותי, לא כאברהם. עתה תראה מה ייעשה לפרעה, ולא מה ייעשה למלכי שבע האומות.",
+      "sources": [
+       {
+        "name": "רש״י",
+        "ref": "Rashi on Exodus 6:1:1",
+        "quote": "הרהרת על מדותי לא כאברהם"
+       }
+      ]
+     },
+     {
+      "text": "כלי יקר: ״עתה״ היא התשובה הנכונה לתלונת משה שהמצב החמיר.",
+      "sources": [
+       {
+        "name": "כלי יקר",
+        "ref": "Kli Yakar on Exodus 6:1:1",
+        "quote": "תשובה נכונה למשה על אשר אמר"
+       }
+      ]
+     },
+     {
+      "text": "אור החיים: עתה תראה שהרעה הזו תסתלק מיד, התוספת והעיקר.",
+      "sources": [
+       {
+        "name": "אור החיים",
+        "ref": "Or HaChaim on Exodus 6:1:1",
+        "quote": "עתה תראה כי רעה זו תכף תסתלק תוספת ועקר"
+       }
+      ]
+     },
+     {
+      "text": "העמק דבר: בכך שהרעו לישראל, התקרב זמן הגאולה.",
+      "sources": [
+       {
+        "name": "העמק דבר",
+        "ref": "Haamek Davar on Exodus 6:1:1",
+        "quote": "במה שהרעו לישראל נתקרב זמן הגאולה"
+       }
+      ]
+     }
+    ],
+    "why": "פסוק אחד נקרא גם כתוכחה למשה וגם כפתיח לגאולה."
+   }
+  ],
+  "sources_consulted": [
+   "אלשיך",
+   "מדרש לקח טוב",
+   "רשב״ם",
+   "אור החיים",
+   "רבינו בחיי",
+   "העמק דבר",
+   "רמב״ן",
+   "ספורנו",
+   "רש״י",
+   "אבן עזרא",
+   "גור אריה",
+   "חזקוני",
+   "בכור שור",
+   "כלי יקר"
+  ]
+ }
+}
