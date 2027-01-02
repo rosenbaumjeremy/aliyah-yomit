@@ -1,0 +1,927 @@
+{
+ "date": "2027-01-02",
+ "reading": {
+  "en": "Vaera",
+  "he": "וארא",
+  "ref": "Exodus 6:2-9:35",
+  "slugs": [
+   "vaera"
+  ]
+ },
+ "aliyah": 1,
+ "aliyah_name": {
+  "en": "Rishon",
+  "he": "ראשון"
+ },
+ "range": "Exodus 6:2-6:13",
+ "hebrew_date": {
+  "hebrew": "כ״ג בְּטֵבֵת תשפ״ז",
+  "english": "23 Tevet 5787"
+ },
+ "english": {
+  "summary": "In the opening aliyah of Vaera, Hashem speaks to Moshe after Moshe's complaint that things got worse. He says He appeared to the Avot as El Shaddai, but was not known to them by the Name Hashem. He recalls His covenant to give them Canaan, says He has heard Israel's groaning, and promises four stages of redemption and the land. Moshe tells Israel, but they do not listen because of anguish and hard labor. Hashem tells Moshe to speak to Pharaoh; Moshe answers that Israel did not listen and he is of impeded speech, and Hashem addresses both Moshe and Aharon.",
+  "questions": [
+   {
+    "title": "Why does the verse say both 'spoke' and 'said', and what does 'I am Hashem' tell Moshe that he did not already know?",
+    "pasuk": {
+     "text": "וידבר אלהים אל משה ויאמר אליו אני יהוה",
+     "ref": "Exodus 6:2",
+     "label": "Exodus 6:2"
+    },
+    "question": "The verse uses two words for speech, and two Names (Elokim, then Hashem). Moshe already heard 'I am Hashem' at the burning bush, so what is new here?",
+    "asked_by": [
+     {
+      "name": "Abarbanel",
+      "ref": "Abarbanel on Torah, Exodus 6:2",
+      "era": "acharon",
+      "quote": "מה ענין הדבור הזה וכבר נאמר לו בסנה אנכי אלהי אביך"
+     },
+     {
+      "name": "Alshich",
+      "ref": "Alshekh on Torah, Exodus 6:2:1-7",
+      "era": "acharon",
+      "quote": "הנה יקשה מה שטרם אומרו ית' אליו דבר חוזר ואומר ויאמר"
+     },
+     {
+      "name": "Malbim",
+      "ref": "Malbim on Exodus 6:2:1",
+      "era": "acharon",
+      "quote": "מ\"ש אליו אני ה' לא נודע ענינו שכבר ידע שה' מדבר עמו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: 'spoke' is a rebuke for Moshe's complaint 'why have You done evil'; 'I am Hashem' means I am faithful to pay good reward to those who walk before Me.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Exodus 6:2:1",
+        "quote": "דבר אתו משפט על שהקשה לדבר"
+       },
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Exodus 6:2:2",
+        "quote": "נאמן לשלם שכר טוב למתהלכים לפני"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Tanchuma: 'spoke' means God sat over Moshe in the attribute of judgment; 'said: I am Hashem' is the attribute of mercy, that He will redeem Israel and bring them into the land.",
+      "sources": [
+       {
+        "name": "Midrash Tanchuma",
+        "ref": "Midrash Tanchuma, Vaera 1:4",
+        "quote": "שישב עליו במדת הדין"
+       },
+       {
+        "name": "Midrash Tanchuma",
+        "ref": "Midrash Tanchuma, Vaera 1:4",
+        "quote": "אני ה' מדת רחמים"
+       }
+      ]
+     },
+     {
+      "text": "Ibn Ezra: the verse says 'Hashem' because not all the people believed, so Moshe is to tell Israel 'I am Hashem'.",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Exodus 6:2:1",
+        "quote": "לכן אמור לבני ישראל אני ד'"
+       }
+      ]
+     },
+     {
+      "text": "Sforno: 'I am Hashem' means He not only brings things into being but sustains them, so nothing has existence apart from His will.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Exodus 6:2:1",
+        "quote": "מקיים המציאות לא ממציאו בלבד"
+       }
+      ]
+     }
+    ],
+    "why": "It decides whether this parasha opens with rebuke, with comfort, or with both."
+   },
+   {
+    "title": "How can the verse say 'My name Hashem I was not known to them' when Hashem spoke to the Avot by that Name?",
+    "pasuk": {
+     "text": "ושמי יהוה לא נודעתי להם",
+     "ref": "Exodus 6:3",
+     "label": "Exodus 6:3"
+    },
+    "question": "Genesis shows Hashem speaking to Avraham and Yaakov with the Name Hashem. In what sense was it 'not known' to them?",
+    "asked_by": [
+     {
+      "name": "Abarbanel",
+      "ref": "Abarbanel on Torah, Exodus 6:2",
+      "era": "acharon",
+      "quote": "כי הנה הכתובים מעידים שדבר השם עם האבות פעמים רבות בשם ה'"
+     },
+     {
+      "name": "Malbim",
+      "ref": "Malbim on Exodus 6:2:1",
+      "era": "acharon",
+      "quote": "והלא גם עם האבות דבר כ\"פ בשם הוי\"ה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: it does not say 'I did not make it known' but 'I was not known': they did not recognize Hashem's attribute of truth, for He promised and had not yet fulfilled.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Exodus 6:3:3",
+        "quote": "לא הודעתי אין כתיב כאן אלא לא נודעתי"
+       },
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Exodus 6:3:3",
+        "quote": "לא נכרתי להם במדת אמיתות שלי"
+       }
+      ]
+     },
+     {
+      "text": "Ibn Ezra (citing Rabbi Marinus): the 'bet' of 'El Shaddai' also carries over, as if it said 'and by My name Hashem I was not known to them'.",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Exodus 6:3:4",
+        "quote": "כאילו כתוב ובשמי ד' לא נודעתי להם"
+       },
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Exodus 6:3:3",
+        "quote": "באל שדי נמשכת לתיבת ושמי"
+       }
+      ]
+     },
+     {
+      "text": "Rashbam: Hashem appeared to them as El Shaddai and did not reveal the essence of His name to them, but did reveal it to Moshe.",
+      "sources": [
+       {
+        "name": "Rashbam",
+        "ref": "Rashbam on Exodus 6:3:3",
+        "quote": "אבל אליך גליתי עיקר שמי וזכרי ה'"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Lekach Tov: He did not say 'I did not tell them'; they knew He is Master of the world, but He was not known to them through the power of the flame of fire as He was to Moshe.",
+      "sources": [
+       {
+        "name": "Midrash Lekach Tov",
+        "ref": "Midrash Lekach Tov, Exodus 6:3:2",
+        "quote": "אלא לא נודעתי בכח לבת אש כמו שנודעתי לך"
+       }
+      ]
+     },
+     {
+      "text": "Or HaChaim: Genesis records that Hashem appeared to them, but they did not grasp this wondrous higher level of the Name.",
+      "sources": [
+       {
+        "name": "Or HaChaim",
+        "ref": "Or HaChaim on Exodus 6:3:5",
+        "quote": "שלא נתוודעה להם בחינה זו העליונה"
+       }
+      ]
+     }
+    ],
+    "why": "It shapes how we understand the Names of Hashem and the difference between Moshe and the Avot."
+   },
+   {
+    "title": "Does the midrash that Hashem rebuked Moshe by comparing him with the Avot fit the plain verse?",
+    "pasuk": {
+     "text": "וגם הקמתי את בריתי אתם לתת להם את ארץ כנען",
+     "ref": "Exodus 6:4",
+     "label": "Exodus 6:4"
+    },
+    "question": "The midrash says: 'Pity for those who are lost and not forgotten': the Avot never questioned Hashem's ways though they bought land at great cost, while Moshe asked 'why have You done evil'. Does the verse say this?",
+    "asked_by": [
+     {
+      "name": "Rashi",
+      "ref": "Rashi on Exodus 6:9:3",
+      "era": "rishon",
+      "quote": "ואין המדרש מתיישב אחר המקרא מפני כמה דברים"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Shemot Rabbah: Hashem told Moshe that the Avot, when they could not find a burial place or water, did not question His attributes, yet Moshe did.",
+      "sources": [
+       {
+        "name": "Shemot Rabbah",
+        "ref": "Shemot Rabbah 6:4",
+        "quote": "חבל על דאבדין ולא משתכחין"
+       },
+       {
+        "name": "Shemot Rabbah",
+        "ref": "Shemot Rabbah 6:4",
+        "quote": "ולא הרהרו אחר מדותי"
+       }
+      ]
+     },
+     {
+      "text": "Ramban cites this midrash (Shemot Rabbah) as what the Rabbis expounded on this matter.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Exodus 6:4:1",
+        "quote": "חבל על דאבדין ולא משתכחין"
+       }
+      ]
+     },
+     {
+      "text": "Bekhor Shor: the Avot trusted Hashem and did not say 'You have not kept Your oath to give us the land', while Moshe complained within a month.",
+      "sources": [
+       {
+        "name": "Bekhor Shor",
+        "ref": "Bekhor Shor, Exodus 6:4:1",
+        "quote": "כי לא אמרו לא קיימת את נדריך לתת לנו את הארץ"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how Chazal and the Rishonim read Moshe's complaint and Hashem's answer."
+   },
+   {
+    "title": "Why are there four different expressions of redemption: 'I will take you out', 'I will save you', 'I will redeem you', 'I will take you'?",
+    "pasuk": {
+     "text": "והוצאתי אתכם מתחת סבלת מצרים והצלתי אתכם מעבדתם וגאלתי אתכם",
+     "ref": "Exodus 6:6",
+     "label": "Exodus 6:6"
+    },
+    "question": "The verse repeats the same promise of redemption in several phrasings. What does each add?",
+    "asked_by": [
+     {
+      "name": "Malbim",
+      "ref": "Malbim on Exodus 6:2:1",
+      "era": "acharon",
+      "quote": "ומה שכפל והוצאתי והצלתי וגאלתי"
+     },
+     {
+      "name": "Haamek Davar",
+      "ref": "Haamek Davar on Exodus 6:6:3",
+      "era": "acharon",
+      "quote": "ויש להסביר ענין ד' לשונות"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Sforno: each phrase is a stage: the slavery quiets from the start of the plagues, they leave the Egyptians' borders on the day of the Exodus, and the redemption is complete when the Egyptians drown in the sea.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Exodus 6:6:2",
+        "quote": "מיום התחלת המכות ישקט השעבוד"
+       },
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Exodus 6:6:4",
+        "quote": "בטביעת המצרים בים"
+       }
+      ]
+     },
+     {
+      "text": "Ramban: 'I will save you' means they will not rule over you at all, and 'I will redeem you' is the language of a sale, as Egypt is made to give Israel as ransom.",
+      "sources": [
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Exodus 6:6:2",
+        "quote": "שלא ימשלו בהם כלל"
+       },
+       {
+        "name": "Ramban",
+        "ref": "Ramban on Exodus 6:6:3",
+        "quote": "כי טעם גאולה כעניין מכר"
+       }
+      ]
+     },
+     {
+      "text": "Kli Yakar: the four expressions correspond to four things that befell them: being strangers, distance of the Shechinah, slavery and affliction.",
+      "sources": [
+       {
+        "name": "Kli Yakar",
+        "ref": "Kli Yakar on Exodus 6:6:1",
+        "quote": "כנגד ארבעה דברים שעברו עליהם"
+       }
+      ]
+     },
+     {
+      "text": "Midrash Lekach Tov: they correspond to four merits in Israel's hands: they did not change their language, did not change their clothing, did not reveal their secret, and did not annul circumcision.",
+      "sources": [
+       {
+        "name": "Midrash Lekach Tov",
+        "ref": "Midrash Lekach Tov, Exodus 6:6:3",
+        "quote": "כנגד ד' זכיות שבידם"
+       }
+      ]
+     }
+    ],
+    "why": "It is the source of the four cups at the Seder."
+   },
+   {
+    "title": "Why did Moshe say that if Israel did not listen, Pharaoh surely will not, and why does the verse say 'saying'?",
+    "pasuk": {
+     "text": "וידבר משה לפני יהוה לאמר הן בני ישראל לא שמעו אלי ואיך ישמעני פרעה ואני ערל שפתים",
+     "ref": "Exodus 6:12",
+     "label": "Exodus 6:12"
+    },
+    "question": "Moshe draws a kal vachomer from Israel to Pharaoh, though Israel's deafness came from anguish and hard labor, which Pharaoh does not share. And 'saying' to whom?",
+    "asked_by": [
+     {
+      "name": "Alshich",
+      "ref": "Alshekh on Torah, Exodus 6:12:1",
+      "era": "acharon",
+      "quote": "כי הלא ק\"ו זה יש עליו פירכא"
+     },
+     {
+      "name": "Or HaChaim",
+      "ref": "Or HaChaim on Exodus 6:12:1",
+      "era": "acharon",
+      "quote": "קשה אמרו לאמר כי למי יאמר ה' דברי משה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Ibn Ezra: Israel are Moshe's own people and Pharaoh is not, and Moshe is also 'uncircumcised of lips', which is a great disadvantage before a king.",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Exodus 6:12:1",
+        "quote": "ועוד כי מגרעת גדולה היא שאדבר לפניו ואני ערל שפתים"
+       }
+      ]
+     },
+     {
+      "text": "Sforno: Moshe thought Israel did not listen because since he first spoke to Pharaoh, things got worse and the oppressor was not stopped.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Exodus 6:12:1",
+        "quote": "מאז בא לדבר אל פרעה הרע הצורר"
+       }
+      ]
+     },
+     {
+      "text": "Malbim: Moshe thought Israel did not listen because he was 'uncircumcised of lips' and did not present his words properly.",
+      "sources": [
+       {
+        "name": "Malbim",
+        "ref": "Malbim on Exodus 6:12:1",
+        "quote": "וחשב שהסבה לזה מפני שהוא ערל שפתים"
+       }
+      ]
+     },
+     {
+      "text": "Alshich: Moshe's point was a kal vachomer: if Israel, who are believers, did not listen, how much more Pharaoh, who denies the root of faith.",
+      "sources": [
+       {
+        "name": "Alshich",
+        "ref": "Alshekh on Torah, Exodus 6:12:1",
+        "quote": "ומה בני ישראל שהם מאמינים בני מאמינים"
+       }
+      ]
+     }
+    ],
+    "why": "It shows why Moshe hesitated, and how the commentators read his 'uncircumcised lips'."
+   },
+   {
+    "title": "Aharon was already joined to Moshe, so what is new in 'Hashem spoke to Moshe and to Aharon and commanded them'?",
+    "pasuk": {
+     "text": "וידבר יהוה אל משה ואל אהרן ויצום אל בני ישראל ואל פרעה מלך מצרים",
+     "ref": "Exodus 6:13",
+     "label": "Exodus 6:13"
+    },
+    "question": "Aharon was already appointed to speak for Moshe, so why does the verse say again that Hashem spoke to both and commanded them?",
+    "asked_by": [
+     {
+      "name": "Malbim",
+      "ref": "Malbim on Exodus 6:11:1",
+      "era": "acharon",
+      "quote": "הלא כבר צרף עמו את אהרן ומה חדש עתה במ\"ש ויצום"
+     }
+    ],
+    "answers": [
+     {
+      "text": "Rashi: since Moshe said 'I am uncircumcised of lips', Hashem joined Aharon to him to be his mouth and spokesman. Chizkuni: to appease Moshe.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Exodus 6:13:1",
+        "quote": "לפי שאמר משה אני ערל שפתים"
+       },
+       {
+        "name": "Chizkuni",
+        "ref": "Chizkuni, Exodus 6:13:1",
+        "quote": "לפייס דעתו של משה לקח לו הקב\"ה את אהרן"
+       }
+      ]
+     },
+     {
+      "text": "Ibn Ezra: now the matter is stated generally, that Aharon will also be the spokesman between Moshe and Pharaoh, so both share the speaking.",
+      "sources": [
+       {
+        "name": "Ibn Ezra",
+        "ref": "Ibn Ezra on Exodus 6:13:1",
+        "quote": "עתה כלל הענין כי גם אהרן יהיה מליץ בינו ובין פרעה"
+       }
+      ]
+     },
+     {
+      "text": "Rashi (from the midrash): 'commanded them concerning Israel': to lead them gently and bear with them.",
+      "sources": [
+       {
+        "name": "Rashi",
+        "ref": "Rashi on Exodus 6:13:2",
+        "quote": "להנהיגם בנחת ולסבול אותם"
+       }
+      ]
+     },
+     {
+      "text": "Sforno: 'commanded' means He appointed them as leaders, over Israel and over Pharaoh for the matter of the Exodus.",
+      "sources": [
+       {
+        "name": "Sforno",
+        "ref": "Sforno on Exodus 6:13:1",
+        "quote": "מנה אותם לשרים"
+       }
+      ]
+     }
+    ],
+    "why": "It shows how Moshe's hesitation shaped the leadership of the Exodus."
+   }
+  ],
+  "sources_consulted": [
+   "Abarbanel",
+   "Alshich",
+   "Malbim",
+   "Rashi",
+   "Midrash Tanchuma",
+   "Ibn Ezra",
+   "Sforno",
+   "Rashbam",
+   "Midrash Lekach Tov",
+   "Or HaChaim",
+   "Shemot Rabbah",
+   "Ramban",
+   "Bekhor Shor",
+   "Haamek Davar",
+   "Kli Yakar",
+   "Chizkuni"
+  ]
+ },
+ "hebrew": {
+  "summary": "בעלייה הראשונה של וארא מדבר ה' אל משה אחרי תלונתו שהמצב החמיר. הוא אומר שנראה לאבות באל שדי ושמו ה' לא נודע להם. הוא מזכיר את בריתו לתת להם את ארץ כנען, ששמע את נאקת ישראל, ומבטיח ארבעה שלבי גאולה והבאה לארץ. משה מדבר אל ישראל והם לא שומעים מקוצר רוח ומעבודה קשה. ה' אומר למשה לדבר אל פרעה, ומשה משיב שישראל לא שמעו והוא ערל שפתים, ואז מדבר ה' אל משה ואל אהרן.",
+  "questions": [
+   {
+    "title": "למה נאמר גם \"וידבר\" וגם \"ויאמר\", ומה חידש למשה \"אני ה'\"?",
+    "pasuk": {
+     "text": "וידבר אלהים אל משה ויאמר אליו אני יהוה",
+     "ref": "Exodus 6:2",
+     "label": "שמות ו, ב"
+    },
+    "question": "הפסוק משתמש בשני לשונות של דיבור ובשני שמות (אלהים ואחר כך ה'). משה כבר שמע \"אני ה'\" בסנה, ומה חידוש יש כאן?",
+    "asked_by": [
+     {
+      "name": "אברבנאל",
+      "ref": "Abarbanel on Torah, Exodus 6:2",
+      "era": "acharon",
+      "quote": "מה ענין הדבור הזה וכבר נאמר לו בסנה אנכי אלהי אביך"
+     },
+     {
+      "name": "אלשיך",
+      "ref": "Alshekh on Torah, Exodus 6:2:1-7",
+      "era": "acharon",
+      "quote": "הנה יקשה מה שטרם אומרו ית' אליו דבר חוזר ואומר ויאמר"
+     },
+     {
+      "name": "מלבי\"ם",
+      "ref": "Malbim on Exodus 6:2:1",
+      "era": "acharon",
+      "quote": "מ\"ש אליו אני ה' לא נודע ענינו שכבר ידע שה' מדבר עמו"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: \"וידבר\" הוא לשון משפט על שהקשה משה \"למה הרעתה\"; \"אני ה'\" – נאמן לשלם שכר טוב.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Exodus 6:2:1",
+        "quote": "דבר אתו משפט על שהקשה לדבר"
+       },
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Exodus 6:2:2",
+        "quote": "נאמן לשלם שכר טוב למתהלכים לפני"
+       }
+      ]
+     },
+     {
+      "text": "מדרש תנחומא: \"וידבר\" – ישב עליו במידת הדין; \"ויאמר אליו אני ה'\" – מידת רחמים, שיגאל את ישראל.",
+      "sources": [
+       {
+        "name": "מדרש תנחומא",
+        "ref": "Midrash Tanchuma, Vaera 1:4",
+        "quote": "שישב עליו במדת הדין"
+       },
+       {
+        "name": "מדרש תנחומא",
+        "ref": "Midrash Tanchuma, Vaera 1:4",
+        "quote": "אני ה' מדת רחמים"
+       }
+      ]
+     },
+     {
+      "text": "אבן עזרא: נאמר \"אני ה'\" כי לא כל העם האמינו, ולכן יאמר משה לבני ישראל \"אני ה'\".",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Exodus 6:2:1",
+        "quote": "לכן אמור לבני ישראל אני ד'"
+       }
+      ]
+     },
+     {
+      "text": "ספורנו: \"אני ה'\" – מקיים המציאות, לא ממציאו בלבד.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Exodus 6:2:1",
+        "quote": "מקיים המציאות לא ממציאו בלבד"
+       }
+      ]
+     }
+    ],
+    "why": "זה קובע אם פתיחת הפרשה היא תוכחה, נחמה או שתיהן."
+   },
+   {
+    "title": "איך נאמר \"ושמי ה' לא נודעתי להם\" והרי דיבר השם עם האבות בשם ה'?",
+    "pasuk": {
+     "text": "ושמי יהוה לא נודעתי להם",
+     "ref": "Exodus 6:3",
+     "label": "שמות ו, ג"
+    },
+    "question": "בספר בראשית מדבר השם עם אברהם ויעקב בשם ה'. באיזה מובן \"לא נודעתי להם\"?",
+    "asked_by": [
+     {
+      "name": "אברבנאל",
+      "ref": "Abarbanel on Torah, Exodus 6:2",
+      "era": "acharon",
+      "quote": "כי הנה הכתובים מעידים שדבר השם עם האבות פעמים רבות בשם ה'"
+     },
+     {
+      "name": "מלבי\"ם",
+      "ref": "Malbim on Exodus 6:2:1",
+      "era": "acharon",
+      "quote": "והלא גם עם האבות דבר כ\"פ בשם הוי\"ה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: לא נאמר \"לא הודעתי\" אלא \"לא נודעתי\" – לא נכרתי להם במדת אמיתות, שהבטיח ועדיין לא קיים.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Exodus 6:3:3",
+        "quote": "לא הודעתי אין כתיב כאן אלא לא נודעתי"
+       },
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Exodus 6:3:3",
+        "quote": "לא נכרתי להם במדת אמיתות שלי"
+       }
+      ]
+     },
+     {
+      "text": "אבן עזרא (בשם ר' מרינוס): הבי\"ת של \"באל שדי\" מושכת, כאילו כתוב \"ובשמי ה' לא נודעתי להם\". וכן ספורנו.",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Exodus 6:3:4",
+        "quote": "כאילו כתוב ובשמי ד' לא נודעתי להם"
+       },
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Exodus 6:3:3",
+        "quote": "באל שדי נמשכת לתיבת ושמי"
+       }
+      ]
+     },
+     {
+      "text": "רשב\"ם: לא נתגלה להם בעיקר השם אלא באל שדי, אבל למשה גילה עיקר שמו.",
+      "sources": [
+       {
+        "name": "רשב\"ם",
+        "ref": "Rashbam on Exodus 6:3:3",
+        "quote": "אבל אליך גליתי עיקר שמי וזכרי ה'"
+       }
+      ]
+     },
+     {
+      "text": "מדרש לקח טוב: לא נאמר \"לא הודעתי\", כי הודיעם שהוא אדון כל העולם, אלא לא נודע להם בכח לבת אש כמו שנודע למשה.",
+      "sources": [
+       {
+        "name": "מדרש לקח טוב",
+        "ref": "Midrash Lekach Tov, Exodus 6:3:2",
+        "quote": "אלא לא נודעתי בכח לבת אש כמו שנודעתי לך"
+       }
+      ]
+     },
+     {
+      "text": "אור החיים: בבראשית נאמר שנגלה להם ה', אבל לא הושיגו בחינה זו העליונה.",
+      "sources": [
+       {
+        "name": "אור החיים",
+        "ref": "Or HaChaim on Exodus 6:3:5",
+        "quote": "שלא נתוודעה להם בחינה זו העליונה"
+       }
+      ]
+     }
+    ],
+    "why": "זה קובע איך מבינים את שמות ה' ואת ההבדל בין משה לאבות."
+   },
+   {
+    "title": "האם המדרש שהשם הוכיח את משה בהשוואה לאבות מתיישב עם פשט הפסוק?",
+    "pasuk": {
+     "text": "וגם הקמתי את בריתי אתם לתת להם את ארץ כנען",
+     "ref": "Exodus 6:4",
+     "label": "שמות ו, ד"
+    },
+    "question": "המדרש אומר \"חבל על דאבדין ולא משתכחין\": האבות לא הרהרו אחר מידותיו אף שקנו קרקע בדמים, ומשה שאל \"למה הרעתה\". האם כך מתפרש הפסוק?",
+    "asked_by": [
+     {
+      "name": "רש\"י",
+      "ref": "Rashi on Exodus 6:9:3",
+      "era": "rishon",
+      "quote": "ואין המדרש מתיישב אחר המקרא מפני כמה דברים"
+     }
+    ],
+    "answers": [
+     {
+      "text": "שמות רבה: אמר הקב\"ה למשה שהאבות לא הרהרו אחר מידותיו כשלא מצאו קבר או מים, ומשה הרהר.",
+      "sources": [
+       {
+        "name": "שמות רבה",
+        "ref": "Shemot Rabbah 6:4",
+        "quote": "חבל על דאבדין ולא משתכחין"
+       },
+       {
+        "name": "שמות רבה",
+        "ref": "Shemot Rabbah 6:4",
+        "quote": "ולא הרהרו אחר מדותי"
+       }
+      ]
+     },
+     {
+      "text": "רמב\"ן מביא את המדרש הזה (שמות רבה) כמה שדרשו רבותינו בעניין.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Exodus 6:4:1",
+        "quote": "חבל על דאבדין ולא משתכחין"
+       }
+      ]
+     },
+     {
+      "text": "בכור שור: האבות סמכו על אמונתו ולא אמרו \"לא קיימת את נדריך\", ומשה תוך זמן קצר אמר \"הצל לא הצלת\".",
+      "sources": [
+       {
+        "name": "בכור שור",
+        "ref": "Bekhor Shor, Exodus 6:4:1",
+        "quote": "כי לא אמרו לא קיימת את נדריך לתת לנו את הארץ"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה איך חז\"ל והראשונים קוראים את תלונת משה ואת תשובת ה'."
+   },
+   {
+    "title": "למה ארבעה לשונות של גאולה: \"והוצאתי\", \"והצלתי\", \"וגאלתי\", \"ולקחתי\"?",
+    "pasuk": {
+     "text": "והוצאתי אתכם מתחת סבלת מצרים והצלתי אתכם מעבדתם וגאלתי אתכם",
+     "ref": "Exodus 6:6",
+     "label": "שמות ו, ו"
+    },
+    "question": "הפסוק חוזר על ההבטחה בכמה לשונות. מה מוסיף כל אחד?",
+    "asked_by": [
+     {
+      "name": "מלבי\"ם",
+      "ref": "Malbim on Exodus 6:2:1",
+      "era": "acharon",
+      "quote": "ומה שכפל והוצאתי והצלתי וגאלתי"
+     },
+     {
+      "name": "העמק דבר",
+      "ref": "Haamek Davar on Exodus 6:6:3",
+      "era": "acharon",
+      "quote": "ויש להסביר ענין ד' לשונות"
+     }
+    ],
+    "answers": [
+     {
+      "text": "ספורנו: כל לשון הוא שלב – מיום התחלת המכות ישקט השעבוד, ביום צאתכם תצאו מגבולם, ובטביעת המצרים בים נשלמת הגאולה.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Exodus 6:6:2",
+        "quote": "מיום התחלת המכות ישקט השעבוד"
+       },
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Exodus 6:6:4",
+        "quote": "בטביעת המצרים בים"
+       }
+      ]
+     },
+     {
+      "text": "רמב\"ן: \"והצלתי\" – שלא ימשלו בהם כלל; \"וגאלתי\" – לשון מכר, עד שיאמרו המצרים הנה לך ישראל בפדיון נפשנו.",
+      "sources": [
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Exodus 6:6:2",
+        "quote": "שלא ימשלו בהם כלל"
+       },
+       {
+        "name": "רמב\"ן",
+        "ref": "Ramban on Exodus 6:6:3",
+        "quote": "כי טעם גאולה כעניין מכר"
+       }
+      ]
+     },
+     {
+      "text": "כלי יקר: ארבעה הלשונות כנגד ארבעה דברים שעברו עליהם – גרות, רחוק השכינה, עבדות וענוי.",
+      "sources": [
+       {
+        "name": "כלי יקר",
+        "ref": "Kli Yakar on Exodus 6:6:1",
+        "quote": "כנגד ארבעה דברים שעברו עליהם"
+       }
+      ]
+     },
+     {
+      "text": "מדרש לקח טוב: כנגד ארבע זכויות שבידם – שלא שינו לשונם, שמלותם, לא גילו סודם, ולא בטלו ברית מילה.",
+      "sources": [
+       {
+        "name": "מדרש לקח טוב",
+        "ref": "Midrash Lekach Tov, Exodus 6:6:3",
+        "quote": "כנגד ד' זכיות שבידם"
+       }
+      ]
+     }
+    ],
+    "why": "זהו מקור ארבע הכוסות בליל הסדר."
+   },
+   {
+    "title": "למה טען משה שאם ישראל לא שמעו אליו פרעה ודאי לא ישמע, ולמה נאמר \"לאמר\"?",
+    "pasuk": {
+     "text": "וידבר משה לפני יהוה לאמר הן בני ישראל לא שמעו אלי ואיך ישמעני פרעה ואני ערל שפתים",
+     "ref": "Exodus 6:12",
+     "label": "שמות ו, יב"
+    },
+    "question": "משה לומד קל וחומר מישראל לפרעה, אף שחירשות ישראל באה מקוצר רוח ועבודה קשה שאין לפרעה. ו\"לאמר\" – למי?",
+    "asked_by": [
+     {
+      "name": "אלשיך",
+      "ref": "Alshekh on Torah, Exodus 6:12:1",
+      "era": "acharon",
+      "quote": "כי הלא ק\"ו זה יש עליו פירכא"
+     },
+     {
+      "name": "אור החיים",
+      "ref": "Or HaChaim on Exodus 6:12:1",
+      "era": "acharon",
+      "quote": "קשה אמרו לאמר כי למי יאמר ה' דברי משה"
+     }
+    ],
+    "answers": [
+     {
+      "text": "אבן עזרא: ישראל הם עמו ופרעה אינו מעמו, ועוד שמגרעת גדולה היא לדבר לפני מלך כשהוא ערל שפתים.",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Exodus 6:12:1",
+        "quote": "ועוד כי מגרעת גדולה היא שאדבר לפניו ואני ערל שפתים"
+       }
+      ]
+     },
+     {
+      "text": "ספורנו: משה חשב שישראל לא שמעו כי מאז בא לדבר אל פרעה הרע הצורר ולא הציל.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Exodus 6:12:1",
+        "quote": "מאז בא לדבר אל פרעה הרע הצורר"
+       }
+      ]
+     },
+     {
+      "text": "מלבי\"ם: משה חשב שהסיבה שהוא ערל שפתים ולא הציע הדברים כראוי.",
+      "sources": [
+       {
+        "name": "מלבי\"ם",
+        "ref": "Malbim on Exodus 6:12:1",
+        "quote": "וחשב שהסבה לזה מפני שהוא ערל שפתים"
+       }
+      ]
+     },
+     {
+      "text": "אלשיך: כוונת משה קל וחומר – ומה בני ישראל שהם מאמינים לא שמעו, כל שכן פרעה שכופר בעיקר.",
+      "sources": [
+       {
+        "name": "אלשיך",
+        "ref": "Alshekh on Torah, Exodus 6:12:1",
+        "quote": "ומה בני ישראל שהם מאמינים בני מאמינים"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה למה היסס משה ואיך המפרשים קוראים את \"ערל שפתים\"."
+   },
+   {
+    "title": "אהרן כבר צורף למשה, ומה חידוש ב\"וידבר ה' אל משה ואל אהרן ויצום\"?",
+    "pasuk": {
+     "text": "וידבר יהוה אל משה ואל אהרן ויצום אל בני ישראל ואל פרעה מלך מצרים",
+     "ref": "Exodus 6:13",
+     "label": "שמות ו, יג"
+    },
+    "question": "אהרן כבר הוצרף למשה, אז למה הפסוק חוזר ואומר שה' דיבר אל שניהם וציוום?",
+    "asked_by": [
+     {
+      "name": "מלבי\"ם",
+      "ref": "Malbim on Exodus 6:11:1",
+      "era": "acharon",
+      "quote": "הלא כבר צרף עמו את אהרן ומה חדש עתה במ\"ש ויצום"
+     }
+    ],
+    "answers": [
+     {
+      "text": "רש\"י: לפי שאמר משה \"אני ערל שפתים\", צירף לו הקב\"ה את אהרן להיות לו לפה ולמליץ. חזקוני: לפייס דעתו של משה.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Exodus 6:13:1",
+        "quote": "לפי שאמר משה אני ערל שפתים"
+       },
+       {
+        "name": "חזקוני",
+        "ref": "Chizkuni, Exodus 6:13:1",
+        "quote": "לפייס דעתו של משה לקח לו הקב\"ה את אהרן"
+       }
+      ]
+     },
+     {
+      "text": "אבן עזרא: עתה כלל הענין, שגם אהרן יהיה מליץ בינו ובין פרעה, ולכן השתתפו שניהם בדיבור.",
+      "sources": [
+       {
+        "name": "אבן עזרא",
+        "ref": "Ibn Ezra on Exodus 6:13:1",
+        "quote": "עתה כלל הענין כי גם אהרן יהיה מליץ בינו ובין פרעה"
+       }
+      ]
+     },
+     {
+      "text": "רש\"י (מהמדרש): \"ויצום אל בני ישראל\" – להנהיגם בנחת ולסבול אותם.",
+      "sources": [
+       {
+        "name": "רש\"י",
+        "ref": "Rashi on Exodus 6:13:2",
+        "quote": "להנהיגם בנחת ולסבול אותם"
+       }
+      ]
+     },
+     {
+      "text": "ספורנו: \"ויצום\" – מינה אותם לשרים על ישראל ועל פרעה בעניין יציאת מצרים.",
+      "sources": [
+       {
+        "name": "ספורנו",
+        "ref": "Sforno on Exodus 6:13:1",
+        "quote": "מנה אותם לשרים"
+       }
+      ]
+     }
+    ],
+    "why": "זה מראה איך היסוס משה עיצב את הנהגת יציאת מצרים."
+   }
+  ],
+  "sources_consulted": [
+   "אברבנאל",
+   "אלשיך",
+   "מלבי\"ם",
+   "רש\"י",
+   "מדרש תנחומא",
+   "אבן עזרא",
+   "ספורנו",
+   "רשב\"ם",
+   "מדרש לקח טוב",
+   "אור החיים",
+   "שמות רבה",
+   "רמב\"ן",
+   "בכור שור",
+   "העמק דבר",
+   "כלי יקר",
+   "חזקוני"
+  ]
+ }
+}
